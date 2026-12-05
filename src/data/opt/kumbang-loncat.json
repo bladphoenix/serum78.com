@@ -1,0 +1,64 @@
+{
+  "slug": "kumbang-loncat",
+  "nama": "Kumbang loncat",
+  "nama_lain": ["kumbang daun sawi", "striped flea beetle", "Phyllotreta vittata"],
+  "nama_ilmiah": "Phyllotreta striolata",
+  "penulis_takson": "(Fabricius, 1803)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Chrysomelidae",
+  "tanaman_inang": ["sawi", "kubis"],
+  "inang_lain": "Kubis-kubisan lain seperti caisim, pakcoy, kailan, sawi putih, dan lobak, serta gulma kubis-kubisan liar.",
+  "bagian_diserang": ["daun", "akar"],
+  "fase_rentan": "Bibit dan tanaman muda; daun muda paling disukai.",
+  "ringkas": "Kumbang kecil hitam bergaris kuning yang meloncat bila disentuh; memakan daun sawi dan kubis-kubisan hingga berlubang-lubang kecil seperti saringan. Larvanya hidup di tanah memakan akar.",
+  "gejala": [
+    "Lubang-lubang kecil bulat tersebar pada daun, terutama daun muda, sehingga daun tampak seperti saringan.",
+    "Bibit yang terserang berat dapat mati atau pertumbuhannya terhambat.",
+    "Daun sayuran yang berlubang menurunkan mutu dan harga jual.",
+    "Larva di dalam tanah memakan akar sehingga tanaman kurang segar dan pertumbuhannya lambat."
+  ],
+  "tanda": "Kumbang sangat kecil, berukuran beberapa milimeter, hitam mengilap dengan pita kuning bergelombang memanjang pada tiap sayap; paha kaki belakangnya besar sehingga kumbang meloncat jauh bila diganggu.",
+  "bioekologi": "Telur diletakkan di tanah dekat pangkal tanaman. Larva putih ramping hidup di tanah dan memakan akar, lalu berkepompong di tanah; kumbang dewasa keluar dan memakan daun. Di Bogor, rata-rata siklus hidupnya sekitar 27 hari, dan intensitas serangan pada caisim berkisar 23,6–48,8% antarlokasi. Uji preferensi oleh Balitsa menunjukkan kumbang lebih menyukai pakcoy, sawi putih, dan sawi hijau daripada kubis.",
+  "faktor_pemicu": [
+    "Menanam kubis-kubisan terus-menerus di lahan yang sama",
+    "Gulma kubis-kubisan liar di sekitar lahan",
+    "Pertanaman monokultur tanpa tanaman pendamping",
+    "Cuaca kering dan panas"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Rotasi dengan tanaman bukan kubis-kubisan agar larva di dalam tanah tidak menemukan akar inangnya.",
+      "Bersihkan gulma kubis-kubisan liar dan sisa tanaman setelah panen.",
+      "Tanam tanaman pendamping; pada sawi hijau organik di Batu, Jawa Timur, tumpang sari dengan mint menurunkan intensitas serangan dari sekitar 50% pada monokultur menjadi sekitar 20%.",
+      "Lindungi persemaian dan pertanaman sawi organik dengan kasa atau jaring serangga yang halus."
+    ],
+    "hayati": [
+      "Semprotkan jamur entomopatogen _Beauveria bassiana_ atau _Metarhizium anisopliae_; dalam uji di Trawas, Mojokerto, keduanya menekan kerusakan sawi hingga sekitar 62%.",
+      "Lestarikan laba-laba dan predator lain dengan membatasi insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat di antara bedengan untuk memantau dan mengurangi kumbang dewasa.",
+      "Olah tanah setelah panen untuk mengangkat larva dan kepompong ke permukaan."
+    ],
+    "kimia": {
+      "catatan": "Insektisida dipakai hanya bila kerusakan pada bibit tinggi dan cara lain tidak cukup. Pilih yang terdaftar untuk kubis-kubisan, ikuti dosis label, dan patuhi batas waktu sebelum panen karena daun sawi segera dikonsumsi.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Beauveria bassiana_", "_Metarhizium anisopliae_", "Laba-laba"],
+  "status": ["OPT penting sawi dan pakcoy"],
+  "sebaran": "Sentra sayuran kubis-kubisan di Indonesia, antara lain Bogor (Jawa Barat) serta Trawas–Mojokerto dan Batu (Jawa Timur).",
+  "terkait": ["ulat-daun-kubis", "ulat-krop", "akar-gada"],
+  "halaman_terkait": ["/hortikultura/sawi-dan-pakcoy/", "/hortikultura/kubis/"],
+  "catatan": "Di Trawas, Mojokerto, kerusakan sawi disebabkan _P. striolata_ bersama spesies _Phyllotreta_ lain; cara pengendaliannya sama. EPPO memakai nama _Phyllotreta vittata_ untuk spesies ini.",
+  "sumber": [
+    { "judul": "Preferensi Kumbang Daun Phyllotreta striolata Fab. (Coleoptera: Chrysomelidae) terhadap Berbagai Tanaman Cruciferae dan Upaya Pengendaliannya dengan Menggunakan Insektisida Klorpirifos", "penerbit": "H. Jayanti, W. Setiawati & A. Hasyim — Jurnal Hortikultura 23(3), Balai Penelitian Tanaman Sayuran", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/453643" },
+    { "judul": "Leaf Beetle Phyllotreta striolata (Coleoptera: Chrysomelidae): Biology and Infestation on Chinese Flowering Cabbage Brassica rapa var. parachinensis in Bogor, West Java, Indonesia", "penerbit": "D.A.S. Laia, N. Maryana & I.W. Winasa — Biodiversitas 25(7)", "tahun": 2024, "url": "https://doi.org/10.13057/biodiv/d250731" },
+    { "judul": "Efektivitas Jamur Beauveria bassiana dan Metarhizium anisopliae untuk Mengendalikan Hama Phyllotreta spp. pada Tanaman Sawi di Trawas, Mojokerto", "penerbit": "M.S. Hadi, T. Himawan & I.R. Hiola — Jurnal HPT 4(2), Universitas Brawijaya", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2996005" },
+    { "judul": "Pengaruh Beberapa Jenis Tanaman Pendamping terhadap Hama Phyllotreta striolata pada Budidaya Sawi Hijau Organik", "penerbit": "F. Nirmayanti, G. Mudjiono & S. Karindah — Jurnal HPT 3(2), Universitas Brawijaya", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2995970" },
+    { "judul": "Phyllotreta vittata (PHYEVI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHYEVI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

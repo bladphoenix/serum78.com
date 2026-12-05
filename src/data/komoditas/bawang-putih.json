@@ -1,0 +1,86 @@
+{
+  "slug": "bawang-putih",
+  "nama": "Bawang putih",
+  "nama_latin": "Allium sativum L.",
+  "famili": "Amaryllidaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran umbi lapis",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/bawang-putih/",
+  "ringkas": "Sayuran umbi lapis dataran tinggi berhawa sejuk yang ditanam dari siung bibit dengan jarak rapat di bedengan, dipanen sekitar 3,5–4 bulan setelah tanam.",
+  "umur_panen": { "min": 95, "max": 125, "satuan": "hari", "keterangan": "setelah tanam siung (HST), tergantung varietas dan ketinggian" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [700, 1500],
+    "suhu_c": [15, 25],
+    "ph": [6.0, 6.8],
+    "penyinaran": "Penuh; pembentukan umbi dipacu suhu sejuk dan penyinaran yang cukup panjang",
+    "drainase": "Baik; tidak tahan genangan",
+    "tanah_cocok": ["andosol", "regosol", "latosol"],
+    "catatan": "Kisaran umum: di Indonesia bawang putih terutama berhasil di dataran tinggi berhawa sejuk seperti Sembalun (NTB), Tawangmangu, Temanggung, dan Batu; di dataran rendah umbinya kecil atau tidak terbentuk siung, kecuali varietas yang memang beradaptasi. Tanah gembur berlempung kaya bahan organik dengan drainase baik. Rekomendasi pupuk Kementan 2021 untuk bawang putih disusun untuk tanah Andisol."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-6baris-15x10", "nama": "Bedengan 100 cm + parit 40 cm, jarak 15 × 10 cm", "tipe": "baris-ganda", "jarak_cm": [15, 10], "lorong_cm": 65, "baris_per_unit": 6, "isi_per_lubang": [1, 1], "satuan_tanam": "siung", "default": true, "keterangan": "Anjuran umum: enam baris melintang bedengan berjarak 15 cm, satu siung tiap 10 cm. Unit bedengan + parit 140 cm, populasi efektif ±428.600 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-100-5baris-20x10", "nama": "Bedengan 100 cm + parit 40 cm, jarak 20 × 10 cm", "tipe": "baris-ganda", "jarak_cm": [20, 10], "lorong_cm": 60, "baris_per_unit": 5, "isi_per_lubang": [1, 1], "satuan_tanam": "siung", "keterangan": "Lima baris; ±357.100 tanaman/ha." },
+    { "id": "bedengan-100-6baris-15x15", "nama": "Bedengan 100 cm + parit 40 cm, jarak 15 × 15 cm (siung besar)", "tipe": "baris-ganda", "jarak_cm": [15, 15], "lorong_cm": 65, "baris_per_unit": 6, "isi_per_lubang": [1, 1], "satuan_tanam": "siung", "keterangan": "Untuk varietas berumbi besar atau tanah sangat subur; ±285.700 tanaman/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "siung bibit",
+    "satuan_benih": "siung bibit",
+    "kebutuhan_kg_ha": [650, 850],
+    "sulam_persen": 5,
+    "persemaian": "Tidak disemai: umbi bibit yang sudah lepas dormansi dipecah menjadi siung sesaat sebelum tanam; pilih siung bernas berukuran sedang (kira-kira 1,5–2 g).",
+    "keterangan": "Kebutuhan bibit dihitung dari populasi × bobot siung: 428.600 × 1,5–2 g ≈ 650–850 kg/ha. Umbi hasil panen baru dapat diproses menjadi benih sekitar 4–6 bulan setelah panen; pada sertifikasi, umbi diperiksa di gudang setelah calon tunas di dalam siung mencapai ±75% tinggi siung. Siung kecil dan keriput menghasilkan umbi kecil."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan 2021 (Balai Penelitian Tanah), Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Lampiran 137–170 (bawang putih, tanah Andisol) — rentang = status hara tinggi s.d. rendah; sesuaikan dengan uji tanah dan penyuluh",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [300, 300], "satuan": "kg/ha", "waktu": "1/2 pada ±1 minggu dan 1/2 pada 3–4 minggu setelah tanam, bersama urea" },
+      { "pupuk": "urea", "dosis": [185, 185], "satuan": "kg/ha", "waktu": "Dibagi 3 kali: ±1 minggu, 3–4 minggu, dan 6–7 minggu setelah tanam" },
+      { "pupuk": "sp-36", "dosis": [225, 335], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar sebelum tanam (P tinggi 225, sedang 280, rendah 335 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [100, 185], "satuan": "kg/ha", "waktu": "1/2 pupuk dasar, 1/2 pada 6–7 minggu (K tinggi 100, sedang 150, rendah 185 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + ZA (Kementan 2021; NPK 450, 600, atau 750 kg untuk status K tinggi, sedang, atau rendah)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [450, 750], "satuan": "kg/ha" },
+        { "pupuk": "za", "dosis": [300, 300], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [15, 20], "satuan": "t/ha", "waktu": "Matang; diaduk ke bedengan 1–2 minggu sebelum tanam (Balitsa menganjurkan ±20 t/ha pupuk organik setiap musim tanam sayuran)" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5 (andosol pegunungan sering masam); takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang + dolomit bila perlu, diaduk ke bedengan; menjelang tanam tabur seluruh SP-36 dan 1/2 KCl." },
+      { "waktu": "±1 minggu setelah tanam", "rincian": "1/3 urea + 1/2 ZA di antara baris, lalu disiram." },
+      { "waktu": "3–4 minggu", "rincian": "1/3 urea + 1/2 ZA." },
+      { "waktu": "6–7 minggu", "rincian": "Sisa urea + 1/2 KCl. Hentikan pupuk N menjelang pembesaran umbi akhir." }
+    ],
+    "keterangan": "Status P dan K diukur dengan uji tanah atau PUTK. Contoh status sedang: ZA 300 + urea 185 + SP-36 280 + KCl 150 kg/ha, atau NPK 15-10-12 600 + ZA 300 kg/ha. Jadwal pembagian adalah anjuran umum. Mulsa jerami di atas bedengan menjaga kelembapan dan suhu tanah tetap sejuk. Bawang putih termasuk komoditas hortikultura sasaran pupuk bersubsidi bersama cabai dan bawang merah (Permentan 15/2025 Pasal 3 ayat 3; pasal ini tidak diubah Permentan 3/2026)."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap; siram 1–2 hari sekali bila tidak hujan, terutama pada bulan pertama dan saat pembentukan umbi.",
+    "kritis": "Pembentukan siung dan pembesaran umbi; hentikan penyiraman ±1–2 minggu sebelum panen."
+  },
+  "hasil": { "potensi": [5, 10], "satuan": "t/ha", "bentuk": "umbi kering panen", "rata_nasional": { "nilai": 7.35, "satuan": "t/ha", "bentuk": "umbi", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Thrips", "Ulat bawang (Spodoptera exigua)", "Tungau", "Lalat pengorok daun"],
+    "penyakit": ["Bercak ungu (Alternaria porri)", "Karat daun", "Busuk umbi (Fusarium)", "Embun bulu (Peronospora destructor)", "Virus (mis. OYDV dan SLV)"]
+  },
+  "varietas": [
+    { "nama": "Lumbu Hijau, Lumbu Kuning", "keterangan": "Varietas yang paling luas ditangkarkan sebagai benih bersertifikat di Jawa Tengah (BPSB Jawa Tengah, 2020–2021)" },
+    { "nama": "Lumbu Putih", "keterangan": "Varietas lokal yang juga tercatat dalam sertifikasi benih di Jawa Tengah" },
+    { "nama": "Tawangmangu Baru", "keterangan": "Varietas dataran tinggi dari sentra Tawangmangu" },
+    { "nama": "Sangga Sembalun", "keterangan": "Varietas lokal dataran tinggi Sembalun, Lombok; juga ditangkarkan di Jawa Tengah" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura (per Kabupaten), Lampiran 137–170 (bawang putih, tanah Andisol)", "penerbit": "Balai Penelitian Tanah, Badan Litbang Pertanian, Kementerian Pertanian (Husnain, Widowati dkk.)", "tahun": 2021, "url": "https://kikp-pertanian.id/polbangtanmalang/uploaded_files/temporary/DigitalCollection/YTliMDRiMmE4NGM3NDY0ZjY1YWMxOGJmYjUxNjg5Yjg1MzYwNDYwNw==.pdf" },
+    { "judul": "Sertifikasi Benih Bawang Putih (bahan bimtek; data penangkaran per varietas Jawa Tengah 2020–2021)", "penerbit": "BPSB Jawa Tengah (Darpito Budi), bimtek Ditjen Hortikultura", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/152/Bahan_Pak_Darpito_SERT_BAPUT__ZOOM_2021..pdf" },
+    { "judul": "Policy Brief Kebijakan Pengembangan Perbenihan Sayuran Nasional (benih bawang putih diproses 4–6 bulan setelah panen)", "penerbit": "Pusat Sosial Ekonomi dan Kebijakan Pertanian, Kementerian Pertanian (Sayaka dkk.)", "tahun": 2019, "url": "https://psekp.setjen.pertanian.go.id/web/wp-content/uploads/2022/12/2019-PB-BSY.pdf" },
+    { "judul": "Penggunaan Pupuk yang Tepat untuk Produksi Sayuran (leaflet; anjuran ±20 t/ha pupuk organik per musim)", "penerbit": "Balai Penelitian Tanaman Sayuran (BALITSA) dan JIRCAS", "url": "https://www.jircas.go.jp/sites/default/files/2020/20200910.pdf" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (produktivitas bawang putih 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Allium: Budidaya, Perbenihan, serta Pengelolaan Hama dan Penyakit", "penerbit": "Pertanian Press, Kementerian Pertanian (Krestini dkk.)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/301" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan 48/2009 tentang GAP buah dan sayur)", "penerbit": "Kementerian Pertanian, Berita Negara RI 2021 No. 699", "tahun": 2021, "url": "https://peraturan.go.id/files/bn699-2021.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" }
+  ]
+}

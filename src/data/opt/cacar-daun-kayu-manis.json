@@ -1,0 +1,59 @@
+{
+  "slug": "cacar-daun-kayu-manis",
+  "nama": "Cacar daun kayu manis",
+  "nama_lain": ["karat daun kayu manis", "cinnamon rust"],
+  "nama_ilmiah": "Aecidium cinnamomi",
+  "penulis_takson": "Racib.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Pucciniaceae",
+  "tanaman_inang": ["kayu-manis"],
+  "inang_lain": "Hanya kayu manis dan kerabat dekatnya (_Cinnamomum_ spp.); tidak ada tanaman lain yang menjadi inang alternatif.",
+  "bagian_diserang": ["daun", "tangkai daun", "pucuk dan ranting muda", "bunga", "buah muda"],
+  "fase_rentan": "Sejak di perbenihan sampai tanaman menghasilkan; kerusakan paling berat terjadi pada bibit di persemaian.",
+  "ringkas": "Penyakit karat yang membuat daun kayu manis menggelembung seperti cacar dengan bintil jingga yang lalu menghitam, sehingga daun gugur lebih awal. Ditemukan sepanjang tahun dan paling merusak bibit di persemaian.",
+  "gejala": [
+    "Bercak menggelembung seperti cacar pada permukaan atas daun sehingga bentuk daun berubah (malformasi).",
+    "Pada bercak kadang tampak bintil-bintil kecil berwarna jingga yang pada stadium lanjut berubah menjadi hitam.",
+    "Gejala serupa juga muncul pada tangkai daun, ranting dan pucuk muda, bunga, serta buah muda.",
+    "Daun yang terserang gugur lebih awal; bibit di persemaian dapat rusak berat."
+  ],
+  "tanda": "Bintil (sorus) jamur berwarna jingga pada bercak di daun, tangkai daun, batang muda, dan bunga; bintil ini berisi spora dan lama-kelamaan menghitam.",
+  "bioekologi": "Penyebabnya jamur karat _Aecidium cinnamomi_. Di Indonesia jamur ini ditemukan sepanjang tahun dan merusak berat kayu manis, terutama bibit di persemaian, dengan menyerang daun, tangkai daun, pucuk, dan buah muda. Pengamatan morfologi dan percobaan inokulasi menunjukkan bahwa daur hidupnya endosiklik (Wahyuno & Kakishima, 2015): spora dari bintil jamur (aesium) berkecambah membentuk basidium yang menghasilkan basidiospora, lalu basidiospora itu langsung menginfeksi kayu manis lagi, sehingga jamur ini tidak memerlukan inang perantara. Basidiospora disebarkan oleh angin dan percikan air hujan. Selain kayu manis dan kerabat dekatnya (_Cinnamomum_ spp.), tidak ada tanaman lain yang menjadi inang alternatif. Penyakit dapat menyerang sejak tanaman di perbenihan sampai tanaman menghasilkan (Ditjenbun, 2022).",
+  "faktor_pemicu": [
+    "Kelembapan tinggi di persemaian dan kebun",
+    "Jarak tanam terlalu rapat",
+    "Angin dan hujan yang menyebarkan spora",
+    "Bagian tanaman sakit yang dibiarkan di kebun atau persemaian"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit yang sehat dan periksa bibit sebelum dipindah ke kebun.",
+      "Kurangi kelembapan dan atur jarak tanam, baik di persemaian maupun di kebun.",
+      "Sanitasi: bersihkan sisa-sisa bagian tanaman yang terserang."
+    ],
+    "hayati": [
+      "Sumber yang dirujuk belum memuat agens hayati yang teruji untuk penyakit ini; utamakan sanitasi dan pengaturan kelembapan."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan daun, tangkai, pucuk, dan bagian tanaman lain yang bergejala, terutama di persemaian."
+    ],
+    "kimia": {
+      "catatan": "Menurut buku saku Ditjenbun (2022), fungisida hanya disemprotkan di perbenihan: dengan selang 7–10 hari bila penyakit sudah muncul dan 10–14 hari untuk pencegahan. Pakai fungisida yang terdaftar untuk sasaran ini dan ikuti dosis serta petunjuk pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kayu manis"],
+  "sebaran": "Tercatat di Indonesia dan ditemukan sepanjang tahun (Wahyuno & Kakishima, 2015). Sumber yang dirujuk belum merinci daerah sebarannya; sentra produksi kayu manis Indonesia ada di Sumatera Barat dan Jambi (Ditjenbun, 2022).",
+  "terkait": ["busuk-phytophthora-cinnamomi", "cacar-daun-cengkeh", "cacar-daun-teh"],
+  "halaman_terkait": ["/perkebunan/kayu-manis/", "/budidaya/penyakit-tanaman/", "/budidaya/pembibitan-dan-persemaian/"],
+  "catatan": "Nama cacar daun juga dipakai untuk penyakit lain yang penyebabnya berbeda, misalnya cacar daun cengkeh (_Phyllosticta syzygii_) dan cacar daun teh (_Exobasidium vexans_). Pada kayu manis, penyebabnya jamur karat _Aecidium cinnamomi_.",
+  "sumber": [
+    { "judul": "Buku Saku Pengenalan dan Pengendalian Organisme Pengganggu Tumbuhan (OPT) pada Tanaman Kayu Manis", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian (narasumber D. Wahyuno & Rohimatun)", "tahun": 2022, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-OPT-Kayu-Manis-ALL.pdf" },
+    { "judul": "Aecidium cinnamomi (Uredinales) has an endocyclic life cycle on Cinnamomum spp. (Lauraceae) in Indonesia", "penerbit": "D. Wahyuno & M. Kakishima — Australasian Plant Disease Notes 10(1): art. 3", "tahun": 2015, "url": "https://doi.org/10.1007/s13314-014-0154-x" },
+    { "judul": "Aecidium cinnamomi Racib.", "penerbit": "GBIF Backbone Taxonomy", "url": "https://www.gbif.org/species/3374882" }
+  ],
+  "diperbarui": "2026-11-19"
+}

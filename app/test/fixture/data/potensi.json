@@ -1,0 +1,20 @@
+{
+  "versi": "2026-11-19",
+  "bobot": { "produktivitas": 0.45, "kesuburan": 0.3, "skala_produksi": 0.25 },
+  "ambang_pangsa_minimum_persen": 0.05,
+  "label_klaster": { "A": "Klaster A — potensi tinggi", "B": "Klaster B — potensi sedang", "C": "Klaster C — potensi rendah" },
+  "metode": "/peta-potensi/metode/",
+  "komoditas": [
+    { "slug": "padi", "nama": "Padi", "komoditas_situs": ["padi-sawah", "padi-gogo"], "tahun": 2025, "dataset": "padi-provinsi-2025", "satuan_produksi": "ton GKG", "halaman": "/peta-potensi/padi/" },
+    { "slug": "bawang-merah", "nama": "Bawang merah", "komoditas_situs": ["bawang-merah"], "tahun": 2025, "dataset": "bawang-merah-provinsi", "satuan_produksi": "ton", "halaman": "/peta-potensi/bawang-merah/" },
+    { "slug": "cabai-merah", "nama": "Cabai besar (cabai merah)", "komoditas_situs": ["cabai-merah"], "tahun": 2025, "dataset": "cabai-besar-provinsi", "satuan_produksi": "ton", "halaman": "/peta-potensi/cabai-merah/" },
+    { "slug": "cabai-rawit", "nama": "Cabai rawit", "komoditas_situs": ["cabai-rawit"], "tahun": 2025, "dataset": "cabai-rawit-provinsi", "satuan_produksi": "ton", "halaman": "/peta-potensi/cabai-rawit/" }
+  ],
+  "provinsi": {
+    "aceh": { "nama": "Aceh", "kesuburan": "sedang", "klaster": { "padi": "C", "bawang-merah": "C", "cabai-merah": "B", "cabai-rawit": "B" }, "status": {}, "skor": {}, "peringkat": {} },
+    "jawa-tengah": { "nama": "Jawa Tengah", "kesuburan": "sedang", "klaster": { "padi": "B", "bawang-merah": "A", "cabai-merah": "A", "cabai-rawit": "B" }, "status": {}, "skor": {}, "peringkat": {} },
+    "di-yogyakarta": { "nama": "DI Yogyakarta", "kesuburan": null, "klaster": { "padi": null, "bawang-merah": null, "cabai-merah": null, "cabai-rawit": null }, "status": { "padi": "tanpa-data" }, "skor": {}, "peringkat": {} },
+    "jawa-timur": { "nama": "Jawa Timur", "kesuburan": "tinggi", "klaster": { "padi": "A", "bawang-merah": "B", "cabai-merah": "A", "cabai-rawit": "A" }, "status": {}, "skor": {}, "peringkat": {} },
+    "bali": { "nama": "Bali", "kesuburan": "rendah", "klaster": { "padi": null, "bawang-merah": "C", "cabai-merah": "C", "cabai-rawit": "C" }, "status": { "padi": "tanpa-data" }, "skor": {}, "peringkat": {} }
+  }
+}

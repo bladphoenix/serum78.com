@@ -1,0 +1,67 @@
+{
+  "slug": "busuk-buah-terung",
+  "nama": "Busuk buah terung",
+  "nama_lain": ["busuk buah Phomopsis", "hawar Phomopsis", "Phomopsis blight", "Phomopsis fruit rot"],
+  "nama_ilmiah": "Diaporthe vexans",
+  "penulis_takson": "Gratz",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Diaporthaceae",
+  "tanaman_inang": ["terung"],
+  "inang_lain": "Khas pada terung (_Solanum melongena_) dan kerabat dekatnya.",
+  "bagian_diserang": ["buah", "daun", "batang dan cabang", "bibit"],
+  "fase_rentan": "Persemaian (busuk pangkal batang dan rebah) serta masa pembuahan; buah yang mendekati matang paling rentan.",
+  "ringkas": "Penyakit jamur terung: bercak cokelat pucat cekung dengan titik-titik hitam melingkar pada buah yang meluas menjadi busuk lalu mengering, disertai bercak daun dan busuk pangkal bibit.",
+  "gejala": [
+    "Buah: bercak cokelat pucat dan cekung, mula-mula kecil lalu meluas menutupi sebagian besar buah; buah busuk lunak, kemudian mengering dan mengerut menjadi mumi.",
+    "Pada permukaan bercak buah tampak banyak titik hitam kecil (piknidia) yang tersusun melingkar konsentris.",
+    "Daun: bercak bulat cokelat dengan pusat lebih terang dan tepi gelap; daun menguning dan gugur.",
+    "Batang dan cabang: bercak memanjang cokelat (kanker); bagian di atasnya dapat mati.",
+    "Bibit: pangkal batang membusuk dan bibit rebah di persemaian bila benih tertular."
+  ],
+  "tanda": "Piknidia hitam kecil yang menyembul pada bercak buah, daun, dan batang; saat lembap keluar sulur spora berwarna krem.",
+  "bioekologi": "Jamur terbawa benih dan bertahan pada sisa tanaman terung yang sakit. Konidia dari piknidia disebarkan percikan air hujan dan siraman, alat, serta serangga. Infeksi terjadi pada permukaan yang basah; cuaca hangat dan lembap dengan hujan berulang mempercepat perkembangan penyakit, sehingga busuk buah meningkat pada musim hujan. Buah sakit yang tertinggal di tanaman atau di tanah menjadi sumber spora bagi buah lain.",
+  "faktor_pemicu": [
+    "Hujan berulang dan kelembapan tinggi",
+    "Benih dari buah sakit",
+    "Buah busuk dan sisa tanaman dibiarkan di lahan",
+    "Jarak tanam rapat dan tajuk lembap",
+    "Penanaman terung berturut-turut di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat dari buah yang bebas penyakit; benih dapat diberi perlakuan air panas sesuai anjuran.",
+      "Semai di media bersih dan buang bibit yang sakit.",
+      "Gilir dengan tanaman bukan terung-terungan selama beberapa musim.",
+      "Atur jarak tanam, pasang mulsa, dan siram di pangkal tanaman.",
+      "Pilih varietas yang lebih tahan bila tersedia."
+    ],
+    "hayati": [
+      "Metabolit sekunder _Trichoderma harzianum_ konsentrasi 10–30% yang diuji pada terung menurunkan intensitas busuk buah Phomopsis 51,7–69,6% (Kalay dkk., 2023)."
+    ],
+    "mekanis_fisik": [
+      "Petik semua buah bergejala, termasuk yang sudah mengering, lalu musnahkan di luar lahan.",
+      "Buang daun dan cabang yang bercak berat.",
+      "Cabut dan musnahkan sisa tanaman setelah panen terakhir."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipertimbangkan pada musim hujan sejak pembuahan atau bila bercak mulai ditemukan. Gunakan fungisida yang terdaftar untuk busuk buah Phomopsis pada terung, ikuti dosis dan batas waktu sebelum panen di label karena terung dipanen berkali-kali, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma harzianum_ (jamur antagonis)"],
+  "status": ["OPT penting terung"],
+  "sebaran": "Tersebar di daerah penanaman terung di wilayah tropis dan subtropis, termasuk Indonesia; paling merugikan pada musim hujan.",
+  "terkait": ["penggerek-buah-terung", "kumbang-daun-terung", "layu-bakteri", "antraknosa-cabai"],
+  "halaman_terkait": ["/hortikultura/terung/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lama fase aseksualnya: _Phomopsis vexans_. Bedakan dengan buah busuk akibat penggerek buah terung (_Leucinodes orbonalis_), yang selalu disertai lubang gerekan dan kotoran ulat, dan dengan antraknosa yang bercaknya berisi massa spora jingga.",
+  "sumber": [
+    { "judul": "Phomopsis vexans (Phomopsis blight of eggplant)", "penerbit": "CABI Compendium", "tahun": 2010, "url": "https://doi.org/10.1079/cabicompendium.40488" },
+    { "judul": "Efek Penggunaan Metabolit Sekunder Trichoderma harzianum terhadap Penyakit Busuk Buah Phomopsis, Hama Perusak Daun Epilachna, dan Hasil Tanaman Terung", "penerbit": "A.M. Kalay, J. Hasinu, W.E. Putri & A. Talahaturuson — Jurnal Agroekoteknologi 15(1)", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3618152" },
+    { "judul": "Diaporthe vexans (PHOPVE)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHOPVE" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

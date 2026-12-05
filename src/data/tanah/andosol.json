@@ -1,0 +1,54 @@
+{
+  "slug": "andosol",
+  "nama": "Andosol",
+  "nama_lain": ["Tanah vulkanis", "Tanah abu gunung api", "Tanah hitam pegunungan"],
+  "klasifikasi": {
+    "usda": "Andisols (mis. Hapludands, Udivitrands)",
+    "fao_wrb": "Andosols",
+    "nasional": "Andosol (PPT 1983; Klasifikasi Tanah Nasional 2016, mis. Andosol Umbrik, Andosol Okrik)"
+  },
+  "ringkas": "Tanah muda dari abu dan bahan vulkanis di lereng gunung api: gembur, ringan, hitam di lapisan atas, kaya bahan organik, tetapi sangat kuat mengikat fosfat.",
+  "bahan_induk": "Abu vulkanis, tuf, pasir vulkanis, breksi, lahar, dan bahan piroklastik lain (andesitis–basaltis)",
+  "warna": "Lapisan atas cokelat gelap sampai hitam; lapisan bawah cokelat sampai cokelat kekuningan",
+  "tekstur": "Lempung berdebu, lempung, sampai lempung berpasir; licin bila dipirid",
+  "ph": [4.5, 6.5],
+  "kesuburan": "Sedang sampai tinggi; pembatas utama retensi fosfat",
+  "bahan_organik": "Tinggi di lapisan atas (C-organik sering > 3%)",
+  "ktk": "Rendah sampai tinggi (contoh 4–29 cmol(+)/kg), sangat bergantung pH",
+  "kejenuhan_basa": "Rendah sampai tinggi, bergantung curah hujan dan jenis abu",
+  "drainase": "Baik; porositas tinggi dan daya simpan air besar",
+  "ciri": [
+    "Berat isi 0,90 g/cm³ atau kurang sehingga tanah terasa ringan dan gembur",
+    "Retensi fosfat 85% atau lebih dan Al + ½Fe (ekstrak oksalat) 2,0% atau lebih pada Andisol sejati",
+    "Fraksi liat didominasi bahan amorf seperti alofan, disertai haloisit",
+    "pH NaF lebih dari 9,4 menandakan kompleks pertukaran dikuasai bahan andik",
+    "Lapisan atas hitam, gembur, dan terasa licin bila dipirid di antara jari"
+  ],
+  "kendala": [
+    "Fosfat diikat kuat oleh alofan dan Al-Fe aktif sehingga efisiensi pupuk P rendah",
+    "Berada di lereng gunung yang curam sehingga peka erosi",
+    "Di daerah sangat basah tanah menjadi masam dan basa-basa tercuci",
+    "Lahan sayuran intensif cenderung kelebihan P dan K karena dipupuk berlebihan"
+  ],
+  "pengelolaan": [
+    "Berikan pupuk P di larikan atau lubang tanam bersama bahan organik, jangan hanya disebar rata",
+    "Tambahkan pupuk kandang atau kompos setiap musim; untuk sayuran sekitar 20 t/ha (2 kg/m²)",
+    "Terapkan teras bangku, guludan searah kontur, dan tanaman penguat teras",
+    "Pupuk berimbang sesuai uji tanah; kurangi P dan K bila statusnya sudah tinggi"
+  ],
+  "cocok_untuk": ["teh", "kopi-arabika", "kentang", "kubis", "wortel", "bawang-putih", "tomat", "cabai-merah", "tembakau", "padi-sawah", "jagung", "ubi-jalar"],
+  "sebaran": ["Sumatera (Bukit Barisan)", "Jawa (Dieng, Tangkuban Parahu, Ceremai, Slamet)", "Bali", "Nusa Tenggara", "Sulawesi Utara", "Maluku Utara (Halmahera)"],
+  "luas": { "nilai": 5.4, "satuan": "juta ha", "sumber": "±2,9% daratan Indonesia; Atlas Sumberdaya Tanah Eksplorasi Indonesia, Puslittanak 2000, dikutip Nursyamsi dan Suprihati 2005 serta Hartono dkk. 2019" },
+  "halaman": "/tanah/andosol/",
+  "sumber": [
+    { "judul": "Karakteristik Tanah-tanah dari Bahan Induk Abu Volkan Muda di Jawa Barat dan Jawa Tengah", "penerbit": "Jurnal Tanah dan Iklim 42(1)", "tahun": 2018, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3214/3249" },
+    { "judul": "Karakteristik Tanah Vulkanik di Kabupaten Wonosobo dan Pengelolaannya untuk Pertanian (Gani, Purwanto, Sukarman)", "penerbit": "Jurnal Tanah dan Iklim 45(1): 1–11", "tahun": 2021, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3277/3313" },
+    { "judul": "Karakteristik Mineralogi dan Fisiko-Kimia Tanah-tanah dari Abu Vulkanik di Halmahera, Maluku Utara", "penerbit": "Jurnal Tanah dan Iklim 39(2)", "tahun": 2015, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3153/3185" },
+    { "judul": "Tanah Andosol di Indonesia: Karakteristik, Potensi, Kendala, dan Pengelolaannya untuk Pertanian (Sukarman dan A. Dariah)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2014 },
+    { "judul": "Karakterisasi Pelepasan Nitrat pada Andisol di Jawa Barat dan Jawa Tengah (A. Hartono, S. Anwar, N. Ruliana): luas Andisol 5,4 juta ha atau 2,9% daratan (Puslittanak 2000)", "penerbit": "Jurnal Ilmu Tanah dan Lingkungan 21(1): 16–20", "tahun": 2019, "url": "https://journal.ipb.ac.id/index.php/jtanah/article/download/29290/19149" },
+    { "judul": "Sifat-sifat Kimia dan Mineralogi Tanah serta Kaitannya dengan Kebutuhan Pupuk untuk Padi, Jagung, dan Kedelai (D. Nursyamsi dan Suprihati): Andisol 5,40 juta ha menurut Atlas Sumberdaya Tanah Eksplorasi Indonesia (Puslittanak 2000)", "penerbit": "Buletin Agronomi 33(3): 40–47", "tahun": 2005, "url": "https://journal.ipb.ac.id/index.php/jurnalagronomi/article/download/1263/368" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Andosols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e06.htm" }
+  ]
+}

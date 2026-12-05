@@ -1,0 +1,19 @@
+{
+  "name": "serum78",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serum78 — ensiklopedia, kalkulator, data riset, dan aplikasi pendataan pertanian, perkebunan, dan kehutanan Indonesia.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node build/build.mjs",
+    "check": "node build/build.mjs --check",
+    "serve": "node build/serve.mjs",
+    "app": "node --no-warnings=ExperimentalWarning app/server.mjs",
+    "test": "node --no-warnings=ExperimentalWarning --test app/test/",
+    "test:build": "node --test build/test/",
+    "test:kalkulator": "node --test src/assets/js/kalkulator/test/"
+  }
+}

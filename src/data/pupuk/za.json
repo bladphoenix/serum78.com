@@ -1,0 +1,34 @@
+{
+  "slug": "za",
+  "nama": "ZA (amonium sulfat)",
+  "nama_lain": ["Amonium sulfat", "Zwavelzuur ammoniak", "AS (ammonium sulphate)", "ZA tebu"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "(NH₄)₂SO₄",
+  "ringkas": "Pupuk nitrogen sekaligus belerang (21% N dan 24% S) berbentuk kristal; ZA bersubsidi saat ini khusus untuk tebu rakyat.",
+  "kandungan": { "N": [20.8, 21], "S": [23.8, 24] },
+  "bentuk": "Kristal",
+  "warna": "Putih atau abu-abu (nonsubsidi); oranye (bersubsidi)",
+  "reaksi_tanah": "Masam (larutannya ber-pH 4–5); memasamkan tanah lebih kuat daripada urea",
+  "higroskopis": false,
+  "kelarutan": "Mudah larut dalam air; tidak sehigroskopis urea sehingga tidak mudah menggumpal",
+  "standar": "SNI 02-1760-2005 (wajib): N min. 20,8%, S min. 23,8%, asam bebas (H₂SO₄) maks. 0,1%, kadar air maks. 1,0%",
+  "subsidi": {
+    "status": true,
+    "het_rp_kg": 1360,
+    "dasar": "Kepmentan No. 1117/Kpts./SR.310/M/10/2025",
+    "berlaku_sejak": "2025-10-22",
+    "catatan": "Hanya ZA untuk tebu rakyat (Rp68.000 per karung 50 kg, turun dari Rp1.700/kg; per November 2026 belum berubah). Alokasi TA 2026: 16.449 ton (Kepmentan 1360/Kpts/HK.150/M/12/2025). ZA untuk tanaman lain dibeli dengan harga nonsubsidi."
+  },
+  "kegunaan": "Sumber N dan S. Belerang dibutuhkan dalam jumlah tinggi oleh bawang merah, kentang, jagung, dan cabai, serta meningkatkan rendemen gula tebu. Cocok untuk tanah netral sampai basa (pH > 7,6) dan tanah yang kahat belerang.",
+  "cara_aplikasi": "Disebar, ditugal, atau dilarik lalu ditutup tanah, umumnya bersama atau menggantikan sebagian urea. Untuk mengganti 1 kg urea dibutuhkan ±2,2 kg ZA agar jumlah N sama.",
+  "perhatian": "Pemakaian terus-menerus di tanah masam akan menurunkan pH lebih jauh; imbangi dengan kapur atau pupuk organik. Kurang stabil pada suhu tinggi, simpan dalam wadah kedap udara dan kering.",
+  "halaman": "/pupuk/za/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Tabel 4: SNI 02-1760-2005)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "ZA — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/pupuk-za?hl=en" },
+    { "judul": "Distribusi Pupuk Bersubsidi Capai 4,77 Juta Ton, Menko Pangan Pastikan HET Tetap Rp1.800/Kg (Siaran Pers No. 251/SES.M.PANGAN.4/SP/6/2026, 3 Juli 2026; HET ZA tebu Rp1.360/kg)", "penerbit": "Kementerian Koordinator Bidang Pangan", "tahun": 2026, "url": "https://kemenkopangan.go.id/assets/images/artikel/d4f442c2e7eb2352b1b1bccd5d4c263f.pdf" },
+    { "judul": "Tata Kelola Pupuk Dirombak, Alokasi Subsidi Naik Dua Kali Lipat (16 November 2026; ZA Rp1.700 menjadi Rp1.360/kg)", "penerbit": "Kontan", "tahun": 2026, "url": "https://industri.kontan.co.id/news/tata-kelola-pupuk-dirombak-alokasi-subsidi-naik-dua-kali-lipat" },
+    { "judul": "Teken Kontrak 9,8 Juta Ton, Pupuk Indonesia Siap Salurkan Pupuk Subsidi Mulai 1 Januari 2026", "penerbit": "PT Pupuk Indonesia (Persero)", "tahun": 2025, "url": "https://www.pupuk-indonesia.com/media-info/detail/801/teken-kontrak-98-juta-ton-pupuk-indonesia-siap-salurkan-pupuk-subsidi-mulai-1-januari-2026" },
+    { "judul": "Fertilizer use by crop in Indonesia", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e08.htm" }
+  ]
+}

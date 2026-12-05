@@ -1,0 +1,71 @@
+{
+  "slug": "busuk-lunak",
+  "nama": "Busuk lunak",
+  "nama_lain": ["busuk lunak bakteri", "busuk basah", "soft rot", "bacterial soft rot"],
+  "nama_ilmiah": "Pectobacterium carotovorum",
+  "penulis_takson": "(Jones) Waldee",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Pectobacteriaceae",
+  "tanaman_inang": ["kubis", "sawi", "selada", "kentang", "wortel", "porang", "salak"],
+  "inang_lain": "Sangat polifag: juga bawang merah, tomat, cabai, mentimun, talas, lobak, dan banyak sayuran serta tanaman hias, terutama selama pengangkutan dan penyimpanan.",
+  "bagian_diserang": ["krop", "pangkal batang", "daun", "umbi", "akar", "buah"],
+  "fase_rentan": "Menjelang panen serta selama pengangkutan dan penyimpanan; juga pada setiap fase bila tanaman terluka dan lahan tergenang.",
+  "ringkas": "Penyakit bakteri yang membuat jaringan kebasahan, lunak, berlendir, dan berbau busuk pada krop, pangkal batang, umbi, dan buah; masuk lewat luka, berat pada cuaca panas lembap dan di gudang.",
+  "gejala": [
+    "Bercak kecil kebasahan pada pangkal, krop, umbi, atau bagian yang luka, lalu cepat meluas; jaringan menjadi lunak dan hancur berair.",
+    "Bagian yang busuk berwarna krem sampai cokelat, berlendir, dan biasanya berbau busuk menusuk karena diikuti bakteri lain.",
+    "Kubis, sawi, dan selada: pangkal dan krop busuk berlendir sehingga tanaman ambruk; busuk sering bermula dari luka atau bagian yang terserang penyakit lain.",
+    "Kentang dan wortel: umbi lunak dan hancur di lahan atau di gudang, sementara kulitnya kadang masih utuh; pada kentang, pangkal batang dapat menghitam dan busuk.",
+    "Porang: umbi lunak berlendir dan berbau, dan tangkai daun membusuk di pangkal lalu rebah.",
+    "Salak: buah membusuk lunak; dalam pedoman pengamatan OPT hortikultura penyakit ini disebut busuk lunak buah."
+  ],
+  "tanda": "Lendir bakteri keruh dari jaringan busuk; jaringan yang dipotong cepat berubah menjadi bubur.",
+  "bioekologi": "Bakteri ini hidup di tanah, air irigasi, sisa tanaman, permukaan tanaman, dan umbi bibit, serta terbawa serangga. Bakteri umumnya masuk melalui luka akibat alat, gigitan serangga, retakan, atau bagian yang terserang penyakit lain; pada umbi kentang yang basah, bakteri juga dapat masuk melalui lentisel (pori pada kulit umbi). Di dalam jaringan, bakteri mengeluarkan enzim pemecah pektin yang melarutkan perekat antarsel sehingga jaringan hancur. Penyakit berkembang cepat pada suhu hangat, kelembapan tinggi, tanah tergenang, dan di gudang yang panas tanpa ventilasi, ketika jaringan kekurangan oksigen. Dari umbi porang bergejala busuk lunak di Kabupaten Malang, isolat paling ganas teridentifikasi sebagai _Pectobacterium carotovorum_ subsp. _carotovorum_; isolat ini membusukkan umbi kentang sampai 97,9% dan umbi porang 37,1% dalam uji laboratorium (Maghfiroh dkk., 2022).",
+  "faktor_pemicu": [
+    "Luka mekanis saat menyiang, membumbun, panen, dan pengangkutan",
+    "Lahan tergenang dan cuaca panas lembap",
+    "Pupuk N berlebih sehingga jaringan lunak",
+    "Serangan hama dan penyakit lain yang melukai tanaman",
+    "Penyimpanan yang hangat, lembap, dan tanpa ventilasi",
+    "Umbi bibit yang tertular"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit dan umbi bibit sehat; buang umbi yang lunak atau luka.",
+      "Buat bedengan atau guludan dengan drainase baik agar tidak tergenang.",
+      "Gilir dengan tanaman serealia seperti jagung atau padi.",
+      "Pupuk berimbang; jangan berlebihan N, dan cukupkan kalium serta kalsium.",
+      "Hindari luka saat menyiang, membumbun, dan panen; kendalikan hama penggerek dan ulat.",
+      "Panen pada cuaca kering, biarkan luka mengering, dan simpan hasil di tempat yang sejuk, kering, dan berventilasi."
+    ],
+    "hayati": [
+      "Bakteri antagonis seperti _Bacillus_ spp. dan _Pseudomonas_ kelompok pendar-fluor dapat dipakai sebagai perlakuan bibit atau tanah sebagai pelengkap."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman atau umbi yang busuk; jangan dibiarkan di lahan atau dibuang ke saluran air.",
+      "Bersihkan alat panen dan wadah, lalu sortir hasil panen dan pisahkan yang luka sebelum disimpan.",
+      "Bila hasil panen perlu dicuci, gunakan air bersih dan keringkan sebelum dikemas."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada bakterisida yang mampu menyembuhkan jaringan yang sudah busuk. Bakterisida yang terdaftar hanya membantu mencegah penyebaran pada keadaan tertentu dan harus dipakai sesuai label; pengendalian bertumpu pada pencegahan luka, drainase, sanitasi, dan penyimpanan yang baik.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Bacillus_ spp. (bakteri antagonis)", "_Pseudomonas_ kelompok pendar-fluor"],
+  "status": ["OPT penting sayuran dan umbi-umbian di lahan dan di gudang"],
+  "sebaran": "Tersebar di seluruh Indonesia pada sayuran dataran tinggi dan rendah serta di tempat penyimpanan; pada porang antara lain dilaporkan di Kabupaten Malang, Jawa Timur (Maghfiroh dkk., 2022).",
+  "terkait": ["busuk-hitam-kubis", "layu-bakteri", "busuk-daun-kentang", "penggerek-umbi-kentang", "akar-gada", "busuk-thielaviopsis"],
+  "halaman_terkait": ["/hortikultura/kubis/", "/hortikultura/sawi-dan-pakcoy/", "/hortikultura/selada/", "/hortikultura/kentang/", "/hortikultura/wortel/", "/pangan/porang/", "/hortikultura/salak/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Nama lama: _Erwinia carotovora_. Busuk lunak juga dapat disebabkan kerabat dekatnya, yaitu spesies _Pectobacterium_ lain (misalnya _P. brasiliense_ dan _P. aroidearum_) dan _Dickeya_ spp., sehingga penyebab di lapangan sering perlu dipastikan di laboratorium (Charkowski, 2018). Pada kubis dan sawi, busuk lunak sering mengikuti busuk hitam atau serangan ulat. Pada salak, busuk lunak buah oleh _Erwinia carotovora_ tercantum dalam Pedoman Pengamatan dan Pelaporan OPT Hortikultura dan Aneka Tanaman 2002, bersama busuk buah oleh _Ceratocystis_ sp. dan busuk daun oleh _Pestalotiopsis_ sp. (dikutip Pratomo dkk., 2009); penelitian di Indonesia yang mengisolasi bakteri ini dari buah salak belum ditemukan, dan data besarnya kerusakan juga belum tersedia. Busuk buah salak juga dapat disebabkan jamur, misalnya busuk jamur putih oleh _Chalaropsis_ sp. (Pratomo dkk., 2009), sehingga pemeriksaan laboratorium membantu membedakannya.",
+  "sumber": [
+    { "judul": "The Changing Face of Bacterial Soft-Rot Diseases", "penerbit": "A.O. Charkowski — Annual Review of Phytopathology 56: 269–288", "tahun": 2018, "url": "https://doi.org/10.1146/annurev-phyto-080417-045906" },
+    { "judul": "Karakterisasi Bakteri Penyebab Busuk Lunak pada Umbi Porang (Amorphophallus muelleri) Menggunakan Primer PCR Spesifik", "penerbit": "E.L. Maghfiroh, A. Munif, A.A. Nawangsih & A. Akhdiya — Jurnal Ilmu Pertanian Indonesia 27(3)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2894702" },
+    { "judul": "Pectobacterium carotovorum (bacterial soft rot)", "penerbit": "CABI Compendium", "tahun": 2023, "url": "https://doi.org/10.1079/cabicompendium.21913" },
+    { "judul": "Pectobacterium carotovorum sensu lato (ERWICA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ERWICA" },
+    { "judul": "Identifikasi dan Pengendalian Jamur Busuk Putih Buah Salak dengan Ekstrak Bunga Kecombrang (Nicolaia speciosa)", "penerbit": "A. Pratomo, C. Sumardiyono & Y.M.S. Maryudani — Jurnal Perlindungan Tanaman Indonesia 15(2): 65–70", "tahun": 2009, "url": "https://journal.ugm.ac.id/jpti/article/view/11767" }
+  ],
+  "diperbarui": "2026-11-19"
+}

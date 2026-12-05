@@ -1,0 +1,79 @@
+{
+  "slug": "cabai-rawit",
+  "nama": "Cabai rawit",
+  "nama_latin": "Capsicum frutescens L.",
+  "famili": "Solanaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran buah",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/cabai-rawit/",
+  "ringkas": "Cabai berbuah kecil dan sangat pedas yang ditanam dari bibit semaian di bedengan bermulsa, dipanen berulang selama beberapa bulan.",
+  "umur_panen": { "min": 80, "max": 100, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai panen pertama; panen berulang beberapa bulan, di dataran tinggi lebih lama" },
+  "syarat_tumbuh": {
+    "suhu_c": [25, 32],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Penuh, dari pagi sampai sore",
+    "drainase": "Baik; genangan membuat bunga rontok, buah busuk, dan akar kekurangan oksigen",
+    "tanah_cocok": ["aluvial", "latosol", "andosol", "regosol"],
+    "catatan": "Tumbuh dari dataran rendah sampai dataran tinggi; di dataran tinggi umur dan masa panen lebih panjang tetapi hasilnya relatif sama. Tekstur terbaik lempung, lempung berpasir, dan lempung berdebu; beberapa varietas lokal tahan tanah liat. Bila pH di bawah 5,5 perlu pengapuran (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-2baris-50x50", "nama": "Bedengan 100 cm + parit 50 cm, 2 baris 50 × 50 cm", "tipe": "baris-ganda", "jarak_cm": [50, 50], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Dua baris per bedengan berjarak 50 cm dengan lubang mulsa 50 cm (boleh zigzag). Satu unit bedengan + parit selebar 150 cm, sehingga populasi efektif sudah memperhitungkan parit: 26.667 tanaman/ha." },
+    { "id": "bedengan-110-2baris-60x50", "nama": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 50 cm", "tipe": "baris-ganda", "jarak_cm": [60, 50], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Unit bedengan + parit 160 cm; untuk varietas bertajuk lebar atau musim hujan (25.000 tanaman/ha)." },
+    { "id": "rata-60x50", "nama": "Tanpa parit 60 × 50 cm (tegalan, pekarangan)", "tipe": "persegi", "jarak_cm": [60, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Hanya pada lahan berdrainase sangat baik; 33.333 tanaman/ha karena tidak ada lahan untuk parit." }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [0.15, 0.2],
+    "sulam_persen": 10,
+    "persemaian": "Semai di baki semai (tray) atau bedeng persemaian beratap; media campuran tanah halus dan pupuk kandang atau kompos matang. Bibit dipindah setelah berdaun 4–5 helai, kira-kira 4–5 minggu setelah semai.",
+    "keterangan": "Kebutuhan benih tergantung daya tumbuh dan cadangan bibit; siapkan bibit 10% lebih banyak untuk sulaman. Benih dari buah tanaman hibrida F1 tidak dianjurkan ditanam ulang karena keturunannya tidak seragam."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 29 — rentang = status hara tanah tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [250, 250], "satuan": "kg/ha", "waktu": "Dibagi 3–4 kali: sebagian saat tanam, sisanya tiap 3–4 minggu" },
+      { "pupuk": "sp-36", "dosis": [188, 313], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar di bedengan sebelum mulsa dipasang (P tinggi 188, sedang 250, rendah 313 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [113, 188], "satuan": "kg/ha", "waktu": "Setengah sebagai pupuk dasar, setengah saat mulai berbunga (K tinggi 113, sedang 150, rendah 188 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 untuk status P dan K sedang (Tabel 29)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [800, 800], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Dicampur rata ke bedengan 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; sebar dan aduk 2–4 minggu sebelum tanam, takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Dolomit bila pH < 5,5, diaduk ke lapisan olah." },
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang atau kompos + seluruh SP-36 + 1/2 KCl + 1/4 urea dicampur ke bedengan, lalu bedengan ditutup mulsa." },
+      { "waktu": "3–4 minggu setelah tanam", "rincian": "Urea susulan I (±1/4 dosis) di lubang tugal 7–10 cm dari batang atau dilarutkan sebagai kocoran." },
+      { "waktu": "Awal berbunga (±6–8 minggu)", "rincian": "Urea susulan II + sisa KCl." },
+      { "waktu": "Selama masa panen", "rincian": "Sisa urea dibagi tiap 3–4 minggu bila tanaman masih produktif." }
+    ],
+    "keterangan": "Status P dan K tanah dapat diukur dengan uji tanah atau PUTK. Pada pilihan NPK 15-10-12, status P dan K sedang tidak perlu urea tambahan; untuk status P tinggi–K sedang Kementan menyebut NPK 700 + urea 25 kg/ha. Kementan juga menyebut dosis pupuk bersubsidi untuk hortikultura dapat 75% dari rekomendasi, sisanya pupuk nonsubsidi."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata. Pada kemarau siram atau leb (airi parit) setiap 2–4 hari; pada musim hujan jaga parit tetap mengalir.",
+    "kritis": "Pembungaan dan pembentukan buah: kekeringan maupun genangan membuat bunga dan buah muda rontok."
+  },
+  "hasil": { "potensi": [6, 12], "satuan": "t/ha", "bentuk": "buah segar", "rata_nasional": { "nilai": 7.79, "satuan": "t/ha", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Thrips", "Kutu kebul (Bemisia tabaci)", "Tungau kuning (Polyphagotarsonemus latus)", "Kutu daun", "Lalat buah (Bactrocera spp.)"],
+    "penyakit": ["Antraknosa atau patek (Colletotrichum spp.)", "Penyakit kuning keriting (begomovirus)", "Layu bakteri (Ralstonia solanacearum)", "Layu fusarium", "Busuk batang Phytophthora"]
+  },
+  "varietas": [
+    { "nama": "Rawit kecil", "keterangan": "Buah kecil dan pendek, paling pedas" },
+    { "nama": "Rawit putih", "keterangan": "Buah lebih besar, putih kekuningan saat muda" },
+    { "nama": "Rawit cakra/ceplik", "keterangan": "Buah lebih besar, kurang pedas; hijau saat muda, merah cerah saat matang" },
+    { "nama": "Hibrida F1", "keterangan": "Banyak dijual produsen benih; seragam dan berproduksi tinggi bila pemeliharaan intensif" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab cabai rawit dan Tabel 29)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Budi Daya Cabai di Dataran Tinggi: Standar Operasional Prosedur (SOP)", "penerbit": "Pertanian Press, Kementerian Pertanian (Rahmawati dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/55" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas cabai rawit 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

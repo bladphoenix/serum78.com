@@ -1,0 +1,70 @@
+<!--meta
+{
+  "title": "Kalkulator Populasi Tanaman: Jumlah Titik Tanam per m² dan per Hektare",
+  "summary": "Hitung jumlah tanaman per meter persegi, per hektare, dan untuk luas lahan Anda dari pola tegel (persegi), segitiga, jajar legowo, atau baris ganda, lengkap dengan pratinjau denah tanam.",
+  "group": "Tanam, Bibit & Air",
+  "order": 2,
+  "tags": ["populasi tanaman", "jarak tanam", "jajar legowo 2:1", "pola segitiga", "tanaman per hektar", "rumpun per m2"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/kebutuhan-tanam/", "/kalkulator/bibit-pohon/", "/budidaya/jarak-tanam-dan-populasi/", "/pangan/padi-jajar-legowo/"],
+  "sources": [
+    { "title": "Rumus populasi pola persegi, segitiga, dan legowo (src/assets/js/agro.js)", "publisher": "Serum78", "note": "Rumus geometri luas ruang tumbuh; populasi resmi jajar legowo 2:1 = 213.333 rumpun/ha sesuai data padi sawah" }
+  ]
+}
+-->
+<p>Jarak tanam menentukan berapa banyak tanaman yang bisa tumbuh di sebidang lahan. Terlalu jarang, lahan tidak termanfaatkan; terlalu rapat, tanaman berebut cahaya, air, dan hara. Kalkulator ini menghitung jumlah titik tanam (lubang, rumpun, atau pohon) dari pola dan jarak tanam, lalu menggambarkan denahnya.</p>
+
+<div data-widget="kalkulator" data-kalkulator="populasi-tanaman">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih pola: <strong>persegi/tegel</strong> (jarak a × b), <strong>segitiga sama sisi</strong> (satu jarak s), <strong>jajar legowo</strong>, atau <strong>baris ganda</strong>.</li>
+  <li>Pilih satuan jarak (cm atau meter), lalu isi jaraknya. Untuk legowo dan baris ganda, isi juga lebar lorong dan jumlah baris per unit.</li>
+  <li>Bila jarak dalam baris berbeda antarbaris (misalnya baris pinggir lebih rapat), isi daftar jaraknya dipisah titik koma.</li>
+  <li>Isi luas lahan. Bila ingin tahu jumlah bibit, isi juga bibit per lubang.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Persegi (tegel)   : titik/m² = 10.000 ÷ (a × b)
+Segitiga         : titik/m² = 10.000 ÷ (s² × 0,866)
+Legowo/baris ganda: titik/m² = Σ(100 ÷ bᵢ) × 100 ÷ ((k − 1) × a + L)
+  a = jarak antarbaris dalam unit (cm), bᵢ = jarak dalam baris ke-i (cm),
+  k = baris per unit, L = lebar lorong (cm)
+Titik per hektare = titik/m² × 10.000
+Ruang tumbuh per titik (m²) = 1 ÷ titik/m²</div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: pola <strong>persegi 25 × 25 cm</strong> pada lahan <strong>1.000 m²</strong>.</p>
+<div class="formula">Titik per m² = 10.000 ÷ (25 × 25) = 10.000 ÷ 625 = 16
+Per hektare  = 16 × 10.000 = 160.000 titik
+Lahan 1.000 m² = 16 × 1.000 = 16.000 titik
+Ruang tumbuh = 625 cm² (0,0625 m²) per titik</div>
+<table>
+  <caption>Contoh pola lain</caption>
+  <thead><tr><th scope="col">Pola</th><th scope="col" class="num">Titik per m²</th><th scope="col" class="num">Titik per hektare</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tegel 25 × 25 cm</th><td class="num">16</td><td class="num">160.000</td></tr>
+    <tr><th scope="row">Tegel 20 × 20 cm</th><td class="num">25</td><td class="num">250.000</td></tr>
+    <tr><th scope="row">Jajar legowo 2:1 (25 × 12,5 × 50 cm)</th><td class="num">21,33</td><td class="num">213.333</td></tr>
+    <tr><th scope="row">Jagung 75 × 20 cm</th><td class="num">6,67</td><td class="num">66.667</td></tr>
+    <tr><th scope="row">Segitiga 9 m (mis. kelapa sawit)</th><td class="num">0,0143</td><td class="num">143</td></tr>
+  </tbody>
+</table>
+<p>Pada jajar legowo 2:1, satu unit selebar 25 + 50 = 75 cm berisi dua baris dengan 100 ÷ 12,5 = 8 rumpun per meter tiap baris, sehingga 16 × 100 ÷ 75 = 21,33 rumpun per m².</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Hitungan memakai luas bersih. Di lapangan, jumlah titik bisa sedikit berbeda karena bentuk petak, baris pinggir, pematang, dan saluran.</li>
+  <li>Pola segitiga memuat sekitar 15% lebih banyak tanaman daripada pola persegi dengan jarak yang sama.</li>
+  <li>Jarak tanam terbaik bergantung pada varietas, kesuburan tanah, dan musim; ikuti anjuran untuk komoditas Anda.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/kalkulator/kebutuhan-tanam/">Kebutuhan bibit, benih &amp; pupuk</a></li>
+  <li><a class="chip" href="/kalkulator/bibit-pohon/">Kebutuhan bibit pohon</a></li>
+  <li><a class="chip" href="/budidaya/jarak-tanam-dan-populasi/">Jarak tanam dan populasi</a></li>
+  <li><a class="chip" href="/pangan/padi-jajar-legowo/">Padi jajar legowo</a></li>
+</ul>

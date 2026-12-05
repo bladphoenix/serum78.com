@@ -1,0 +1,63 @@
+{
+  "slug": "kutu-loncat-durian",
+  "nama": "Kutu loncat durian",
+  "nama_lain": ["psila durian", "durian psyllid"],
+  "nama_ilmiah": "Allocarsidara malayensis",
+  "penulis_takson": "(Crawford, 1919)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Carsidaridae",
+  "tanaman_inang": ["durian"],
+  "inang_lain": "Tercatat terutama pada durian (_Durio zibethinus_). Dalam pustaka lama disebut dengan nama _Tenaphalara malayensis_.",
+  "bagian_diserang": ["daun muda", "tunas (flush)", "pucuk"],
+  "fase_rentan": "Bibit di persemaian dan pohon muda, setiap kali tanaman mengeluarkan tunas daun baru.",
+  "ringkas": "Kutu loncat kecil pengisap tunas dan daun muda durian sehingga daun berbintik kuning, bengkok, lalu gugur; paling merugikan pada bibit dan pohon muda.",
+  "gejala": [
+    "Daun muda berbintik-bintik kuning di bekas isapan, lalu bengkok, keriting, atau tidak membuka sempurna.",
+    "Daun muda yang terserang berat mengering dan gugur sehingga pucuk tampak gundul.",
+    "Serpihan lilin putih yang ditinggalkan nimfa terlihat pada tunas dan daun muda.",
+    "Pertumbuhan bibit dan pohon muda terhambat bila serangan berulang pada beberapa periode tunas."
+  ],
+  "tanda": "Imago kecil mirip tonggeret mini yang melompat atau terbang bila diganggu; nimfa pipih berkelompok pada tunas muda, sebagian tertutup lilin putih.",
+  "bioekologi": "Kutu loncat durian termasuk psila (kutu loncat) famili Carsidaridae, kerabat jauh kutu loncat jeruk. Betina meletakkan kelompok telur ke dalam jaringan daun muda. Imago dan nimfa sama-sama mengisap cairan daun dan tunas muda, sehingga populasinya naik setiap kali pohon bertunas dan turun setelah daun menua. Persemaian yang padat dengan banyak bibit seumur menyediakan tunas muda terus-menerus, dan bibit dari persemaian terserang dapat membawa telur serta nimfa ke kebun baru. Kepekaan varietas berbeda; varietas Chanee asal Thailand dilaporkan sangat peka.",
+  "faktor_pemicu": [
+    "Periode bertunas (flush) setelah pemangkasan, pemupukan nitrogen, atau turunnya hujan",
+    "Persemaian padat dengan banyak bibit seumur",
+    "Bibit dari persemaian yang sudah terserang",
+    "Penyemprotan insektisida berspektrum luas yang membunuh predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa tunas muda bibit dan pohon muda setiap kali bertunas; tindakan paling efektif saat koloni masih sedikit.",
+      "Gunakan bibit sehat dan periksa bibit baru sebelum ditanam atau digabung dengan bibit lain di persemaian.",
+      "Atur jarak bibit di persemaian agar tidak terlalu rapat dan mudah diamati.",
+      "Pemupukan berimbang; hindari nitrogen berlebihan yang memicu tunas lunak terus-menerus."
+    ],
+    "hayati": [
+      "Lestarikan predator umum kutu loncat seperti kumbang koksi, larva Chrysopidae, dan laba-laba dengan tidak menyemprot insektisida berspektrum luas tanpa perlu."
+    ],
+    "mekanis_fisik": [
+      "Pangkas dan musnahkan pucuk atau daun muda yang dipenuhi nimfa.",
+      "Pada persemaian kecil, sikat atau semprot air pada tunas yang bernimfa."
+    ],
+    "kimia": {
+      "catatan": "Bila populasi tinggi pada tunas muda bibit atau pohon muda, gunakan insektisida yang terdaftar untuk kutu loncat pada durian, ikuti dosis label, dan arahkan ke tunas muda saat tunas baru keluar. Hindari penyemprotan rutin terjadwal.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Kumbang koksi (Coccinellidae)", "Larva Chrysopidae", "Laba-laba"],
+  "status": ["OPT penting pembibitan durian"],
+  "sebaran": "Tercatat di Malaysia, Thailand, dan wilayah Asia Tenggara lain tempat durian dibudidayakan. Di Indonesia, _Allocarsidara_ sp. ditemukan pada bibit durian Menoreh Kuning di pembibitan Kalibawang, Kulon Progo (DI Yogyakarta); data sebaran di daerah lain belum banyak diterbitkan.",
+  "terkait": ["kutu-loncat-jeruk"],
+  "halaman_terkait": ["/hortikultura/durian/", "/budidaya/pembibitan-dan-persemaian/"],
+  "catatan": "Pustaka Indonesia tentang kutu loncat durian masih sedikit. Bila ragu, kirim contoh serangga ke laboratorium perlindungan tanaman setempat (BPTPH atau UPTD Proteksi Tanaman) untuk identifikasi.",
+  "sumber": [
+    { "judul": "Psyllids of economic importance", "penerbit": "psyllids.org", "url": "https://psyllids.org/psyllidsPests.htm", "catatan": "Gejala: daun muda berbintik kuning lalu gugur; telur diletakkan berkelompok dalam jaringan daun muda; varietas Chanee sangat peka. Diakses 19 November 2026" },
+    { "judul": "Teknik pembibitan dan organisme pengganggu bibit durian Menoreh Kuning di Kecamatan Kalibawang, Kulon Progo (Triwidodo, Wiyono & Ayuwati)", "penerbit": "Agrovigor: Jurnal Agroekoteknologi 13(1): 43–50, Universitas Trunojoyo Madura", "tahun": 2020, "url": "https://doi.org/10.21107/agrovigor.v13i1.6061", "catatan": "Allocaridara sp. ditemukan pada bibit durian di pembibitan" },
+    { "judul": "A revised classification of the jumping plant-lice (Hemiptera: Psylloidea) (Burckhardt & Ouvrard)", "penerbit": "Zootaxa 3509: 1–34", "tahun": 2012, "url": "https://doi.org/10.11646/zootaxa.3509.1.1", "catatan": "Penempatan famili Carsidaridae" },
+    { "judul": "Durio: A Bibliographic Review (Brown)", "penerbit": "IPGRI, New Delhi", "tahun": 1997, "catatan": "Daftar hama durian, termasuk Allocarsidara (Tenaphalara) malayensis" }
+  ],
+  "diperbarui": "2026-11-19"
+}

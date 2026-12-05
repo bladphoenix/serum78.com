@@ -1,0 +1,17 @@
+{
+ "name": "Serum78 — Ensiklopedia & Aplikasi Pertanian Indonesia",
+ "short_name": "Serum78",
+ "lang": "id",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#fbfaf6",
+ "theme_color": "#2f6b3f",
+ "icons": [
+  {
+   "src": "/assets/img/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "bercak-daun-cabai",
+  "nama": "Bercak daun cabai",
+  "nama_lain": ["bercak daun Cercospora", "bercak mata katak", "frogeye leaf spot", "Cercospora leaf spot"],
+  "nama_ilmiah": "Cercospora capsici",
+  "penulis_takson": "Heald & F.A. Wolf",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit"],
+  "inang_lain": "Paprika dan kerabat _Capsicum_ lainnya.",
+  "bagian_diserang": ["daun", "tangkai daun", "batang", "tangkai buah"],
+  "fase_rentan": "Fase vegetatif lanjut sampai pembuahan; daun tua di bagian bawah terserang lebih dulu.",
+  "ringkas": "Penyakit jamur yang membuat bercak bulat bertepi cokelat dengan pusat putih kelabu seperti mata katak pada daun cabai; daun menguning dan gugur sehingga hasil turun.",
+  "gejala": [
+    "Bercak bulat kecil pada daun, mula-mula kebasahan lalu cokelat; kemudian pusat bercak menjadi putih sampai kelabu dengan tepi cokelat tua, mirip mata katak.",
+    "Bercak sering dikelilingi lingkaran kuning; pusat bercak tua rapuh dan dapat berlubang.",
+    "Bercak yang banyak menyatu, daun menguning lalu gugur sebelum waktunya, dimulai dari daun bawah.",
+    "Bercak memanjang juga dapat muncul pada tangkai daun, batang, dan tangkai buah.",
+    "Tanaman yang banyak kehilangan daun berbuah sedikit dan buahnya mudah terbakar sinar matahari."
+  ],
+  "tanda": "Saat lembap, pusat bercak tampak berbulu halus kelabu kehitaman, yaitu kumpulan konidiofor dan konidia jamur.",
+  "bioekologi": "Jamur bertahan pada sisa daun sakit di tanah dan dapat terbawa benih. Konidia terbentuk pada bercak saat lembap, lalu disebarkan angin, percikan air hujan, dan siraman ke daun lain. Daun yang basah dalam waktu lama, suhu hangat, dan hujan berulang mempercepat perkembangan penyakit, sehingga serangan berat sering terjadi pada musim hujan dan pada tanaman yang lemah karena kekurangan hara.",
+  "faktor_pemicu": [
+    "Musim hujan dan embun",
+    "Sisa daun sakit dari pertanaman sebelumnya",
+    "Jarak tanam rapat dan tajuk lembap",
+    "Tanaman kekurangan pupuk atau lemah",
+    "Penyiraman dari atas tajuk"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih dan bibit sehat.",
+      "Kumpulkan dan musnahkan sisa tanaman dan daun gugur setelah panen; gilir dengan tanaman bukan terung-terungan.",
+      "Atur jarak tanam dan buang daun tua bagian bawah agar tajuk tidak lembap; gunakan mulsa plastik untuk mengurangi percikan tanah.",
+      "Pupuk berimbang agar tanaman tidak lemah.",
+      "Siram di pangkal tanaman tanpa membasahi daun, terutama pada sore hari."
+    ],
+    "hayati": [
+      "Agens antagonis seperti _Trichoderma_ spp. dan _Bacillus_ spp. dapat dipakai sebagai pelengkap. Dalam uji lapangan di Sleman, penginduksi ketahanan dan biopestisida yang menekan antraknosa tidak berpengaruh terhadap bercak daun Cercospora (Gunawan, 2014), sehingga sanitasi dan kultur teknis tetap menjadi andalan."
+    ],
+    "mekanis_fisik": [
+      "Petik daun yang bercak pada awal serangan dan musnahkan di luar lahan.",
+      "Setelah panen terakhir, cabut dan musnahkan sisa tanaman."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipakai bila bercak terus bertambah pada cuaca lembap. Gunakan fungisida yang terdaftar untuk bercak daun Cercospora pada cabai, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC). Bila fungisida untuk antraknosa juga terdaftar untuk bercak daun, satu penyemprotan dapat menekan keduanya.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting cabai"],
+  "sebaran": "Tersebar di sentra cabai Indonesia dan paling sering merugikan pada musim hujan; tersebar luas di daerah tropis dan subtropis.",
+  "terkait": ["antraknosa-cabai", "busuk-phytophthora-cabai", "patik-tembakau"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Bedakan dengan bercak bakteri (_Xanthomonas_ spp.) yang bercaknya kecil, kebasahan, bersudut, dan berkerak tanpa pusat putih, serta dengan antraknosa yang terutama menyerang buah. Penyakit patik pada tembakau disebabkan kerabatnya, _Cercospora nicotianae_.",
+  "sumber": [
+    { "judul": "Cercospora capsici (frog-eye leafspot of pepper)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.12205" },
+    { "judul": "Efektivitas Penginduksi Resistensi dan Biopestisida terhadap Penyakit Bercak Daun Cercospora dan Antraknosa pada Cabai (Capsicum annuum L.)", "penerbit": "O.S. Gunawan, Balai Penelitian Tanaman Sayuran — Planta Tropika 2(1)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/483896" },
+    { "judul": "Cercospora capsici (CERCCP)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CERCCP" },
+    { "judul": "Penyakit Penting Tanaman Cabai dan Pengendaliannya", "penerbit": "Balai Penelitian Tanaman Sayuran, Lembang (Duriat, A.S., N. Gunaeni & A.W. Wulandari)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

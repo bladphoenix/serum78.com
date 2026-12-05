@@ -1,0 +1,76 @@
+{
+  "slug": "uret",
+  "nama": "Uret",
+  "nama_lain": ["uret tebu", "lundi", "white grub", "sugarcane white grub"],
+  "nama_ilmiah": "Lepidiota stigma",
+  "penulis_takson": "(Fabricius, 1801)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Scarabaeidae",
+  "tanaman_inang": ["tebu", "ubi-kayu"],
+  "inang_lain": "Jagung dan rumput-rumputan, termasuk rumput halaman, yang akarnya dimakan larva.",
+  "bagian_diserang": ["akar", "pangkal batang"],
+  "fase_rentan": "Tanaman muda pada musim hujan, saat larva instar ketiga aktif makan; tebu muda yang terserang dapat layu lalu mati.",
+  "ringkas": "Larva kumbang berbentuk huruf C yang hidup di tanah dan memakan akar; hama utama tebu di lahan kering berpasir dan juga dilaporkan menyerang ubi kayu.",
+  "gejala": [
+    "Tanaman layu pada siang hari, daun menguning, dan pertumbuhan terhambat walaupun tanah cukup lembap.",
+    "Sistem akar lemah sehingga rumpun mudah rebah bila tertiup angin dan mudah dicabut karena akarnya habis dimakan.",
+    "Kerusakan tampak mengelompok, terutama di bagian kebun yang bertanah pasir atau ringan.",
+    "Pada serangan berat tanaman muda mati sehingga banyak rumpun kosong.",
+    "Bila tanah di sekitar akar digali, ditemukan larva putih gemuk yang melengkung seperti huruf C."
+  ],
+  "tanda": "Larva gemuk berwarna putih kekuningan, tubuh melengkung seperti huruf C, kepala dan taring cokelat, dengan tiga pasang kaki kokoh di bagian dada; larva tua berukuran besar. Kumbang dewasa berwarna cokelat, tubuhnya dilapisi sisik halus putih kekuningan, dan keluar dari tanah pada awal musim hujan.",
+  "bioekologi": "Kumbang muncul dari tanah pada awal musim hujan. Di Yogyakarta, kumbang tercatat terbang dan bertelur pada Oktober–Januari, larva instar pertama muncul pada November dan instar ketiga pada Januari (Harjaka dkk., 2010). Telur diletakkan di dalam tanah. Stadium larva berlangsung lama; larva instar ketiga paling rakus makan akar sehingga paling merusak (Alimin dkk., 2014). Larva tua turun ke lapisan tanah yang lebih dalam, dan kumbang yang baru terbentuk tinggal beberapa waktu di dalam tanah sebelum keluar. Siklus hidup yang panjang dan persembunyian di dalam tanah membuat uret sulit dikendalikan. Tingkat serangan dipengaruhi curah hujan, suhu, kelembapan, dan pergiliran tanaman.",
+  "faktor_pemicu": [
+    "Tanah bertekstur pasir atau ringan di lahan kering",
+    "Tebu ditanam terus-menerus tanpa pergiliran tanaman",
+    "Pohon peneduh dan lampu terang di dekat kebun yang menjadi tempat berkumpul kumbang",
+    "Rumput yang tersedia sepanjang tahun di sekitar kebun"
+  ],
+  "ambang": {
+    "teks": "Penelitian di lahan tebu Desa Purwomartani, Sleman, mendapatkan ambang ekonomi 2,7–6,0 larva instar 3, 3,5–7,7 larva instar 2, atau 5,6–12,4 larva instar 1 per m² (tanah digali sampai kedalaman 30–50 cm). Angka ini dihitung untuk pengendalian hayati dengan nematoda _Steinernema_ dan lampu perangkap, dan berbeda antarlokasi, jadi pakai sebagai acuan awal.",
+    "sumber": "Alimin, Martono & Witjaksono (2014), Jurnal Teknosains 3(2), Universitas Gadjah Mada"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Olah tanah dalam sebelum tanam dan kumpulkan larva yang terangkat ke permukaan.",
+      "Gilir tanaman, mis. dengan padi sawah bila air tersedia, karena penggenangan menekan uret.",
+      "Gunakan pupuk kandang yang sudah matang.",
+      "Kurangi lampu terang di dekat kebun pada awal musim hujan dan pantau munculnya kumbang.",
+      "Pada tebu, pilih varietas yang lebih toleran; dalam uji rumah kaca, BL dan KK paling toleran, PS 862 dan PS 881 agak toleran, sedangkan PS 091 rentan (Putra, 2023)."
+    ],
+    "hayati": [
+      "Aplikasikan jamur _Metarhizium anisopliae_ ke tanah di sekitar perakaran; isolat terpilih membunuh sekitar 92% uret tebu dalam uji laboratorium (Indrayani & Ridhawati, 2020), dan _Metarhizium_ sp. juga membunuh sekitar 92% uret di lahan tebu Lumajang (Nuraisyah dkk., 2025).",
+      "Nematoda patogen serangga (_Steinernema_ spp.) yang dipadukan dengan lampu perangkap untuk menangkap kumbang dipakai sebagai dasar pengendalian hayati uret tebu di Sleman (Alimin dkk., 2014).",
+      "Kurangi insektisida tanah berspektrum luas agar jamur dan organisme tanah yang menekan uret tetap hidup."
+    ],
+    "mekanis_fisik": [
+      "Pungut larva saat mengolah tanah dan saat membongkar rumpun yang layu, lalu musnahkan.",
+      "Kumpulkan kumbang dewasa pada awal musim hujan, mis. dari pohon tempat kumbang berkumpul, dan pasang lampu perangkap untuk menangkapnya."
+    ],
+    "kimia": {
+      "catatan": "Pekebun tebu umumnya memakai insektisida butiran di dalam tanah, tetapi efikasinya terhadap uret cenderung rendah dan dapat merugikan biota tanah. Pengendalian kimia tidak perlu bila populasi masih di bawah ambang. Bila tetap diperlukan, pakai insektisida yang terdaftar untuk uret pada tanaman sasaran, ikuti dosis label, dan padukan dengan cara pengendalian lain.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Metarhizium anisopliae_ (jamur entomopatogen)",
+    "_Steinernema_ spp. (nematoda patogen serangga)",
+    "Burung pemakan serangga yang memangsa larva saat tanah diolah"
+  ],
+  "status": ["OPT utama tebu lahan kering berpasir"],
+  "sebaran": "Tersebar di Jawa, Sumatera, dan Kalimantan; serangan paling banyak dilaporkan di sentra tebu Jawa Tengah, DI Yogyakarta, dan Jawa Timur, antara lain Sleman, Bondowoso, dan Lumajang. Pada 2011 produksi tebu di Bondowoso dilaporkan turun hingga 60% akibat serangan uret. Di Yogyakarta uret ini juga merusak rumput halaman.",
+  "terkait": ["kumbang-badak", "ulat-tanah"],
+  "halaman_terkait": ["/perkebunan/tebu/", "/pangan/ubi-kayu/"],
+  "catatan": "Uret adalah sebutan umum bagi larva kumbang famili Scarabaeidae. Uret yang merusak kacang tanah, ubi jalar, dan palawija lain di lahan kering dapat berasal dari spesies kumbang lain; cara pengendaliannya serupa. Data kerusakan _L. stigma_ pada ubi kayu dan jagung masih sedikit dibanding pada tebu.",
+  "sumber": [
+    { "judul": "Penetuan ALE dan AE Larva Lepidiota stigma F pada Tanaman Tebu", "penerbit": "Jurnal Teknosains 3(2), Universitas Gadjah Mada (Alimin, Martono, Witjaksono)", "tahun": 2014, "url": "https://doi.org/10.22146/teknosains.6020" },
+    { "judul": "Respon Beberapa Varietas Tebu Komersial terhadap Hama Uret Lepidiota stigma F.", "penerbit": "Agrin 27(1), Universitas Jenderal Soedirman (Putra)", "tahun": 2023 },
+    { "judul": "Evaluasi Patogenisitas Jamur Metarhizium anisopliae terhadap Hama Uret Tebu, Lepidiota stigma (Coleoptera: Scarabaeidae)", "penerbit": "Buletin Plasma Nutfah 26(1), Kementerian Pertanian (Indrayani & Ridhawati)", "tahun": 2020 },
+    { "judul": "Uret Perusak Akar pada Rumput Halaman Kampus", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 16(2), Universitas Gadjah Mada (Harjaka, Martono, Witjaksono)", "tahun": 2010, "url": "https://journal.ugm.ac.id/jpti/article/view/11730" },
+    { "judul": "Perbandingan Efektivitas Metarhizium sp. dan Biopestisida Tandan Kosong Kelapa Sawit dalam Mengatasi Masalah Hama Uret di Desa Grati Lumajang", "penerbit": "Tabela: Jurnal Pertanian Berkelanjutan 3(1) (Nuraisyah dkk.)", "tahun": 2025, "url": "https://doi.org/10.56211/tabela.v3i1.711" },
+    { "judul": "Lepidiota stigma (LEPDST)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/LEPDST" }
+  ],
+  "diperbarui": "2026-11-19"
+}

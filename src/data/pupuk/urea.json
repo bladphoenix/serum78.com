@@ -1,0 +1,36 @@
+{
+  "slug": "urea",
+  "nama": "Urea",
+  "nama_lain": ["Pupuk N", "Karbamida", "Urea butiran (prill)", "Urea gelintiran (granul)"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "CO(NH₂)₂",
+  "ringkas": "Pupuk nitrogen berkadar paling tinggi (minimal 46% N) dan paling banyak dipakai di Indonesia; urea bersubsidi berwarna merah muda.",
+  "kandungan": { "N": 46 },
+  "bentuk": "Butiran/prill (ukuran 1,00–3,35 mm) atau gelintiran/granul (2,00–4,75 mm)",
+  "warna": "Putih (nonsubsidi); merah muda (bersubsidi)",
+  "reaksi_tanah": "Basa sesaat di sekitar butiran (urea terurai menjadi amonium), lalu memasamkan tanah setelah amonium berubah menjadi nitrat",
+  "higroskopis": true,
+  "kelarutan": "Sangat mudah larut dalam air",
+  "standar": "SNI 2801:2010 (wajib): N min. 46,0%, kadar air maks. 0,5%, biuret maks. 1,2% (butiran) atau 1,5% (gelintiran)",
+  "subsidi": {
+    "status": true,
+    "het_rp_kg": 1800,
+    "dasar": "Kepmentan No. 1117/Kpts./SR.310/M/10/2025 (perubahan Kepmentan No. 800/KPTS./SR.310/M/09/2025)",
+    "berlaku_sejak": "2025-10-22",
+    "catatan": "Rp90.000 per karung 50 kg, turun dari Rp2.250/kg; per November 2026 HET ini belum berubah. Hanya untuk petani terdaftar e-RDKK dengan lahan paling luas 2 ha per musim tanam pada komoditas sasaran Permentan 15/2025 (diubah Permentan 3/2026, tanpa mengubah jenis pupuk dan sasaran)."
+  },
+  "kegunaan": "Sumber nitrogen untuk pertumbuhan vegetatif: daun, batang, anakan, dan warna hijau daun. Dipakai pada hampir semua tanaman pangan, hortikultura, dan perkebunan, sendiri atau sebagai tambahan pupuk NPK.",
+  "cara_aplikasi": "Bagi menjadi 2–3 kali pemberian sesuai fase tumbuh. Benamkan atau sebar saat tanah lembap lalu tutup dengan tanah agar tidak menguap. Pada padi sawah, sebar saat air macak-macak; takaran susulan dapat disesuaikan dengan Bagan Warna Daun.",
+  "perhatian": "Nitrogen urea mudah hilang sebagai gas amonia bila disebar di permukaan tanah tanpa ditutup, dan mudah tercuci oleh hujan lebat. Jangan dicampur langsung dengan kapur atau dolomit. Simpan dalam karung tertutup di tempat kering karena urea menyerap air dari udara.",
+  "halaman": "/pupuk/urea/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Tabel 3: SNI 2801:2010)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "Urea Non Subsidi — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/pupuk-urea?hl=en" },
+    { "judul": "Distribusi Pupuk Bersubsidi Capai 4,77 Juta Ton, Menko Pangan Pastikan HET Tetap Rp1.800/Kg (Siaran Pers No. 251/SES.M.PANGAN.4/SP/6/2026, 3 Juli 2026)", "penerbit": "Kementerian Koordinator Bidang Pangan", "tahun": 2026, "url": "https://kemenkopangan.go.id/assets/images/artikel/d4f442c2e7eb2352b1b1bccd5d4c263f.pdf" },
+    { "judul": "Tata Kelola Pupuk Dirombak, Alokasi Subsidi Naik Dua Kali Lipat (16 November 2026)", "penerbit": "Kontan", "tahun": 2026, "url": "https://industri.kontan.co.id/news/tata-kelola-pupuk-dirombak-alokasi-subsidi-naik-dua-kali-lipat" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 3 Tahun 2026 tentang Perubahan atas Permentan Nomor 15 Tahun 2025", "penerbit": "JDIH BPK RI", "tahun": 2026, "url": "https://peraturan.bpk.go.id/Details/350110/permentan-no-3-tahun-2026" },
+    { "judul": "Harga Pupuk Subsidi Turun 20%, Ini Daftarnya", "penerbit": "detikFinance", "tahun": 2025, "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8173611/harga-pupuk-subsidi-turun-20-ini-daftarnya" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 tentang Peraturan Pelaksanaan Perpres 6/2025 tentang Tata Kelola Pupuk Bersubsidi", "penerbit": "Kementerian Pertanian", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Petrokimia Gresik Imbau Masyarakat Waspadai Pupuk Tiruan", "penerbit": "Kontan", "tahun": 2022, "url": "https://industri.kontan.co.id/news/petrokimia-gresik-imbau-masyarakat-waspadai-pupuk-tiruan" }
+  ]
+}

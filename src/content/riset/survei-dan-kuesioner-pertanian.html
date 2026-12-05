@@ -1,0 +1,172 @@
+<!--meta
+{
+  "title": "Survei dan Kuesioner Pertanian: Sampel, Daftar Pertanyaan, dan Wawancara Petani",
+  "summary": "Cara merancang survei usaha tani: menentukan populasi dan kerangka sampel, teknik dan jumlah sampel, menyusun kuesioner, mengubah satuan lokal ke m² dan kg, melatih enumerator, menjaga etika dan data pribadi, hingga membersihkan data.",
+  "group": "Metode Penelitian",
+  "order": 5,
+  "tags": ["survei pertanian", "kuesioner", "angket", "wawancara petani", "jumlah sampel", "rumus Slovin", "rumus Cochran", "sampel bertingkat", "enumerator", "skala Likert", "validitas", "reliabilitas", "satuan lokal"],
+  "updated": "2026-11-19",
+  "related": ["/riset/metode-penelitian-pertanian/", "/riset/analisis-data-pertanian/", "/riset/statistik-pertanian-indonesia/", "/budidaya/analisis-usaha-tani/", "/budidaya/satuan-luas-lahan/", "/kalkulator/konversi-luas/"],
+  "sources": [
+    { "title": "Sampling Techniques, 3rd edition", "publisher": "W.G. Cochran, John Wiley & Sons", "year": 1977, "note": "Rumus jumlah sampel dan koreksi populasi terbatas" },
+    { "title": "World Programme for the Census of Agriculture 2020, Volume 1: Programme, Concepts and Definitions", "publisher": "Food and Agriculture Organization of the United Nations (FAO)", "year": 2015 },
+    { "title": "Hasil Pencacahan Lengkap Sensus Pertanian 2023 – Tahap I", "publisher": "Badan Pusat Statistik", "year": 2023, "url": "https://www.bps.go.id/id/pressrelease/2023/12/04/2050/hasil-pencacahan-lengkap-sensus-pertanian-2023---tahap-i.html" },
+    { "title": "2025 Sub-Round I Rice Cropping Survey Activities", "publisher": "BPS Kabupaten Barru", "year": 2025, "url": "https://barrukab.bps.go.id/en/news/2025/04/07/69/2025-sub-round-i-rice-cropping-survey-activities.html", "note": "Peralihan pendataan PAPI ke CAPI" },
+    { "title": "A technique for the measurement of attitudes", "publisher": "R. Likert, Archives of Psychology 140", "year": 1932 },
+    { "title": "Coefficient alpha and the internal structure of tests", "publisher": "L.J. Cronbach, Psychometrika 16(3): 297–334", "year": 1951 },
+    { "title": "Psychometric Theory, 2nd edition", "publisher": "J.C. Nunnally, McGraw-Hill", "year": 1978, "note": "Asal batas reliabilitas ±0,70 yang lazim dipakai untuk penelitian tahap awal" },
+    { "title": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi", "publisher": "Republik Indonesia", "year": 2022 }
+  ]
+}
+-->
+<p>Survei adalah cara mengumpulkan keterangan dari banyak petani, rumah tangga, atau lahan dengan daftar pertanyaan yang sama. Dari survei kita mengetahui rata-rata produktivitas, penggunaan pupuk, biaya usaha tani, adopsi teknologi, atau masalah yang paling banyak dihadapi petani. Kualitas hasilnya ditentukan oleh tiga hal: sampel yang mewakili, pertanyaan yang jelas, dan pencatatan satuan yang benar—terutama luas lahan yang sering disebut dalam satuan lokal.</p>
+
+<h2 id="sensus-survei">Sensus atau survei sampel?</h2>
+<p><strong>Sensus</strong> mendata seluruh unit. BPS menyelenggarakan Sensus Pertanian setiap sepuluh tahun; ST2023 mencatat 29,34 juta usaha pertanian perorangan dan 28,42 juta rumah tangga usaha pertanian (lihat <a href="/riset/statistik-pertanian-indonesia/">statistik pertanian Indonesia</a>). <strong>Survei sampel</strong> hanya mendata sebagian unit yang dipilih dengan aturan peluang, lalu hasilnya diperluas ke populasi. Untuk penelitian mahasiswa, kajian dinas, atau evaluasi program, survei sampel jauh lebih hemat dan, bila dirancang baik, cukup teliti.</p>
+
+<h2 id="langkah">Langkah merancang survei</h2>
+<ol class="steps">
+  <li><h3>Tetapkan tujuan dan indikator</h3><p>Tuliskan apa yang ingin diketahui dalam bentuk angka, misalnya "rata-rata dosis urea (kg/ha) padi sawah musim hujan di Kecamatan X" atau "persentase petani yang memakai benih bersertifikat".</p></li>
+  <li><h3>Tentukan populasi dan unit</h3><p>Unit dapat berupa petani, rumah tangga, petak lahan, atau kelompok tani. Batasi wilayah, komoditas, dan musimnya.</p></li>
+  <li><h3>Siapkan kerangka sampel</h3><p>Daftar lengkap unit populasi, misalnya daftar anggota kelompok tani dari penyuluh, daftar rumah tangga dari desa, atau daftar petak dari peta. Kerangka yang tidak lengkap membuat hasil bias.</p></li>
+  <li><h3>Pilih teknik dan jumlah sampel</h3><p>Sesuaikan dengan keragaman populasi, biaya, dan ketelitian yang diinginkan (lihat bagian berikut).</p></li>
+  <li><h3>Susun dan uji coba kuesioner</h3><p>Uji coba pada beberapa responden di luar sampel untuk menemukan pertanyaan yang membingungkan, terlalu panjang, atau satuannya salah.</p></li>
+  <li><h3>Latih enumerator dan kumpulkan data</h3><p>Samakan pemahaman setiap pertanyaan, cara bertanya, dan cara mencatat satuan. Lakukan pengawasan dan pemeriksaan ulang sebagian wawancara.</p></li>
+  <li><h3>Periksa, entri, dan analisis</h3><p>Periksa kelengkapan dan kewajaran jawaban di lapang, ubah semua satuan ke satuan baku, lalu analisis sesuai rancangan sampelnya.</p></li>
+</ol>
+
+<h2 id="teknik-sampel">Teknik pengambilan sampel</h2>
+<table>
+  <caption>Teknik sampel yang lazim di survei pertanian</caption>
+  <thead><tr><th scope="col">Teknik</th><th scope="col">Cara</th><th scope="col">Contoh pemakaian</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Acak sederhana</th><td>Setiap unit berpeluang sama; diundi dari kerangka sampel</td><td>Memilih 50 dari 300 anggota gapoktan</td></tr>
+    <tr><th scope="row">Sistematik</th><td>Ambil setiap unit ke-k dari daftar setelah titik awal acak</td><td>Setiap petani ke-6 dari daftar anggota</td></tr>
+    <tr><th scope="row">Bertingkat (stratified)</th><td>Populasi dibagi strata, lalu diacak di setiap strata</td><td>Strata luas garapan: &lt; 0,5 ha, 0,5–1 ha, &gt; 1 ha</td></tr>
+    <tr><th scope="row">Gerombol (cluster)</th><td>Yang diacak adalah kelompok, lalu semua unit di dalamnya didata</td><td>Mengacak desa, lalu mendata semua petani padi di desa terpilih</td></tr>
+    <tr><th scope="row">Bertahap (multistage)</th><td>Pengacakan berjenjang</td><td>Kecamatan → desa → kelompok tani → petani</td></tr>
+    <tr><th scope="row">Purposif</th><td>Dipilih sengaja menurut kriteria; tidak dapat diperluas ke populasi secara statistik</td><td>Petani pelopor jajar legowo untuk studi kasus</td></tr>
+    <tr><th scope="row">Bola salju</th><td>Responden menunjuk responden berikutnya</td><td>Penangkar benih atau pedagang pengumpul yang tidak terdaftar</td></tr>
+  </tbody>
+</table>
+<p>Sampel bertingkat sering paling efisien di pertanian karena keragaman antarpetani terutama berasal dari luas garapan, jenis lahan (irigasi, tadah hujan), atau komoditas. Bila jumlah sampel per strata tidak sebanding dengan ukuran strata, hasil gabungan harus diberi bobot.</p>
+
+<h2 id="jumlah-sampel">Berapa jumlah sampel?</h2>
+<p>Jumlah sampel bergantung pada ketelitian yang diinginkan, keragaman populasi, dan ukuran populasi. Dua rumus Cochran yang paling sering dipakai:</p>
+<div class="formula">Menduga proporsi:  n₀ = z² × p(1 − p) ÷ e²
+Menduga rata-rata: n₀ = (z × s ÷ E)²
+Koreksi populasi terbatas: n = n₀ ÷ [1 + (n₀ − 1) ÷ N]
+  z = 1,96 (kepercayaan 95%)
+  p = dugaan proporsi (0,5 bila belum tahu)
+  e = galat proporsi yang diterima
+  s = simpangan baku
+  E = galat rata-rata yang diterima
+  N = ukuran populasi</div>
+<table>
+  <caption>Contoh hitungan untuk populasi 400 petani</caption>
+  <thead><tr><th scope="col">Tujuan</th><th scope="col">Asumsi</th><th scope="col" class="num">n₀</th><th scope="col" class="num">n (populasi 400)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Persentase pemakai benih bersertifikat</th><td>p = 0,5; e = 5%</td><td class="num">384,2</td><td class="num">197</td></tr>
+    <tr><th scope="row">Rata-rata produktivitas padi</th><td>s = 1,2 t/ha; E = 0,3 t/ha</td><td class="num">61,5</td><td class="num">54</td></tr>
+  </tbody>
+</table>
+<p>Rumus Slovin, n = N ÷ (1 + N × e²), juga populer: untuk N = 400 dan e = 5% hasilnya 200. Rumus ini praktis tetapi kasar, karena sama dengan mengandaikan p = 0,5 dan kepercayaan sekitar 95%. Untuk sampel gerombol atau bertahap, jumlah sampel perlu diperbesar karena unit dalam satu gerombol cenderung mirip. Tambahkan juga cadangan untuk responden yang tidak dapat ditemui.</p>
+
+<h2 id="kuesioner">Menyusun kuesioner</h2>
+<p>Kuesioner usaha tani biasanya disusun dalam blok yang mengikuti alur budidaya, sehingga responden mudah mengingat:</p>
+<dl class="kv">
+  <dt>Blok A — Pengenal</dt><dd>Nomor responden, desa, tanggal wawancara, nama enumerator (data pribadi seminimal mungkin)</dd>
+  <dt>Blok B — Rumah tangga</dt><dd>Umur dan pendidikan kepala rumah tangga, jumlah anggota, pekerjaan sampingan</dd>
+  <dt>Blok C — Lahan</dt><dd>Luas setiap petak dan satuannya, status (milik, sewa, sakap), jenis lahan, sumber air</dd>
+  <dt>Blok D — Budidaya per musim</dt><dd>Varietas, asal dan jumlah benih, cara dan jarak tanam, jenis dan jumlah setiap pupuk per aplikasi, pestisida (bahan aktif), tenaga kerja (HOK)</dd>
+  <dt>Blok E — Produksi dan harga</dt><dd>Hasil panen beserta bentuknya (GKP, GKG, pipilan), harga jual, biaya</dd>
+  <dt>Blok F — Kelembagaan</dt><dd>Keanggotaan kelompok tani, akses penyuluhan, kredit, asuransi, pupuk bersubsidi</dd>
+  <dt>Blok G — Persepsi</dt><dd>Pendapat tentang teknologi atau program, dengan skala Likert</dd>
+</dl>
+<table>
+  <caption>Memperbaiki pertanyaan</caption>
+  <thead><tr><th scope="col">Kurang baik</th><th scope="col">Lebih baik</th><th scope="col">Alasan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">"Berapa pupuk yang Bapak pakai?"</th><td>"Pada musim tanam terakhir, berapa kg urea yang diberikan di petak ini, pada pemupukan pertama, kedua, dan ketiga?"</td><td>Jenis pupuk, periode, petak, dan satuan jelas</td></tr>
+    <tr><th scope="row">"Apakah varietas X bagus dan tahan hama?"</th><td>Dua pertanyaan terpisah tentang hasil dan ketahanan hama</td><td>Satu pertanyaan satu gagasan</td></tr>
+    <tr><th scope="row">"Bapak setuju pupuk organik lebih baik, bukan?"</th><td>"Menurut Bapak, bagaimana pengaruh pupuk organik terhadap hasil? (lebih rendah / sama / lebih tinggi / tidak tahu)"</td><td>Pertanyaan tidak menggiring</td></tr>
+    <tr><th scope="row">"Berapa luas sawah Bapak (ha)?"</th><td>"Berapa luas petak ini?" Catat angka dan satuan yang disebut (bata, tumbak, bau, rante …)</td><td>Petani sering memakai satuan lokal; ubah ke m² saat entri</td></tr>
+  </tbody>
+</table>
+
+<h2 id="satuan-lokal">Mengubah satuan lokal ke ukuran baku</h2>
+<p>Jawaban luas lahan dan takaran sering diberikan dalam satuan setempat. Catat apa adanya, lalu ubah saat entri data. Padanan yang umum dipakai di Serum78 (nilainya dapat berbeda antardesa, jadi konfirmasi ke perangkat desa atau penyuluh):</p>
+<table>
+  <caption>Padanan satuan luas lokal</caption>
+  <thead><tr><th scope="col">Satuan</th><th scope="col" class="num">Luas</th><th scope="col">Daerah pemakaian</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bata, tumbak</th><td class="num">14 m²</td><td>Jawa Barat</td></tr>
+    <tr><th scope="row">Ru, ubin</th><td class="num">14 m²</td><td>Jawa Tengah, Jawa Timur, DI Yogyakarta</td></tr>
+    <tr><th scope="row">Rante</th><td class="num">400 m²</td><td>Sumatera Utara</td></tr>
+    <tr><th scope="row">Bau (bahu)</th><td class="num">7.096 m²</td><td>Jawa</td></tr>
+    <tr><th scope="row">Are</th><td class="num">100 m²</td><td>Seluruh Indonesia</td></tr>
+  </tbody>
+</table>
+<div class="formula">Contoh 1: 70 bata × 14 m² = 980 m² (0,098 ha)
+Contoh 2: 2 bau × 7.096 m² = 14.192 m² (1,42 ha)
+Contoh 3: petani memberi 25 kg urea pada sawah 70 bata (980 m²)
+          = 25 ÷ 980 = 0,0255 kg/m² = 25,5 g/m² = ±255 kg/ha</div>
+<p>Dengan cara ini jawaban petani dapat dibandingkan langsung dengan anjuran per hektare atau per m². Satuan takaran seperti "karung", "kaleng", atau "blek" juga harus dikonversi; timbang contohnya di lapang bila memungkinkan. Daftar lengkap ada di <a href="/budidaya/satuan-luas-lahan/">satuan luas lahan</a> dan <a href="/kalkulator/konversi-luas/">kalkulator konversi luas</a>.</p>
+
+<h2 id="skala-sikap">Mengukur persepsi: skala Likert</h2>
+<p>Pendapat diukur dengan pernyataan dan pilihan jawaban bertingkat, misalnya 1 = sangat tidak setuju sampai 5 = sangat setuju. Gunakan beberapa pernyataan untuk satu konsep, campurkan pernyataan positif dan negatif, lalu uji:</p>
+<ul>
+  <li><strong>Validitas</strong> — apakah butir mengukur konsep yang dimaksud; sering diperiksa dengan korelasi skor butir dengan skor total.</li>
+  <li><strong>Reliabilitas</strong> — konsistensi jawaban; umumnya memakai koefisien alfa Cronbach. Nilai sekitar 0,70 atau lebih sering dipakai sebagai batas memadai.</li>
+</ul>
+
+<h2 id="pengumpulan">Enumerator dan pengumpulan data</h2>
+<ul class="checklist">
+  <li>Latih enumerator dengan kuesioner final, termasuk praktik wawancara dan pengisian satuan.</li>
+  <li>Pakai bahasa setempat bila perlu, tanpa mengubah makna pertanyaan.</li>
+  <li>Hindari wawancara saat puncak panen atau tanam; petani sibuk dan jawabannya terburu-buru.</li>
+  <li>Untuk pertanyaan ingatan (<em>recall</em>), batasi pada musim tanam terakhir dan tanyakan per kegiatan.</li>
+  <li>Bila memungkinkan, ukur langsung: luas petak dengan GPS atau meteran, hasil dengan <a href="/riset/ubinan/">ubinan</a>.</li>
+  <li>Pertimbangkan pengisian digital (CAPI) seperti yang kini dipakai BPS, agar aturan lompatan pertanyaan dan pemeriksaan kewajaran berjalan otomatis.</li>
+  <li>Periksa ulang sebagian wawancara secara acak oleh pengawas.</li>
+</ul>
+
+<h2 id="etika">Etika dan perlindungan data pribadi</h2>
+<p>Jelaskan tujuan survei, lama wawancara, dan cara data dipakai, lalu minta persetujuan responden. Responden boleh menolak atau berhenti kapan saja. Kumpulkan data pribadi—nama, nomor identitas, nomor telepon, koordinat rumah—hanya bila benar-benar diperlukan, simpan terpisah dari data jawaban, dan batasi aksesnya. Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi mengatur kewajiban pihak yang mengolah data pribadi. Data yang dibagikan atau dipublikasikan harus sudah dianonimkan, dan hasil survei sebaiknya disampaikan kembali kepada kelompok tani.</p>
+
+<h2 id="olah-data">Memeriksa dan mengolah data</h2>
+<ul>
+  <li><strong>Kelengkapan:</strong> semua blok terisi; jawaban kosong diberi kode berbeda dari nol.</li>
+  <li><strong>Kewajaran:</strong> hitung produktivitas per petani; nilai di luar kisaran wajar, misalnya padi 25 t/ha, hampir pasti salah satuan.</li>
+  <li><strong>Konsistensi:</strong> luas panen tidak lebih besar daripada luas tanam; jumlah pupuk per hektare masuk akal.</li>
+  <li><strong>Buku kode:</strong> catat arti setiap kode dan satuan agar data dapat dipakai ulang.</li>
+</ul>
+<p>Teknik analisis data survei—tabulasi, regresi, dan uji khi-kuadrat—dibahas di <a href="/riset/analisis-data-pertanian/">analisis data pertanian</a>; untuk menghitung biaya dan pendapatan per hektare, lihat <a href="/budidaya/analisis-usaha-tani/">analisis usaha tani</a>.</p>
+
+<h2 id="kesalahan">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Memakai responden "yang mudah ditemui" lalu menganggap hasilnya mewakili seluruh petani.</li>
+  <li>Mencatat luas lahan tanpa satuan, atau mencampur bata dan meter persegi dalam satu kolom.</li>
+  <li>Menanyakan hasil panen tanpa bentuk hasilnya (GKP atau GKG, basah atau kering).</li>
+  <li>Kuesioner terlalu panjang sehingga jawaban di bagian akhir asal-asalan.</li>
+  <li>Pertanyaan yang menggiring jawaban atau menggabungkan dua hal sekaligus.</li>
+  <li>Menyebarkan data mentah yang memuat nama dan nomor telepon responden.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Berapa jumlah sampel petani yang cukup?</summary>
+  <p>Tergantung tujuan dan keragaman. Untuk menduga persentase dengan galat 5% dari populasi 400 petani dibutuhkan sekitar 197 responden (rumus Cochran), sedangkan untuk menduga rata-rata produktivitas dengan galat 0,3 t/ha dan simpangan baku 1,2 t/ha cukup sekitar 54 responden.</p>
+</details>
+<details class="faq">
+  <summary>Apakah rumus Slovin boleh dipakai?</summary>
+  <p>Boleh sebagai perkiraan kasar, karena hasilnya mirip rumus proporsi Cochran dengan p = 0,5. Untuk menduga rata-rata atau untuk sampel bertahap, rumus yang memakai simpangan baku dan efek rancangan lebih tepat.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana jika petani menyebut luas lahan dalam bata atau bau?</summary>
+  <p>Catat angka dan satuan aslinya, lalu ubah ke m² saat entri data: 1 bata atau tumbak umumnya 14 m², 1 bau 7.096 m², dan 1 rante 400 m². Pastikan padanan setempat ke perangkat desa karena bisa berbeda.</p>
+</details>
+<details class="faq">
+  <summary>Apa beda survei dan wawancara mendalam?</summary>
+  <p>Survei memakai kuesioner terstruktur yang sama untuk banyak responden agar hasilnya dapat dihitung. Wawancara mendalam dan diskusi kelompok terarah (FGD) memakai pedoman terbuka untuk menggali alasan dan pengalaman; keduanya sering dipadukan.</p>
+</details>

@@ -1,0 +1,56 @@
+{
+  "slug": "organosol",
+  "nama": "Organosol",
+  "nama_lain": ["Tanah gambut", "Tanah organik", "Histosol"],
+  "klasifikasi": {
+    "usda": "Histosols (Fibrists, Hemists, Saprists)",
+    "fao_wrb": "Histosols",
+    "nasional": "Organosol (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah yang tersusun dari timbunan sisa tumbuhan rawa yang tidak terurai sempurna (gambut) setebal 50 cm atau lebih; sangat ringan, menyimpan banyak air dan karbon, masam, dan miskin hara.",
+  "bahan_induk": "Sisa tumbuhan hutan rawa (kayu, akar, daun) yang tertimbun dalam keadaan jenuh air",
+  "warna": "Cokelat kemerahan sampai hitam; makin matang makin gelap",
+  "tekstur": "Bukan tekstur mineral; dibedakan menurut kematangan: fibrik (berserat), hemik, saprik (halus)",
+  "ph": [4.0, 5.0],
+  "kesuburan": "Rendah, terutama gambut tebal oligotrofik",
+  "bahan_organik": "Sangat tinggi (bahan mineral umumnya kurang dari 5%)",
+  "ktk": "Sangat tinggi per bobot, tetapi sebagian besar diisi H⁺ (bergantung pH)",
+  "kejenuhan_basa": "Sangat rendah",
+  "drainase": "Tergenang atau jenuh air; bila didrainase berlebihan mengering tak balik dan ambles",
+  "ciri": [
+    "Lapisan bahan organik setebal 50 cm atau lebih (kriteria nasional dan definisi gambut PP 57/2016)",
+    "Berat isi sangat rendah, sekitar 0,06–0,3 g/cm³; kadar air 100–1.300% dari berat kering",
+    "Tingkat kematangan fibrik, hemik, atau saprik menurut sisa serat",
+    "Sering membentuk kubah gambut di tengah hamparan antara dua sungai"
+  ],
+  "kendala": [
+    "Sangat masam dan miskin hara makro serta mikro, terutama Cu dan Zn",
+    "Asam fenolat yang meracuni akar",
+    "Daya tumpu rendah sehingga tanaman mudah condong atau roboh",
+    "Subsidensi, kering tak balik, dan sangat mudah terbakar bila didrainase"
+  ],
+  "pengelolaan": [
+    "Jaga muka air tanah tidak lebih dalam dari 0,4 m di bawah permukaan",
+    "Dilarang membuka atau membersihkan lahan dengan cara membakar",
+    "Amelioran berkation polivalen (tanah mineral kaya besi, abu, lumpur) dan kapur secukupnya",
+    "Pupuk mikro Cu dan Zn; pilih tanaman yang toleran genangan"
+  ],
+  "cocok_untuk": ["nanas", "karet", "kelapa-sawit", "kelapa", "padi-sawah", "jagung", "sawi", "cabai-rawit"],
+  "sebaran": ["Sumatera (Riau, Sumatera Selatan, Jambi)", "Kalimantan (Kalimantan Barat, Tengah, Selatan)", "Papua", "Sulawesi, Halmahera, dan Seram (sempit)"],
+  "luas": { "nilai": 13.4, "satuan": "juta ha", "sumber": "lahan gambut 13,43 juta ha; pemetaan semidetail BBSDLP Kementerian Pertanian, Anda dkk. 2021, Geoderma 402" },
+  "halaman": "/tanah/organosol/",
+  "sumber": [
+    { "judul": "Peraturan Pemerintah Nomor 71 Tahun 2014 tentang Perlindungan dan Pengelolaan Ekosistem Gambut (status berlaku, diubah PP 57/2016)", "penerbit": "Pemerintah Republik Indonesia", "tahun": 2014, "url": "https://peraturan.go.id/id/pp-no-71-tahun-2014" },
+    { "judul": "Peraturan Pemerintah Nomor 57 Tahun 2016 tentang Perubahan atas PP Nomor 71 Tahun 2014 (definisi gambut ≥ 50 cm, muka air tanah 0,4 m, larangan membakar)", "penerbit": "Pemerintah Republik Indonesia", "tahun": 2016, "url": "https://peraturan.go.id/id/pp-no-57-tahun-2016" },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (kriteria Organosol)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Lahan Gambut: Potensi untuk Pertanian dan Aspek Lingkungan (F. Agus dan I.G.M. Subiksa)", "penerbit": "Balai Penelitian Tanah dan World Agroforestry Centre (ICRAF)", "tahun": 2008 },
+    { "judul": "Variasi Karakteristik Biofisik Lahan Gambut dengan Beberapa Penggunaan Lahan di Semenanjung Kampar, Provinsi Riau (Suratman dkk.)", "penerbit": "Jurnal Tanah dan Iklim 43(2): 97–108", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3250/3286" },
+    { "judul": "Karakteristik dan Pengelolaan Lahan Gambut untuk Pengembangan Pertanian (N.P.S. Ratmini)", "penerbit": "Jurnal Lahan Suboptimal 1(2): 197–206", "tahun": 2012, "url": "https://jlsuboptimal.unsri.ac.id/index.php/jlso/article/download/26/23" },
+    { "judul": "Nature and Management of Tropical Peat Soils (J.P. Andriesse), FAO Soils Bulletin 59", "penerbit": "FAO, Roma", "tahun": 1988, "url": "https://www.fao.org/4/x5872e/x5872e00.htm" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Histosols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e04.htm" },
+    { "judul": "Revisiting tropical peatlands in Indonesia: Semi-detailed mapping, extent and depth distribution assessment (M. Anda dkk.): luas gambut 13,43 juta ha", "penerbit": "Geoderma 402: 115235", "tahun": 2021, "url": "https://doi.org/10.1016/j.geoderma.2021.115235" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" }
+  ]
+}

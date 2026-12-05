@@ -1,0 +1,24 @@
+{
+  "slug": "kompos",
+  "nama": "Kompos",
+  "nama_lain": ["Pupuk kompos", "Kompos jerami", "Kompos sampah organik"],
+  "jenis": "organik",
+  "ringkas": "Bahan organik (sisa tanaman, kotoran ternak, sampah dapur) yang dilapukkan mikroba secara aerob sampai matang: kehitaman, remah, berbau tanah, dan C/N 10–20.",
+  "kandungan": { "N": [0.4, 2.0], "P2O5": [0.1, 1.3], "K2O": [0.2, 1.1], "C_organik": [9.8, 32], "CN": [10, 20] },
+  "bentuk": "Remah (curah); dapat diayak atau digranulasi",
+  "warna": "Cokelat tua sampai kehitaman",
+  "reaksi_tanah": "pH kompos matang 6,80–7,49 (SNI 19-7030-2004); menambah daya sangga tanah",
+  "standar": "SNI 19-7030-2004 Spesifikasi kompos dari sampah organik domestik; Kepmentan 261/KPTS/SR.310/M/4/2019 untuk pupuk organik yang diedarkan",
+  "kegunaan": "Memperbaiki struktur tanah, daya simpan air, dan kehidupan mikroba; menambah sedikit hara N, P, K dan hara mikro; meningkatkan efisiensi pupuk anorganik. Cocok untuk semua tanaman, terutama tanah berpasir, tanah liat padat, dan lahan kering masam.",
+  "cara_aplikasi": "Sebar merata lalu campurkan ke lapisan olah saat pengolahan tanah terakhir, atau masukkan ke lubang tanam/bedengan sebelum tanam. Anjuran umum: padi sawah 2–5 t/ha (0,2–0,5 kg/m²), sayuran sekitar 20 t/ha (±2 kg/m²).",
+  "perhatian": "Kompos yang belum matang (masih panas, berbau busuk atau amonia, C/N di atas 20) dapat menghambat pertumbuhan dan mengikat nitrogen tanah. Jangan mengomposkan plastik, kaca, logam, bahan berpestisida, atau bagian tanaman berpenyakit tular tanah.",
+  "halaman": "/pupuk/kompos/",
+  "sumber": [
+    { "judul": "SNI 19-7030-2004 Spesifikasi kompos dari sampah organik domestik", "penerbit": "Badan Standardisasi Nasional", "tahun": 2004 },
+    { "judul": "Composting for a More Sustainable Palm Oil Waste Management: A Systematic Literature Review (Supriatna dkk.), Tabel 4: SNI 19-7030-2004 (C-organik 9,80–32%, C/N 10–20, pH 6,80–7,49, N minimal 0,40%) dan Kepmentan 261/2019 (C-organik minimal 15%, C/N ≤25)", "penerbit": "The Scientific World Journal", "tahun": 2022, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671718/table/tab4" },
+    { "judul": "On-farm composting methods (Land and Water Discussion Paper 2)", "penerbit": "FAO", "tahun": 2003, "url": "https://www.fao.org/4/y5104e/y5104e05.htm" },
+    { "judul": "Large-Scale Organic Materials Composting", "penerbit": "NC State Extension", "url": "https://content.ces.ncsu.edu/large-scale-organic-materials-composting" },
+    { "judul": "Rekayasa Kualitas Kompos Brangkasan Kacang Tanah dan Jerami Padi terhadap Pertumbuhan dan Hasil Tanaman Padi (memuat analisis kompos jerami: N 1,86%, C/N 18,88)", "penerbit": "Jurnal Ilmiah Mahasiswa Agronisma, Universitas Islam Malang", "url": "https://jim.unisma.ac.id/index.php/AGRNM/article/download/2077/1978" },
+    { "judul": "Composting and the Carbon Nitrogen Ratio", "penerbit": "LSU AgCenter", "url": "https://www.lsuagcenter.com/topics/lawn_garden/ornamentals/landscaping/composting-and-the-carbon-nitrogen-ratio" }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "busuk-buah-pala",
+  "nama": "Busuk buah kering pala",
+  "nama_lain": ["busuk buah kering", "dry fruit rot of nutmeg"],
+  "nama_ilmiah": "Stigmina myristicae",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["pala"],
+  "bagian_diserang": ["buah"],
+  "fase_rentan": "Buah berumur sekitar 4–6 bulan, terutama pada musim hujan dan di kebun yang lembap.",
+  "ringkas": "Jamur yang membuat bercak cokelat cekung pada buah pala; bercak meluas, mengering keras, lalu buah pecah dan gugur sebelum masak sehingga hasil biji dan fuli berkurang.",
+  "gejala": [
+    "Bercak bulat kecil, cekung, berwarna cokelat pada kulit buah, garis tengahnya sekitar 0,3 cm.",
+    "Bercak meluas sampai sekitar 2,5 cm dan kadang menyatu menjadi bercak yang lebih besar.",
+    "Permukaan bercak tertutup lapisan jamur berwarna hitam kehijauan.",
+    "Pada tahap lanjut bagian yang sakit mengering dan mengeras (mumifikasi); biasanya buah pecah lalu gugur lebih awal.",
+    "Berbeda dengan busuk buah basah (_Colletotrichum gloeosporioides_), yang bercaknya berkembang sangat cepat dan membuat daging buah cokelat, lunak, dan berair seperti direbus."
+  ],
+  "tanda": "Lapisan hitam kehijauan berupa konidiofor dan konidium jamur di permukaan bercak.",
+  "bioekologi": "Jamur bertahan pada buah sakit, baik yang gugur ke tanah maupun yang tertinggal di pohon. Konidium disebarkan oleh air hujan dan angin ke buah sehat. Penyakit menyerang buah berumur 4–6 bulan dan berkembang di kebun yang lembap, rapat, dan bergulma. Di Kabupaten Bogor, busuk buah kering merupakan penyakit pala yang paling dominan dengan tingkat serangan 65,52% dan keparahan 34,25% (Rachmawati & Soekarno, 2016). Di Jazirah Leihitu, Maluku Tengah, luas serangannya 15,47% dengan intensitas 11,35%, menempati urutan kedua setelah penggerek batang (Patty dkk., 2026).",
+  "faktor_pemicu": [
+    "Kelembapan kebun tinggi pada musim hujan",
+    "Tajuk rapat serta cabang dan ranting antarpohon saling bersentuhan",
+    "Buah sakit dibiarkan di pohon atau berserakan di tanah",
+    "Gulma tidak dikendalikan",
+    "Pemupukan tidak sesuai anjuran"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jaga agar kebun tidak terlalu lembap dengan mengatur tanaman pelindung (mis. kelapa, duku, rambutan) saat pala berumur 4–5 tahun, dan kendalikan gulma.",
+      "Pangkas cabang dan ranting yang sudah saling bersentuhan agar udara dapat mengalir di antara tajuk.",
+      "Gunakan jarak tanam pala yang dianjurkan, yaitu 9 × 9 m atau 10 × 9 m; jarangkan tanaman yang terlalu rapat.",
+      "Pupuk tanaman sesuai jenis dan dosis anjuran agar tanaman kuat."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan buah yang sakit, baik yang gugur maupun yang masih di pohon, lalu benamkan ke dalam tanah atau bakar di tempat yang aman.",
+      "Lakukan sanitasi ini secara rutin, terutama menjelang dan selama musim hujan, agar sumber spora di kebun berkurang."
+    ],
+    "kimia": {
+      "catatan": "Bila serangan meluas pada musim hujan, semprot buah dengan fungisida yang terdaftar untuk pala, ikuti dosis dan selang waktu pada label. Fungisida hanya melindungi buah yang masih sehat, sehingga sanitasi tetap menjadi tindakan utama.",
+      "bahan_aktif": ["mankozeb"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama pala"],
+  "sebaran": "Dilaporkan di sentra pala Maluku (antara lain Jazirah Leihitu, Maluku Tengah) dan Jawa Barat (Kabupaten Bogor). Direktorat Perlindungan Perkebunan memasukkannya ke dalam OPT utama pala.",
+  "terkait": ["busuk-phytophthora-palmivora", "jamur-akar-putih", "penyakit-diplodia", "penggerek-batang-pala", "kumbang-gudang-pala"],
+  "halaman_terkait": ["/perkebunan/pala/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama _Stigmina myristicae_ dipakai dalam buku saku Direktorat Perlindungan Perkebunan (2018) serta penelitian di Bogor (2016) dan Maluku Tengah (2026). Jangan tertukar dengan busuk buah basah oleh _Colletotrichum gloeosporioides_, yang bercaknya lunak dan berair.",
+  "sumber": [
+    { "judul": "Buku Saku Organisme Pengganggu Tumbuhan (OPT) Utama pada Pala", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2018, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-Saku-OPT-Utama-Pada-Pala.pdf" },
+    { "judul": "Inventarisasi Penyakit pada Tanaman Pala (Myristica fragrans Houtt.) di Kabupaten Bogor, Jawa Barat", "penerbit": "E. Rachmawati & B.P.W. Soekarno — Repositori IPB University", "tahun": 2016, "url": "https://repository.ipb.ac.id/handle/123456789/88186" },
+    { "judul": "Analisis Kerusakan Tanaman Pala (Myristica fragrans Houtt.) akibat Organisme Pengganggu Tanaman (OPT) dan Strategi Pengelolaan Terpadu di Jazirah Leihitu", "penerbit": "J. Patty, C. Uruilal & A. Talahaturuson — Prosiding Seminar Nasional Pembangunan dan Pendidikan Vokasi Pertanian 7(1), Polbangtan Manokwari", "tahun": 2026, "url": "https://jurnal.polbangtanmanokwari.ac.id/index.php/prosiding/article/view/2363" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

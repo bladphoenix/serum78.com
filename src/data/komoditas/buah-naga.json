@@ -1,0 +1,71 @@
+{
+  "slug": "buah-naga",
+  "nama": "Buah naga",
+  "nama_latin": "Selenicereus undatus (Haw.) D.R. Hunt dan S. costaricensis (syn. Hylocereus spp.)",
+  "famili": "Cactaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/buah-naga/",
+  "ringkas": "Kaktus memanjat yang ditanam dari setek pada tiang panjat; tahan kering, berbunga pada malam hari, dan buahnya matang sekitar sebulan setelah bunga mekar.",
+  "umur_panen": { "min": 12, "max": 18, "satuan": "bulan", "keterangan": "setelah tanam setek untuk panen pertama; buah dipetik ±30–35 hari setelah bunga mekar" },
+  "umur_ekonomis_tahun": [15, 20],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "suhu_c": [25, 35],
+    "curah_hujan_mm_th": [600, 2000],
+    "ph": [5.5, 7.0],
+    "penyinaran": "Penuh; batang muda dapat terbakar matahari pada cuaca sangat terik",
+    "drainase": "Sangat baik; akar dan batang mudah busuk bila tergenang",
+    "tanah_cocok": ["regosol", "aluvial", "latosol", "mediteran"],
+    "catatan": "Tahan kering dan cocok untuk daerah beriklim kering seperti Banyuwangi, NTB, dan NTT. Hujan terus-menerus saat berbunga membuat bunga busuk dan rontok. Pembungaan alami terjadi terutama pada musim hujan; di luar musim dapat dipacu dengan penambahan cahaya lampu pada malam hari. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "tiang-2-5x2-5", "nama": "Tiang panjat 2,5 × 2,5 m (4 setek per tiang)", "tipe": "persegi", "jarak_m": [2.5, 2.5], "isi_per_lubang": [4, 4], "satuan_tanam": "tiang", "default": true, "keterangan": "1.600 tiang/ha atau ±6.400 setek/ha" },
+    { "id": "tiang-3x3", "nama": "Tiang panjat 3 × 3 m (4 setek per tiang)", "tipe": "persegi", "jarak_m": [3, 3], "isi_per_lubang": [4, 4], "satuan_tanam": "tiang", "keterangan": "1.111 tiang/ha; tajuk lebih leluasa" },
+    { "id": "tiang-2x3", "nama": "Tiang panjat 2 × 3 m (3–4 setek per tiang)", "tipe": "persegi", "jarak_m": [2, 3], "isi_per_lubang": [3, 4], "satuan_tanam": "tiang", "keterangan": "1.667 tiang/ha; baris 3 m memudahkan lalu lintas" },
+    { "id": "pagar-300x50", "nama": "Sistem pagar/teralis: baris 3 m, setek tiap 50 cm", "tipe": "persegi", "jarak_cm": [300, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "setek", "keterangan": "Tanaman dirambatkan pada pagar kawat atau rangka memanjang; ±6.667 setek/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "setek",
+    "satuan_benih": "setek",
+    "persemaian": "Setek dari cabang tua (umur ±1 tahun atau lebih) yang sehat, panjang ±30 cm (20–40 cm). Pangkal setek dikering-anginkan beberapa hari sampai lukanya kering, lalu ditanam langsung di dekat tiang atau disemai di polibag sampai berakar dan bertunas.",
+    "keterangan": "Satu tiang ditanami 3–4 setek mengelilingi tiang. Siapkan cadangan setek ±10% untuk sulaman. Ambil setek dari induk yang buahnya besar, manis, dan bebas penyakit kanker batang."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum dari pustaka budidaya buah naga, per tiang berisi 3–4 tanaman — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "npk-16-16-16", "dosis": [0.5, 1], "satuan": "kg/tiang/tahun", "waktu": "Dibagi 3–4 kali setahun; porsi menjelang musim berbunga dan saat pembesaran buah" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "kg/tiang/tahun", "waktu": "Awal musim hujan dan setelah panen raya, ditimbun di sekeliling tiang" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [0.5, 1], "satuan": "kg/tiang", "syarat": "bila pH tanah < 5,5; dicampur tanah guludan di sekeliling tiang sebelum tanam" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Tanah di sekeliling tiang digemburkan dan ditinggikan, dicampur 10–20 kg pupuk kandang (+ dolomit bila masam)." },
+      { "waktu": "1 BST", "rincian": "NPK 25–50 g per tiang ditabur melingkar 20–30 cm dari tiang setelah setek bertunas." },
+      { "waktu": "Tiap 3–4 bulan", "rincian": "NPK sesuai umur (lihat tabel di artikel), ditabur di sekeliling tiang lalu ditutup tanah atau mulsa." },
+      { "waktu": "Menjelang musim berbunga", "rincian": "Pupuk kandang + NPK; tambahkan kalium bila buah kurang manis." }
+    ],
+    "keterangan": "Dosis per tiang per tahun untuk tanaman menghasilkan umur 2 tahun ke atas. Akar buah naga dangkal, jadi pupuk ditabur dangkal dan tidak mendekati pangkal batang."
+  },
+  "air": {
+    "kebutuhan": "Tahan kering; pada kemarau panjang disiram 1–2 kali seminggu, tanpa menggenang.",
+    "kritis": "Pembungaan sampai pembesaran buah."
+  },
+  "hasil": { "potensi": [10, 25], "satuan": "t/ha/tahun", "bentuk": "buah segar (tanaman umur 3 tahun ke atas)" },
+  "opt_utama": {
+    "hama": ["Kutu putih dan kutu sisik", "Semut", "Bekicot dan siput", "Lalat buah", "Burung dan kelelawar pemakan buah"],
+    "penyakit": ["Kanker batang atau cacar (Neoscytalidium dimidiatum)", "Busuk lunak batang oleh bakteri", "Antraknosa (Colletotrichum spp.)", "Busuk buah"]
+  },
+  "varietas": [
+    { "nama": "Buah naga putih (Selenicereus undatus)", "keterangan": "Kulit merah, daging putih; tumbuh kuat, rasa lebih tawar" },
+    { "nama": "Buah naga merah dan super merah (S. costaricensis)", "keterangan": "Daging merah keunguan, lebih manis; paling banyak ditanam" },
+    { "nama": "Buah naga kuning (S. megalanthus)", "keterangan": "Kulit kuning berduri, daging putih sangat manis; jarang dan lebih lambat berbuah" }
+  ],
+  "sumber": [
+    { "judul": "Buah Naga: Pembudidayaan di Pot dan di Kebun (Kristanto, D.)", "penerbit": "Penebar Swadaya" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" }
+  ]
+}

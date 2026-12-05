@@ -1,0 +1,67 @@
+{
+  "slug": "penggerek-bonggol-pisang",
+  "nama": "Penggerek bonggol pisang",
+  "nama_lain": ["kumbang bonggol pisang", "banana weevil", "banana root borer"],
+  "nama_ilmiah": "Cosmopolites sordidus",
+  "penulis_takson": "(Germar, 1824)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Dryophthoridae",
+  "tanaman_inang": ["pisang"],
+  "inang_lain": "Pisang dan kerabatnya (_Musa_ spp., termasuk abaka) serta _Ensete_.",
+  "bagian_diserang": ["bonggol", "pangkal batang semu", "akar"],
+  "fase_rentan": "Semua umur; bibit anakan yang baru ditanam dan tanaman generasi berikutnya (ratun) di kebun tua paling menderita.",
+  "ringkas": "Kumbang moncong hitam yang larvanya menggerek bonggol pisang sehingga tanaman lemah, tandan kecil, dan mudah roboh; menyebar terutama melalui bibit anakan.",
+  "gejala": [
+    "Lorong-lorong gerekan berwarna cokelat kehitaman di dalam bonggol bila bonggol dipotong.",
+    "Tanaman tumbuh lemah, daun menguning dan layu, anakan sedikit.",
+    "Tandan kecil dan pengisian buah tidak sempurna.",
+    "Tanaman mudah roboh atau patah di pangkal, terutama saat berbuah dan berangin.",
+    "Bibit anakan yang terserang mati atau gagal tumbuh."
+  ],
+  "tanda": "Kumbang moncong hitam berkulit keras yang aktif malam hari dan bersembunyi di sela pelepah atau sisa batang di tanah; larva putih tak berkaki berkepala cokelat di dalam bonggol.",
+  "bioekologi": "Kumbang aktif pada malam hari, menghindari cahaya, jarang terbang, dan berjalan dari rumpun ke rumpun. Betina meletakkan telur satu per satu dalam lubang kecil di pangkal batang semu atau bonggol dekat permukaan tanah, dan jumlah telurnya sedikit. Larva menggerek bonggol, lalu berkepompong di dalam lorong gerekan. Imago berumur panjang (dapat lebih dari satu tahun) dan tahan lama tanpa makan, sehingga populasi bertahan lama di kebun. Penyebaran utama melalui bibit anakan dan bonggol yang terinfestasi serta sisa tanaman. Hama ini berasal dari kawasan Asia Tenggara.",
+  "faktor_pemicu": [
+    "Bibit anakan dari kebun terserang",
+    "Sisa batang dan bonggol yang dibiarkan membusuk di kebun",
+    "Kebun tua tanpa peremajaan dan sanitasi",
+    "Gulma lebat dan serasah yang menjadi tempat persembunyian kumbang"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit kultur jaringan atau bibit anakan sehat; kupas bonggol bibit sampai tampak jaringan putih bersih dan buang bibit yang bergerek.",
+      "Jangan memindahkan bibit dari kebun terserang ke kebun baru.",
+      "Sanitasi: setelah panen, potong-potong batang semu dan bonggol tua lalu sebar atau benamkan agar cepat kering dan lapuk, sehingga tidak menjadi tempat berkembang biak.",
+      "Rotasi lahan dengan tanaman bukan pisang saat peremajaan kebun.",
+      "Rawat dan pupuk rumpun dengan baik agar tanaman lebih toleran."
+    ],
+    "hayati": [
+      "Jamur _Beauveria bassiana_ (suspensi yang diaplikasikan pada perangkap atau potongan batang semu) menekan kumbang bonggol dan penggerek batang pisang dalam uji di Deli Serdang.",
+      "Nematoda entomopatogen (_Steinernema_, _Heterorhabditis_) dapat diaplikasikan ke bonggol sisa panen.",
+      "Kumbang predator _Plaesius javanus_ (asal Jawa) memangsa larva di dalam batang yang membusuk."
+    ],
+    "mekanis_fisik": [
+      "Perangkap batang semu: potong batang semu sisa panen menjadi beberapa potongan, belah memanjang, dan letakkan sisi belahan menghadap tanah di dekat rumpun; periksa berkala dan musnahkan kumbang yang terkumpul.",
+      "Perangkap feromon agregasi (sordidin) untuk memantau dan mengurangi kumbang bila tersedia."
+    ],
+    "kimia": {
+      "catatan": "Insektisida bukan pilihan utama karena kumbang berumur panjang dan bersembunyi. Bila serangan berat, gunakan insektisida terdaftar untuk penggerek bonggol pisang, misalnya untuk perlakuan bibit atau pada perangkap batang semu, sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Plaesius javanus_ (kumbang predator, Histeridae)", "Jamur _Beauveria bassiana_", "Nematoda entomopatogen"],
+  "status": ["OPT penting pisang"],
+  "sebaran": "Berasal dari Asia Tenggara dan kini tersebar di hampir semua daerah penanaman pisang di dunia. Di Indonesia ditemukan di sentra pisang, misalnya Sumatera Utara.",
+  "terkait": ["kumbang-sagu", "penggerek-buah-salak"],
+  "halaman_terkait": ["/hortikultura/pisang/"],
+  "catatan": "Jangan tertukar dengan penggerek batang pisang _Odoiporus longicollis_ yang menggerek batang semu bagian atas; keduanya dapat ditekan dengan sanitasi, perangkap batang semu, dan _Beauveria bassiana_.",
+  "sumber": [
+    { "judul": "Biology and integrated pest management for the banana weevil Cosmopolites sordidus (Germar) (Coleoptera: Curculionidae) (Gold, Pena & Karamura)", "penerbit": "Integrated Pest Management Reviews 6(2): 79–155", "tahun": 2001, "url": "https://doi.org/10.1023/A:1023330900707" },
+    { "judul": "Pengendalian hama penggerek bonggol pisang (Cosmopolites sordidus Germar) dan penggerek batang pisang (Odoiphorus longicollis Olivier) dengan Beauveria bassiana (Syahputra, Suswati & Indrawati)", "penerbit": "Agrotekma: Jurnal Agroteknologi dan Ilmu Pertanian 1(1): 69, Universitas Medan Area", "tahun": 2017, "url": "https://doi.org/10.31289/agr.v1i1.1108", "catatan": "Suspensi B. bassiana berpengaruh nyata terhadap kedua penggerek di Deli Serdang" },
+    { "judul": "Cosmopolites sordidus (COSMSO)", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/COSMSO", "catatan": "Nama sah, sinonim, dan famili Dryophthoridae; diakses 19 November 2026" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

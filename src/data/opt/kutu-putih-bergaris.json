@@ -1,0 +1,63 @@
+{
+  "slug": "kutu-putih-bergaris",
+  "nama": "Kutu putih bergaris",
+  "nama_lain": ["kutu putih", "striped mealybug", "tailed coffee mealybug"],
+  "nama_ilmiah": "Ferrisia virgata",
+  "penulis_takson": "(Cockerell, 1893)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Pseudococcidae",
+  "tanaman_inang": ["cendana"],
+  "inang_lain": "Sangat polifag; ScaleNet mencatat inangnya dari banyak famili tumbuhan, termasuk cendana (_Santalum album_). Di Indonesia kutu ini juga tercatat pada lada sebagai salah satu kutu putih penular penyakit belang (kerdil) lada (Miftakhurohmah dkk., 2023), dan pada singkong di Bogor dalam jumlah sedikit, dengan kelimpahan relatif 1,3–1,6% (Wahyuni dkk., 2025).",
+  "bagian_diserang": ["ranting", "daun"],
+  "fase_rentan": "Tercatat pada tegakan cendana berumur 12 tahun; koloni cepat menjadi padat bila dijaga semut.",
+  "ringkas": "Kutu putih berlapis lilin yang mengisap cairan ranting dan daun cendana sehingga daun menguning lalu gugur dan ranting mengering. Tercatat di Kupang, NTT; embun madunya disukai semut.",
+  "gejala": [
+    "Koloni kutu berlapis lilin dan tepung putih menempel pada ranting dan daun cendana.",
+    "Daun yang diisap lama-kelamaan menguning, lalu gugur (defoliasi).",
+    "Ranting yang terserang mengering dan pertumbuhan tanaman terhambat; serangan berat dapat mematikan tanaman (Sakan dkk., 2022).",
+    "Lapisan putih di sekitar koloni lama-kelamaan menghitam; embun madu yang menumpuk menjadi tempat tumbuh jamur jelaga.",
+    "Semut sering berkerumun di sekitar koloni untuk mengambil embun madu."
+  ],
+  "tanda": "Tubuh kutu berwarna putih, berlilin kekuningan, dan dilapisi tepung putih (Sakan dkk., 2022). Nama Inggrisnya, striped mealybug dan tailed coffee mealybug, merujuk pada sepasang garis gelap memanjang di punggung dan sepasang ekor lilin panjang di ujung tubuhnya. Kutu hidup berkelompok, dan nimfa yang baru menetas sering tetap berkumpul di dekat induknya.",
+  "bioekologi": "Kutu putih bergaris mengisap cairan tanaman dari ranting dan daun. Hampir semua kutu putih menghasilkan embun madu, yaitu cairan manis sisa makanannya, yang dimakan semut; sebagai imbalannya semut melindungi kutu dari musuh alami, sehingga koloni yang dijaga semut cepat membesar. Kelompok nimfa yang baru menetas sering menetap di dekat induknya sehingga populasi menjadi sangat padat (Sakan dkk., 2022). Telurnya biasanya menetas dalam sekitar 30 menit setelah diletakkan, sehingga kutu ini praktis bersifat ovovivipar (melahirkan nimfa), dan betina yang tidak kawin tidak bertelur. Pada pemeliharaan di laboratorium, seekor betina bertelur 64–78 butir menurut satu penelitian dan 222–737 butir menurut penelitian lain; jantan muncul bila kutu dipelihara pada kepadatan tinggi; dan pada umbi kentang bertunas dengan suhu 16–29 °C tercatat lima generasi setahun (Kaydan & Gullan, 2012 dalam ScaleNet). Di luar negeri kutu ini dikenal sebagai penular virus, misalnya virus pucuk bengkak kakao (cacao swollen shoot virus) di Afrika Barat (ScaleNet). Pada cendana, kutu ini ditemukan di petak cendana seluas 3 ha berumur 12 tahun di Hutan Pendidikan dan Pelatihan Sisimeni Sanam, Kabupaten Kupang, yang diamati pada Desember 2019 sampai Januari 2020 (Sakan dkk., 2022).",
+  "faktor_pemicu": [
+    "Semut yang memelihara koloni dan melindunginya dari musuh alami",
+    "Insektisida berspektrum luas yang mematikan musuh alami kutu putih",
+    "Bibit atau tanaman lain di sekitar cendana yang sudah dihuni kutu, karena kutu ini sangat polifag"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa ranting dan daun cendana secara berkala, terutama permukaan bawah daun dan ketiak ranting, dan catat pohon yang berkoloni.",
+      "Gunakan bibit cendana yang bersih dari kutu, dan periksa juga tanaman inang (tanaman pendamping) cendana serta tanaman di sekitarnya karena kutu ini sangat polifag.",
+      "Kendalikan semut yang menjaga koloni, misalnya dengan memasang pita perekat melingkar pada batang tanaman muda, karena semut melindungi kutu putih dari musuh alaminya (Sakan dkk., 2022)."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu putih, seperti kumbang koksi pemangsa dan tawon parasitoid, dengan tidak menyemprot insektisida berspektrum luas. Sebagai contoh, di pertanaman singkong di Bogor kumbang koksi _Cryptolaemus montrouzieri_ dan _Scymnus_ spp. ditemukan sebagai pemangsa kutu putih (Wahyuni dkk., 2025)."
+    ],
+    "mekanis_fisik": [
+      "Pangkas ranting yang dipenuhi koloni, lalu musnahkan (kubur atau bakar sesuai aturan setempat).",
+      "Pada bibit di persemaian, sikat atau semprot koloni dengan air bertekanan."
+    ],
+    "kimia": {
+      "catatan": "Lapisan lilin membuat insektisida kontak kurang mempan, dan penyemprotan dapat mematikan musuh alami. Insektisida hanya dipertimbangkan bila serangan berat pada bibit atau tanaman muda dan cara lain tidak cukup; pakai produk yang terdaftar untuk kutu putih pada tanaman sasaran, ikuti label, dan semprot terbatas pada bagian yang terserang.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "sebaran": "Tersebar luas di daerah tropis; di Indonesia tercatat di Jawa, Sumatra, Kalimantan, Sulawesi, dan Papua (ScaleNet). Pada cendana tercatat di Hutan Pendidikan dan Pelatihan Sisimeni Sanam, Kabupaten Kupang, Nusa Tenggara Timur (Sakan dkk., 2022).",
+  "terkait": ["kerdil-lada", "kutu-putih-ubi-kayu", "kutu-putih-pepaya", "kutu-putih-nanas"],
+  "halaman_terkait": ["/kehutanan/cendana/", "/kehutanan/persemaian-dan-pembibitan/"],
+  "catatan": "Frekuensi serangan 72% dan intensitas kerusakan 41,5% di Sisimeni Sanam adalah gabungan empat hama yang ditemukan, yaitu kumbang kuning _Hypomeces squamosus_, kutu putih ini, ulat bulu _Arctornis_ sp., dan walang sangit _Leptocorisa_ spp., bukan dari kutu putih saja (Sakan dkk., 2022). Di hutan rakyat cendana Nunka, Desa Ponain, Amarasi, Kupang (tegakan umur 9–10 tahun), kutu putih yang ditemukan adalah jenis lain, _Nipaecoccus viridis_, dengan rata-rata populasi mencapai 44,84 ekor per tanaman pada minggu keempat pengamatan, bersama kutu sisik _Chionaspis_ sp. (Molana dkk., 2022); cara pengendaliannya sama. PROSEA juga menyebut _Chionaspis_ sp. di antara serangga yang dapat merusak cendana, walaupun tidak ada yang menjadi hama serius yang meluas.",
+  "sumber": [
+    { "judul": "Identifikasi Hama pada Kayu Cendana (Santalum album Linn) di Hutan Pendidikan dan Pelatihan Sisimeni Sanam Kabupaten Kupang", "penerbit": "R. Sakan, W. Seran & A.E. Mau — Jurnal Wana Lestari 4(1): 65–71, Universitas Nusa Cendana", "tahun": 2022, "url": "https://doi.org/10.35508/wanalestari.v6i01.8028" },
+    { "judul": "Ferrisia virgata (Cockerell, 1893)", "penerbit": "ScaleNet: katalog kutu sisik dan kutu putih dunia (M. García Morales dkk.)", "url": "https://scalenet.info/catalogue/Ferrisia%20virgata/" },
+    { "judul": "Ferrisia virgata (PSECVI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PSECVI" },
+    { "judul": "Identifikasi Hama pada Tegakan Cendana (Santalum album L.) di Hutan Rakyat Cendana Nunka Wilayah Dusun III, Desa Ponain, Kecamatan Amarasi, Kabupaten Kupang", "penerbit": "N.S. Molana, Y.L. Kleden & M.M.E. Purnama — Jurnal Wana Lestari 4(2): 283–292, Universitas Nusa Cendana", "tahun": 2022, "url": "https://doi.org/10.35508/wanalestari.v7i02.9454" },
+    { "judul": "Correlation of Mottle Disease Severity and Insect Vector Abundance on Black Pepper Yield", "penerbit": "Miftakhurohmah, D. Wahyuno, S.H. Hidayat, K.H. Mutaqin & B.P.W. Soekarno — Jurnal Fitopatologi Indonesia 19(3): 127–132", "tahun": 2023, "url": "https://journal.ipb.ac.id/jfiti/article/view/45827" },
+    { "judul": "Struktur komunitas kutu putih (Hemiptera: Pseudococcidae) dan musuh alaminya pada tanaman singkong (Manihot esculenta Crantz) di Kecamatan Ciampea dan Sukaraja, Kabupaten Bogor, Jawa Barat", "penerbit": "P.I. Wahyuni, D. Hindayana, D. Sartiami & L.M. Pendong — Jurnal Entomologi Indonesia 22(3): 152–164", "tahun": 2025, "url": "https://doi.org/10.5994/jei.22.3.152" },
+    { "judul": "Santalum album (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Santalum_album_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

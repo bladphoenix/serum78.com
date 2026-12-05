@@ -1,0 +1,73 @@
+{
+  "slug": "kutu-loncat-jeruk",
+  "nama": "Kutu loncat jeruk",
+  "nama_lain": ["psila jeruk", "Asian citrus psyllid", "ACP"],
+  "nama_ilmiah": "Diaphorina citri",
+  "penulis_takson": "Kuwayama, 1908",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Liviidae",
+  "tanaman_inang": ["jeruk"],
+  "inang_lain": "Semua jenis jeruk (_Citrus_ spp.) dan kerabatnya. Kemuning (_Murraya paniculata_), tanaman pagar suku jeruk-jerukan, sangat disukai dan dapat membawa telur atau nimfa kutu loncat.",
+  "bagian_diserang": ["tunas muda", "daun muda", "pucuk"],
+  "fase_rentan": "Setiap periode bertunas (flush), karena telur hanya diletakkan pada tunas muda. Bibit dan tanaman muda paling berisiko tertular CVPD.",
+  "ringkas": "Kutu loncat kecil pengisap tunas muda jeruk yang menjadi penular bakteri CVPD (huanglongbing), penyakit paling merusak pada jeruk di Indonesia.",
+  "gejala": [
+    "Tunas muda kerdil, keriting, dan terpuntir bila nimfa padat; tepi daun kadang bertakik.",
+    "Embun madu berupa butiran dan benang lilin putih dari nimfa pada tunas; jamur jelaga tumbuh bila populasi tinggi dan udara lembap.",
+    "Imago hinggap pada tunas dan daun dengan posisi tubuh menungging: kepala menempel ke daun, ujung perut terangkat.",
+    "Kerugian terbesar bersifat tidak langsung: pohon yang tertular CVPD menunjukkan daun belang kuning tidak simetris, tulang daun menebal, buah kecil dan miring, lalu pohon merana."
+  ],
+  "tanda": "Imago kecil cokelat keabu-abuan dengan sayap berbintik gelap; telur kuning-oranye di pucuk; nimfa pipih kuning-oranye berkerumun di tunas muda.",
+  "bioekologi": "Telur hanya diletakkan pada tunas muda: di lipatan daun yang baru membuka, di ketiak daun, atau di pucuk. Seekor betina dapat bertelur hingga 800 butir selama hidupnya. Telur menetas dalam 3–10 hari (3 hari pada 28 °C, 10 hari pada 15 °C); nimfa melewati lima instar selama 11–40 hari, dan satu siklus hidup berlangsung 14–50 hari. Pada suhu rata-rata 20–25 °C dapat terjadi 9–14 generasi tumpang tindih per tahun; jumlah generasi dibatasi oleh ketersediaan tunas. Imago dapat hidup beberapa bulan, bahkan sampai enam bulan saat melewati musim dingin di daerah subtropis. Imago dan nimfa instar akhir dapat menularkan bakteri _Candidatus_ Liberibacter asiaticus penyebab CVPD; _D. citri_ adalah penular paling efisien bakteri ini. Di kebun jeruk siam, pengelolaan agroekosistem membuat populasi kutu loncat lebih rendah dan lebih stabil dibandingkan budidaya konvensional.",
+  "faktor_pemicu": [
+    "Pertunasan yang tidak serempak sehingga tunas muda tersedia sepanjang tahun",
+    "Tanaman kemuning di dalam atau di sekitar kebun",
+    "Pohon sakit CVPD yang tidak dibongkar",
+    "Bibit jeruk tanpa label bebas penyakit",
+    "Kebun kurang terawat dan pengendalian yang tidak serempak antarkebun"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Terapkan PTKJS (Pengelolaan Terpadu Kebun Jeruk Sehat): bibit jeruk berlabel bebas penyakit, pengendalian kutu loncat, sanitasi kebun, pemeliharaan optimal, dan pengelolaan serempak satu hamparan.",
+      "Pantau tunas muda setiap kali jeruk bertunas; atur pemangkasan dan pemupukan agar pertunasan serempak sehingga masa rawan lebih singkat.",
+      "Jangan menanam kemuning di dalam atau dekat kebun jeruk.",
+      "Bongkar dan musnahkan pohon bergejala CVPD agar tidak menjadi sumber bakteri.",
+      "Kelola agroekosistem kebun: tanaman sela dan penutup tanah kacang-kacangan, tanaman refugia, pengapuran, pupuk organik dan anorganik, pemangkasan intensif, perbaikan saluran drainase, dan penyiangan mekanis."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid _Tamarixia radiata_ dan _Diaphorencyrtus aligarhensis_ yang menyerang nimfa.",
+      "Lestarikan predator seperti kumbang koksi, larva Chrysopidae, dan laba-laba; refugia di kebun membantu keragaman musuh alami.",
+      "Hindari insektisida berspektrum luas di luar masa tunas agar musuh alami berkembang."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat untuk memantau imago di kebun.",
+      "Pangkas tunas air dan tunas yang tidak diperlukan yang dipenuhi nimfa, lalu musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Di daerah endemis CVPD, kendalikan kutu loncat secara serempak satu hamparan saat tunas baru muncul dan bila pengamatan menemukan kutu loncat. Gunakan insektisida terdaftar untuk kutu loncat jeruk, ikuti dosis label, rotasi kelompok cara kerja (IRAC), dan pilih produk yang lebih selektif saat musuh alami aktif.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Tamarixia radiata_ (parasitoid nimfa)",
+    "_Diaphorencyrtus aligarhensis_ (parasitoid nimfa)",
+    "Kumbang koksi (Coccinellidae)",
+    "Larva Chrysopidae",
+    "Laba-laba"
+  ],
+  "status": ["OPT utama jeruk", "Vektor CVPD"],
+  "sebaran": "Berasal dari Asia Selatan dan Asia Tenggara, kini juga di Amerika dan Afrika. Di Indonesia ditemukan di hampir semua sentra jeruk dan menjadi penyebab utama penyebaran CVPD.",
+  "terkait": ["cvpd", "kutu-loncat-durian"],
+  "halaman_terkait": ["/hortikultura/jeruk/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Banyak pustaka Indonesia masih menulis famili Psyllidae; klasifikasi kutu loncat terbaru menempatkan _Diaphorina_ dalam famili Liviidae.",
+  "sumber": [
+    { "judul": "Diaphorina citri (DIAACI), datasheet", "penerbit": "EPPO Global Database", "tahun": 2020, "url": "https://gd.eppo.int/taxon/DIAACI/datasheet", "catatan": "Direvisi 2020; biologi, gejala, penularan Ca. Liberibacter asiaticus, dan pengendalian. Diakses 19 November 2026" },
+    { "judul": "Pengaruh pengelolaan agroekosistem terhadap kelimpahan kutu loncat jeruk Diaphorina citri Kuwayama (Hemiptera: Liviidae) (Zuhran, Mudjiono & Puspitarini)", "penerbit": "Jurnal Entomologi Indonesia 18(2): 102", "tahun": 2021, "url": "https://doi.org/10.5994/jei.18.2.102", "catatan": "Komponen pengelolaan agroekosistem pada kebun jeruk siam" },
+    { "judul": "Biology and management of Asian citrus psyllid, vector of the huanglongbing pathogens (Grafton-Cardwell, Stelinski & Stansly)", "penerbit": "Annual Review of Entomology 58: 413–432", "tahun": 2013, "url": "https://doi.org/10.1146/annurev-ento-120811-153542" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

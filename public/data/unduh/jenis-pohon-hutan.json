@@ -1,0 +1,339 @@
+{
+ "slug": "jenis-pohon-hutan",
+ "judul": "Jenis pohon hutan tanaman",
+ "deskripsi": "Jenis pohon kehutanan: daur, jarak tanam umum, jumlah pohon per hektare, sifat kayu, dan syarat tumbuh.",
+ "sumber": {
+  "nama": "Serum78 — dihimpun dari pustaka kehutanan (lihat halaman tiap jenis)"
+ },
+ "kolom": [
+  {
+   "id": "nama",
+   "label": "Jenis",
+   "tipe": "teks"
+  },
+  {
+   "id": "latin",
+   "label": "Nama ilmiah",
+   "tipe": "teks"
+  },
+  {
+   "id": "daur",
+   "label": "Daur",
+   "satuan": "tahun",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "jarak",
+   "label": "Jarak tanam umum",
+   "tipe": "teks"
+  },
+  {
+   "id": "pohon_ha",
+   "label": "Pohon per ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "bj",
+   "label": "Berat jenis",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "awet",
+   "label": "Kelas awet",
+   "tipe": "teks"
+  },
+  {
+   "id": "kuat",
+   "label": "Kelas kuat",
+   "tipe": "teks"
+  },
+  {
+   "id": "tinggi",
+   "label": "Ketinggian",
+   "satuan": "m dpl",
+   "tipe": "angka",
+   "desimal": 0
+  }
+ ],
+ "baris": [
+  {
+   "nama": "Akasia",
+   "latin": "Acacia mangium Willd.",
+   "daur": [
+    6,
+    8
+   ],
+   "jarak": "4 × 2 m (1.250 pohon/ha, pulp)",
+   "pohon_ha": 1250,
+   "bj": [
+    0.45,
+    0.69
+   ],
+   "awet": "",
+   "kuat": "II–III",
+   "tinggi": [
+    0,
+    500
+   ]
+  },
+  {
+   "nama": "Bambu",
+   "latin": "Dendrocalamus asper, Gigantochloa apus, Bambusa spp.",
+   "daur": null,
+   "jarak": "5 × 5 m (400 rumpun/ha)",
+   "pohon_ha": 400,
+   "bj": null,
+   "awet": "",
+   "kuat": "",
+   "tinggi": [
+    0,
+    1500
+   ]
+  },
+  {
+   "nama": "Cendana",
+   "latin": "Santalum album L.",
+   "daur": null,
+   "jarak": "4 × 2,5 m",
+   "pohon_ha": 1000,
+   "bj": [
+    0.9,
+    1.14
+   ],
+   "awet": "",
+   "kuat": "I",
+   "tinggi": [
+    0,
+    1500
+   ]
+  },
+  {
+   "nama": "Eukaliptus",
+   "latin": "Eucalyptus spp. (E. urophylla, E. deglupta, E. pellita)",
+   "daur": [
+    6,
+    10
+   ],
+   "jarak": "3 × 3 m",
+   "pohon_ha": 1111,
+   "bj": [
+    0.4,
+    0.8
+   ],
+   "awet": "",
+   "kuat": "II–III",
+   "tinggi": [
+    0,
+    1800
+   ]
+  },
+  {
+   "nama": "Gaharu",
+   "latin": "Aquilaria malaccensis Lam.",
+   "daur": null,
+   "jarak": "2,5 × 2,5 m",
+   "pohon_ha": 1600,
+   "bj": [
+    0.4,
+    0.4
+   ],
+   "awet": "",
+   "kuat": "III–IV",
+   "tinggi": [
+    0,
+    750
+   ]
+  },
+  {
+   "nama": "Gmelina",
+   "latin": "Gmelina arborea Roxb.",
+   "daur": [
+    6,
+    10
+   ],
+   "jarak": "3 × 3 m",
+   "pohon_ha": 1111,
+   "bj": [
+    0.4,
+    0.58
+   ],
+   "awet": "",
+   "kuat": "III",
+   "tinggi": [
+    0,
+    1300
+   ]
+  },
+  {
+   "nama": "Jabon",
+   "latin": "Neolamarckia cadamba (Roxb.) Bosser",
+   "daur": [
+    5,
+    15
+   ],
+   "jarak": "3 × 3 m",
+   "pohon_ha": 1111,
+   "bj": [
+    0.29,
+    0.56
+   ],
+   "awet": "V",
+   "kuat": "III–IV",
+   "tinggi": [
+    0,
+    1000
+   ]
+  },
+  {
+   "nama": "Jati",
+   "latin": "Tectona grandis L.f.",
+   "daur": [
+    50,
+    80
+   ],
+   "jarak": "3 × 3 m",
+   "pohon_ha": 1111,
+   "bj": [
+    0.62,
+    0.75
+   ],
+   "awet": "I–II",
+   "kuat": "II",
+   "tinggi": [
+    0,
+    1000
+   ]
+  },
+  {
+   "nama": "Kayu putih",
+   "latin": "Melaleuca cajuputi Powell",
+   "daur": null,
+   "jarak": "2 × 1 m (±5.000 batang/ha)",
+   "pohon_ha": 5000,
+   "bj": [
+    0.75,
+    0.75
+   ],
+   "awet": "",
+   "kuat": "II",
+   "tinggi": [
+    30,
+    400
+   ]
+  },
+  {
+   "nama": "Mahoni",
+   "latin": "Swietenia macrophylla King",
+   "daur": [
+    40,
+    60
+   ],
+   "jarak": "3 × 3 m",
+   "pohon_ha": 1111,
+   "bj": [
+    0.5,
+    0.8
+   ],
+   "awet": "III",
+   "kuat": "II–III",
+   "tinggi": [
+    0,
+    1500
+   ]
+  },
+  {
+   "nama": "Mangrove (bakau)",
+   "latin": "Rhizophora spp., Avicennia spp., Sonneratia spp., Bruguiera spp.",
+   "daur": [
+    20,
+    30
+   ],
+   "jarak": "1 × 1 m (rapat)",
+   "pohon_ha": 10000,
+   "bj": [
+    0.96,
+    1.17
+   ],
+   "awet": "",
+   "kuat": "I",
+   "tinggi": null
+  },
+  {
+   "nama": "Meranti",
+   "latin": "Shorea spp. (kelompok meranti merah)",
+   "daur": null,
+   "jarak": "Tanam jalur 20 × 2,5 m (TPTJ teknik SILIN)",
+   "pohon_ha": 200,
+   "bj": [
+    0.3,
+    0.86
+   ],
+   "awet": "III–IV",
+   "kuat": "II–IV",
+   "tinggi": [
+    0,
+    1000
+   ]
+  },
+  {
+   "nama": "Pinus",
+   "latin": "Pinus merkusii Jungh. & de Vriese",
+   "daur": [
+    15,
+    30
+   ],
+   "jarak": "3 × 2 m (kayu)",
+   "pohon_ha": 1667,
+   "bj": [
+    0.4,
+    0.75
+   ],
+   "awet": "IV",
+   "kuat": "III",
+   "tinggi": [
+    400,
+    1500
+   ]
+  },
+  {
+   "nama": "Sengon",
+   "latin": "Falcataria falcata (L.) Greuter & R.Rankin",
+   "daur": [
+    8,
+    15
+   ],
+   "jarak": "3 × 3 m",
+   "pohon_ha": 1111,
+   "bj": [
+    0.24,
+    0.49
+   ],
+   "awet": "IV–V",
+   "kuat": "IV–V",
+   "tinggi": [
+    0,
+    2300
+   ]
+  },
+  {
+   "nama": "Sungkai",
+   "latin": "Peronema canescens Jack",
+   "daur": null,
+   "jarak": "3 × 1 m",
+   "pohon_ha": 3333,
+   "bj": [
+    0.52,
+    0.73
+   ],
+   "awet": "III",
+   "kuat": "II–III",
+   "tinggi": [
+    0,
+    600
+   ]
+  }
+ ]
+}

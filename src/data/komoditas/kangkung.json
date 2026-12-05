@@ -1,0 +1,79 @@
+{
+  "slug": "kangkung",
+  "nama": "Kangkung",
+  "nama_latin": "Ipomoea reptans Poir. (kangkung darat) dan Ipomoea aquatica Forssk. (kangkung air)",
+  "famili": "Convolvulaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran daun",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/kangkung/",
+  "ringkas": "Sayuran daun paling cepat panen: kangkung darat ditanam dari benih di bedengan dan dicabut 4–6 minggu kemudian, kangkung air ditanam di lahan tergenang dan dipotong berulang.",
+  "umur_panen": { "min": 28, "max": 42, "satuan": "hari", "keterangan": "setelah tanam benih; kangkung darat dicabut 4–6 minggu, kangkung air mulai dipotong ±6 minggu lalu berulang" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [18, 28],
+    "curah_hujan_mm_th": [500, 5000],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Penuh, 8–10 jam per hari; di tempat teduh cabang sedikit dan daun kelam",
+    "drainase": "Kangkung darat tidak tahan genangan (akar mudah busuk); kangkung air membutuhkan tanah selalu tergenang",
+    "tanah_cocok": ["aluvial", "latosol", "regosol", "andosol"],
+    "catatan": "Tumbuh pada hampir semua jenis tanah yang gembur dan kaya bahan organik; lahan sebaiknya datar agar air tertahan. Suhu malam ±18 °C dan siang ±28 °C dianggap baik. Dapat ditanam sepanjang tahun; pada kemarau perlu penyiraman teratur. Di dataran tinggi kangkung cepat berbunga (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-5baris-20x20", "nama": "Bedengan 100 cm + parit 30 cm, 5 baris 20 × 20 cm (3–5 benih per lubang)", "tipe": "baris-ganda", "jarak_cm": [20, 20], "lorong_cm": 50, "baris_per_unit": 5, "isi_per_lubang": [3, 5], "satuan_tanam": "lubang", "default": true, "keterangan": "Kangkung darat. Lima baris melintang bedengan berjarak 20 cm, lubang 20 cm dalam baris, 3–5 benih per lubang. Unit bedengan + parit 130 cm, populasi efektif ±192.300 lubang/ha (parit sudah diperhitungkan)." },
+    { "id": "rata-20x20", "nama": "Tanpa parit 20 × 20 cm (petak, polybag, pekarangan)", "tipe": "persegi", "jarak_cm": [20, 20], "isi_per_lubang": [3, 5], "satuan_tanam": "lubang", "keterangan": "25 lubang per m² bidang tanam." }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "persemaian": "Kangkung darat tidak disemai: 3–5 benih ditanam langsung per lubang sedalam ±1–2 cm. Kangkung air dapat diperbanyak dengan setek batang.",
+    "keterangan": "Dengan 5 baris 20 × 20 cm dibutuhkan ±58.000–96.000 butir benih per 1.000 m² (3–5 per lubang). Rendam benih semalam agar cepat berkecambah."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 25 (sayuran daun) — rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "Dibagi 2–3 kali: pupuk dasar, ±7–10 HST, dan ±20 HST (kocor atau tabur di antara baris)" },
+      { "pupuk": "sp-36", "dosis": [38, 63], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 38, sedang 50, rendah 63 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (K tinggi 75, sedang 100, rendah 125 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea untuk status P dan K sedang (Tabel 25)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [325, 325], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [100, 100], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Dicampur ke bedengan ±1 minggu sebelum tanam" }
+    ],
+    "jadwal": [
+      { "waktu": "±1 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + seluruh KCl + 1/3 urea diaduk ke bedengan." },
+      { "waktu": "7–10 HST", "rincian": "1/3 urea dilarutkan dan dikocorkan di antara baris, atau ditabur lalu disiram." },
+      { "waktu": "±20 HST", "rincian": "Sisa urea; hentikan pupuk N ±10 hari sebelum panen." }
+    ],
+    "keterangan": "Contoh status sedang per ha: urea 200 + SP-36 50 + KCl 100 kg, atau NPK 15-10-12 325 + urea 100 kg. Pada kangkung air yang dipotong berulang, sebagian urea dapat diberikan lagi setelah setiap pemotongan. Kangkung bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Kangkung darat: tanah lembap, siram 1–2 kali sehari saat kemarau. Kangkung air: lahan tergenang dangkal sepanjang musim.",
+    "kritis": "Sepanjang umur; kekurangan air membuat batang liat dan cepat berbunga."
+  },
+  "hasil": {
+    "potensi": [6, 12],
+    "satuan": "t/ha",
+    "bentuk": "tanaman segar",
+    "rata_nasional": { "nilai": 5.63, "satuan": "t/ha", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: produksi 322.083 ton dari luas panen 57.218 ha" }
+  },
+  "opt_utama": {
+    "hama": ["Ulat grayak (Spodoptera litura)", "Ulat daun", "Kutu daun", "Belalang"],
+    "penyakit": ["Karat putih (Albugo)", "Bercak daun", "Busuk akar pada lahan tergenang (kangkung darat)"]
+  },
+  "varietas": [
+    { "nama": "Kangkung darat Bangkok LP-1, Grand, Bisi, Serimpi, Sutera", "keterangan": "Tumbuh tegak dan seragam, daun lonjong/lancip, tinggi 20–30 cm" },
+    { "nama": "Kangkung air", "keterangan": "Daun lebar, merambat dan mengapung; ditanam di kolam, rawa, atau sawah tergenang" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab kangkung dan Tabel 25)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas kangkung 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" }
+  ]
+}

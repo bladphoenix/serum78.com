@@ -1,0 +1,24 @@
+{
+  "slug": "kieserit",
+  "nama": "Kieserit",
+  "nama_lain": ["Magnesium sulfat monohidrat", "Kiserit", "Kieserite"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "MgSO₄·H₂O",
+  "ringkas": "Pupuk magnesium dan belerang (sekitar 25% MgO dan 20% S) yang larut air dan tidak mengubah pH tanah secara nyata; banyak dipakai di perkebunan.",
+  "kandungan": { "MgO": 25, "S": [20, 20.8] },
+  "bentuk": "Butiran (granul) atau serbuk",
+  "reaksi_tanah": "Netral (tidak menaikkan pH, berbeda dengan dolomit)",
+  "kelarutan": "Larut dalam air; Mg dan S langsung tersedia",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Mengatasi kekurangan magnesium (klorosis di antara tulang daun tua) dan belerang, terutama pada tanaman perkebunan seperti kelapa sawit, serta tanah yang pH-nya tidak perlu dinaikkan. Mg merupakan inti klorofil sehingga penting bagi fotosintesis.",
+  "cara_aplikasi": "Ditabur di piringan atau sekitar perakaran saat tanah lembap, terpisah dari pemberian pupuk lain bila takarannya besar. Untuk 1 kg MgO dibutuhkan ±4 kg kieserit berkadar 25% MgO.",
+  "perhatian": "Tidak menetralkan kemasaman; di tanah masam yang juga kahat Mg, dolomit biasanya lebih tepat karena sekaligus mengapur. Takaran untuk kebun sebaiknya berdasarkan analisis daun dan tanah.",
+  "halaman": "/pupuk/kieserit/",
+  "sumber": [
+    { "judul": "ESTA Kieserit gran. — product information (25% MgO, 50–52% SO₃ = ±20,8% S)", "penerbit": "K+S Minerals and Agriculture", "url": "https://www.kpluss.com/en-us/our-business-products/agriculture/products/en-esta-kieserit-gran/" },
+    { "judul": "Fiche technique Kieserit (ESTA Kieserit gran.)", "penerbit": "K+S / Agriconomie", "tahun": 2024, "url": "https://public.agriconomie.com/Sites/FR/FicheProduit/Engrais/new/FT-Kieserit.PDF" }
+  ]
+}

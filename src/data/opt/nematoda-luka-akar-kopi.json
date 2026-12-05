@@ -1,0 +1,67 @@
+{
+  "slug": "nematoda-luka-akar-kopi",
+  "nama": "Nematoda luka akar kopi",
+  "nama_lain": ["nematoda peluka akar", "nematoda parasit kopi", "root lesion nematode"],
+  "nama_ilmiah": "Pratylenchus coffeae",
+  "penulis_takson": "(Zimmermann, 1898) Filipjev & Schuurmans Stekhoven, 1941",
+  "kategori": "penyakit",
+  "golongan": "nematoda",
+  "taksonomi": "Nematoda: Pratylenchidae",
+  "tanaman_inang": ["kopi-robusta", "kopi-arabika"],
+  "bagian_diserang": ["akar"],
+  "fase_rentan": "Semua umur; bibit di pembibitan dapat mati, sedangkan di kebun dewasa tanaman sakit tampak berkelompok.",
+  "ringkas": "Nematoda yang hidup dan berpindah di dalam akar kopi sehingga akar luka dan busuk; tanaman kerdil, daun menguning dan terkulai, lalu gugur. Dikendalikan terutama dengan batang bawah tahan seperti BP 308.",
+  "gejala": [
+    "Pertumbuhan terhambat dan tanaman kerdil; daun menguning (klorosis) seperti kekurangan hara, layu, lalu gugur perlahan.",
+    "Daun terkulai atau terbalik ke bawah pada tajuk, gejala khas serangan nematoda yang dapat dikenali di kebun.",
+    "Di pembibitan daun menguning dengan ujung cokelat, dan bibit akhirnya mati karena perakarannya rusak.",
+    "Akar berwarna kuning sampai cokelat dengan luka-luka kecokelatan; sebagian besar akar lateral busuk dan akar rambut berkurang.",
+    "Di kebun dewasa, tanaman sakit tampak berkelompok dan lambat laun mati."
+  ],
+  "tanda": "Nematoda berukuran sangat kecil (kurang dari 1 mm) di dalam jaringan akar; hanya terlihat dengan mikroskop setelah diekstrak dari akar dan tanah.",
+  "bioekologi": "_Pratylenchus coffeae_ pertama kali dideskripsikan dari akar kopi di Jawa (Zimmermann, 1898). Nematoda ini endoparasit berpindah: semua stadia hidup dan makan di jaringan korteks akar, berpindah dari sel ke sel sehingga akar luka dan membusuk, lalu keluar ke tanah untuk mencari akar sehat. Nematoda menyebar melalui bibit sakit, tanah yang terbawa alat, dan aliran air; penyakit menjadi masalah terutama di daerah berdrainase kurang baik (Ditjenbun, 2024). Di Jawa Timur, _P. coffeae_ dominan pada akar kopi robusta, sedangkan pada arabika yang dominan _Radopholus similis_ dan _Meloidogyne_ spp.; populasi nematoda meningkat dari tanaman sehat ke tanaman bergejala (Budiman dkk., 2020).",
+  "faktor_pemicu": [
+    "Bibit dari pembibitan yang tanahnya tercemar nematoda",
+    "Drainase kebun kurang baik",
+    "Penanaman ulang di bekas kebun terserang tanpa sanitasi",
+    "Klon atau batang bawah yang rentan",
+    "Tanah miskin bahan organik"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan batang bawah kopi robusta yang tahan nematoda, misalnya klon BP 308 atau BP 961, untuk sambungan kopi arabika maupun robusta.",
+      "Gunakan benih dan bibit sehat dari pembibitan yang tanahnya bebas nematoda.",
+      "Tambahkan bahan organik seperti kulit kopi, pupuk kandang, dan kompos.",
+      "Pada lahan yang akan ditanami ulang, lakukan sanitasi kebun, rotasi tanaman, atau tanaman perangkap; penggenangan tanah juga menekan populasi nematoda."
+    ],
+    "hayati": [
+      "Gunakan agens hayati: bakteri parasit nematoda _Pasteuria penetrans_, bakteri rizosfer _Bacillus subtilis_ dan _Agrobacterium radiobacter_, jamur _Paecilomyces lilacinus_ dan _Arthrobotrys oligospora_, jamur mikoriza _Gigaspora margarita_, serta bakteri endofit (Ditjenbun, 2024).",
+      "Siram tanah di sekitar pangkal batang dengan cairan tanaman paitan (_Tithonia_) atau ekstrak biji dan daun mimba (_Azadirachta indica_)."
+    ],
+    "mekanis_fisik": [
+      "Bongkar dan bakar tanaman yang terserang berat, lalu taburi lubang bekas galian dengan belerang.",
+      "Buka dan balik tanah bekas tanaman terserang agar terkena sinar matahari.",
+      "Buat parit isolasi di sekeliling tanaman yang terserang berat.",
+      "Keluarkan dan musnahkan bibit yang terserang berat dari pembibitan."
+    ],
+    "kimia": {
+      "catatan": "Nematisida hanya dipakai bila cara lain tidak mencukupi, dengan produk yang terdaftar untuk kopi, sesuai label, dan dengan alat pelindung diri. Nematisida tidak menggantikan batang bawah tahan dan perbaikan bahan organik.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Pasteuria penetrans_ (bakteri parasit nematoda)", "_Purpureocillium lilacinum_ (dulu _Paecilomyces lilacinus_), jamur parasit telur nematoda", "_Arthrobotrys oligospora_ (jamur penjerat nematoda)"],
+  "status": ["OPT penting kopi"],
+  "sebaran": "Tersebar di sentra kopi Indonesia; di Jawa Timur ditemukan antara lain di Kebun Percobaan Sumber Asin dan Kebun Kalisat Jampit (Budiman dkk., 2020).",
+  "terkait": ["nematoda-pelubang-akar", "nematoda-puru-akar", "nematoda-luka-akar-nilam", "karat-daun-kopi", "penggerek-buah-kopi"],
+  "halaman_terkait": ["/perkebunan/kopi-robusta/", "/perkebunan/kopi-arabika/", "/budidaya/penyakit-tanaman/", "/opt/musuh-alami-dan-agens-hayati/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "_P. coffeae_ juga menyerang pisang dan nilam. Di kebun kopi nematoda ini sering ditemukan bersama _Radopholus similis_ dan _Meloidogyne_ spp., yang cara pengendaliannya serupa.",
+  "sumber": [
+    { "judul": "Pengenalan dan Pengendalian OPT Utama pada Perbenihan dan Pertanaman Kopi (Revisi I)", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2024, "url": "https://ditjenbun.pertanian.go.id/template/uploads/2025/05/Buku-Saku-OPT-Perbenihan-Pertanaman-Kopi-2024.pdf" },
+    { "judul": "Komunitas Fitonematoda pada Pertanaman Kopi Robusta dan Arabika di Jawa Timur", "penerbit": "A. Budiman, Supramana, Giyanto & F. Kurniawati — Jurnal Fitopatologi Indonesia 16(5): 207–215", "tahun": 2020, "url": "https://journal.ipb.ac.id/jfiti/article/view/26070" },
+    { "judul": "Pemuliaan Ketahanan Tanaman Kopi terhadap Nematoda Parasit", "penerbit": "R. Hulupi — Review Penelitian Kopi dan Kakao 24(1): 16–34, Pusat Penelitian Kopi dan Kakao Indonesia", "tahun": 2008 },
+    { "judul": "Pratylenchus coffeae (PRATCO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PRATCO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

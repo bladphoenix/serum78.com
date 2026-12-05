@@ -1,0 +1,70 @@
+<!--meta
+{
+  "title": "Kalkulator Jadwal Tanam: Tanggal Pemupukan dan Perkiraan Panen",
+  "summary": "Masukkan tanggal tanam (dan tanggal semai) untuk mendapat agenda pemupukan, pemeliharaan, dan perkiraan panen sesuai umur tanaman. Agenda bisa dicetak atau diunduh ke kalender ponsel (.ics).",
+  "group": "Tanam, Bibit & Air",
+  "order": 3,
+  "tags": ["jadwal pemupukan", "kalender tanam", "HST", "perkiraan panen", "jadwal pupuk padi", "pengingat pemupukan"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/kebutuhan-tanam/", "/budidaya/kalender-tanam/", "/pangan/padi/", "/pupuk/prinsip-pemupukan-4t/"],
+  "sources": [
+    { "title": "Data komoditas Serum78 (jadwal pemupukan dan umur panen)", "publisher": "Serum78 — dihimpun dari Kementan dan pustaka di halaman tiap komoditas" },
+    { "title": "RFC 5545: Internet Calendaring and Scheduling Core Object Specification (iCalendar)", "publisher": "IETF", "year": 2009, "note": "Format berkas .ics" }
+  ]
+}
+-->
+<p>Pemupukan yang tepat waktu sama pentingnya dengan dosis yang tepat. Anjuran budidaya biasanya ditulis dalam umur tanaman, misalnya "7–10 HST" (hari setelah tanam) atau "2 MST" (minggu setelah tanam). Kalkulator ini mengubah umur tersebut menjadi tanggal nyata dari tanggal tanam Anda.</p>
+
+<div data-widget="kalkulator" data-kalkulator="jadwal-tanam">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, hitung tanggal dengan menambahkan umur (hari) pada tanggal tanam seperti contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih komoditas. Daftar hanya memuat komoditas yang punya jadwal pemupukan atau umur panen di basis data.</li>
+  <li>Isi tanggal tanam, yaitu hari bibit dipindah ke lahan atau benih ditanam (0 HST).</li>
+  <li>Untuk tanaman yang disemai dulu, seperti padi pindah tanam, isi juga tanggal semai. Umur panen padi dihitung sejak semai (HSS).</li>
+  <li>Unduh agenda ke kalender ponsel dengan tombol <em>Unduh ke kalender (.ics)</em>, atau cetak untuk ditempel di rumah.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Tanggal kegiatan = tanggal tanam + umur (hari)          untuk HST
+                 = tanggal semai + umur (hari)          untuk HSS
+                 = tanggal tanam + umur (minggu) × 7    untuk MST
+                 = tanggal tanam + umur (bulan)         untuk BST
+Perkiraan panen  = tanggal dasar + umur panen (dari data komoditas)</div>
+<p>Umur tanpa keterangan acuan, misalnya "6–7 minggu" atau "umur ±1 bulan", dihitung sejak tanam (untuk tanaman yang ditabur langsung, tanggal tabur = tanggal tanam). Kegiatan persiapan seperti "pengolahan tanah terakhir" atau "saat membuat guludan" ditampilkan pada baris sebelum tanam. Waktu lain yang tidak bisa diubah menjadi tanggal, misalnya "awal musim hujan" atau "tiap 3–4 bulan", ditampilkan apa adanya di akhir agenda.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Padi sawah disemai <strong>10 November 2026</strong> dan bibit ditanam <strong>1 Desember 2026</strong> (umur bibit 21 hari). Dengan jadwal pemupukan dan umur panen di data padi sawah, agendanya:</p>
+<table>
+  <caption>Agenda padi sawah (semai 10 November 2026, tanam 1 Desember 2026)</caption>
+  <thead><tr><th scope="col">Tanggal</th><th scope="col">Umur</th><th scope="col">Kegiatan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">10 November 2026</th><td>0 HSS</td><td>Semai benih</td></tr>
+    <tr><th scope="row">Sebelum 1 Desember 2026</th><td>Pengolahan tanah terakhir</td><td>Sebar dan benamkan pupuk organik</td></tr>
+    <tr><th scope="row">1 Desember 2026</th><td>0 HST</td><td>Tanam (pindah bibit)</td></tr>
+    <tr><th scope="row">1–11 Desember 2026</th><td>0–10 HST</td><td>Seluruh SP-36 (bila belum diberikan saat tanam)</td></tr>
+    <tr><th scope="row">8–11 Desember 2026</th><td>7–10 HST</td><td>Pemupukan I</td></tr>
+    <tr><th scope="row">22–29 Desember 2026</th><td>21–28 HST</td><td>Pemupukan II (sesuai Bagan Warna Daun)</td></tr>
+    <tr><th scope="row">5–12 Januari 2027</th><td>35–42 HST</td><td>Pemupukan III menjelang primordia</td></tr>
+    <tr><th scope="row">23 Februari – 15 Maret 2027</th><td>105–125 HSS</td><td>Perkiraan panen</td></tr>
+  </tbody>
+</table>
+<p>Contoh hitungan: 1 Desember + 7 hari = 8 Desember; 10 November + 105 hari = 23 Februari 2027. Jarak tanam sampai panen dalam contoh ini 84–104 hari.</p>
+<p>Kalkulator membuka dengan tanggal hari ini. <a href="/kalkulator/jadwal-tanam/?k=padi-sawah&amp;tanam=2026-12-01&amp;semai=2026-11-10">Buka contoh di atas di kalkulator</a> untuk melihat agenda yang sama.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Tanggal panen adalah perkiraan. Umur nyata dipengaruhi varietas, ketinggian tempat, suhu, dan musim; tentukan panen dari ciri fisik tanaman.</li>
+  <li>Bila tanggal semai padi tidak diisi, perkiraan panen dihitung dari tanggal tanam sehingga bisa terlambat beberapa minggu. Kalkulator menampilkan peringatan untuk kasus ini.</li>
+  <li>Berkas .ics berisi acara sehari penuh dan bisa dibuka di Google Calendar, kalender iPhone, atau Outlook.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/kalkulator/kebutuhan-tanam/">Kebutuhan bibit &amp; pupuk</a></li>
+  <li><a class="chip" href="/budidaya/kalender-tanam/">Kalender tanam</a></li>
+  <li><a class="chip" href="/pupuk/prinsip-pemupukan-4t/">Prinsip pemupukan 4T</a></li>
+  <li><a class="chip" href="/pangan/padi/">Budidaya padi sawah</a></li>
+</ul>

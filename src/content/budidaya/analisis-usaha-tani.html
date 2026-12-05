@@ -1,0 +1,213 @@
+<!--meta
+{
+  "title": "Analisis Usaha Tani: Biaya, Penerimaan, R/C, B/C, BEP, dan Contoh Padi 1 ha",
+  "summary": "Cara menghitung untung-rugi bertani: biaya tetap dan variabel, biaya tunai dan diperhitungkan, penerimaan, pendapatan, R/C, B/C, titik impas, analisis kepekaan, serta NPV dan IRR untuk tanaman tahunan, dengan contoh padi sawah 1 hektare.",
+  "group": "Usaha Tani & Kelembagaan",
+  "order": 1,
+  "tags": ["analisis usaha tani", "biaya produksi padi per hektar", "keuntungan bertani padi", "R/C ratio", "B/C ratio", "BEP", "titik impas", "NPV", "IRR", "HOK", "pendapatan petani"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/usaha-tani/", "/budidaya/pemasaran-hasil-pertanian/", "/budidaya/pembiayaan-dan-asuransi-pertanian/", "/pupuk/pupuk-bersubsidi/", "/pangan/padi/", "/budidaya/mekanisasi-pertanian/"],
+  "sources": [
+    { "title": "Luas panen padi pada tahun 2025 mencapai sekitar 11,32 juta hektare dengan produksi padi sebanyak 60,21 juta ton GKG (71,95 juta ton GKP)", "publisher": "Badan Pusat Statistik", "year": 2026, "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-padi-pada-tahun-2025-mencapai-sekitar-11-32-juta-hektare-dengan-produksi-padi-sebanyak-60-21-juta-ton-gabah-kering-giling--gkg-.html" },
+    { "title": "Harga Eceran Tertinggi (HET) Pupuk Subsidi Turun (Kepmentan No. 1117/Kpts./SR.310/M/10/2025): urea Rp1.800/kg, NPK Phonska Rp1.840/kg, organik Rp640/kg", "publisher": "BRMP Kepulauan Bangka Belitung, Kementerian Pertanian", "year": 2025, "url": "https://babel.brmp.pertanian.go.id/berita/harga-eceran-tertinggi-het-pupuk-subsidi-turun" },
+    { "title": "Rincian HPP Gabah dan Beras yang Berlaku Mulai 15 Januari 2025 (Kepbadan No. 2 Tahun 2025: GKP di petani Rp6.500/kg, kadar air maks. 25%, hampa maks. 10%)", "publisher": "Kompas TV", "year": 2025, "url": "https://www.kompas.tv/ekonomi/566751/rincian-hpp-gabah-dan-beras-yang-berlaku-mulai-15-januari-2025", "note": "Syarat kadar air dan hampa ini kemudian diganti pembelian untuk semua kualitas oleh Kepbadan No. 14 Tahun 2025" },
+    { "title": "Program pembelian gabah segala kualitas untungkan petani, Bulog perlu perhatikan ini", "publisher": "Kontan", "year": 2026, "url": "https://nasional.kontan.co.id/news/program-pembelian-gabah-segala-kualitas-untungkan-petani-bulog-perlu-perhatikan-ini", "note": "9 Maret 2026: pembelian GKP Rp6.500/kg untuk semua kualitas tanpa rafaksi (Keputusan Badan Pangan Nasional No. 14 Tahun 2025, mengubah Keputusan No. 2 Tahun 2025) berlanjut pada 2026" },
+    { "title": "Analisis Usahatani", "publisher": "Soekartawi, UI Press", "year": 1995, "note": "Buku ajar rujukan konsep biaya, penerimaan, pendapatan, dan R/C" },
+    { "title": "Hasil Survei Ekonomi Pertanian (SEP) 2024: Nilai dan Biaya Produksi Beberapa Komoditas Utama pada Subsektor Tanaman Pangan, Hortikultura, dan Perkebunan (Tabel 2.1: padi, usaha pertanian perorangan)", "publisher": "Badan Pusat Statistik", "year": 2025, "url": "https://www.bps.go.id/id/publication/2025/01/24/8faa8436999bb9b54ba0b7a9/results-of-the-2024-agricultural-economic-survey--production-value-and-production-cost-of-several-main-commodities-in-the-food-crops--horticulture--and-estate-crops-subsectors.html", "note": "Periode rujukan 1 Juni 2023–31 Mei 2024. Per hektare tanaman padi yang dipanen sendiri: biaya produksi Rp15.287.590, nilai produksi Rp26.369.860, produktivitas 46,35 ku GKP. Benih, pupuk, dan pestisida bersubsidi serta upah pekerja tidak dibayar tidak diimputasi" }
+  ]
+}
+-->
+<p>Hasil panen yang tinggi belum tentu berarti untung besar. Analisis usaha tani menghitung semua biaya selama satu musim tanam (atau satu tahun untuk tanaman tahunan), membandingkannya dengan nilai hasil panen, lalu menjawab tiga pertanyaan: <strong>berapa keuntungan</strong> yang diperoleh, <strong>seberapa efisien</strong> setiap rupiah modal, dan <strong>pada harga atau hasil berapa</strong> usaha itu baru balik modal. Hitungan ini juga menjadi dasar mengajukan kredit, memilih komoditas, dan menawar harga jual.</p>
+
+<div class="stat-grid">
+  <div class="stat"><span class="stat-value">2,91</span><span class="stat-unit">R/C</span><span class="stat-label">contoh padi 1 ha (penerimaan ÷ biaya)</span></div>
+  <div class="stat gold"><span class="stat-value">Rp2.235</span><span class="stat-unit">per kg GKP</span><span class="stat-label">titik impas harga pada contoh</span></div>
+  <div class="stat soil"><span class="stat-value">Rp1.341</span><span class="stat-unit">per m²</span><span class="stat-label">biaya contoh per musim</span></div>
+  <div class="stat info"><span class="stat-value">±6,36</span><span class="stat-unit">t GKP/ha</span><span class="stat-label">rata-rata nasional 2025 (BPS)</span></div>
+</div>
+
+<h2 id="komponen-biaya">Komponen biaya</h2>
+<p>Biaya usaha tani dibagi dengan dua cara. Pembagian pertama menurut sifatnya terhadap luas produksi, pembagian kedua menurut apakah biaya itu benar-benar dibayar tunai.</p>
+<div class="cols-2">
+  <div class="box">
+    <h3>Biaya tetap dan biaya variabel</h3>
+    <ul>
+      <li><strong>Biaya tetap</strong>: tidak berubah walaupun hasil naik-turun dalam satu musim — sewa lahan, pajak (PBB), penyusutan alat, iuran irigasi tetap, bunga pinjaman.</li>
+      <li><strong>Biaya variabel</strong>: berubah mengikuti luas dan intensitas budidaya — benih, pupuk, pestisida, upah tenaga kerja, bahan bakar, sewa mesin per hektare, biaya panen dan angkut.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>Biaya tunai dan biaya diperhitungkan</h3>
+    <ul>
+      <li><strong>Biaya tunai</strong>: dibayar dengan uang — pupuk, benih, upah buruh, sewa traktor.</li>
+      <li><strong>Biaya diperhitungkan</strong>: tidak dibayar tunai tetapi tetap punya nilai — tenaga kerja keluarga, lahan milik sendiri (setara nilai sewanya), benih dari panen sendiri, bunga modal sendiri, penyusutan alat.</li>
+    </ul>
+  </div>
+</div>
+<p>Tenaga kerja dihitung dalam <abbr title="hari orang kerja">HOK</abbr>: satu orang bekerja satu hari kerja penuh (umumnya ±7–8 jam). Pekerjaan setengah hari dicatat 0,5 HOK. Penyusutan alat dihitung dengan cara garis lurus.</p>
+<div class="formula">Penyusutan per tahun = (harga beli − nilai sisa) ÷ umur ekonomis (tahun)
+Contoh: sprayer Rp600.000, nilai sisa Rp100.000, umur 5 tahun
+        → Rp100.000 per tahun → Rp50.000 per musim (2 musim/tahun)</div>
+
+<h2 id="rumus">Rumus pokok</h2>
+<div class="formula">Total biaya (TC)        = biaya tetap (FC) + biaya variabel (VC)
+Penerimaan (TR)         = produksi (kg) × harga jual (Rp/kg)
+Pendapatan atas biaya tunai = TR − biaya tunai
+Pendapatan (keuntungan) = TR − TC
+R/C                     = TR ÷ TC            (> 1 berarti untung)
+B/C                     = (TR − TC) ÷ TC     (> 0 berarti untung)
+BEP harga  (Rp/kg)      = TC ÷ produksi
+BEP produksi (kg)       = TC ÷ harga jual
+Balas jasa per HOK keluarga
+                        = (pendapatan + upah keluarga yang diperhitungkan) ÷ HOK keluarga</div>
+<p>R/C (<em>revenue–cost ratio</em>) 2,0 berarti setiap Rp1 biaya menghasilkan Rp2 penerimaan. B/C pada usaha tani semusim adalah keuntungan per rupiah biaya, sehingga B/C = R/C − 1. Untuk tanaman tahunan, B/C dihitung dari nilai kini (lihat bagian <a href="#tanaman-tahunan">tanaman tahunan</a>). Titik impas (BEP) menunjukkan batas aman: bila harga pasar jatuh di bawah BEP harga, atau hasil panen di bawah BEP produksi, usaha itu rugi. Balas jasa per HOK keluarga dibandingkan dengan upah buruh setempat: bila lebih tinggi, mengerjakan lahan sendiri lebih menguntungkan daripada bekerja sebagai buruh.</p>
+
+<h2 id="langkah">Langkah menyusun analisis</h2>
+<ol class="steps">
+  <li><h3>Tetapkan satuan analisis</h3><p>Satu musim tanam (semusim) atau satu tahun (tahunan), untuk luas yang jelas. Hitung untuk luas Anda, lalu normalkan ke per hektare agar bisa dibandingkan dengan data lain. Bila luas dalam bata, ru, atau bau, ubah dulu ke m² (lihat <a href="/budidaya/satuan-luas-lahan/">satuan luas lahan</a>).</p></li>
+  <li><h3>Catat semua masukan per kegiatan</h3><p>Olah tanah, semai, tanam, pemupukan, penyiangan, penyemprotan, pengairan, panen, angkut. Untuk setiap kegiatan catat jumlah bahan, HOK, sewa mesin, dan harganya. Catatan harian di <a href="/aplikasi/">aplikasi pendataan</a> memudahkan langkah ini.</p></li>
+  <li><h3>Beri harga pada biaya diperhitungkan</h3><p>Nilai tenaga kerja keluarga dengan upah buruh setempat, lahan sendiri dengan nilai sewa setempat, benih sendiri dengan harga benih di pasar.</p></li>
+  <li><h3>Hitung nilai produksi</h3><p>Timbang hasil atau taksir dengan <a href="/riset/ubinan/">ubinan</a>. Pakai harga di tingkat petani pada bentuk hasil yang dijual (mis. GKP, bukan beras).</p></li>
+  <li><h3>Hitung indikator</h3><p>Pendapatan, R/C, B/C, BEP harga, BEP produksi, dan balas jasa per HOK keluarga. Bandingkan antarmusim, antarkomoditas, atau antarpaket teknologi.</p></li>
+  <li><h3>Uji kepekaan</h3><p>Hitung ulang dengan harga jual lebih rendah dan hasil lebih rendah (mis. puso sebagian) untuk melihat seberapa besar ruang rugi.</p></li>
+</ol>
+
+<h2 id="contoh-padi">Contoh: padi sawah 1 hektare satu musim</h2>
+<div class="callout note">
+  <p class="callout-title">Contoh ilustrasi, bukan angka resmi</p>
+  <p>Harga pupuk memakai HET pupuk bersubsidi (Kepmentan No. 1117/Kpts./SR.310/M/10/2025) dan harga gabah memakai HPP GKP di petani Rp6.500/kg (Kepbadan No. 2 Tahun 2025, yang diubah Kepbadan No. 14 Tahun 2025 sehingga berlaku untuk semua kualitas). Jumlah pupuk mengikuti paket berimbang 5:3:2 di halaman <a href="/pangan/padi/">padi</a>. Harga benih, pestisida, upah, sewa traktor, sewa lahan, dan jumlah HOK hanya ilustrasi — ganti dengan angka di desa Anda, dan bandingkan dengan rata-rata nasional hasil survei BPS di <a href="#pembanding-bps">bagian pembanding</a>.</p>
+</div>
+<table>
+  <caption>Contoh biaya padi sawah 1 ha per musim (ilustrasi)</caption>
+  <thead><tr><th scope="col">Uraian</th><th scope="col" class="num">Jumlah</th><th scope="col" class="num">Harga satuan</th><th scope="col" class="num">Nilai</th><th scope="col">Sifat biaya</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Benih padi bersertifikat</th><td class="num">25 kg</td><td class="num">Rp15.000</td><td class="num">Rp375.000</td><td>Variabel, tunai</td></tr>
+    <tr><th scope="row">Urea bersubsidi (HET)</th><td class="num">200 kg</td><td class="num">Rp1.800</td><td class="num">Rp360.000</td><td>Variabel, tunai</td></tr>
+    <tr><th scope="row">NPK Phonska bersubsidi (HET)</th><td class="num">300 kg</td><td class="num">Rp1.840</td><td class="num">Rp552.000</td><td>Variabel, tunai</td></tr>
+    <tr><th scope="row">Pupuk organik bersubsidi (HET)</th><td class="num">500 kg</td><td class="num">Rp640</td><td class="num">Rp320.000</td><td>Variabel, tunai</td></tr>
+    <tr><th scope="row">Pestisida terdaftar sesuai label</th><td class="num">1 paket</td><td class="num">Rp600.000</td><td class="num">Rp600.000</td><td>Variabel, tunai</td></tr>
+    <tr><th scope="row">Tenaga kerja (semai, tanam, pemeliharaan, panen)</th><td class="num">60 HOK</td><td class="num">Rp100.000</td><td class="num">Rp6.000.000</td><td>Variabel; tunai bila buruh, diperhitungkan bila keluarga</td></tr>
+    <tr><th scope="row">Sewa traktor olah tanah</th><td class="num">1 ha</td><td class="num">Rp1.200.000</td><td class="num">Rp1.200.000</td><td>Variabel, tunai</td></tr>
+    <tr><th scope="row">Sewa lahan satu musim</th><td class="num">1 musim</td><td class="num">Rp4.000.000</td><td class="num">Rp4.000.000</td><td>Tetap; diperhitungkan bila lahan sendiri</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Total biaya (TC)</th><td class="num"></td><td class="num"></td><td class="num">Rp13.407.000</td><td></td></tr></tfoot>
+</table>
+<p>Produksi contoh 6.000 kg GKP per hektare, sedikit di bawah rata-rata nasional 2025 yang menurut BPS sekitar 6,36 t GKP/ha (71,95 juta ton GKP dari 11,32 juta ha luas panen).</p>
+<div class="formula">Penerimaan   = 6.000 kg × Rp6.500           = Rp39.000.000
+Pendapatan   = 39.000.000 − 13.407.000      = Rp25.593.000
+R/C          = 39.000.000 ÷ 13.407.000      = 2,91
+B/C          = 25.593.000 ÷ 13.407.000      = 1,91
+BEP harga    = 13.407.000 ÷ 6.000 kg        = Rp2.235 per kg GKP
+BEP produksi = 13.407.000 ÷ Rp6.500         = 2.063 kg GKP
+Pendapatan per bulan (musim ±4 bulan) ≈ Rp6,4 juta per hektare</div>
+
+<h3 id="per-m2">Diterjemahkan ke per m² dan per 1.000 m²</h3>
+<table>
+  <caption>Contoh yang sama untuk berbagai luas</caption>
+  <thead><tr><th scope="col">Komponen</th><th scope="col" class="num">Per 1 m²</th><th scope="col" class="num">Per 1.000 m²</th><th scope="col" class="num">Per 1 ha</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Total biaya</th><td class="num">Rp1.341</td><td class="num">Rp1.340.700</td><td class="num">Rp13.407.000</td></tr>
+    <tr><th scope="row">Hasil GKP</th><td class="num">0,6 kg</td><td class="num">600 kg</td><td class="num">6.000 kg</td></tr>
+    <tr><th scope="row">Penerimaan</th><td class="num">Rp3.900</td><td class="num">Rp3.900.000</td><td class="num">Rp39.000.000</td></tr>
+    <tr><th scope="row">Pendapatan</th><td class="num">Rp2.559</td><td class="num">Rp2.559.300</td><td class="num">Rp25.593.000</td></tr>
+  </tbody>
+</table>
+
+<h3 id="pembanding-bps">Pembanding resmi: rata-rata nasional menurut BPS</h3>
+<p>Survei Ekonomi Pertanian (SEP) 2024 dari BPS mencatat rata-rata biaya produksi per hektare tanaman padi yang dipanen sendiri oleh usaha pertanian perorangan, dengan periode rujukan 1 Juni 2023–31 Mei 2024.</p>
+<table>
+  <caption>Rata-rata biaya produksi padi per hektare menurut SEP 2024 (BPS)</caption>
+  <thead><tr><th scope="col">Komponen</th><th scope="col" class="num">Nilai (Rp/ha)</th><th scope="col" class="num">Bagian dari biaya</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Benih</th><td class="num">689.970</td><td class="num">4,51%</td></tr>
+    <tr><th scope="row">Pupuk</th><td class="num">2.100.150</td><td class="num">13,74%</td></tr>
+    <tr><th scope="row">Pestisida</th><td class="num">798.000</td><td class="num">5,22%</td></tr>
+    <tr><th scope="row">Upah pekerja dan jasa pertanian</th><td class="num">5.056.400</td><td class="num">33,08%</td></tr>
+    <tr><th scope="row">Bahan bakar dan pelumas</th><td class="num">331.890</td><td class="num">2,17%</td></tr>
+    <tr><th scope="row">Listrik dan air</th><td class="num">139.480</td><td class="num">0,91%</td></tr>
+    <tr><th scope="row">Sewa lahan atau perkiraan sewa lahan milik sendiri</th><td class="num">5.619.140</td><td class="num">36,76%</td></tr>
+    <tr><th scope="row">Pengeluaran lain</th><td class="num">552.560</td><td class="num">3,61%</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Biaya produksi</th><td class="num">15.287.590</td><td class="num">100%</td></tr></tfoot>
+</table>
+<p>Pada survei yang sama, nilai produksi rata-rata Rp26.369.860/ha, pendapatan Rp11.082.110/ha, produktivitas 46,35 ku GKP/ha, harga di petani Rp5.760/kg GKP, dan biaya Rp3.590 per kg GKP. Dari angka itu R/C rata-rata sekitar 1,72 dan biaya sekitar Rp1.529 per m². Contoh ilustrasi di atas (R/C 2,91) jauh lebih optimistis karena memakai hasil 6 t GKP/ha dan harga HPP. Ada dua perbedaan cara hitung yang perlu diingat. Pertama, BPS hanya mencatat biaya yang benar-benar dibayar (kecuali benih produksi sendiri dan perkiraan sewa lahan milik sendiri), serta tidak mengimputasi subsidi benih, pupuk, dan pestisida maupun upah pekerja tidak dibayar. Jadi tenaga kerja keluarga tidak ikut dihitung, sedangkan contoh di atas menghitung seluruh 60 HOK. Kedua, produktivitas survei ini berasal dari wawancara unit usaha, sehingga berbeda dengan angka produksi padi tahunan BPS (sekitar 6,36 t GKP/ha pada 2025).</p>
+
+<h3 id="lahan-sendiri">Bila lahan dan tenaga kerja milik sendiri</h3>
+<p>Petani pemilik yang mengerjakan sawahnya bersama keluarga tidak membayar sewa lahan dan sebagian upah. Biaya tunainya jauh lebih kecil, tetapi biaya diperhitungkan tetap harus dicatat agar keuntungan tidak terlihat lebih besar dari kenyataan.</p>
+<table>
+  <caption>Perbandingan sudut pandang biaya (contoh 1 ha)</caption>
+  <thead><tr><th scope="col">Situasi</th><th scope="col" class="num">Biaya tunai</th><th scope="col" class="num">Pendapatan atas biaya tunai</th><th scope="col" class="num">Pendapatan atas biaya total</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Penyewa, semua buruh upahan</th><td class="num">Rp13.407.000</td><td class="num">Rp25.593.000</td><td class="num">Rp25.593.000</td></tr>
+    <tr><th scope="row">Pemilik lahan, semua buruh upahan</th><td class="num">Rp9.407.000</td><td class="num">Rp29.593.000</td><td class="num">Rp25.593.000</td></tr>
+    <tr><th scope="row">Pemilik lahan, 60 HOK keluarga</th><td class="num">Rp3.407.000</td><td class="num">Rp35.593.000</td><td class="num">Rp25.593.000</td></tr>
+  </tbody>
+</table>
+<p>Pendapatan atas biaya total sama pada ketiga situasi karena nilai sewa dan upah keluarga tetap dihitung. Selisihnya adalah balas jasa untuk lahan dan tenaga kerja keluarga. Pada situasi ketiga, balas jasa per HOK keluarga = (25.593.000 + 6.000.000) ÷ 60 HOK ≈ Rp526.550, jauh di atas upah buruh contoh Rp100.000 per HOK.</p>
+
+<h2 id="kepekaan">Analisis kepekaan: harga dan hasil berubah</h2>
+<p>Harga gabah dan hasil panen jarang tepat seperti rencana. Tabel berikut memakai total biaya yang sama (Rp13.407.000/ha) dan menunjukkan pendapatan serta R/C pada kombinasi hasil dan harga GKP.</p>
+<table>
+  <caption>Pendapatan (Rp/ha) dan R/C contoh padi pada berbagai hasil dan harga</caption>
+  <thead><tr><th scope="col">Hasil GKP</th><th scope="col" class="num">Harga Rp5.500/kg</th><th scope="col" class="num">Harga Rp6.500/kg</th><th scope="col" class="num">Harga Rp7.000/kg</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">4.000 kg</th><td class="num">8.593.000 (1,64)</td><td class="num">12.593.000 (1,94)</td><td class="num">14.593.000 (2,09)</td></tr>
+    <tr><th scope="row">5.000 kg</th><td class="num">14.093.000 (2,05)</td><td class="num">19.093.000 (2,42)</td><td class="num">21.593.000 (2,61)</td></tr>
+    <tr><th scope="row">6.000 kg</th><td class="num">19.593.000 (2,46)</td><td class="num">25.593.000 (2,91)</td><td class="num">28.593.000 (3,13)</td></tr>
+    <tr><th scope="row">7.000 kg</th><td class="num">25.093.000 (2,87)</td><td class="num">32.093.000 (3,39)</td><td class="num">35.593.000 (3,65)</td></tr>
+  </tbody>
+</table>
+<p>Dalam contoh ini usaha masih untung walaupun hasil turun ke 4 ton dan harga turun ke Rp5.500/kg. Namun bila terjadi gagal panen akibat banjir, kekeringan, atau hama, hasil bisa jatuh jauh di bawah BEP produksi (±2,1 ton). Risiko seperti itu dapat dialihkan dengan <a href="/budidaya/pembiayaan-dan-asuransi-pertanian/">asuransi usaha tani padi</a>.</p>
+
+<div data-widget="kalkulator" data-kalkulator="usaha-tani">
+  <p class="noscript-note">Kalkulator memerlukan JavaScript. Buka <a href="/kalkulator/usaha-tani/">kalkulator analisis usaha tani</a>, atau gunakan rumus di atas.</p>
+</div>
+
+<h2 id="tanaman-tahunan">Tanaman tahunan: NPV, IRR, dan masa balik modal</h2>
+<p>Kebun kopi, kakao, sawit, durian, atau hutan rakyat baru menghasilkan beberapa tahun setelah tanam. Uang yang diterima bertahun-tahun kemudian nilainya lebih rendah daripada uang hari ini, sehingga arus kas setiap tahun didiskonto dengan tingkat bunga (<em>discount rate</em>), misalnya setara bunga pinjaman.</p>
+<div class="formula">Arus kas bersih tahun t (Bt − Ct) = penerimaan − biaya pada tahun t
+NPV      = Σ (Bt − Ct) ÷ (1 + i)^t              (layak bila NPV > 0)
+Net B/C  = Σ PV positif ÷ |Σ PV negatif|         (layak bila > 1)
+IRR      = tingkat bunga i yang membuat NPV = 0  (layak bila IRR > bunga pinjaman)
+Masa balik modal = tahun ketika arus kas kumulatif menjadi positif</div>
+<table>
+  <caption>Ilustrasi kebun 1 ha (juta rupiah), tingkat diskonto 10%</caption>
+  <thead><tr><th scope="col">Tahun</th><th scope="col" class="num">Arus kas bersih</th><th scope="col" class="num">Faktor diskonto</th><th scope="col" class="num">Nilai kini (PV)</th><th scope="col" class="num">Kumulatif (tanpa diskonto)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">0 (tanam)</th><td class="num">−20</td><td class="num">1,000</td><td class="num">−20,00</td><td class="num">−20</td></tr>
+    <tr><th scope="row">1</th><td class="num">−5</td><td class="num">0,909</td><td class="num">−4,55</td><td class="num">−25</td></tr>
+    <tr><th scope="row">2</th><td class="num">5</td><td class="num">0,826</td><td class="num">4,13</td><td class="num">−20</td></tr>
+    <tr><th scope="row">3</th><td class="num">10</td><td class="num">0,751</td><td class="num">7,51</td><td class="num">−10</td></tr>
+    <tr><th scope="row">4</th><td class="num">12</td><td class="num">0,683</td><td class="num">8,20</td><td class="num">2</td></tr>
+    <tr><th scope="row">5</th><td class="num">12</td><td class="num">0,621</td><td class="num">7,45</td><td class="num">14</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Hasil</th><td class="num" colspan="4">NPV = Rp2,75 juta; Net B/C = 1,11; IRR ≈ 13,4%; masa balik modal ≈ 3,8 tahun</td></tr></tfoot>
+</table>
+<p>Angka di tabel hanya ilustrasi cara hitung. Untuk analisis kebun yang sebenarnya, pakai umur ekonomis tanaman (misalnya 20–25 tahun), biaya peremajaan, dan perkiraan produksi per umur dari halaman komoditasnya.</p>
+
+<h2 id="kesalahan-umum">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li><strong>Tidak menghitung tenaga kerja keluarga dan lahan sendiri.</strong> Usaha terlihat sangat untung, padahal balas jasa untuk tenaga dan lahan sendiri belum dipisahkan.</li>
+  <li><strong>Memakai harga beras untuk menilai gabah.</strong> Nilai hasil harus memakai bentuk dan harga yang benar-benar dijual petani (GKP, GKG, pipilan, TBS, dll.).</li>
+  <li><strong>Lupa biaya kecil yang berulang:</strong> angkut, karung, iuran air, bahan bakar pompa, bunga pinjaman, bagi hasil panen (bawon), dan susut.</li>
+  <li><strong>Membandingkan R/C dari luas berbeda tanpa menormalkan.</strong> Ubah semua ke per hektare atau per 1.000 m² dahulu.</li>
+  <li><strong>Hanya menghitung satu musim untuk tanaman tahunan.</strong> Kebun harus dinilai sepanjang umur ekonomisnya dengan NPV dan IRR.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Berapa R/C yang dianggap layak?</summary>
+  <p>Secara rumus, R/C di atas 1 berarti penerimaan menutup biaya. Dalam praktik, R/C 1,5 atau lebih memberi ruang aman terhadap turunnya harga atau hasil. Yang lebih penting adalah membandingkan R/C antarpilihan: komoditas, varietas, atau paket teknologi yang berbeda di lahan yang sama.</p>
+</details>
+<details class="faq">
+  <summary>Apa beda B/C pada usaha tani semusim dan tanaman tahunan?</summary>
+  <p>Pada usaha tani semusim, B/C biasanya dihitung sebagai keuntungan dibagi biaya (R/C − 1). Pada tanaman tahunan dan investasi, Net B/C dihitung dari nilai kini arus kas: jumlah nilai kini yang positif dibagi jumlah nilai kini yang negatif.</p>
+</details>
+<details class="faq">
+  <summary>Berapa biaya menanam padi per meter persegi?</summary>
+  <p>Pada contoh di halaman ini, total biaya satu musim Rp13.407.000 per hektare, atau sekitar Rp1.341 per m² dan Rp1,34 juta per 1.000 m², termasuk sewa lahan. Sebagai pembanding, rata-rata nasional menurut Survei Ekonomi Pertanian 2024 BPS adalah Rp15,29 juta per hektare (sekitar Rp1.529 per m²), sudah termasuk nilai sewa lahan tetapi tanpa upah tenaga kerja keluarga. Biaya di desa Anda bisa berbeda terutama karena upah, sewa lahan, dan cara panen.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana menghitung titik impas harga gabah?</summary>
+  <p>Bagi total biaya dengan produksi. Contoh: biaya Rp13.407.000 dan hasil 6.000 kg GKP memberi BEP harga Rp2.235/kg. Bila gabah dijual di atas harga itu, usaha untung.</p>
+</details>

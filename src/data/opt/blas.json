@@ -1,0 +1,68 @@
+{
+  "slug": "blas",
+  "nama": "Blas",
+  "nama_lain": ["blast", "busuk leher malai", "potong leher", "rice blast"],
+  "nama_ilmiah": "Pyricularia oryzae",
+  "penulis_takson": "Cavara",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pyriculariaceae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo"],
+  "inang_lain": "Beberapa rumput-rumputan di sekitar pertanaman dapat menjadi tempat bertahan jamur.",
+  "bagian_diserang": ["daun", "buku batang", "leher malai", "cabang malai", "gabah"],
+  "fase_rentan": "Blas daun pada fase vegetatif, dari persemaian sampai anakan maksimum; blas leher saat bunting sampai keluar malai.",
+  "ringkas": "Penyakit jamur utama padi: bercak belah ketupat pada daun dan busuk pada leher malai sehingga malai patah dan gabah hampa; lebih ganas pada padi gogo.",
+  "gejala": [
+    "Blas daun: bercak belah ketupat (lonjong dengan kedua ujung runcing) berwarna kelabu atau keputihan di bagian tengah dan bertepi cokelat.",
+    "Bercak menyatu sehingga daun mengering; pada serangan berat di persemaian atau tanaman muda, seluruh tanaman dapat mati.",
+    "Blas buku: buku batang menghitam dan mudah patah.",
+    "Blas leher: pangkal malai (leher) membusuk kelabu kecokelatan sehingga malai patah atau terkulai dan gabah hampa.",
+    "Cabang malai dan gabah dapat berbercak cokelat sehingga pengisian tidak sempurna."
+  ],
+  "tanda": "Dalam cuaca lembap bagian tengah bercak tampak kelabu karena tertutup spora jamur.",
+  "bioekologi": "Jamur bertahan pada jerami dan sisa tanaman sakit, benih, serta rumput inang. Spora dilepaskan terutama pada malam hari saat lembap, diterbangkan angin, dan menginfeksi daun yang basah oleh embun atau hujan. Penyakit berat bila pupuk N berlebihan, embun berlangsung lama, dan tanaman rapat; padi gogo di lahan kering lebih rentan karena embun dan cekaman kekeringan. Jamur ini sangat beragam ras patogeniknya; di Indonesia ras 033, 073, 133, dan 173 termasuk yang dominan, sehingga ketahanan varietas dapat patah bila ras setempat berubah (Santoso dkk., 2020).",
+  "faktor_pemicu": [
+    "Pupuk N berlebihan atau diberikan sekaligus",
+    "Embun lama, hujan gerimis, dan kelembapan tinggi",
+    "Jarak tanam terlalu rapat",
+    "Varietas yang sama ditanam terus-menerus sehingga ketahanannya patah",
+    "Benih dari pertanaman sakit",
+    "Kekurangan air pada padi gogo atau sawah tadah hujan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan blas yang sesuai dengan ras setempat, mis. Inpari 48 Blas, Inpari 21, Inpari 22, Inpari 26, atau Inpari 27 untuk sawah serta Inpago 4 sampai Inpago 8 untuk lahan kering; gilir varietas antarmusim.",
+      "Gunakan benih sehat bersertifikat; seleksi benih dengan larutan air garam untuk membuang bulir hampa, dan di daerah endemis perlakukan benih dengan fungisida terdaftar atau agens hayati.",
+      "Berikan pupuk N secara berimbang dan bertahap sesuai bagan warna daun, serta cukupi kalium.",
+      "Jangan menanam terlalu rapat di daerah endemis; jajar legowo membantu sirkulasi udara di antara rumpun.",
+      "Bersihkan jerami dan sisa tanaman sakit serta rumput inang di sekitar pertanaman."
+    ],
+    "hayati": [
+      "Rendam benih yang mulai berkecambah dalam suspensi agens hayati _Paenibacillus polymyxa_, lalu semprotkan lagi di persemaian (10–15 hari setelah semai) dan di pertanaman (14, 28, 42, dan 56 HST) pada sore hari sesuai anjuran petugas."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan bibit atau rumpun yang terserang berat di persemaian.",
+      "Benamkan atau komposkan sampai matang jerami dari petak yang terserang berat."
+    ],
+    "kimia": {
+      "catatan": "Di daerah endemis, fungisida yang terdaftar untuk blas disemprotkan saat bunting dan awal berbunga untuk mencegah blas leher, atau saat blas daun mulai meluas. Ikuti dosis label dan rotasi kelompok cara kerja (FRAC) agar jamur tidak menjadi kebal.",
+      "bahan_aktif": ["trisiklazol", "isoprotiolan", "azoksistrobin"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama padi"],
+  "sebaran": "Seluruh sentra padi Indonesia; paling berat pada padi gogo di lahan kering dan pada sawah dengan pemupukan N tinggi. Luas serangan blas tercatat 13.408,27 ha pada musim tanam 2022/2023 dan 8.926,10 ha pada MT 2025/2026 (data Direktorat Perlindungan Tanaman Pangan, dikutip Rachman, 2026, dan BBPOPT, 2026).",
+  "terkait": ["bercak-cokelat-padi", "hawar-daun-bakteri-padi", "hawar-pelepah"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/pangan/padi-gogo/", "/pupuk/bagan-warna-daun/"],
+  "catatan": "Banyak pustaka Indonesia menyebut penyebabnya _Pyricularia grisea_ dengan fase seksual _Magnaporthe oryzae_; nama yang dipakai untuk patogen padi saat ini adalah _Pyricularia oryzae_.",
+  "sumber": [
+    { "judul": "Keragaman dan Sumber Gen Ketahanan Varietas Padi Lokal terhadap Patogen Pyricularia grisea Penyebab Penyakit Blas", "penerbit": "Jurnal Ilmu-Ilmu Pertanian Indonesia 22(2), Universitas Bengkulu (Santoso, Nasution, Yunani)", "tahun": 2020, "url": "https://doi.org/10.31186/jipi.22.2.119-128" },
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (Rachman)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2008 },
+    { "judul": "Rice Knowledge Bank: Blast (leaf and collar)", "penerbit": "International Rice Research Institute (IRRI)" },
+    { "judul": "Pyricularia oryzae (PYRIOR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PYRIOR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

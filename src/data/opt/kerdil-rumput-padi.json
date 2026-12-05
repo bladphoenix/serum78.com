@@ -1,0 +1,63 @@
+{
+  "slug": "kerdil-rumput-padi",
+  "nama": "Kerdil rumput",
+  "nama_lain": ["kerdil rumput padi", "RGSV", "rice grassy stunt"],
+  "nama_ilmiah": "Tenuivirus (Rice grassy stunt virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Tenuivirus (Phenuiviridae)",
+  "tanaman_inang": ["padi-sawah"],
+  "inang_lain": "Terutama padi dan kerabat liarnya (_Oryza_ spp.).",
+  "bagian_diserang": ["seluruh tanaman", "daun", "anakan", "malai"],
+  "fase_rentan": "Tanaman muda, sejak persemaian sampai fase anakan; infeksi dini menimbulkan gejala paling berat.",
+  "ringkas": "Penyakit virus yang ditularkan wereng batang cokelat: tanaman sangat kerdil dengan anakan sangat banyak sehingga rumpun mirip rumput; daun sempit, kaku, kekuningan, dan hampir tidak bermalai.",
+  "gejala": [
+    "Tanaman sangat kerdil dengan anakan sangat banyak yang tumbuh menyebar seperti kipas, sehingga rumpun tampak seperti rumput liar.",
+    "Daun pendek, sempit, dan kaku, berwarna hijau kekuningan, serta dipenuhi bercak-bercak cokelat mirip karat.",
+    "Tanaman sakit bertahan hidup sampai fase pemasakan, tetapi tidak atau hanya sedikit membentuk malai; malai yang terbentuk kecil dan hampa.",
+    "Gejalanya menyerupai tungro, tetapi daun tanaman kerdil rumput cenderung lebih hijau dan anakannya jauh lebih banyak."
+  ],
+  "tanda": "Tidak tampak tanda patogen. Yang dapat diamati adalah vektornya, wereng batang cokelat, di pangkal rumpun.",
+  "bioekologi": "Virus ditularkan oleh wereng batang cokelat (_Nilaparvata lugens_) secara persisten-propagatif. Semua tahap perkembangan wereng dapat menularkan virus setelah mengisap cairan tanaman sakit selama sekitar 30 menit. Masa inkubasi virus berlangsung sekitar 10–11 hari, dengan kisaran 5–28 hari, sebelum wereng mampu menularkan. Wereng pembawa virus umumnya berumur lebih pendek daripada yang tidak terinfeksi. Virus tidak menular melalui benih. Ledakan kerdil rumput selalu terkait dengan ledakan wereng batang cokelat dan sering bercampur dengan kerdil hampa.",
+  "faktor_pemicu": [
+    "Populasi wereng batang cokelat tinggi, termasuk wereng pendatang yang membawa virus",
+    "Tanam tidak serempak sehingga selalu ada tanaman muda di dekat tanaman sakit",
+    "Singgang dan tanaman sakit tidak dimusnahkan",
+    "Varietas yang peka wereng ditanam terus-menerus",
+    "Pemakaian insektisida yang tidak tepat sehingga memicu resurjensi wereng"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Atur pola tanam: tanam serempak dalam satu hamparan luas dan gilir dengan tanaman bukan padi (palawija).",
+      "Gunakan varietas tahan wereng batang cokelat dan pergilirkan varietas sesuai tingkat ketahanan dan biotipe wereng setempat.",
+      "Bersihkan singgang, padi yang tumbuh sendiri, dan tanaman sakit di sekitar persemaian dan pertanaman.",
+      "Pupuk N secukupnya karena tanaman yang terlalu subur disukai wereng."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami wereng, seperti laba-laba serigala (_Lycosa pseudoannulata_) dan kepik _Cyrtorhinus lividipennis_, dengan tidak menyemprot insektisida berspektrum luas pada awal musim.",
+      "Gunakan jamur entomopatogen seperti _Metarhizium_ atau _Beauveria_ untuk menekan populasi wereng."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan rumpun yang bergejala kerdil rumput sedini mungkin (eradikasi).",
+      "Pantau wereng secara rutin di pangkal rumpun dan dengan lampu perangkap untuk mengetahui kedatangan wereng pendatang."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat dikendalikan dengan pestisida. Insektisida hanya ditujukan pada vektornya, wereng batang cokelat, bila populasinya masih melewati ambang pengendalian wereng setelah cara lain dijalankan. Pilih bahan aktif yang terdaftar untuk wereng batang cokelat dan tidak memicu resurjensi, ikuti dosis label, serta gilir kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Wereng batang cokelat (_Nilaparvata lugens_), persisten-propagatif; semua tahap perkembangan wereng dapat menularkan; tidak ditularkan melalui benih.",
+  "status": ["OPT penting padi"],
+  "sebaran": "Muncul di daerah yang mengalami ledakan wereng batang cokelat, terutama di Jawa. Ledakan kerdil rumput dan kerdil hampa di Pantura Jawa Barat pada 2017 dilaporkan menyebabkan sekitar 2.000 ha sawah puso.",
+  "terkait": ["wereng-batang-cokelat", "kerdil-hampa-padi", "tungro"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Tenuivirus oryzabrevis_.",
+  "sumber": [
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "R.O. Rachman — Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia", "penerbit": "H. Semangun — Gadjah Mada University Press", "tahun": 2008 },
+    { "judul": "Rice grassy stunt (Rice Knowledge Bank)", "penerbit": "International Rice Research Institute (IRRI)" },
+    { "judul": "Tenuivirus oryzabrevis (RGSV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RGSV00" }
+  ],
+  "diperbarui": "2026-11-19"
+}

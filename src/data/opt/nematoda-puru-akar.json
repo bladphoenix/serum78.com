@@ -1,0 +1,73 @@
+{
+  "slug": "nematoda-puru-akar",
+  "nama": "Nematoda puru akar",
+  "nama_lain": ["nematoda bengkak akar", "nematoda akar bengkak", "root-knot nematode"],
+  "nama_ilmiah": "Meloidogyne spp.",
+  "kategori": "penyakit",
+  "golongan": "nematoda",
+  "taksonomi": "Nematoda: Meloidogynidae",
+  "tanaman_inang": ["tomat", "terung", "cabai-merah", "cabai-rawit", "kentang", "wortel", "mentimun", "melon", "lada", "pepaya", "jahe", "nanas", "nilam", "tembakau"],
+  "inang_lain": "Sangat polifag: juga kacang-kacangan, sayuran daun, tanaman hias, dan banyak gulma. _Meloidogyne graminicola_ menyerang padi.",
+  "bagian_diserang": ["akar", "umbi"],
+  "fase_rentan": "Bibit dan tanaman muda paling dirugikan; serangan sejak persemaian membuat tanaman kerdil sepanjang musim.",
+  "ringkas": "Cacing mikroskopis yang membuat akar membengkak (puru) sehingga tanaman kerdil, menguning, dan layu pada siang hari; umbi wortel bercabang. Menyerang sangat banyak jenis tanaman.",
+  "gejala": [
+    "Akar membengkak membentuk puru atau benjolan berbagai ukuran; akar serabut sedikit dan pendek.",
+    "Tanaman tumbuh kerdil, daun pucat kekuningan seperti kekurangan hara, dan layu pada siang hari walaupun tanah cukup air.",
+    "Pada wortel, umbi bercabang, berbintil, dan pecah; pada kentang, permukaan umbi berbintil-bintil sehingga mutunya turun.",
+    "Tanaman lebih mudah terserang layu fusarium dan layu bakteri; pada lada nematoda ini menjadi bagian penyakit kuning, dan pada tembakau menjadi bagian penyakit lincat.",
+    "Tanaman sakit biasanya mengelompok di beberapa bagian petak."
+  ],
+  "tanda": "Bila puru dibelah, tampak nematoda betina berbentuk bulat seperti buah pir berwarna putih susu sebesar ujung jarum pentul; massa telur berlendir sering menempel di permukaan akar.",
+  "bioekologi": "Larva instar kedua di tanah masuk ke ujung akar, menetap di dekat pembuluh, dan merangsang terbentuknya sel raksasa sebagai sumber makanannya; jaringan di sekitarnya membengkak menjadi puru. Betina menjadi bulat, tidak berpindah lagi, dan meletakkan ratusan telur dalam massa berlendir. Siklus hidupnya beberapa minggu dan lebih cepat pada suhu hangat, sehingga populasi naik cepat bila tanaman inang ditanam terus-menerus. Nematoda menyebar melalui bibit, tanah yang terbawa alat dan air, serta sisa akar. Genus ini menempati urutan pertama dalam daftar sepuluh nematoda parasit tanaman terpenting di dunia (Jones dkk., 2013). Spesies yang banyak dilaporkan di Indonesia antara lain _M. incognita_; di Kalimantan Barat, _M. incognita_ bersama jamur _Fusarium solani_ berasosiasi dengan penyakit kuning lada (Suryanti dkk., 2015), dan di Bangka Belitung bersama _Radopholus similis_ (Munif & Kristiana, 2012). Pada tembakau Temanggung, penyakit lincat disebabkan serangan gabungan _Meloidogyne_ spp., bakteri _Ralstonia solanacearum_, dan _Phytophthora nicotianae_ (Rochman dkk., 2007).",
+  "faktor_pemicu": [
+    "Tanah gembur berpasir",
+    "Suhu tanah hangat",
+    "Tanaman inang yang sama ditanam terus-menerus",
+    "Bibit dari persemaian yang tanahnya tertular",
+    "Bahan organik tanah rendah"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir dengan tanaman bukan inang atau inang buruk, misalnya padi sawah yang digenangi, dan jangan menanam sayuran peka berturut-turut di lahan yang sama.",
+      "Gunakan bibit sehat dari media semai yang bebas nematoda; periksa akar bibit dan buang yang berpuru.",
+      "Tambahkan pupuk kandang atau kompos matang untuk memperbaiki tanah dan mendorong mikroba antagonis.",
+      "Tanam varietas yang lebih tahan bila tersedia; untuk tembakau Temanggung telah dihasilkan galur harapan yang toleran _Meloidogyne_ spp. (Rochman dkk., 2007). Pada kentang, kultur teknis PHT (subsoiling, solarisasi tanah, dan tanaman perangkap tagetes) yang dipadukan dengan kultivar menurunkan populasi nematoda sekitar 54% dan kerusakan umbi sekitar 61% (Setiawati dkk., 2010).",
+      "Bersihkan gulma inang di dalam dan di sekitar lahan."
+    ],
+    "hayati": [
+      "Tanam tanaman antagonis seperti tagetes (_Tagetes_ spp.) atau orok-orok (_Crotalaria_ spp.) sebelum tanaman pokok, atau benamkan sebagai pupuk hijau; keduanya menghambat perkembangan _M. incognita_ pada tomat (Triman & Mulyadi, 2001).",
+      "Jamur _Purpureocillium lilacinum_ (dahulu _Paecilomyces lilacinus_) dan _Trichoderma_ spp. yang diberikan ke tanah sebelum atau saat tanam menekan nematoda pada tomat.",
+      "Bakteri antagonis seperti _Bacillus_ spp., _Pseudomonas fluorescens_, dan bakteri endofit juga diteliti untuk menekan nematoda ini."
+    ],
+    "mekanis_fisik": [
+      "Solarisasi tanah: tutup bedengan yang lembap dengan plastik bening selama beberapa minggu pada musim kemarau sebelum tanam.",
+      "Cabut tanaman kerdil yang akarnya berpuru beserta seluruh akarnya dan musnahkan; jangan tinggalkan sisa akar di lahan.",
+      "Bersihkan alat dan alas kaki dari tanah sebelum pindah petak."
+    ],
+    "kimia": {
+      "catatan": "Nematisida kimia menjadi pilihan terakhir karena berbahaya bagi pengguna dan lingkungan, dan sebagian bahan aktif dilarang untuk sayuran. Bila diperlukan, pakai hanya nematisida yang terdaftar untuk sasaran dan tanaman ini sesuai label, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Purpureocillium lilacinum_ (jamur parasit telur nematoda)", "_Trichoderma_ spp.", "_Bacillus_ spp.", "_Pseudomonas fluorescens_"],
+  "status": ["OPT penting sayuran, tembakau, lada, dan tanaman rimpang"],
+  "sebaran": "Tersebar luas di seluruh Indonesia dari dataran rendah sampai dataran tinggi, terutama di lahan sayuran yang ditanami terus-menerus.",
+  "terkait": ["nematoda-pelubang-akar", "nematoda-sista-kentang", "nematoda-luka-akar-kopi", "nematoda-luka-akar-nilam", "layu-fusarium-tomat", "layu-bakteri", "lanas"],
+  "halaman_terkait": ["/hortikultura/tomat/", "/hortikultura/wortel/", "/hortikultura/kentang/", "/perkebunan/lada/", "/perkebunan/tembakau/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/", "/tanah/biologi-tanah/"],
+  "catatan": "Dalam Permentan No. 25 Tahun 2020, _Meloidogyne hapla_ tercantum sebagai OPTK A2, sedangkan beberapa spesies lain seperti _M. chitwoodi_, _M. fallax_, dan _M. exigua_ tercantum sebagai OPTK A1. Periksa daftar OPTK terbaru dari Badan Karantina Indonesia.",
+  "sumber": [
+    { "judul": "Top 10 plant-parasitic nematodes in molecular plant pathology", "penerbit": "J.T. Jones, A. Haegeman, E.G.J. Danchin dkk. — Molecular Plant Pathology 14(9): 946–961", "tahun": 2013, "url": "https://doi.org/10.1111/mpp.12057" },
+    { "judul": "Usaha Pemanfaatan Tanaman Antagonis untuk Mengendalikan Meloidogyne incognita dan Meloidogyne graminicola", "penerbit": "B. Triman & Mulyadi — Jurnal Perlindungan Tanaman Indonesia 7(2), Universitas Gadjah Mada", "tahun": 2001, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/406956" },
+    { "judul": "Combining Effects of Cultural Practices and Resistant Cultivars on Reducing the Incidence of Meloidogyne spp. and Thrips palmi Karny on Potato", "penerbit": "W. Setiawati, A.K. Karjadi & T.A. Soetiarso — Indonesian Journal of Agricultural Science 11(2), Balai Penelitian Tanaman Sayuran", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/184565" },
+    { "judul": "Identifikasi Fusarium dan Nematoda Parasitik yang Berasosiasi dengan Penyakit Kuning Lada di Kalimantan Barat", "penerbit": "Suryanti, B. Hadisutrisno, Mulyadi & J. Widada — Jurnal Perlindungan Tanaman Indonesia 19(1)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515423" },
+    { "judul": "Hubungan Bakteri Endofit dan Nematoda Parasit Penyebab Penyakit Kuning pada Tanaman Lada di Provinsi Bangka Belitung", "penerbit": "A. Munif & Kristiana — Jurnal Tanaman Industri dan Penyegar 3(1)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185598" },
+    { "judul": "Uji Efektifitas Ekstrak Daun dari Beberapa Jenis Tanaman untuk Mengendalikan Nematoda Puru Akar Meloidogyne spp. pada Tanaman Cabai (Capsicum annum L)", "penerbit": "I.B.M.D. Jaya, M. Sritamin & N.M. Puspawati — Jurnal Agroekoteknologi Tropika 3(2), Universitas Udayana", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1376004" },
+    { "judul": "Galur Harapan Tembakau Temanggung Produksi Tinggi dan Tahan Penyakit Lincat", "penerbit": "F. Rochman, Suwarso & A.S. Murdiyati — Jurnal Penelitian Tanaman Industri 13(2), Balai Penelitian Tanaman Tembakau dan Serat", "tahun": 2007, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394881" },
+    { "judul": "Ketepatan Waktu Aplikasi Paecilomyces lilacinus dalam Mengendalikan Nematoda Bengkak Akar (Meloidogyne spp.) pada Tanaman Tomat", "penerbit": "Winarto, Darnetty & Y. Liswarni — Jurnal Proteksi Tanaman 4(1)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5652095" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 25 Tahun 2020 tentang Jenis Organisme Pengganggu Tumbuhan Karantina", "penerbit": "Kementerian Pertanian", "tahun": 2020, "url": "https://peraturan.bpk.go.id/Details/201266/permentan-no-25-tahun-2020" }
+  ],
+  "diperbarui": "2026-11-19"
+}

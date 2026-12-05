@@ -1,0 +1,19 @@
+{
+  "slug": "pupuk-hayati",
+  "nama": "Pupuk hayati",
+  "nama_lain": ["Biofertilizer", "Pupuk mikroba", "Inokulan"],
+  "jenis": "hayati",
+  "ringkas": "Produk berisi mikroba hidup (penambat nitrogen, pelarut fosfat, mikoriza, pemacu pertumbuhan) yang membantu tanaman memperoleh hara dan tumbuh lebih baik.",
+  "bentuk": "Serbuk, granul, atau cair dengan bahan pembawa (gambut, kompos, zeolit, atau larutan)",
+  "standar": "Persyaratan teknis minimal: Kepmentan 261/KPTS/SR.310/M/4/2019; wajib terdaftar menurut Permentan No. 01 Tahun 2019 tentang Pendaftaran Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah",
+  "kegunaan": "Menambat N dari udara (Rhizobium pada kacang-kacangan, Azotobacter, Azospirillum), melarutkan fosfat yang terikat tanah (Pseudomonas, Bacillus, Aspergillus), memperluas jangkauan akar menyerap P dan air (mikoriza), serta menghasilkan zat pemacu tumbuh (PGPR).",
+  "cara_aplikasi": "Ikuti label: dicampur dengan benih sesaat sebelum tanam (inokulan Rhizobium untuk kedelai), dicelupkan pada akar bibit, dicampur pupuk organik, atau disiram ke tanah lembap. Berikan di tempat teduh dan segera tutup tanah.",
+  "perhatian": "Berisi makhluk hidup: perhatikan tanggal kedaluwarsa, simpan di tempat sejuk dan terlindung matahari, jangan dicampur langsung dengan pupuk kimia pekat, kapur, atau fungisida. Pupuk hayati membantu tetapi tidak menggantikan seluruh kebutuhan pupuk.",
+  "halaman": "/pupuk/pupuk-hayati/",
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 01 Tahun 2019 tentang Pendaftaran Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah (Berita Negara 2019 No. 5)", "penerbit": "Kementerian Pertanian (peraturan.go.id)", "tahun": 2019, "url": "https://peraturan.go.id/files/bn5-2019.pdf" },
+    { "judul": "Keputusan Menteri Pertanian Nomor 261/KPTS/SR.310/M/4/2019 tentang Persyaratan Teknis Minimal Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah", "penerbit": "Kementerian Pertanian", "tahun": 2019 },
+    { "judul": "Pupuk organik dan pupuk hayati", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2006 },
+    { "judul": "Kualitas Rendah, Kementan Atur Standar Mutu Pupuk Organik", "penerbit": "Agro Indonesia", "tahun": 2019, "url": "https://agroindonesia.co.id/kualitas-rendah-kementan-atur-standar-mutu-pupuk-organik/" }
+  ]
+}

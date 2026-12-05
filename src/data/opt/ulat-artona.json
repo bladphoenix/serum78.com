@@ -1,0 +1,68 @@
+{
+  "slug": "ulat-artona",
+  "nama": "Ulat artona",
+  "nama_lain": ["coconut moth", "Artona catoxantha", "Brachartona catoxantha"],
+  "nama_ilmiah": "Palmartona catoxantha",
+  "penulis_takson": "(Hampson, 1893)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Zygaenidae",
+  "tanaman_inang": ["kelapa", "aren"],
+  "inang_lain": "Selain kelapa dan aren, pedoman Direktorat Pelindungan Perkebunan (2025) mencatat hama ini menyerang kelapa sawit, salak, sagu, nipah, pinang, pisang, dan tebu.",
+  "bagian_diserang": ["daun (anak daun)"],
+  "fase_rentan": "Kelapa yang sudah berbuah; kerugian paling besar bila serangan berat terjadi pada musim kemarau.",
+  "ringkas": "Ulat ngengat pemakan daun kelapa dan aren. Daun yang dimakan mengering seperti terbakar; pada serangan berat buah gugur dan kelapa tidak berproduksi normal selama 1–1,5 tahun.",
+  "gejala": [
+    "Anak daun berlubang bekas dimakan ulat; ulat memakan daun bagian bawah.",
+    "Bekas makan ulat mengering sehingga daun tampak kekuningan, kering, dan gugur seperti bekas terbakar; pada serangan berat yang tersisa hanya lidinya.",
+    "Pada serangan berat hampir seluruh daun kering, tetapi pohon tidak mati.",
+    "Dua sampai tiga bulan setelah serangan berat, buah muda mulai gugur, lalu diikuti buah yang lebih tua; produksi turun drastis."
+  ],
+  "tanda": "Ulat berwarna putih kekuningan dengan garis lebar memanjang berwarna hitam keunguan di punggungnya. Kepompong kekuningan sampai cokelat menempel di permukaan daun dan tertutup lapisan seperti selaput. Ngengat bertubuh kuning dengan sayap abu-abu atau hijau kekuningan; antena jantan berbentuk seperti sisir, antena betina seperti benang.",
+  "bioekologi": "Satu daur hidup, dari telur sampai ngengat, berlangsung 29–36 hari (Ditjenbun, 2021). Ngengat bertelur pada siang hari, dua hari setelah kawin. Telurnya lonjong, kekuningan bening, berukuran sekitar 0,6 mm, dan diletakkan berkelompok 3–13 butir di permukaan bawah daun; seekor betina menghasilkan 40–60 butir telur. Ulat makan dan berkembang di daun, lalu berkepompong di permukaan daun. Dalam keadaan biasa ulat artona tergolong hama minor kelapa di Asia Tenggara, tetapi populasinya dapat meledak; pedoman Ditjenbun (2025) mencatat ledakan pada 2022. Serangan lebih berat dan lebih lama bila terjadi pada musim kemarau: produksi kelapa dapat tinggal sekitar 3–10% dari produksi normal, dan tanaman tidak berproduksi normal selama 1–1,5 tahun (Ditjenbun, 2025). Pada ledakan populasi, stadium ulat di satu kebun cenderung serempak (sinkron) sehingga musuh alami dan tindakan pengendalian dapat diarahkan ke stadium tertentu (Ditjenbun, 2021). Pada aren, Siregar (2016) menyebut _Artona_ sp. sebagai hama penting penggerek daun muda.",
+  "faktor_pemicu": [
+    "Musim kemarau",
+    "Penyemprotan insektisida berspektrum luas yang membunuh parasitoid dan predator",
+    "Kebun yang jarang diamati sehingga ledakan populasi terlambat diketahui"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Amati kebun secara rutin, terutama pada musim kemarau: periksa permukaan bawah anak daun untuk menemukan kelompok telur, ulat, dan kepompong.",
+      "Pelihara kebun dan pupuk tanaman sesuai anjuran agar cepat pulih setelah terserang.",
+      "Batasi insektisida berspektrum luas agar parasitoid dan predator ulat artona tetap ada."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami yang melimpah di alam: tawon parasitoid _Apanteles artonae_ yang menyerang ulat muda (instar 1–2), lalat _Bessa remota_ yang menyerang ulat instar 3–4, dan kumbang predator _Callimerus arcufer_ yang memangsa ulat besar dan kepompong (Ditjenbun, 2021).",
+      "Pada aren, parasitoid _Apanteles artonae_ dianjurkan bersama pemangkasan daun yang terserang (Siregar, 2016)."
+    ],
+    "mekanis_fisik": [
+      "Pangkas semua pelepah tua (pelepah bagian bawah) kecuali tiga pelepah termuda di pucuk yang belum terserang; pelepah yang dipotong dimusnahkan dengan ditimbun tanah atau dibakar sesuai aturan setempat (Ditjenbun, 2025).",
+      "Pasang perangkap lampu pada malam hari dengan ember berisi air di bawah lampu agar ngengat yang tertarik cahaya jatuh ke air dan mati.",
+      "Pada aren, pangkas daun-daun yang terserang (Siregar, 2016)."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya dipakai bila populasi meledak dan cara lain tidak cukup. Pedoman Ditjenbun (2025) menyebut insektisida kontak dengan penyemprotan atau pengabutan (fogging), atau insektisida sistemik melalui injeksi batang untuk pohon yang tua dan tinggi; dalam skema PHT Ditjenbun (2021) injeksi batang diarahkan ke ulat muda. Pakai hanya insektisida yang terdaftar dan berizin Menteri Pertanian, ikuti dosis pada label, dan hindari penyemprotan luas yang membunuh musuh alami.",
+      "bahan_aktif": ["fenitrotion"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Apanteles artonae_ (tawon parasitoid ulat muda)",
+    "_Bessa remota_ (lalat Tachinidae)",
+    "_Callimerus arcufer_ (kumbang predator)"
+  ],
+  "status": ["OPT penting kelapa dan aren"],
+  "sebaran": "Tersebar di pertanaman kelapa dan aren di Indonesia; Siregar (2016) mencatat _Artona_ sp. di antara hama yang mendominasi pertanaman aren. Parasitisme pada ledakan populasinya di kebun kelapa di Jawa diteliti oleh Van der Vecht (1954), dan pedoman Ditjenbun (2025) mencatat ledakan pada 2022.",
+  "terkait": ["ulat-api", "ulat-kantong", "belalang-pedang", "kumbang-janur-kelapa", "kumbang-badak"],
+  "halaman_terkait": ["/perkebunan/kelapa/", "/perkebunan/aren/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "catatan": "Pustaka Indonesia umumnya memakai nama _Artona catoxantha_; nama yang berlaku menurut GBIF adalah _Palmartona catoxantha_ (Hampson, 1893). Siregar (2016) menulisnya sebagai _Artona_ sp., penggerek daun muda aren; aren juga tercantum sebagai inang dalam pedoman Ditjenbun (2025). Jangan tertukar dengan ulat api dan ulat kantong yang juga memakan daun kelapa, karena musuh alami dan cara pengamatannya berbeda.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Kelapa", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/195" },
+    { "judul": "Buku Saku Pengenalan dan Pengendalian OPT pada Tanaman Kelapa", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian (narasumber M.L.A. Hosang)", "tahun": 2021, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-saku-kelapa-FIX.pdf" },
+    { "judul": "Inventarisasi Serangga Penyerbuk, Hama dan Penyakit Dominan pada Aren", "penerbit": "A.Z. Siregar — Jurnal Pertanian Tropik 3(2): 170–176, Universitas Sumatera Utara", "tahun": 2016, "url": "https://idjpcr.usu.ac.id/jpt/article/view/2969" },
+    { "judul": "Parasitism in an outbreak of the coconut moth (Artona catoxantha (Hamps.)) in Java (Lep.)", "penerbit": "J. van der Vecht — Entomologische Berichten 15(4): 122–132", "tahun": 1954, "url": "https://natuurtijdschriften.nl/pub/1015165/EB1954015004025.pdf" },
+    { "judul": "Palmartona catoxantha (Hampson, 1893)", "penerbit": "GBIF Backbone Taxonomy", "url": "https://www.gbif.org/species/4689444" }
+  ],
+  "diperbarui": "2026-11-19"
+}

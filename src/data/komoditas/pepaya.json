@@ -1,0 +1,86 @@
+{
+  "slug": "pepaya",
+  "nama": "Pepaya",
+  "nama_latin": "Carica papaya L.",
+  "famili": "Caricaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/pepaya/",
+  "ringkas": "Tanaman buah berumur pendek yang tumbuh cepat dari biji, mulai dipanen sekitar 7–9 bulan setelah tanam dan berbuah terus-menerus selama 2–3 tahun.",
+  "umur_panen": { "min": 7, "max": 9, "satuan": "bulan", "keterangan": "setelah tanam untuk panen pertama (varietas genjah seperti Calina); panen berlanjut 2–3 tahun" },
+  "umur_ekonomis_tahun": [2, 3],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [22, 32],
+    "curah_hujan_mm_th": [1000, 2500],
+    "ph": [6.0, 7.0],
+    "penyinaran": "Penuh",
+    "drainase": "Sangat baik; tergenang 1–2 hari sudah dapat mematikan tanaman",
+    "tanah_cocok": ["latosol", "aluvial", "regosol", "andosol"],
+    "catatan": "Paling baik di dataran rendah sampai ±700 m dpl; makin tinggi tempat, buah kurang manis dan umur panen lebih panjang. Tanaman yang berbuah lebat mudah roboh oleh angin kencang. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-2-5x2-5", "nama": "2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak umum pepaya tipe Calina; 1.600 tanaman/ha" },
+    { "id": "persegi-2x2-5", "nama": "2 × 2,5 m", "tipe": "persegi", "jarak_m": [2, 2.5], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Kebun intensif varietas bertajuk kecil; 2.000 tanaman/ha" },
+    { "id": "persegi-3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Varietas bertajuk lebar seperti Bangkok atau lahan tumpang sari; 1.111 tanaman/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Biji diambil dari buah tanaman hermafrodit yang matang di pohon, selaput bijinya dibuang, dikering-anginkan, lalu disemai 1–2 biji per polibag kecil. Bibit dipindah ke kebun pada umur ±1–2 bulan dengan 4–6 daun.",
+    "keterangan": "Biji dari buah hermafrodit menghasilkan sekitar dua pertiga tanaman hermafrodit dan sepertiga betina; jenis kelamin baru terlihat saat berbunga ±3–4 bulan setelah tanam. Untuk varietas hibrida, beli benih baru dari produsen resmi."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Jadwal bulanan NPK dari pustaka budidaya pepaya; sebagai pembanding, TNAU menganjurkan 50 g N, 50 g P₂O₅, dan 50 g K₂O per tanaman setiap dua bulan mulai bulan ketiga; rekomendasi menurut status hara tanah (PUTK, Balittanah 2021) ada di tabel alternatif, dengan angka per tanaman dihitung pada 1.600 tanaman/ha — sesuaikan dengan uji tanah dan pertumbuhan",
+    "anorganik": [
+      { "pupuk": "npk-16-16-16", "dosis": [0.8, 1.2], "satuan": "kg/tanaman/tahun", "waktu": "Bertahap tiap bulan: 25–50 g/tanaman pada 1–3 BST, lalu 75–100 g/tanaman per bulan saat berbuah" }
+    ],
+    "alternatif": [
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk tunggal per hektare per tahun: SP-36 1.200, 700, atau 500 kg bila status P rendah, sedang, atau tinggi; KCl 1.500, 500, atau 200 kg bila status K rendah, sedang, atau tinggi", "anorganik": [
+        { "pupuk": "urea", "dosis": [800, 800], "satuan": "kg/ha/tahun" },
+        { "pupuk": "sp-36", "dosis": [500, 1200], "satuan": "kg/ha/tahun" },
+        { "pupuk": "kcl", "dosis": [200, 1500], "satuan": "kg/ha/tahun" }
+      ] },
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk majemuk per hektare per tahun tanpa urea tambahan: NPK 15-10-12 1.200, 1.000, atau 800 kg bila status P rendah, sedang, atau tinggi (pepaya bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [800, 1200], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 15], "satuan": "kg/tanaman/tahun", "waktu": "Separuh di lubang tanam, separuh di sekeliling tanaman pada awal musim hujan berikutnya" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [0.5, 1], "satuan": "kg/lubang", "syarat": "bila pH tanah < 6,0; dicampur tanah lubang 2 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "2 minggu sebelum tanam", "rincian": "Lubang 50 × 50 × 50 cm diisi tanah atas + 5–10 kg pupuk kandang (+ dolomit bila masam)." },
+      { "waktu": "1 BST", "rincian": "NPK 25 g/tanaman ditabur melingkar 20–30 cm dari batang, ditutup tanah." },
+      { "waktu": "2–3 BST", "rincian": "NPK 50 g/tanaman per bulan; mulai seleksi tanaman setelah bunga pertama muncul." },
+      { "waktu": "4–12 BST", "rincian": "NPK 75–100 g/tanaman per bulan, ditabur makin jauh dari batang mengikuti lebar tajuk." }
+    ],
+    "keterangan": "Dosis per tanaman per tahun: menurut jadwal bulanan ±0,8–1 kg pada tahun pertama dan 0,9–1,2 kg pada tahun berikutnya. Pepaya peka kekurangan boron: buah berbenjol-benjol dan biji tidak berkembang; berikan pupuk mikro boron sesuai anjuran setelah dipastikan dengan pengamatan atau analisis daun."
+  },
+  "air": {
+    "kebutuhan": "Air cukup dan teratur, terutama pada kemarau; tanah lembap tetapi tidak pernah tergenang.",
+    "kritis": "Pembungaan dan pembesaran buah; kekurangan air membuat bunga dan buah muda rontok."
+  },
+  "hasil": { "potensi": [30, 60], "satuan": "t/ha/tahun", "bentuk": "buah segar (tanaman produktif, varietas unggul)" },
+  "opt_utama": {
+    "hama": ["Kutu putih pepaya (Paracoccus marginatus)", "Tungau merah", "Lalat buah (Bactrocera spp.)", "Kutu daun penular virus", "Nematoda puru akar"],
+    "penyakit": ["Busuk akar dan pangkal batang (Phytophthora palmivora, Pythium spp.)", "Antraknosa (Colletotrichum gloeosporioides)", "Virus bercak cincin pepaya (PRSV)", "Embun tepung"]
+  },
+  "varietas": [
+    { "nama": "Calina (IPB 9)", "keterangan": "Dikenal pasar sebagai pepaya California; buah sedang (±1–1,5 kg), kulit mulus, daging tebal, genjah" },
+    { "nama": "Carisya (IPB 3) dan Sukma (IPB 6C)", "keterangan": "Varietas pepaya hasil pemuliaan IPB" },
+    { "nama": "Merah Delima", "keterangan": "Varietas Balitbu Tropika berdaging merah" },
+    { "nama": "Bangkok", "keterangan": "Buah besar untuk pasar tradisional dan olahan" },
+    { "nama": "Hawaii (tipe Solo)", "keterangan": "Buah kecil untuk satu kali makan" }
+  ],
+  "sumber": [
+    { "judul": "Budi Daya Pepaya Unggul (Sujiprihati, S. & Suketi, K.)", "penerbit": "Penebar Swadaya", "tahun": 2009 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Petunjuk Penggunaan Perangkat Uji Tanah Kering (Upland Soil Test Kit) Versi 3.0 — rekomendasi pupuk tanaman pepaya menurut status hara P dan K (Widowati, L.R. dkk.)", "penerbit": "Balai Penelitian Tanah, Balitbangtan, Kementerian Pertanian", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/jica/Materials/Chapter%205/5-4%20Panduan%20Penggunaan%20PUTK.pdf" },
+    { "judul": "Papaya — nursery, spacing, manures and fertilizers (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_papaya.html" },
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 }
+  ]
+}

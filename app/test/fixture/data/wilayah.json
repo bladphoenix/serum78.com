@@ -1,0 +1,371 @@
+{
+ "versi": "2026-11-19",
+ "provinsi": [
+  {
+   "slug": "aceh",
+   "nama": "Aceh",
+   "kode_bps": "11",
+   "kode_kemendagri": "11",
+   "pulau": "Sumatera",
+   "ibukota": "Banda Aceh"
+  },
+  {
+   "slug": "sumatera-utara",
+   "nama": "Sumatera Utara",
+   "kode_bps": "12",
+   "kode_kemendagri": "12",
+   "pulau": "Sumatera",
+   "ibukota": "Medan"
+  },
+  {
+   "slug": "sumatera-barat",
+   "nama": "Sumatera Barat",
+   "kode_bps": "13",
+   "kode_kemendagri": "13",
+   "pulau": "Sumatera",
+   "ibukota": "Padang"
+  },
+  {
+   "slug": "riau",
+   "nama": "Riau",
+   "kode_bps": "14",
+   "kode_kemendagri": "14",
+   "pulau": "Sumatera",
+   "ibukota": "Pekanbaru"
+  },
+  {
+   "slug": "jambi",
+   "nama": "Jambi",
+   "kode_bps": "15",
+   "kode_kemendagri": "15",
+   "pulau": "Sumatera",
+   "ibukota": "Jambi"
+  },
+  {
+   "slug": "sumatera-selatan",
+   "nama": "Sumatera Selatan",
+   "kode_bps": "16",
+   "kode_kemendagri": "16",
+   "pulau": "Sumatera",
+   "ibukota": "Palembang"
+  },
+  {
+   "slug": "bengkulu",
+   "nama": "Bengkulu",
+   "kode_bps": "17",
+   "kode_kemendagri": "17",
+   "pulau": "Sumatera",
+   "ibukota": "Bengkulu"
+  },
+  {
+   "slug": "lampung",
+   "nama": "Lampung",
+   "kode_bps": "18",
+   "kode_kemendagri": "18",
+   "pulau": "Sumatera",
+   "ibukota": "Bandar Lampung"
+  },
+  {
+   "slug": "kepulauan-bangka-belitung",
+   "nama": "Kepulauan Bangka Belitung",
+   "kode_bps": "19",
+   "kode_kemendagri": "19",
+   "pulau": "Sumatera",
+   "ibukota": "Pangkalpinang"
+  },
+  {
+   "slug": "kepulauan-riau",
+   "nama": "Kepulauan Riau",
+   "kode_bps": "21",
+   "kode_kemendagri": "21",
+   "pulau": "Sumatera",
+   "ibukota": "Tanjungpinang"
+  },
+  {
+   "slug": "dki-jakarta",
+   "nama": "DKI Jakarta",
+   "kode_bps": "31",
+   "kode_kemendagri": "31",
+   "pulau": "Jawa",
+   "ibukota": "Jakarta"
+  },
+  {
+   "slug": "jawa-barat",
+   "nama": "Jawa Barat",
+   "kode_bps": "32",
+   "kode_kemendagri": "32",
+   "pulau": "Jawa",
+   "ibukota": "Bandung"
+  },
+  {
+   "slug": "jawa-tengah",
+   "nama": "Jawa Tengah",
+   "kode_bps": "33",
+   "kode_kemendagri": "33",
+   "pulau": "Jawa",
+   "ibukota": "Semarang"
+  },
+  {
+   "slug": "di-yogyakarta",
+   "nama": "DI Yogyakarta",
+   "kode_bps": "34",
+   "kode_kemendagri": "34",
+   "pulau": "Jawa",
+   "ibukota": "Yogyakarta"
+  },
+  {
+   "slug": "jawa-timur",
+   "nama": "Jawa Timur",
+   "kode_bps": "35",
+   "kode_kemendagri": "35",
+   "pulau": "Jawa",
+   "ibukota": "Surabaya"
+  },
+  {
+   "slug": "banten",
+   "nama": "Banten",
+   "kode_bps": "36",
+   "kode_kemendagri": "36",
+   "pulau": "Jawa",
+   "ibukota": "Serang"
+  },
+  {
+   "slug": "bali",
+   "nama": "Bali",
+   "kode_bps": "51",
+   "kode_kemendagri": "51",
+   "pulau": "Bali & Nusa Tenggara",
+   "ibukota": "Denpasar"
+  },
+  {
+   "slug": "nusa-tenggara-barat",
+   "nama": "Nusa Tenggara Barat",
+   "kode_bps": "52",
+   "kode_kemendagri": "52",
+   "pulau": "Bali & Nusa Tenggara",
+   "ibukota": "Mataram"
+  },
+  {
+   "slug": "nusa-tenggara-timur",
+   "nama": "Nusa Tenggara Timur",
+   "kode_bps": "53",
+   "kode_kemendagri": "53",
+   "pulau": "Bali & Nusa Tenggara",
+   "ibukota": "Kupang"
+  },
+  {
+   "slug": "kalimantan-barat",
+   "nama": "Kalimantan Barat",
+   "kode_bps": "61",
+   "kode_kemendagri": "61",
+   "pulau": "Kalimantan",
+   "ibukota": "Pontianak"
+  },
+  {
+   "slug": "kalimantan-tengah",
+   "nama": "Kalimantan Tengah",
+   "kode_bps": "62",
+   "kode_kemendagri": "62",
+   "pulau": "Kalimantan",
+   "ibukota": "Palangka Raya"
+  },
+  {
+   "slug": "kalimantan-selatan",
+   "nama": "Kalimantan Selatan",
+   "kode_bps": "63",
+   "kode_kemendagri": "63",
+   "pulau": "Kalimantan",
+   "ibukota": "Banjarbaru"
+  },
+  {
+   "slug": "kalimantan-timur",
+   "nama": "Kalimantan Timur",
+   "kode_bps": "64",
+   "kode_kemendagri": "64",
+   "pulau": "Kalimantan",
+   "ibukota": "Samarinda"
+  },
+  {
+   "slug": "kalimantan-utara",
+   "nama": "Kalimantan Utara",
+   "kode_bps": "65",
+   "kode_kemendagri": "65",
+   "pulau": "Kalimantan",
+   "ibukota": "Tanjung Selor"
+  },
+  {
+   "slug": "sulawesi-utara",
+   "nama": "Sulawesi Utara",
+   "kode_bps": "71",
+   "kode_kemendagri": "71",
+   "pulau": "Sulawesi",
+   "ibukota": "Manado"
+  },
+  {
+   "slug": "sulawesi-tengah",
+   "nama": "Sulawesi Tengah",
+   "kode_bps": "72",
+   "kode_kemendagri": "72",
+   "pulau": "Sulawesi",
+   "ibukota": "Palu"
+  },
+  {
+   "slug": "sulawesi-selatan",
+   "nama": "Sulawesi Selatan",
+   "kode_bps": "73",
+   "kode_kemendagri": "73",
+   "pulau": "Sulawesi",
+   "ibukota": "Makassar"
+  },
+  {
+   "slug": "sulawesi-tenggara",
+   "nama": "Sulawesi Tenggara",
+   "kode_bps": "74",
+   "kode_kemendagri": "74",
+   "pulau": "Sulawesi",
+   "ibukota": "Kendari"
+  },
+  {
+   "slug": "gorontalo",
+   "nama": "Gorontalo",
+   "kode_bps": "75",
+   "kode_kemendagri": "75",
+   "pulau": "Sulawesi",
+   "ibukota": "Gorontalo"
+  },
+  {
+   "slug": "sulawesi-barat",
+   "nama": "Sulawesi Barat",
+   "kode_bps": "76",
+   "kode_kemendagri": "76",
+   "pulau": "Sulawesi",
+   "ibukota": "Mamuju"
+  },
+  {
+   "slug": "maluku",
+   "nama": "Maluku",
+   "kode_bps": "81",
+   "kode_kemendagri": "81",
+   "pulau": "Maluku",
+   "ibukota": "Ambon"
+  },
+  {
+   "slug": "maluku-utara",
+   "nama": "Maluku Utara",
+   "kode_bps": "82",
+   "kode_kemendagri": "82",
+   "pulau": "Maluku",
+   "ibukota": "Sofifi"
+  },
+  {
+   "slug": "papua-barat",
+   "nama": "Papua Barat",
+   "kode_bps": "91",
+   "kode_kemendagri": "92",
+   "pulau": "Papua",
+   "ibukota": "Manokwari"
+  },
+  {
+   "slug": "papua-barat-daya",
+   "nama": "Papua Barat Daya",
+   "kode_bps": "92",
+   "kode_kemendagri": "96",
+   "pulau": "Papua",
+   "ibukota": "Sorong"
+  },
+  {
+   "slug": "papua",
+   "nama": "Papua",
+   "kode_bps": "94",
+   "kode_kemendagri": "91",
+   "pulau": "Papua",
+   "ibukota": "Jayapura"
+  },
+  {
+   "slug": "papua-selatan",
+   "nama": "Papua Selatan",
+   "kode_bps": "95",
+   "kode_kemendagri": "93",
+   "pulau": "Papua",
+   "ibukota": "Merauke"
+  },
+  {
+   "slug": "papua-tengah",
+   "nama": "Papua Tengah",
+   "kode_bps": "96",
+   "kode_kemendagri": "94",
+   "pulau": "Papua",
+   "ibukota": "Nabire"
+  },
+  {
+   "slug": "papua-pegunungan",
+   "nama": "Papua Pegunungan",
+   "kode_bps": "97",
+   "kode_kemendagri": "95",
+   "pulau": "Papua",
+   "ibukota": "Wamena (Jayawijaya)"
+  }
+ ],
+ "kabupaten": [
+  {
+   "kode": "11.01",
+   "nama": "Kabupaten Aceh Selatan",
+   "jenis": "kabupaten",
+   "provinsi": "aceh"
+  },
+  {
+   "kode": "33.10",
+   "nama": "Kabupaten Klaten",
+   "jenis": "kabupaten",
+   "provinsi": "jawa-tengah"
+  },
+  {
+   "kode": "33.74",
+   "nama": "Kota Semarang",
+   "jenis": "kota",
+   "provinsi": "jawa-tengah"
+  },
+  {
+   "kode": "34.02",
+   "nama": "Kabupaten Bantul",
+   "jenis": "kabupaten",
+   "provinsi": "di-yogyakarta"
+  },
+  {
+   "kode": "34.04",
+   "nama": "Kabupaten Sleman",
+   "jenis": "kabupaten",
+   "provinsi": "di-yogyakarta"
+  },
+  {
+   "kode": "35.07",
+   "nama": "Kabupaten Malang",
+   "jenis": "kabupaten",
+   "provinsi": "jawa-timur"
+  },
+  {
+   "kode": "35.09",
+   "nama": "Kabupaten Jember",
+   "jenis": "kabupaten",
+   "provinsi": "jawa-timur"
+  },
+  {
+   "kode": "35.73",
+   "nama": "Kota Malang",
+   "jenis": "kota",
+   "provinsi": "jawa-timur"
+  },
+  {
+   "kode": "51.02",
+   "nama": "Kabupaten Tabanan",
+   "jenis": "kabupaten",
+   "provinsi": "bali"
+  },
+  {
+   "kode": "51.71",
+   "nama": "Kota Denpasar",
+   "jenis": "kota",
+   "provinsi": "bali"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "nematoda-pelubang-akar",
+  "nama": "Nematoda pelubang akar",
+  "nama_lain": ["nematoda pelubang", "burrowing nematode", "banana root nematode", "toppling disease"],
+  "nama_ilmiah": "Radopholus similis",
+  "penulis_takson": "(Cobb, 1893) Thorne, 1949",
+  "kategori": "penyakit",
+  "golongan": "nematoda",
+  "taksonomi": "Nematoda: Pratylenchidae",
+  "tanaman_inang": ["pisang", "lada"],
+  "inang_lain": "Sangat polifag; di Indonesia juga terdeteksi pada tanaman hias seperti antorium (_Anthurium andreanum_) dan _Dracaena_.",
+  "bagian_diserang": ["akar", "bonggol"],
+  "fase_rentan": "Seluruh umur; pada pisang kerugian terbesar terjadi saat tanaman sudah bertandan dan mudah roboh.",
+  "ringkas": "Cacing mikroskopis yang hidup dan berpindah di dalam akar, meninggalkan luka cokelat kehitaman sehingga pisang mudah roboh dan lada menguning. Menyebar terutama lewat bibit.",
+  "gejala": [
+    "Pada pisang, akar dan permukaan bonggol berbercak cokelat kemerahan sampai hitam; bila akar dibelah tampak luka memanjang di bagian kulit akar.",
+    "Akar busuk dan sedikit sehingga tanaman, terutama yang sedang bertandan, mudah roboh tertiup angin.",
+    "Pertumbuhan pisang terhambat, daun lebih sedikit, tandan kecil, dan masa berbuah lebih lama.",
+    "Pada lada, tanaman menguning, daun layu dan gugur, dan perakaran rusak; bersama nematoda puru akar dan jamur _Fusarium_, nematoda ini menyebabkan penyakit kuning lada.",
+    "Luka akar memudahkan masuknya jamur layu fusarium pada pisang."
+  ],
+  "tanda": "Nematoda sangat kecil dan tidak terlihat dengan mata telanjang; keberadaannya dipastikan dengan mengekstraksi potongan akar lalu memeriksanya di bawah mikroskop.",
+  "bioekologi": "_Radopholus similis_ adalah nematoda endoparasit berpindah: semua stadium hidup dan bergerak di dalam jaringan kulit akar dan bonggol, memakan sel, lalu meninggalkan rongga dan luka yang kemudian membusuk karena serangan jamur dan bakteri. Betina bertelur di dalam akar, dan nematoda keluar ke tanah untuk mencari akar baru bila akar lama rusak. Nematoda ini termasuk sepuluh nematoda parasit tanaman terpenting di dunia (Jones dkk., 2013). Penyebaran jarak jauh terutama melalui bibit anakan, bonggol, setek, dan tanah yang terbawa; di dalam kebun nematoda menyebar lewat air dan tanah. Di Bangka Belitung, penyakit kuning lada disebabkan _Meloidogyne incognita_ dan _R. similis_, dan kebun lada yang sehat memiliki populasi bakteri endofit lebih tinggi daripada kebun yang sakit (Munif & Kristiana, 2012). Di Sumatera Utara, populasi _R. similis_ berkorelasi positif dengan kejadian layu fusarium pisang (Sitepu dkk., 2014).",
+  "faktor_pemicu": [
+    "Bibit anakan, bonggol, atau setek dari kebun terserang",
+    "Penanaman pisang atau lada terus-menerus di lahan yang sama",
+    "Tanah gembur berpasir",
+    "Kebun kurang bahan organik dan kurang terpelihara"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit pisang kultur jaringan atau bibit dari kebun bebas nematoda; untuk lada, gunakan setek dari tanaman induk sehat dan media pembibitan yang bersih.",
+      "Kupas akar dan lapisan luar bonggol bibit anakan pisang sampai tidak tampak lagi jaringan berwarna cokelat sebelum ditanam.",
+      "Bila kebun sudah terserang berat, bongkar tanaman lalu bera atau gilir dengan tanaman bukan inang sebelum menanam kembali.",
+      "Tambahkan bahan organik seperti pupuk kandang atau kompos dan pupuk secara berimbang agar perakaran kuat.",
+      "Pada lada, pelihara penutup tanah; penanaman _Arachis pintoi_ bersama agens hayati memacu pertumbuhan lada dan mengurangi kejadian penyakit kuning (Taufik dkk., 2011)."
+    ],
+    "hayati": [
+      "Fungi mikoriza arbuskula indigenus dari perakaran pisang menekan perkembangbiakan _R. similis_ dan kerusakan pada pisang Ambon Hijau (Jumjunidang, 2009).",
+      "Jamur endofit dan bakteri endofit perakaran berpotensi menekan populasi nematoda pada pisang Barangan dan lada.",
+      "Gunakan agens hayati yang terdaftar dan bermutu, misalnya dari laboratorium agens hayati setempat."
+    ],
+    "mekanis_fisik": [
+      "Bongkar dan musnahkan rumpun pisang atau tanaman lada yang roboh dan rusak berat beserta akarnya.",
+      "Jangan memindahkan tanah dari kebun terserang ke kebun lain, dan bersihkan alat dari tanah."
+    ],
+    "kimia": {
+      "catatan": "Nematisida bukan pilihan utama: mahal, berisiko bagi pengguna dan lingkungan, dan tidak menjangkau nematoda di dalam bibit. Bila diperlukan, gunakan hanya nematisida yang terdaftar untuk tanaman dan sasaran ini sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Fungi mikoriza arbuskula", "Jamur endofit perakaran", "Bakteri endofit"],
+  "status": ["OPT utama pisang dan lada"],
+  "sebaran": "Tercatat di Jawa dan Sumatera (EPPO), antara lain pada pisang di Sumatera Utara dan pada lada di Bangka Belitung.",
+  "terkait": ["nematoda-puru-akar", "layu-fusarium-pisang", "penggerek-bonggol-pisang", "nematoda-luka-akar-kopi"],
+  "halaman_terkait": ["/hortikultura/pisang/", "/perkebunan/lada/", "/budidaya/penyakit-tanaman/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "Dalam Permentan No. 25 Tahun 2020, yang tercantum sebagai OPTK A1 adalah _Radopholus citrophilus_ (sinonim: _R. similis_ ras jeruk); populasi _R. similis_ pada pisang dan lada tidak tercantum sebagai OPTK. Periksa daftar OPTK terbaru dari Badan Karantina Indonesia.",
+  "sumber": [
+    { "judul": "Radopholus similis (RADOSI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RADOSI/distribution" },
+    { "judul": "Top 10 plant-parasitic nematodes in molecular plant pathology", "penerbit": "J.T. Jones, A. Haegeman, E.G.J. Danchin dkk. — Molecular Plant Pathology 14(9): 946–961", "tahun": 2013, "url": "https://doi.org/10.1111/mpp.12057" },
+    { "judul": "Hubungan Bakteri Endofit dan Nematoda Parasit Penyebab Penyakit Kuning pada Tanaman Lada di Provinsi Bangka Belitung", "penerbit": "A. Munif & Kristiana — Jurnal Tanaman Industri dan Penyegar 3(1), Kementerian Pertanian", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185598" },
+    { "judul": "Penyakit Layu Fusarium (Fusarium oxysporum f.sp. cubense) pada Tanaman Pisang (Musa spp.) dan Hubungannya dengan Keberadaan Nematoda Radopholus similis di Lapangan", "penerbit": "F.E. Sitepu, Lisnawita & M.I. Pinem — Jurnal Agroekoteknologi 2(3), Universitas Sumatera Utara", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429336" },
+    { "judul": "Efikasi Isolat Cendawan Mikoriza Arbuskula Indigenous Pisang terhadap Nematoda Radopholus similis pada Pisang Ambon Hijau", "penerbit": "Jumjunidang — Jurnal Hortikultura 19(2)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/184803" },
+    { "judul": "Aplikasi Cendawan Endofit terhadap Perkembangan Populasi Nematoda Radopholus similis pada Pisang Barangan", "penerbit": "Lisnawita, A.R. Tantawi & M.I. Pinem — Jurnal Fitopatologi Indonesia 9(5)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314634" },
+    { "judul": "Agensia hayati dan Arachis pintoi memacu pertumbuhan tanaman lada (Piper nigrum) dan mengurangi kejadian penyakit kuning", "penerbit": "M. Taufik, A. Khaeruni, A. Wahab & Amiruddin — E-Journal Menara Perkebunan 79(2)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/945240" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 25 Tahun 2020 tentang Jenis Organisme Pengganggu Tumbuhan Karantina", "penerbit": "Kementerian Pertanian", "tahun": 2020, "url": "https://peraturan.bpk.go.id/Details/201266/permentan-no-25-tahun-2020" }
+  ],
+  "diperbarui": "2026-11-19"
+}

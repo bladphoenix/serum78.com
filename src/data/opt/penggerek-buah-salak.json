@@ -1,0 +1,57 @@
+{
+  "slug": "penggerek-buah-salak",
+  "nama": "Penggerek buah salak",
+  "nama_lain": ["kumbang moncong salak", "kumbang salak"],
+  "nama_ilmiah": "Omotemnus miniatocrinitus",
+  "penulis_takson": "Chevrolat, 1882",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Dryophthoridae",
+  "tanaman_inang": ["salak"],
+  "inang_lain": "Larvanya berkembang pada pelepah salak yang sudah dipotong dan membusuk.",
+  "bagian_diserang": ["buah (terutama yang luka, pecah, atau terlalu matang)"],
+  "fase_rentan": "Buah yang luka, pecah, terlalu matang, atau mulai busuk menjelang dan saat panen.",
+  "ringkas": "Kumbang moncong yang sering disebut perusak buah salak; kajian UGM menunjukkan larvanya hidup di pelepah membusuk dan imagonya terutama datang ke buah yang luka atau busuk.",
+  "gejala": [
+    "Kumbang berkerumun pada buah salak yang luka, pecah, terlalu matang, atau busuk.",
+    "Buah yang dikunjungi kumbang berlubang dan membusuk lebih cepat.",
+    "Buah normal yang utuh jarang diserang karena kulitnya bersisik tajam, keras, dan tebal.",
+    "Larva ditemukan di dalam tumpukan atau cacahan pelepah salak yang membusuk, bukan di dalam buah sehat."
+  ],
+  "tanda": "Kumbang moncong yang berkerumun pada buah salak yang luka, pecah, atau busuk; larva putih tak berkaki hidup di dalam cacahan pelepah yang membusuk.",
+  "bioekologi": "Kajian Universitas Gadjah Mada (Wisastra dkk. 2017) menemukan larva _O. miniatocrinitus_ tidak dapat menyelesaikan siklus hidupnya pada daging dan kulit buah salak: larva memang makan dan berganti kulit, tetapi kemudian aktivitas makannya menurun, tubuhnya berkerut, lalu mati. Sebaliknya, larva yang dipelihara pada cacahan pelepah salak yang membusuk berkembang sampai menjadi imago; larva membuat kokon dari serat pelepah dan berkepompong di dalamnya. Imago lebih bertahan hidup dan lebih banyak ditemukan pada buah yang dilukai daripada buah normal; buah normal baru didatangi setelah terlalu matang atau busuk. Karena itu peneliti menilai kumbang ini lebih berperan sebagai serangga saprofag (pemakan dan pengurai bahan busuk) daripada sebagai hama penting. Survei di Tapanuli Selatan juga mencatat banyak kumbang yang diidentifikasi sebagai _Omotemnus_ sp. pada bunga jantan dan bunga betina salak, tetapi kerusakan bunga tidak dilaporkan.",
+  "faktor_pemicu": [
+    "Buah luka, pecah, atau terlambat dipanen",
+    "Tumpukan pelepah hasil pangkasan yang membusuk di dekat rumpun berbuah",
+    "Buah busuk yang dibiarkan di rumpun atau di tanah"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Panen tepat waktu dan hindari melukai buah saat perawatan dan panen.",
+      "Buang buah busuk, pecah, atau terlalu matang dari rumpun dan dari permukaan tanah.",
+      "Tumpuk pelepah hasil pangkasan jauh dari tandan buah atau olah menjadi kompos; pelepah membusuk adalah tempat larva berkembang.",
+      "Jaga sanitasi kebun dan sirkulasi udara di rumpun agar buah tidak cepat busuk."
+    ],
+    "mekanis_fisik": [
+      "Bungkus tandan buah bila banyak buah rusak didatangi kumbang.",
+      "Kumpulkan kumbang yang berkerumun pada buah busuk, lalu musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Karena kumbang ini terutama datang ke buah yang sudah rusak, insektisida umumnya tidak diperlukan; utamakan panen tepat waktu dan sanitasi. Bila buah sehat ikut rusak dan penyebabnya sudah dipastikan, gunakan insektisida yang terdaftar untuk tanaman salak sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["Hama sekunder salak"],
+  "sebaran": "Dilaporkan di sentra salak di Indonesia, antara lain di Jawa dan Tapanuli Selatan (Sumatera Utara).",
+  "terkait": ["penggerek-bonggol-pisang", "kumbang-sagu"],
+  "halaman_terkait": ["/hortikultura/salak/"],
+  "catatan": "Pustaka lama (Tjahjadi 1989) menyebut kumbang ini sebagai hama salak, sedangkan pedoman Direktorat Perlindungan Hortikultura (2014) mencatat larvanya hidup di pelepah yang membusuk. Bila buah salak yang sehat berlubang, periksa penyebab lain: survei di Tapanuli Selatan menemukan kumbang moncong _Protocerius_ sp. yang melubangi buah hingga busuk.",
+  "sumber": [
+    { "judul": "Confirmation on status of Omotemnus miniatocrinitus Chevrolat (Coleoptera: Dryophthoridae) in snakefruit growing areas (Wisastra, Martono & Suputa)", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 21(2): 135–138, Universitas Gadjah Mada", "tahun": 2017, "url": "https://doi.org/10.22146/jpti.24235", "catatan": "Larva berkembang pada cacahan pelepah membusuk, tidak pada buah; imago lebih menyukai buah luka; disimpulkan lebih berperan sebagai saprofag" },
+    { "judul": "Pedoman Pengelolaan OPT Ramah Lingkungan pada Tanaman Salak (Abdurahim, Saptayanti & Octavia)", "penerbit": "Direktorat Perlindungan Hortikultura, Direktorat Jenderal Hortikultura, Jakarta", "tahun": 2014 },
+    { "judul": "Inventarisasi serangga yang berpotensi hama pada tanaman salak (Salacca sumatrana Becc.) di Kabupaten Tapanuli Selatan (Tanjung)", "penerbit": "Jurnal Education and Development 9(2): 307–309, Institut Pendidikan Tapanuli Selatan", "tahun": 2021, "url": "https://journal.ipts.ac.id/index.php/ED/article/download/2550/1502", "catatan": "Omotemnus sp. banyak di bunga salak; Protocerius sp. melubangi buah" }
+  ],
+  "diperbarui": "2026-11-19"
+}

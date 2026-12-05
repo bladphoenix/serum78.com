@@ -1,0 +1,7 @@
+[
+  { "slug": "urea", "nama": "Urea", "nama_lain": ["Pupuk N"], "jenis": "anorganik-tunggal", "kandungan": { "N": 46 }, "halaman": "/pupuk/urea/" },
+  { "slug": "sp-36", "nama": "SP-36", "jenis": "anorganik-tunggal", "kandungan": { "P2O5": 36, "S": 5 }, "halaman": "/pupuk/sp-36/" },
+  { "slug": "kcl", "nama": "KCl", "nama_lain": ["MOP"], "jenis": "anorganik-tunggal", "kandungan": { "K2O": 60 }, "halaman": "/pupuk/kcl/" },
+  { "slug": "npk-phonska", "nama": "NPK Phonska 15-15-15", "jenis": "anorganik-majemuk", "kandungan": { "N": 15, "P2O5": 15, "K2O": 15, "S": 10 }, "halaman": "/pupuk/npk-majemuk/" },
+  { "slug": "pupuk-kandang", "nama": "Pupuk kandang", "jenis": "organik", "kandungan": { "N": [1, 2], "C_organik": [15, 25] }, "halaman": "/pupuk/pupuk-kandang/" }
+]

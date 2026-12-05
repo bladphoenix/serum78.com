@@ -1,0 +1,74 @@
+{
+  "slug": "penggerek-batang-jagung",
+  "nama": "Penggerek batang jagung",
+  "nama_lain": ["penggerek batang jagung Asia", "Asian corn borer"],
+  "nama_ilmiah": "Ostrinia furnacalis",
+  "penulis_takson": "(Guenée, 1854)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["jagung", "sorgum"],
+  "inang_lain": "Terutama jagung; sorgum dan serealia lain juga diserang.",
+  "bagian_diserang": ["daun", "batang", "malai (bunga jantan)", "tongkol"],
+  "fase_rentan": "Sejak fase vegetatif, saat larva muda makan di corong daun, sampai pengisian biji; serangan meningkat saat malai dan rambut tongkol muncul.",
+  "ringkas": "Ulat penggerek yang melubangi daun muda, batang, tangkai malai, dan tongkol jagung; batang dan malai mudah patah. Tiap tambahan satu larva per tanaman menurunkan bobot biji 3,8–4,9%.",
+  "gejala": [
+    "Daun muda berlubang-lubang kecil berderet melintang, bekas gerekan larva saat daun masih menggulung di corong.",
+    "Lubang gerekan pada batang dan tangkai malai disertai kotoran seperti serbuk gergaji.",
+    "Tangkai malai (bunga jantan) dan batang di atas tongkol patah.",
+    "Tongkol digerek dan biji rusak; tongkol kecil dan ringan.",
+    "Bila batang dibelah, tampak lorong gerekan berisi larva."
+  ],
+  "tanda": "Kelompok telur pipih bersusun seperti sisik ikan di permukaan bawah daun, putih kekuningan lalu tampak bintik hitam (kepala larva) menjelang menetas. Larva krem kecokelatan dengan bintik-bintik gelap dan kepala cokelat gelap. Ngengat kuning kecokelatan, aktif malam hari dan tertarik cahaya lampu.",
+  "bioekologi": "Ngengat meletakkan telur berkelompok di permukaan bawah daun. Larva muda makan di dalam gulungan daun pucuk, kemudian menggerek tangkai malai, batang, dan tongkol, lalu berkepompong di dalam lorong gerekan. Dalam satu musim tanam terjadi beberapa generasi sehingga populasi meningkat menjelang fase generatif. Dalam percobaan di Indonesia, setiap tambahan satu larva per tanaman menurunkan bobot biji 4,94%, 4,56%, dan 3,76% bila infestasi terjadi pada fase V10, R1, dan R2 (Subiadi dkk., 2014). Larva dan kepompong dapat bertahan pada sisa batang jagung setelah panen.",
+  "faktor_pemicu": [
+    "Tanam tidak serempak dan jagung ditanam beruntun sepanjang tahun",
+    "Sisa batang jagung dibiarkan di lahan setelah panen",
+    "Penyemprotan insektisida yang mematikan parasitoid telur dan predator"
+  ],
+  "ambang": {
+    "teks": "Aras kerusakan ekonomi (AKE) berkisar dari 0,31 larva per tanaman (fase V10, biaya pengendalian rendah dan harga hasil tinggi) sampai 1,24 larva per tanaman (fase R2, biaya pengendalian tinggi dan harga hasil rendah). Tindakan perlu diambil sebelum populasi mencapai AKE, sebaiknya saat larva masih di corong daun.",
+    "sumber": "Subiadi, Trisyono dan Martono (2014), Jurnal Entomologi Indonesia 11(1)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan.",
+      "Gilir dengan tanaman bukan serealia, misalnya kacang-kacangan.",
+      "Musnahkan atau cacah sisa batang jagung setelah panen agar larva dan kepompong yang tersisa mati.",
+      "Pupuk berimbang agar tanaman tumbuh kuat."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid telur _Trichogramma_ spp. dan predator seperti cocopet (_Euborellia annulata_) dan laba-laba.",
+      "Bioinsektisida _Bacillus thuringiensis_ efektif terhadap larva muda sebelum masuk ke batang; dalam uji laboratorium di Bogor, formulasi Bt var. _kurstaki_ lebih beracun terhadap larva penggerek batang jagung daripada var. _aizawai_ (Harnoto, 2005).",
+      "Jamur entomopatogen _Beauveria bassiana_ dapat menginfeksi larva."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan kelompok telur di bawah daun serta larva saat pengamatan rutin.",
+      "Potong dan musnahkan malai atau batang yang terserang setelah penyerbukan selesai.",
+      "Gunakan lampu perangkap untuk memantau kedatangan ngengat."
+    ],
+    "kimia": {
+      "catatan": "Bila populasi larva mendekati aras kerusakan ekonomi, gunakan insektisida terdaftar untuk penggerek batang jagung saat larva masih di corong daun, karena larva di dalam batang sulit dijangkau. Ikuti dosis label, gilir kelompok cara kerja (IRAC), dan lindungi parasitoid telur dengan tidak menyemprot tanpa dasar pengamatan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Parasitoid telur _Trichogramma_ spp.",
+    "Cocopet _Euborellia annulata_ (predator)",
+    "_Bacillus thuringiensis_ (bakteri patogen serangga)",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT utama jagung"],
+  "sebaran": "Seluruh sentra jagung Indonesia.",
+  "terkait": ["ulat-grayak-jagung", "ulat-buah", "lalat-bibit", "penggerek-batang-tebu"],
+  "halaman_terkait": ["/pangan/jagung/", "/pangan/sorgum/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Aras kerusakan ekonomi (AKE) larva Ostrinia furnacalis (Lepidoptera: Crambidae) pada tiga fase pertumbuhan tanaman jagung (Subiadi, Y.A. Trisyono, E. Martono)", "penerbit": "Jurnal Entomologi Indonesia 11(1)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944708" },
+    { "judul": "Pola sebaran kelompok telur Ostrinia furnacalis Guenée (Lepidoptera: Crambidae) pada lahan jagung (Y.F. da-Lopez, Y.A. Trisyono, Witjaksono, Subiadi)", "penerbit": "Jurnal Entomologi Indonesia 11(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944614" },
+    { "judul": "Pengaruh Bacillus thuringiensis terhadap penggerek batang jagung Ostrinia furnacalis (Lep. Pyralidae) (Harnoto)", "penerbit": "Jurnal Entomologi Indonesia 2(2)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944471" },
+    { "judul": "The Pests of Crops in Indonesia (L.G.E. Kalshoven, direvisi P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

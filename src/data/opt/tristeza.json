@@ -1,0 +1,64 @@
+{
+  "slug": "tristeza",
+  "nama": "Tristeza",
+  "nama_lain": ["virus tristeza jeruk", "CTV", "citrus tristeza", "quick decline", "stem pitting"],
+  "nama_ilmiah": "Closterovirus (Citrus tristeza virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Closterovirus (Closteroviridae)",
+  "tanaman_inang": ["jeruk"],
+  "inang_lain": "Hanya beberapa jenis dalam suku jeruk-jerukan (Rutaceae), termasuk jeruk nipis, pamelo, jeruk manis, keprok, dan tanaman batang bawah jeruk.",
+  "bagian_diserang": ["pembuluh tapis (floem)", "batang", "daun", "buah"],
+  "fase_rentan": "Sejak bibit; tanaman muda yang tertular strain ganas paling cepat merosot.",
+  "ringkas": "Penyakit virus jeruk yang ditularkan kutu daun dan mata tempel: pohon kerdil, daun menguning, tulang daun menggabus, kayu batang berlekuk-lekuk, buah kecil. Kuncinya bibit bebas virus berlabel.",
+  "gejala": [
+    "Tulang daun muda tampak bening (vein clearing), daun mencekung, dan tulang daun menebal seperti gabus (vein corking).",
+    "Kayu batang dan cabang berlekuk-lekuk atau beralur halus (stem pitting), terlihat bila kulitnya dikupas.",
+    "Pohon kerdil, daun menguning, ranting mati, dan buah kecil sehingga hasil terus menurun.",
+    "Pada kombinasi batang atas dan batang bawah yang peka, pohon dapat merosot cepat lalu mati (quick decline)."
+  ],
+  "tanda": "Tidak tampak tanda virus; infeksi dipastikan dengan uji serologi (ELISA), PCR, atau tanaman indikator. Kutu daun penular dapat terlihat pada tunas muda.",
+  "bioekologi": "Virus hidup di pembuluh tapis (floem) dan hanya menginfeksi beberapa jenis Rutaceae. Penularan jarak jauh terutama melalui mata tempel atau bibit dari pohon induk yang sakit; di kebun virus ditularkan beberapa jenis kutu daun secara semipersisten, terutama kutu daun cokelat jeruk (_Toxoptera citricida_) dan kutu daun kapas (_Aphis gossypii_). Virus tidak menular melalui biji. Strainnya beragam, dari lemah sampai ganas, dan menimbulkan tiga sindrom: tristeza yang mematikan pohon di atas batang bawah peka, stem pitting yang menurunkan pertumbuhan dan hasil, serta seedling yellows; pengendaliannya bertumpu pada karantina, sertifikasi mata tempel, pemusnahan pohon sakit, batang bawah toleran, dan proteksi silang dengan strain lemah (Moreno dkk., 2008). Di Indonesia virus ini dilaporkan dari banyak sentra jeruk; di Balitjestro, masa inkubasinya pada calon varietas jeruk tanpa biji 3–5 minggu bergantung strain (Dwiastuti & Widyaningsih, 2016). Perbanyakan melalui embriogenesis somatik efektif membebaskan bibit dari CVPD tetapi kurang efektif untuk virus ini (Widyaningsih dkk., 2013).",
+  "faktor_pemicu": [
+    "Bibit atau mata tempel dari pohon induk yang tidak diuji bebas virus",
+    "Populasi kutu daun tinggi saat tanaman bertunas",
+    "Batang bawah atau varietas yang peka terhadap strain setempat",
+    "Pohon sakit dibiarkan di kebun sebagai sumber virus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit jeruk berlabel bebas penyakit dari penangkar resmi yang mata tempelnya berasal dari pohon induk teruji.",
+      "Gunakan batang bawah yang toleran tristeza sesuai anjuran Balitjestro atau dinas setempat.",
+      "Proteksi silang dengan strain lemah dipakai di beberapa negara dan hanya boleh dilakukan dengan bahan dari lembaga penelitian.",
+      "Kendalikan kutu daun pada masa bertunas dan lestarikan musuh alaminya."
+    ],
+    "hayati": [
+      "Lestarikan predator kutu daun seperti kumbang koksi, larva lalat Syrphidae, dan larva Chrysopidae, serta tawon parasitoid kutu daun.",
+      "Rizobakteri pemacu pertumbuhan tanaman diteliti untuk meningkatkan ketahanan bibit jeruk nipis terhadap virus ini."
+    ],
+    "mekanis_fisik": [
+      "Bongkar dan musnahkan pohon yang bergejala berat atau terbukti terinfeksi strain ganas, lalu ganti dengan bibit sehat.",
+      "Pangkas tunas air yang tidak diperlukan karena tunas muda menarik kutu daun."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan dengan pestisida. Insektisida terhadap kutu daun hanya membantu menekan penularan; gunakan produk yang terdaftar untuk kutu daun pada jeruk sesuai label dan rotasi kelompok cara kerja (IRAC). Andalkan bibit bebas virus dan batang bawah toleran.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun, terutama kutu daun cokelat jeruk (_Toxoptera citricida_) dan kutu daun kapas (_Aphis gossypii_), secara semipersisten; juga terbawa mata tempel dan bibit dari pohon sakit.",
+  "musuh_alami": ["Kumbang koksi pemangsa kutu daun", "Larva lalat Syrphidae", "Larva Chrysopidae", "Tawon parasitoid kutu daun (Braconidae: Aphidiinae)"],
+  "status": ["OPT penting jeruk"],
+  "sebaran": "Dilaporkan dari berbagai sentra jeruk Indonesia; EPPO mencatatnya di Jawa dan Nusa Tenggara. Di Balitjestro virus ini antara lain terdeteksi pada keprok Kinnow, Siam Kintamani, dan jeruk nipis (Widyaningsih dkk., 2013).",
+  "terkait": ["cvpd", "kutu-loncat-jeruk", "kutu-daun-kapas", "penyakit-diplodia"],
+  "halaman_terkait": ["/hortikultura/jeruk/", "/budidaya/perbanyakan-vegetatif/", "/budidaya/benih-dan-varietas/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Closterovirus tristezae_.",
+  "sumber": [
+    { "judul": "Citrus tristeza virus: a pathogen that changed the course of the citrus industry", "penerbit": "P. Moreno, S. Ambrós, M.R. Albiach-Martí, J. Guerri & L. Peña — Molecular Plant Pathology 9(2): 251–268", "tahun": 2008, "url": "https://doi.org/10.1111/j.1364-3703.2007.00455.x" },
+    { "judul": "Ketahanan Aksesi Jeruk Seedles terhadap Tiga Strain Virus Tristeza Jeruk", "penerbit": "M.E. Dwiastuti & S. Widyaningsih — Jurnal Hortikultura 26(2), Balitjestro", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/592643" },
+    { "judul": "Keefektifan Eliminasi Penyakit Sistemik (Huanglongbing dan Citrus Tristeza Virus) pada Jeruk dengan Embriogenesis Somatik", "penerbit": "S. Widyaningsih, F. Yulianti & N.F. Devy — Jurnal Hortikultura 23(2), Balitjestro", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/453628" },
+    { "judul": "Closterovirus tristezae (CTV000)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CTV000" },
+    { "judul": "Induction of Resistance of Lime Citrus aurantifolia Seedlings Using Plant Growth Promoting Rhizobacteria to Citrus Tristeza Virus and Plant Growth", "penerbit": "N.S. Rasyada & M. Martosudiro — Journal of Tropical Plant Protection 6(2)", "tahun": 2025, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5300909" }
+  ],
+  "diperbarui": "2026-11-19"
+}

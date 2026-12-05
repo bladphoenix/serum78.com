@@ -1,0 +1,111 @@
+[
+  {
+    "slug": "tanah",
+    "title": "Tanah",
+    "short": "Jenis tanah, sifat, uji tanah, lahan khusus",
+    "description": "Jenis-jenis tanah di Indonesia, sifat fisik, kimia, dan biologi tanah, cara uji tanah, pengapuran, lahan gambut, rawa, lahan kering, serta konservasi tanah dan air.",
+    "icon": "tanah",
+    "order": 1,
+    "groups": ["Mengenal Tanah", "Jenis Tanah Indonesia", "Sifat & Kesuburan Tanah", "Uji Tanah", "Lahan Khusus", "Konservasi & Kesesuaian Lahan"]
+  },
+  {
+    "slug": "hara",
+    "title": "Unsur Hara",
+    "short": "17 unsur hara esensial dan gejala kekurangannya",
+    "description": "Unsur hara makro dan mikro yang dibutuhkan tanaman: fungsi, bentuk yang diserap, gejala kekurangan dan kelebihan, serta sumber pupuknya.",
+    "icon": "hara",
+    "order": 2,
+    "groups": ["Dasar", "Hara Makro Primer", "Hara Makro Sekunder", "Hara Mikro", "Hara Bermanfaat", "Diagnosis"]
+  },
+  {
+    "slug": "pupuk",
+    "title": "Pupuk",
+    "short": "Anorganik, organik, hayati, dosis, dan subsidi",
+    "description": "Jenis pupuk anorganik, organik, dan hayati beserta kandungan haranya, cara membuat pupuk organik, prinsip pemupukan, cara menghitung dosis, dan ketentuan pupuk bersubsidi.",
+    "icon": "pupuk",
+    "order": 3,
+    "groups": ["Prinsip Pemupukan", "Pupuk Tunggal", "Pupuk Majemuk", "Pembenah & Kapur", "Pupuk Mikro & Daun", "Pupuk Organik", "Pupuk Hayati", "Kebijakan Pupuk"]
+  },
+  {
+    "slug": "pangan",
+    "title": "Tanaman Pangan",
+    "short": "Padi, jagung, kedelai, kacang, umbi",
+    "description": "Budidaya tanaman pangan dari benih sampai panen: padi, jagung, kedelai, kacang tanah, kacang hijau, ubi kayu, ubi jalar, sorgum, porang, dan lainnya, lengkap dengan hitungan per meter persegi.",
+    "icon": "pangan",
+    "order": 4,
+    "groups": ["Padi", "Serealia", "Kacang-kacangan", "Umbi-umbian"]
+  },
+  {
+    "slug": "hortikultura",
+    "title": "Hortikultura",
+    "short": "Sayuran, buah, tanaman obat",
+    "description": "Budidaya sayuran, buah-buahan, dan tanaman obat (biofarmaka): syarat tumbuh, jarak tanam, pemupukan, hama penyakit, dan panen.",
+    "icon": "horti",
+    "order": 5,
+    "groups": ["Sayuran Buah", "Sayuran Umbi & Lapis", "Sayuran Daun", "Kacang Sayur", "Buah-buahan", "Tanaman Obat"]
+  },
+  {
+    "slug": "perkebunan",
+    "title": "Perkebunan",
+    "short": "Sawit, karet, kopi, kakao, teh, rempah",
+    "description": "Budidaya tanaman perkebunan: kelapa sawit, karet, kelapa, kopi, kakao, teh, tebu, cengkeh, lada, pala, dan tanaman atsiri, mulai pembibitan sampai panen.",
+    "icon": "kebun",
+    "order": 6,
+    "groups": ["Tanaman Industri", "Penyegar", "Rempah", "Atsiri & Lainnya"]
+  },
+  {
+    "slug": "kehutanan",
+    "title": "Kehutanan",
+    "short": "Silvikultur, jenis pohon, agroforestri",
+    "description": "Silvikultur dan persemaian, jenis-jenis pohon hutan tanaman, pengukuran pohon, agroforestri, perhutanan sosial, hasil hutan bukan kayu, rehabilitasi, dan regulasi kehutanan.",
+    "icon": "hutan",
+    "order": 7,
+    "groups": ["Dasar Kehutanan", "Silvikultur", "Jenis Pohon", "Pengelolaan & Pengukuran", "Hutan & Masyarakat", "Perlindungan & Regulasi"]
+  },
+  {
+    "slug": "budidaya",
+    "title": "Budidaya & Proses",
+    "short": "Olah tanah, tanam, air, hama, panen",
+    "description": "Alur proses budidaya lengkap: olah tanah, benih, pembibitan, jarak tanam, irigasi, pengendalian hama terpadu, pestisida, gulma, panen, pascapanen, mekanisasi, iklim, kalender tanam, hingga analisis usaha tani.",
+    "icon": "budidaya",
+    "order": 8,
+    "groups": ["Alur Budidaya", "Lahan & Benih", "Penanaman", "Air & Iklim", "Hama, Penyakit & Gulma", "Panen & Pascapanen", "Sistem Pertanian", "Usaha Tani & Kelembagaan"]
+  },
+  {
+    "slug": "opt",
+    "title": "Hama, Penyakit & Gulma (OPT)",
+    "short": "Organisme pengganggu semua tanaman",
+    "description": "Basis data organisme pengganggu tanaman (OPT) untuk tanaman pangan, hortikultura, perkebunan, dan kehutanan: gejala, cara mengenali, siklus hidup, ambang pengendalian, serta pengendalian terpadu (budidaya, hayati, mekanis, dan kimia sebagai pilihan terakhir).",
+    "icon": "hama",
+    "order": 8.5,
+    "groups": ["Dasar OPT", "Pengamatan & Ambang", "Pengendalian", "Regulasi & Karantina"]
+  },
+  {
+    "slug": "riset",
+    "title": "Riset & Metodologi",
+    "short": "Metode penelitian dan sumber data",
+    "description": "Metode penelitian pertanian: rancangan percobaan, ubinan, survei, analisis data, dan sumber data resmi pertanian, perkebunan, serta kehutanan Indonesia.",
+    "icon": "riset",
+    "order": 9,
+    "groups": ["Metode Penelitian", "Analisis Data", "Sumber Data"]
+  },
+  {
+    "slug": "kalkulator",
+    "title": "Kalkulator",
+    "short": "Hitung bibit, pupuk, kapur, hasil, biaya",
+    "description": "Kalkulator pertanian: jumlah bibit per luas, kebutuhan pupuk, konversi hara, kebutuhan kapur, status kesuburan tanah, intensitas serangan hama dan penyakit, produktivitas ubinan, kadar air, analisis usaha tani, kebutuhan bibit pohon, dan volume kayu.",
+    "icon": "kalkulator",
+    "order": 10,
+    "groups": ["Tanam, Bibit & Air", "Pupuk & Tanah", "Hama & Penyakit", "Panen & Hasil", "Usaha Tani", "Kehutanan", "Konversi"]
+  },
+  {
+    "slug": "halaman",
+    "title": "Informasi",
+    "short": "Tentang, privasi, syarat",
+    "description": "Informasi tentang situs, kebijakan privasi, dan syarat penggunaan.",
+    "icon": "info",
+    "order": 99,
+    "hidden": true,
+    "groups": ["Informasi"]
+  }
+]

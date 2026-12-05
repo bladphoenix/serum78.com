@@ -1,0 +1,69 @@
+{
+  "slug": "nematoda-sista-kentang",
+  "nama": "Nematoda sista kentang",
+  "nama_lain": ["nematoda sista kuning", "NSK", "nematoda sista emas", "golden nematode", "potato cyst nematode", "PCN"],
+  "nama_ilmiah": "Globodera rostochiensis",
+  "penulis_takson": "(Wollenweber, 1923) Behrens, 1975",
+  "kategori": "penyakit",
+  "golongan": "nematoda",
+  "taksonomi": "Nematoda: Heteroderidae",
+  "tanaman_inang": ["kentang"],
+  "inang_lain": "Tanaman Solanaceae lain seperti tomat, terung, dan leunca (_Solanum nigrum_), beberapa _Solanum_ liar, serta kecubung (_Datura stramonium_).",
+  "bagian_diserang": ["akar", "umbi"],
+  "fase_rentan": "Sejak tanam; serangan pada awal pertumbuhan paling menurunkan jumlah dan ukuran umbi.",
+  "ringkas": "Nematoda karantina yang betinanya menempel di akar kentang lalu menjadi sista berisi telur yang bertahan bertahun-tahun di tanah; tanaman kerdil berkelompok dan umbi kecil.",
+  "gejala": [
+    "Tanaman kerdil dan menguning berkelompok membentuk petak-petak (spot) di pertanaman.",
+    "Daun layu pada siang hari dan cepat mengering; tanaman tampak kekurangan air dan hara.",
+    "Akar banyak bercabang tetapi lemah; pada akar menempel bintik bulat kecil berwarna putih yang kemudian berubah kuning keemasan, lalu cokelat (sista).",
+    "Umbi sedikit dan kecil sehingga hasil turun."
+  ],
+  "tanda": "Betina dan sista bulat seukuran kepala jarum pentul menempel pada akar; sista yang matang berwarna cokelat dan mudah lepas ke tanah. Sista asal Batu berukuran panjang sekitar 0,5–1 mm dan lebar 0,4–0,7 mm (Mulyadi dkk., 2003).",
+  "bioekologi": "Larva instar kedua menetas dari telur di dalam sista, terutama bila terangsang zat yang dikeluarkan akar kentang, lalu masuk ke akar dan menetap di dekat pembuluh. Betina membengkak sampai tubuhnya menyembul di permukaan akar; setelah mati kulitnya mengeras menjadi sista berisi ratusan telur yang dapat bertahan bertahun-tahun di tanah tanpa tanaman inang. Sista menyebar melalui tanah yang menempel pada umbi bibit, alat, kendaraan, alas kaki, dan karung, serta terbawa air dan angin. Di Indonesia nematoda ini pertama kali diidentifikasi pada kentang di Kecamatan Bumiaji, Batu, Jawa Timur, pada ketinggian sekitar 1.200–1.800 m dpl, berawal dari informasi Direktorat Perlindungan Hortikultura tentang serangan pada kentang (Mulyadi dkk., 2003). Populasi Indonesia berkembang paling baik pada 15–21 °C; penetasan dan perkembangannya menurun di bawah 15 °C atau di atas 21 °C (Lisnawita dkk., 2010). Varietas Granola, Margahayu, dan Cipanas sama-sama terinfeksi pada suhu 20 dan 30 °C (Nurjanah dkk., 2016). Populasi dari Jawa Tengah tergolong patotipe Ro1, sedangkan tiga populasi dari Jawa Timur merupakan patotipe baru (Lisnawita dkk., 2013).",
+  "faktor_pemicu": [
+    "Umbi bibit dari daerah tertular atau tanpa sertifikat",
+    "Penanaman kentang terus-menerus di lahan yang sama",
+    "Tanah dan alat yang terbawa dari lahan terserang",
+    "Suhu sejuk dataran tinggi yang sesuai untuk perkembangan nematoda"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit bersertifikat yang diproduksi di lahan bebas nematoda sista kentang; jangan membeli bibit asalan dari daerah tertular.",
+      "Gilir kentang dengan tanaman bukan Solanaceae, misalnya kubis, wortel, bawang daun, atau jagung, selama beberapa musim.",
+      "Cegah perpindahan tanah: bersihkan umbi, karung, alat, roda kendaraan, dan alas kaki sebelum keluar dari lahan terserang.",
+      "Tanam varietas yang tahan terhadap patotipe setempat bila tersedia; varietas Granola, Margahayu, dan Cipanas dapat terinfeksi.",
+      "Laporkan dugaan serangan di daerah baru kepada POPT atau petugas karantina, karena nematoda ini termasuk OPT karantina."
+    ],
+    "hayati": [
+      "Bakteri endofit dan aktinomisetes kitinolitik sedang diteliti di Indonesia sebagai agens pengendali hayati nematoda sista kentang.",
+      "Tambahkan bahan organik untuk mendorong mikroba antagonis di tanah."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman pada spot terserang beserta akar dan tanah yang menempel, masukkan ke karung, dan musnahkan; jangan dibuang ke saluran air.",
+      "Pisahkan umbi hasil panen dari lahan terserang agar tidak dipakai sebagai bibit."
+    ],
+    "kimia": {
+      "catatan": "Nematisida tidak dapat menghilangkan sista dari tanah dan berisiko bagi pengguna serta lingkungan. Bila diperlukan, gunakan hanya produk yang terdaftar untuk nematoda sista pada kentang sesuai label; kunci pengendaliannya adalah bibit bebas nematoda, rotasi, dan pencegahan perpindahan tanah.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Bakteri endofit", "Aktinomisetes kitinolitik"],
+  "status": ["OPT utama kentang", "OPTK A2"],
+  "sebaran": "Pertama kali teridentifikasi di Batu, Jawa Timur, kemudian dilaporkan di sentra kentang Jawa Barat, Jawa Tengah (antara lain Banjarnegara), dan Jawa Timur. EPPO juga mencatatnya di Sumatera dan Sulawesi.",
+  "terkait": ["nematoda-puru-akar", "virus-daun-menggulung-kentang", "busuk-daun-kentang", "layu-bakteri"],
+  "halaman_terkait": ["/hortikultura/kentang/", "/opt/opt-karantina/", "/budidaya/benih-dan-varietas/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Tercantum sebagai OPTK A2 golongan I dalam Permentan No. 25 Tahun 2020, dengan media pembawa bibit, umbi, tanah, dan media tanam yang melekat pada tanaman. Daftar OPTK kini ditetapkan Badan Karantina Indonesia; periksa versi terbarunya. Kerabatnya, _G. pallida_, tercantum sebagai OPTK A1.",
+  "sumber": [
+    { "judul": "Identifikasi Nematoda Sista Kuning (Globodera rostochiensis) pada Kentang di Batu, Jawa Timur", "penerbit": "Mulyadi, B. Rahayu T.P., B. Triman & S. Indarti — Jurnal Perlindungan Tanaman Indonesia 9(1), Universitas Gadjah Mada", "tahun": 2003, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515215" },
+    { "judul": "Pengaruh Temperatur terhadap Perkembangan Nematoda Sista Kentang (Globodera spp.) Indonesia", "penerbit": "Lisnawita, M.S. Sinaga, Supramana & G. Suastika — Jurnal Hama dan Penyakit Tumbuhan Tropika 10(1)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/481916" },
+    { "judul": "Identifikasi Patotipe Globodera rostochiensis Menggunakan Klon Diferensial", "penerbit": "Lisnawita, Supramana & G. Suastika — Jurnal Hama dan Penyakit Tumbuhan Tropika 13(2)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482032" },
+    { "judul": "The Effect of Temperature, Potato Varieties, and the Origin of Cyst on the Reproductive Biology of Globodera rostochiensis", "penerbit": "Nurjanah, Y.A. Trisyono, S. Indarti & S. Hartono — Jurnal Perlindungan Tanaman Indonesia 20(2)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515391" },
+    { "judul": "Serangan Nematoda Sista Kuning (Globodera rostochiensis) pada Tanaman Kentang di Kabupaten Banjarnegara", "penerbit": "A. Manan — Jurnal Pembangunan Pedesaan 5(3)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/308258" },
+    { "judul": "Aktinomisetes Khitinolitik dan Proteolitik sebagai Agen Pengendalian Hayati Nematoda Sista Kuning (Globodera rostochiensis)", "penerbit": "A.J. Nugroho — Widyariset 13(2)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/351376" },
+    { "judul": "Globodera rostochiensis (HETDRO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/HETDRO/distribution" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 25 Tahun 2020 tentang Jenis Organisme Pengganggu Tumbuhan Karantina", "penerbit": "Kementerian Pertanian", "tahun": 2020, "url": "https://peraturan.bpk.go.id/Details/201266/permentan-no-25-tahun-2020" }
+  ],
+  "diperbarui": "2026-11-19"
+}

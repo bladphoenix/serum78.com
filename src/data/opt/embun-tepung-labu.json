@@ -1,0 +1,60 @@
+{
+  "slug": "embun-tepung-labu",
+  "nama": "Embun tepung labu-labuan",
+  "nama_lain": ["embun tepung melon", "embun tepung mentimun", "powdery mildew", "cucurbit powdery mildew"],
+  "nama_ilmiah": "Podosphaera xanthii",
+  "penulis_takson": "(Castagne) U. Braun & Shishkoff, 2000",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Erysiphaceae",
+  "tanaman_inang": ["melon", "mentimun"],
+  "inang_lain": "Hampir semua labu-labuan, seperti labu kuning, zukini, blewah, pare, dan oyong, serta beberapa gulma; di Indonesia juga ditemukan pada babadotan (_Ageratum conyzoides_).",
+  "bagian_diserang": ["daun", "tangkai daun", "batang"],
+  "fase_rentan": "Mulai berbunga sampai pembesaran buah, saat tajuk rimbun dan daun tua ternaungi.",
+  "ringkas": "Penyakit jamur yang menutupi daun melon dan mentimun dengan lapisan putih seperti tepung; daun menguning dan mengering, buah kecil dan kurang manis. Justru berkembang saat cuaca tidak hujan.",
+  "gejala": [
+    "Bercak kuning pucat pada daun, tangkai daun, dan batang yang lalu tertutup lapisan putih seperti tepung; lapisan ini mudah terhapus bila diusap jari.",
+    "Bercak tepung meluas dan menyatu sampai menutupi seluruh permukaan daun, biasanya mulai dari daun tua dan daun yang ternaungi.",
+    "Daun menjadi kusam, menguning, layu pada siang hari yang panas, lalu cokelat dan kering seperti kertas.",
+    "Tanaman cepat kehilangan daun sehingga buah kecil dan mudah terbakar matahari; pada melon kadar gula buah menurun."
+  ],
+  "tanda": "Lapisan tepung putih berupa miselium dan rantai konidia di permukaan daun, batang, dan tangkai daun.",
+  "bioekologi": "_Podosphaera xanthii_ adalah jamur parasit obligat yang tumbuh di permukaan tanaman dan mengambil hara dari sel daun melalui haustorium. Konidia terbentuk berantai dan mudah terbawa angin sampai jauh. Berbeda dengan embun bulu, jamur ini tidak memerlukan air di permukaan daun: infeksi didukung kelembapan udara sekitar 50–90%, suhu sedang, pertumbuhan tanaman yang subur, dan daun yang ternaungi, sedangkan hujan lebat justru mencuci spora. Patogen bertahan pada labu-labuan lain dan gulma inang di sekitar lahan, dan memiliki banyak ras sehingga ketahanan varietas dapat dipatahkan. Pada melon, ketahanan aksesi PI 371795 dikendalikan satu gen dominan, sedangkan ketahanan Action 434 diduga dikendalikan beberapa gen (Daryono & Qurrohman, 2009).",
+  "faktor_pemicu": [
+    "Cuaca tidak hujan dengan kelembapan udara cukup tinggi",
+    "Tajuk rimbun dan daun tua yang ternaungi",
+    "Pertumbuhan tanaman yang terlalu subur akibat nitrogen berlebih",
+    "Varietas rentan",
+    "Labu-labuan lain dan gulma inang di sekitar lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas melon atau mentimun yang tahan embun tepung; karena ras patogen beragam, tetap pantau pertanaman bervarietas tahan.",
+      "Atur jarak tanam yang cukup dan rambatkan tanaman pada ajir atau para-para agar sirkulasi udara dan cahaya baik.",
+      "Pupuk berimbang dan hindari nitrogen berlebih.",
+      "Bersihkan gulma dan sisa tanaman labu-labuan yang sakit di sekitar lahan."
+    ],
+    "mekanis_fisik": [
+      "Amati pertanaman sejak fase vegetatif sampai buah membesar, dan tangani sejak gejala pertama terlihat.",
+      "Petik daun tua yang sudah tertutup tepung dan musnahkan jauh dari lahan."
+    ],
+    "kimia": {
+      "catatan": "Semprot fungisida yang terdaftar untuk embun tepung pada tanaman tersebut saat gejala pertama muncul dan ulangi bila gejala kembali. Jamur ini cepat kebal: strain yang kebal fungisida golongan strobilurin (FRAC 11) sudah banyak ditemukan, jadi gilir kelompok cara kerja. Belerang efektif tetapi dapat membakar daun, terutama bila suhu mencapai 35 °C, dan tidak boleh dipakai pada varietas yang peka belerang; baca label. Kalium bikarbonat dapat menjadi pilihan yang harus mengenai jamur secara langsung.",
+      "bahan_aktif": ["belerang"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting melon dan mentimun"],
+  "sebaran": "Tersebar di seluruh daerah penanaman labu-labuan. Di Indonesia menimbulkan kerugian besar pada produksi melon (Daryono & Qurrohman, 2009), dan juga ditemukan menyerang gulma babadotan.",
+  "terkait": ["embun-bulu-labu", "embun-tepung-kacang-hijau", "embun-tepung-mangga", "antraknosa-labu", "babadotan", "thrips-melon"],
+  "halaman_terkait": ["/hortikultura/melon/", "/hortikultura/mentimun/", "/budidaya/penyakit-tanaman/", "/opt/resistensi-dan-rotasi-pestisida/"],
+  "catatan": "Embun tepung labu-labuan dapat juga disebabkan _Golovinomyces cichoracearum_ (sinonim _Erysiphe cichoracearum_), tetapi penyebab yang paling umum adalah _P. xanthii_. Nama lama yang masih sering dipakai untuk jamur ini adalah _Sphaerotheca fuliginea_ dan _Podosphaera fusca_. Semangka juga dapat terserang, tetapi lebih jarang daripada melon dan mentimun.",
+  "sumber": [
+    { "judul": "Pewarisan Sifat Ketahanan Tanaman Melon (Cucumis melo L.) terhadap Powdery Mildew (Podosphaera xanthii (Castag.) Braun et Shishkoff)", "penerbit": "B.S. Daryono & M.T. Qurrohman — Jurnal Perlindungan Tanaman Indonesia 15(1)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515371" },
+    { "judul": "Cucurbits Pest Management Guidelines: Powdery Mildew", "penerbit": "UC Statewide IPM Program, University of California Agriculture and Natural Resources (UC ANR Publication 3445)", "url": "https://ipm.ucanr.edu/agriculture/cucurbits/powdery-mildew/", "catatan": "Gejala, kondisi pemicu, ras, resistensi terhadap strobilurin, fitotoksisitas belerang, dan alternatif kalium bikarbonat" },
+    { "judul": "First Report of Powdery Mildew Caused by Podosphaera xanthii on Ageratum conyzoides, in Indonesia", "penerbit": "S.A.S. Siahaan, J. Meeboon, I. Hidayat, K. Kramadibrata, A.N. Sihaloho & I.R. Purba — International Journal of Science and Environment 6(1)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6042786" },
+    { "judul": "Podosphaera xanthii (PODOXA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PODOXA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

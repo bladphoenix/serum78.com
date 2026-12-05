@@ -1,0 +1,67 @@
+{
+  "slug": "layu-nanas",
+  "nama": "Layu nanas",
+  "nama_lain": ["layu kutu putih nanas", "mealybug wilt of pineapple", "MWP", "PMWaV"],
+  "nama_ilmiah": "Ampelovirus (Pineapple mealybug wilt-associated virus 2)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Ampelovirus (Closteroviridae)",
+  "tanaman_inang": ["nanas"],
+  "inang_lain": "Hanya nanas (_Ananas comosus_) dan kerabatnya.",
+  "bagian_diserang": ["daun", "akar", "seluruh tanaman"],
+  "fase_rentan": "Sejak bibit ditanam sampai pembentukan buah; tanaman muda yang bervirus sekaligus diisap kutu putih paling cepat layu.",
+  "ringkas": "Penyakit gabungan virus dan kutu putih: daun nanas memerah, tepinya menggulung ke bawah, ujungnya kering, lalu tanaman layu. Gejala hanya muncul bila tanaman bervirus juga diisap kutu putih.",
+  "gejala": [
+    "Daun berubah warna menjadi kemerahan sampai kuning kemerahan, dimulai dari daun yang lebih tua.",
+    "Tepi daun menggulung ke bawah, daun kehilangan kekakuannya, dan ujung daun mengering.",
+    "Tanaman layu bergerombol di beberapa bagian petak, mengikuti sebaran koloni kutu putih dan semut.",
+    "Akar berhenti tumbuh dan rusak sehingga tanaman mudah dicabut.",
+    "Buah kecil atau tidak terbentuk bila tanaman layu sebelum berbuah."
+  ],
+  "tanda": "Tidak tampak tanda virus. Yang dapat dilihat adalah koloni kutu putih (_Dysmicoccus brevipes_) bertepung lilin di pangkal daun dan akar, sering dijaga semut.",
+  "bioekologi": "Layu nanas dikaitkan dengan beberapa virus closterovirus, antara lain PMWaV-1 dan PMWaV-2. Percobaan di Hawaii menunjukkan gejala layu hanya muncul pada tanaman yang terinfeksi PMWaV-2 dan sekaligus diisap kutu putih; tanaman bervirus yang bebas kutu, atau tanaman tanpa PMWaV-2, tidak layu (Sether & Hu, 2002). Virus ditularkan kutu putih merah muda (_Dysmicoccus brevipes_) dan kutu putih abu-abu (_D. neobrevipes_), dan juga terbawa bibit (mahkota, anakan, slip) dari tanaman bervirus, termasuk yang belum bergejala. Semut memelihara kutu putih untuk embun madunya dan ikut memindahkannya: di Subang, Jawa Barat, ditemukan delapan jenis semut bersama kutu putih, dan semut _Paratrechina_ sp. terbukti memindahkan kutu ke tanaman nanas (Sartiami, 2006). Di sentra nanas Sipahutar, Tapanuli Utara, kutu putih pada tanaman bergejala di 12 desa seluruhnya adalah _D. brevipes_ (Lisnawita dkk., 2023).",
+  "faktor_pemicu": [
+    "Bibit dari kebun bergejala atau dari tanaman bervirus",
+    "Populasi kutu putih tinggi",
+    "Banyak semut di kebun yang melindungi dan memindahkan kutu putih",
+    "Musim kemarau panjang",
+    "Sisa tanaman nanas dan gulma yang tidak dibersihkan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit (mahkota, anakan, slip) dari kebun yang bebas gejala layu dan bebas kutu putih; seleksi dan buang bibit yang membawa koloni.",
+      "Kendalikan semut di dalam dan di sekitar kebun karena semut melindungi dan menyebarkan kutu putih.",
+      "Bersihkan sisa tanaman nanas dan gulma setelah panen, dan beri jeda sebelum menanam nanas lagi di lahan yang sama.",
+      "Pisahkan kebun bibit dari kebun produksi yang terserang."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu putih, seperti kumbang koksi _Cryptolaemus montrouzieri_ dan parasitoid _Anagyrus ananatis_, dengan mengurangi insektisida berspektrum luas.",
+      "Jamur entomopatogen yang terdaftar, misalnya _Beauveria bassiana_, dapat membantu menekan kutu putih bila kelembapan cukup."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala layu beserta koloni kutunya.",
+      "Perlakuan air panas pada bahan tanam: setelah pemanasan awal pada 35 °C selama 24 jam, perendaman pada 58 °C selama 40 menit membebaskan bahan tanam dari PMWaV tanpa menurunkan daya tumbuhnya (Sutrawati dkk., 2010). Cara ini memerlukan penangas air dengan suhu yang terkendali.",
+      "Rusak sarang semut di sekitar petak bibit dan pertanaman muda."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat dimatikan dengan pestisida. Insektisida hanya menekan kutu putih dan semut, dan menurut peneliti cara ini mahal serta kurang efisien bila dipakai sendiri. Bila diperlukan, celup bibit dengan insektisida yang terdaftar untuk kutu putih pada nanas dan kendalikan semut dengan produk terdaftar; ikuti dosis label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu putih nanas (_Dysmicoccus brevipes_) dan kutu putih abu-abu (_D. neobrevipes_); semut membantu penyebaran kutu. Virus juga terbawa bibit dari tanaman bervirus.",
+  "musuh_alami": ["_Cryptolaemus montrouzieri_ (pemangsa kutu putih)", "_Anagyrus ananatis_ (parasitoid kutu putih)"],
+  "status": ["OPT penting nanas"],
+  "sebaran": "Dijumpai di sebagian besar daerah penghasil nanas di dunia. Di Indonesia dilaporkan antara lain di Subang (Jawa Barat) dan Tapanuli Utara (Sumatera Utara); PMWaV-1 juga terdeteksi pada nanas asal Pemalang (Jawa Tengah).",
+  "terkait": ["kutu-putih-nanas", "nematoda-puru-akar", "busuk-phytophthora-cinnamomi"],
+  "halaman_terkait": ["/hortikultura/nanas/", "/budidaya/penyakit-tanaman/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "Nama ilmiah mengikuti virus yang terbukti berperan dalam gejala layu (PMWaV-2, genus _Ampelovirus_). PMWaV-1 juga terdeteksi pada nanas di Indonesia, termasuk dalam daging buah.",
+  "sumber": [
+    { "judul": "Closterovirus Infection and Mealybug Exposure Are Necessary for the Development of Mealybug Wilt of Pineapple Disease", "penerbit": "D.M. Sether & J.S. Hu — Phytopathology 92(9): 928–935", "tahun": 2002, "url": "https://doi.org/10.1094/PHYTO.2002.92.9.928" },
+    { "judul": "Keberadaan Dysmicoccus brevipes (Cockerell) (Hemiptera: Pseudococcidae) sebagai Vektor Pineapple Mealybug Wilt-associated Virus (PMWaV) pada Tanaman Nanas", "penerbit": "D. Sartiami — Jurnal Ilmu Pertanian Indonesia 11(1), IPB", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314198" },
+    { "judul": "The vector of Pineapple Mealybug Wilt-associated Virus (PMWaV) in Sipahutar pineapples in North Tapanuli, Indonesia", "penerbit": "Lisnawita, A.R. Tantawi, M.C. Tobing dkk. — Biodiversitas 24(7): 4052–4059", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6535050" },
+    { "judul": "Eliminasi Pineapple Mealybug Wilt-Associated Virus (PMWaV) dari Tanaman Nanas dengan Hot Water Treatment", "penerbit": "M. Sutrawati, G. Suastika & Sobir — Jurnal Ilmu-Ilmu Pertanian Indonesia 12(1), Universitas Bengkulu", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1112613" },
+    { "judul": "Molecular identification of pineapple mealybug wilt-associated virus-1 in flesh of pineapple fruits", "penerbit": "D.R. Ningrum, S.N.S. Yuliandini dkk. — Jurnal Proteksi Agrikultura 3(2)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6762867" }
+  ],
+  "diperbarui": "2026-11-19"
+}

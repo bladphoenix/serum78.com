@@ -1,0 +1,68 @@
+{
+  "slug": "cacar-daun-teh",
+  "nama": "Cacar daun teh",
+  "nama_lain": ["cacar teh", "blister blight"],
+  "nama_ilmiah": "Exobasidium vexans",
+  "penulis_takson": "Massee",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Exobasidiaceae",
+  "tanaman_inang": ["teh"],
+  "bagian_diserang": ["daun muda", "pucuk", "tangkai daun", "ranting muda"],
+  "fase_rentan": "Daun dan pucuk muda yang sedang tumbuh, terutama pada musim hujan dan di kebun dataran tinggi yang berkabut atau bernaungan.",
+  "ringkas": "Penyakit jamur terpenting pada teh: daun muda melepuh dengan lapisan putih bertepung sehingga pucuk rusak. Berat pada musim hujan, kabut, dan di bawah naungan; produksi dapat turun 20–90%.",
+  "gejala": [
+    "Bercak kecil bening (tembus cahaya) pada daun muda, lebih mudah terlihat bila daun diterawang.",
+    "Bercak membesar; permukaan atas daun menjadi cekung, sedangkan permukaan bawahnya menonjol seperti lepuh.",
+    "Lepuh di permukaan bawah tertutup lapisan putih seperti beludru atau tepung, yaitu lapisan spora jamur.",
+    "Bercak kemudian berwarna cokelat, mengering, dan dapat berlubang; daun berubah bentuk.",
+    "Serangan pada tangkai daun dan ranting muda membuat pucuk bengkok, patah, atau mati sehingga tidak layak dipetik."
+  ],
+  "tanda": "Lapisan putih bertepung berisi basidiospora pada sisi lepuh di permukaan bawah daun.",
+  "bioekologi": "Jamur ini parasit obligat yang hanya hidup pada jaringan teh yang masih muda dan hidup. Basidiospora dilepaskan terutama pada dini hari, sekitar pukul 02.00–06.00, lalu diterbangkan angin; spora berkecambah paling baik dalam air embun dan air hujan (Fauziyah dkk., 2018). Intensitas penyakit naik seiring bertambahnya curah hujan dan kelembapan, dan turun bila suhu udara meningkat; pada musim kemarau 2015 di Gambung penyakit hanya tercatat pada bulan Juli (Rezamela dkk., 2016). Pohon penaung dan ketinggian tempat menaikkan kelembapan iklim mikro sehingga penyakit lebih parah: di Perkebunan Surangga, Sukabumi, keparahan tertinggi (48%) terjadi di blok puncak bukit yang bernaungan (Susilawati dkk., 2021). Penyakit ini dapat menurunkan produksi 20–90% bergantung pada kondisi lingkungan, serta menurunkan kadar teaflavin, tearubigin, kafein, dan fenol pucuk (Fauziyah dkk., 2018).",
+  "faktor_pemicu": [
+    "Musim hujan, kabut, dan lama penyinaran matahari yang rendah",
+    "Kelembapan udara tinggi dan embun yang lama di permukaan daun",
+    "Pohon penaung terlalu rapat",
+    "Kebun di dataran tinggi atau puncak bukit yang lembap",
+    "Klon yang rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam klon anjuran yang lebih tahan cacar; dalam seleksi klon teh sinensis GMBS, pohon induk yang rentan cacar disingkirkan (Sriyadi, 2011).",
+      "Atur dan kurangi pohon penaung menjelang musim hujan agar kebun tidak terlalu lembap dan sinar matahari dapat masuk.",
+      "Perpendek daur petik pada musim hujan agar pucuk muda yang terinfeksi terpetik sebelum jamur sempat membentuk spora.",
+      "Jadwalkan pemangkasan pada bulan-bulan kering agar tunas baru tidak tumbuh bersamaan dengan puncak musim hujan.",
+      "Pupuk berimbang sesuai anjuran agar tanaman cepat pulih."
+    ],
+    "hayati": [
+      "Teh kompos (compost tea) yang diaerasi menekan penyakit 42,9% pada serangan berat, lebih baik daripada teh kompos tanpa aerasi (29,5%) (Rayati, 2011).",
+      "Khamir _Rhodotorula rubra_ menurunkan intensitas penyakit sampai 22% pada serangan berat (Rayati, 2011).",
+      "Di pembibitan, kombinasi mikroba indigenus teh (Azoto II-1 75% dan Endo-5 25%) yang disiramkan ke media menekan intensitas penyakit menjadi 1,27% (Fauziah dkk., 2016)."
+    ],
+    "mekanis_fisik": [
+      "Petik dan keluarkan pucuk yang bergejala saat pemetikan agar tidak tertinggal di bidang petik sebagai sumber spora."
+    ],
+    "kimia": {
+      "catatan": "Pada musim rawan, semprot fungisida yang terdaftar untuk teh sesuai label, sebaiknya berdasarkan hasil pengamatan rutin. Fungisida berbahan aktif tembaga, yang dipakai sebagai pembanding standar dalam penelitian Pusat Penelitian Teh dan Kina, tidak lagi efektif bila serangan sudah berat (intensitas di atas 50%), sehingga penyemprotan harus dimulai sebelum penyakit meluas. Patuhi batas waktu sebelum petik.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama teh"],
+  "sebaran": "Sentra teh di Indonesia, antara lain di dataran tinggi Jawa Barat (Bogor, Bandung, Sukabumi); paling berat di kebun yang tinggi, berkabut, dan bernaungan.",
+  "terkait": ["kepik-helopeltis", "ulat-jengkal-teh", "tungau-jingga"],
+  "halaman_terkait": ["/perkebunan/teh/", "/budidaya/penyakit-tanaman/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "sumber": [
+    { "judul": "Waktu Pemencaran dan Pengaruh Jenis Air terhadap Perkecambahan Basidiospora Exobasidium vexans, Penyebab Penyakit Cacar Daun Teh", "penerbit": "N. Fauziyah, B. Hadisutrisno & A. Priyatmojo — Jurnal Perlindungan Tanaman Indonesia 22(1)", "tahun": 2018, "url": "https://journal.ugm.ac.id/jpti/article/view/23047" },
+    { "judul": "Various non-chemical control methods: their effectiveness on blister blight disease (Exobasidium vexans Massee) on tea", "penerbit": "D.J. Rayati — Jurnal Penelitian Teh dan Kina 14(2), Pusat Penelitian Teh dan Kina", "tahun": 2011, "url": "https://tcrjournal.com/index.php/tcrj/article/view/11" },
+    { "judul": "The effectiveness of various biological control agents on blister blight disease (Exobasidium vexans Massee) on tea", "penerbit": "D.J. Rayati — Jurnal Penelitian Teh dan Kina 14(1), Pusat Penelitian Teh dan Kina", "tahun": 2011, "url": "https://tcrjournal.com/index.php/tcrj/article/view/5" },
+    { "judul": "The effect of drought period on attack intensity of Empoasca sp and blister blight in Gambung tea plantation", "penerbit": "E. Rezamela, F. Fauziah & S.L. Dalimoenthe — Jurnal Penelitian Teh dan Kina 19(2)", "tahun": 2016, "url": "https://tcrjournal.com/index.php/tcrj/article/view/111" },
+    { "judul": "Dinamika Kejadian dan Keparahan Penyakit Cacar Daun Teh (Exobasidium vexans) di Perkebunan Teh Surangga, Sukabumi", "penerbit": "Susilawati, B.P.W. Soekarno & H.S. Khairani (skripsi) — Repositori IPB University", "tahun": 2021, "url": "https://repository.ipb.ac.id/handle/123456789/109210" },
+    { "judul": "Potency of tea plant indigenous microbe on plant growth and to against blister blight disease (Exobasidium vexans Massee)", "penerbit": "F. Fauziah, M.R. Setiawati, D.N. Susilowati, E. Pranoto & Y. Rachmiati — Jurnal Penelitian Teh dan Kina 19(1)", "tahun": 2016, "url": "https://tcrjournal.com/index.php/tcrj/article/view/77" },
+    { "judul": "Superior sinensis tea clones release of GMBS 1, GMBS 2, GMBS 3, GMBS 4, and GMBS 5", "penerbit": "B. Sriyadi — Jurnal Penelitian Teh dan Kina 14(2)", "tahun": 2011, "url": "https://tcrjournal.com/index.php/tcrj/article/view/12" },
+    { "judul": "Exobasidium vexans (EXOBVE)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/EXOBVE" }
+  ],
+  "diperbarui": "2026-11-19"
+}

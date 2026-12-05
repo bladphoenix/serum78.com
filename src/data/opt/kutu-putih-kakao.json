@@ -1,0 +1,62 @@
+{
+  "slug": "kutu-putih-kakao",
+  "nama": "Kutu putih kakao",
+  "nama_lain": ["cocoa mealybug", "Cataenococcus hispidus", "Pseudococcus hispidus"],
+  "nama_ilmiah": "Exallomochlus hispidus",
+  "penulis_takson": "(Morrison, 1921)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Pseudococcidae",
+  "tanaman_inang": ["manggis"],
+  "inang_lain": "Polifag. Di Indonesia tercatat pada manggis, rambutan, durian, duku, sirsak, dan jambu biji; tanaman sela di kebun manggis seperti pisang, kelapa, duku, durian, jambu biji, nangka, sirsak, dan rambutan juga dapat menjadi inang alternatif (Indarwatmi dkk., 2017). ScaleNet mencatat pula kakao, kelapa, tebu, dan _Macaranga_ spp. Pada kakao di Malaysia kutu ini dipelihara semut hitam _Dolichoderus thoracicus_, semut yang dimanfaatkan untuk mengendalikan hama kakao, sehingga keduanya dikelola bersama (Ho & Khoo, 1997).",
+  "bagian_diserang": ["buah"],
+  "fase_rentan": "Buah menjelang dan saat panen; koloni yang terbawa pada buah menjadi masalah utama dalam ekspor.",
+  "ringkas": "Kutu putih yang sering terbawa pada buah manggis. Kerugian hasilnya belum pernah dilaporkan, tetapi keberadaannya membuat buah berisiko ditolak negara tujuan ekspor yang menetapkannya sebagai hama karantina.",
+  "gejala": [
+    "Koloni kutu kecil berlapis lilin putih seperti tepung pada buah manggis, sering dikerumuni semut.",
+    "Embun madu yang dikeluarkan kutu ditumbuhi jamur jelaga sehingga kulit buah menghitam dan kotor.",
+    "Semut yang mengerumuni koloni dapat membuat konsumen enggan, terutama saat buah dipegang atau dimakan.",
+    "Penurunan hasil secara langsung belum pernah dilaporkan; kerugian utamanya berupa buah yang tidak memenuhi persyaratan karantina negara tujuan ekspor."
+  ],
+  "tanda": "Betina dewasa lonjong, agak pipih, berwarna cokelat muda, panjang rata-rata 2,0–2,3 mm bergantung inangnya (paling kecil pada manggis). Nimfa tertutup lapisan lilin putih seperti tepung yang mula-mula tipis lalu makin tebal seiring pertumbuhannya.",
+  "bioekologi": "Kutu ini berkembang biak tanpa kawin (partenogenesis) dan bersifat ovovivipar: telur berkembang dan menetas di dalam tubuh induk sehingga yang keluar langsung berupa nimfa. Dalam pemeliharaan pada buah manggis (suhu 27 °C, kelembapan 70%), nimfa betina melewati tiga instar selama 9,1; 7,3; dan 8,4 hari. Setelah dewasa, betina mulai melahirkan nimfa sekitar 13,5 hari kemudian, sehingga satu daur hidup rata-rata 38 hari. Betina dewasa hidup sekitar 21 hari dan melahirkan rata-rata 46 nimfa (33–72). Dalam percobaan itu tidak ada keturunan jantan; jantan kadang muncul bila koloni padat. Manggis termasuk inang yang kurang cocok: kadar nitrogennya paling rendah (sekitar 0,4%) sehingga kutu berukuran paling kecil dan keturunannya paling sedikit, sedangkan pada labu kabocha daur hidupnya hanya sekitar 32 hari dengan rata-rata 101 nimfa per betina (Indarwatmi dkk., 2017). Koloni sering dikelilingi semut yang memakan embun madunya. Penyebaran jarak jauh terjadi melalui buah dan bahan tanaman yang terbawa; kutu ini berulang kali tertangkap dalam pemeriksaan karantina buah dari Asia Tenggara.",
+  "faktor_pemicu": [
+    "Semut yang memelihara koloni dan melindunginya dari musuh alami",
+    "Tanaman sela yang juga menjadi inang kutu",
+    "Penyemprotan insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Amati buah secara rutin menjelang panen dan catat pohon yang terserang.",
+      "Periksa juga tanaman sela yang menjadi inang alternatif, seperti pisang, duku, durian, jambu biji, nangka, sirsak, dan rambutan, lalu kendalikan kutu di sana.",
+      "Kendalikan semut yang memelihara koloni kutu.",
+      "Sortir buah saat panen; buah yang membawa kutu atau jamur jelaga dipisahkan dan dibersihkan, karena buah ekspor harus memenuhi persyaratan karantina negara tujuan."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami, antara lain tawon parasitoid _Promuscidea unfasciativentris_ yang tercatat memarasit kutu ini (ScaleNet), dengan tidak menyemprot insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Bersihkan koloni kutu dan jamur jelaga dari kulit buah saat penanganan pascapanen, misalnya dengan sikat halus dan air bersih.",
+      "Pangkas dan musnahkan ranting yang dipenuhi koloni kutu."
+    ],
+    "kimia": {
+      "catatan": "Sumber yang dirujuk tidak memuat anjuran insektisida khusus untuk kutu ini pada manggis. Bila populasi tinggi menjelang panen, mintalah saran petugas perlindungan tanaman, pakai hanya insektisida yang terdaftar untuk kutu putih pada manggis, ikuti dosis pada label, dan patuhi batas waktu sebelum panen agar residu tidak melebihi batas yang ditetapkan negara tujuan ekspor.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Promuscidea unfasciativentris_ (tawon parasitoid, Pteromalidae)"],
+  "status": ["OPT penting manggis ekspor"],
+  "sebaran": "Indonesia (Jawa, Sumatra, Sumba), Malaysia, Filipina, Singapura, Thailand, Vietnam, dan India (ScaleNet). Koloni untuk penelitian Indarwatmi dkk. (2017) diambil dari buah manggis terserang di Bogor. Petugas karantina Amerika Serikat pernah menemukannya di pelabuhan pada buah sirsak, durian, manggis, duku, dan rambutan dari Indonesia dan negara Asia Tenggara lain, dan Selandia Baru memasukkannya ke daftar hama karantina asal Indonesia (Indarwatmi dkk., 2017).",
+  "terkait": ["thrips-burik-manggis", "penyakit-diplodia", "kutu-putih-pepaya", "kutu-putih-nanas"],
+  "halaman_terkait": ["/hortikultura/manggis/", "/opt/opt-karantina/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Nama kutu putih kakao diterjemahkan dari nama Inggrisnya, cocoa mealybug; di Indonesia masalah utamanya justru pada buah manggis ekspor. Pustaka lama memakai _Pseudococcus hispidus_ atau _Cataenococcus hispidus_; nama yang berlaku menurut ScaleNet adalah _Exallomochlus hispidus_. Pada buah manggis juga dijumpai kutu putih lain, _Planococcus minor_ (Syaf dkk., 2024), sehingga jenisnya perlu dipastikan oleh laboratorium karantina.",
+  "sumber": [
+    { "judul": "The Bionomics of the Cocoa Mealybug, Exallomochlus hispidus (Morrison) (Hemiptera: Pseudococcidae), on Mangosteen Fruit and Three Alternative Hosts", "penerbit": "M. Indarwatmi, Dadang, S. Ridwani & E.S. Ratna — Insects 8(3): 75 (IPB University dan BATAN)", "tahun": 2017, "url": "https://doi.org/10.3390/insects8030075" },
+    { "judul": "Exallomochlus hispidus (Morrison, 1921)", "penerbit": "ScaleNet — A Database of the Scale Insects of the World", "url": "https://scalenet.info/catalogue/Exallomochlus%20hispidus/" },
+    { "judul": "Partners in biological control of cocoa pests: mutualism between Dolichoderus thoracicus (Hymenoptera: Formicidae) and Cataenococcus hispidus (Hemiptera: Pseudococcidae)", "penerbit": "C.T. Ho & K.C. Khoo — Bulletin of Entomological Research 87(5): 461–470", "tahun": 1997, "url": "https://doi.org/10.1017/S0007485300041328" },
+    { "judul": "Effects of Eucalyptus (Melaleuca cajuputica) and Patchouli (Pogostemon cablin) Essential Oils on Mortality of Mealybugs (Planococcus minor) on Mangosteen", "penerbit": "M.S.L. Syaf, V.K. Dewi, L.T. Puspasari & M. Ismayati — CROPSAVER 7(1): 59–66, Universitas Padjadjaran", "tahun": 2024, "url": "https://doi.org/10.24198/cropsaver.v7i1.53042" }
+  ],
+  "diperbarui": "2026-11-19"
+}

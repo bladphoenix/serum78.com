@@ -1,0 +1,10 @@
+[
+  { "_catatan": "DATA UJI kalkulator — bukan data acuan.", "slug": "urea", "nama": "Urea", "jenis": "anorganik-tunggal", "kandungan": { "N": 46 } },
+  { "slug": "za", "nama": "ZA", "jenis": "anorganik-tunggal", "kandungan": { "N": [20.8, 21], "S": [23.8, 24] } },
+  { "slug": "sp-36", "nama": "SP-36", "jenis": "anorganik-tunggal", "kandungan": { "P2O5": 36, "S": 5 } },
+  { "slug": "kcl", "nama": "KCl", "jenis": "anorganik-tunggal", "kandungan": { "K2O": 60, "Cl": [45, 47] } },
+  { "slug": "npk-phonska", "nama": "NPK Phonska 15-15-15", "jenis": "anorganik-majemuk", "kandungan": { "N": 15, "P2O5": 15, "K2O": 15, "S": [9, 10] } },
+  { "slug": "dap", "nama": "DAP", "jenis": "anorganik-majemuk", "kandungan": { "N": 18, "P2O5": 46 } },
+  { "slug": "kno3", "nama": "KNO3", "jenis": "anorganik-majemuk", "kandungan": { "N": 13, "K2O": 46 } },
+  { "slug": "pupuk-kandang", "nama": "Pupuk kandang", "jenis": "organik", "kandungan": { "N": [0.4, 2], "CN": [15, 25] } }
+]

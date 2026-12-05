@@ -1,0 +1,62 @@
+{
+  "slug": "aren",
+  "nama": "Aren",
+  "nama_latin": "Arenga pinnata (Wurmb) Merr.",
+  "famili": "Arecaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Palma serbaguna",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/aren/",
+  "ringkas": "Palma serbaguna penghasil nira untuk gula aren, buah untuk kolang-kaling, ijuk, dan pati batang; tumbuh di lereng, lembah, dan tepi sungai dari dataran rendah sampai 1.400 m dpl.",
+  "umur_panen": { "min": 5, "max": 10, "satuan": "tahun", "keterangan": "setelah tanam sampai mayang jantan pertama siap disadap; aren Genjah 5–6 tahun dan aren Dalam 8–10 tahun menurut Permentan 133/2013; masa sadap satu pohon 8–18 bulan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1400],
+    "suhu_c": [20, 25],
+    "curah_hujan_mm_th": [1200, 3500],
+    "penyinaran": "Penuh sampai naungan ringan; bibit tidak tahan sinar matahari langsung (naungan 50–60% di pembibitan)",
+    "drainase": "Baik; tumbuh di lereng, lembah, dan dekat aliran sungai yang tidak tergenang",
+    "tanah_cocok": ["latosol", "andosol", "aluvial"],
+    "catatan": "Menurut Permentan 133/2013: aren tumbuh pada ketinggian 0–1.400 m dpl dengan pertumbuhan terbaik pada 500–700 m dpl, curah hujan 1.200–3.500 mm/tahun, dan suhu 20–25 °C. Tidak membutuhkan tanah khusus (tanah liat sampai berpasir), tetapi tidak tahan tanah masam (pH rendah). Kelembapan tanah dan hujan yang tinggi mendukung pembentukan tajuk."
+  },
+  "pola_tanam": [
+    { "id": "7x7", "nama": "Persegi 7 × 7 m (monokultur)", "tipe": "persegi", "jarak_m": [7, 7], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak monokultur segi empat menurut Permentan 133/2013" },
+    { "id": "16x7", "nama": "Persegi panjang 16 × 7 m (polikultur)", "tipe": "persegi", "jarak_m": [16, 7], "satuan_tanam": "pohon", "keterangan": "Antarbarisan 16 m untuk tanaman sela kehutanan, perkebunan, atau hortikultura (Permentan 133/2013)" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Buah matang fisiologis (kulit kuning sampai kuning kecokelatan) dari pohon induk terpilih diperam ±2 minggu, lalu bijinya dikeluarkan dengan sarung tangan. Biji disemai sedalam ±2 cm di media abu sekam; berkecambah 2–4 minggu dengan daya kecambah ±80%. Kecambah yang apokolnya 3–5 cm dipindah ke polibeg tinggi 30 cm berdiameter 20 cm berisi tanah, abu sekam, dan pupuk kandang 1:1:1, di bawah naungan 50–60%.",
+    "keterangan": "Biji yang baik bulat lonjong 25–40 × 15–25 mm, hitam kecokelatan, mengilap, dan licin. Bibit siap tanam umur 12–18 bulan dengan tinggi ≥ 40 cm, ≥ 4 helai daun terbuka penuh, dan lilit batang ≥ 10 cm (Permentan 133/2013). Buah aren mengandung asam oksalat yang menyebabkan gatal."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Permentan 133/2013: pupuk organik granul yang diperkaya mikroba 400 g/pohon/tahun untuk tanaman muda dan 800 g/pohon/tahun untuk tanaman produktif, diberikan 2 kali setahun",
+    "organik": [
+      { "pupuk": "pupuk-organik-granul", "dosis": [800, 800], "satuan": "g/pohon/tahun", "waktu": "Tanaman produktif; dibagi 2 kali (awal dan akhir musim hujan) di parit kecil melingkari pohon. Tanaman muda 400 g/pohon/tahun." }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Lubang 40 × 40 × 40 cm dibiarkan seminggu; tanah lapisan atas yang dicampur pupuk kandang dimasukkan lebih dulu, disusul tanah lapisan bawah." },
+      { "waktu": "Tanaman muda", "rincian": "Pupuk organik granul 400 g/pohon/tahun, dibagi 2 kali; parit pupuk berjarak 50 cm dari pohon yang baru ditanam dan 75 cm pada umur 1–2 tahun (aren Genjah)." },
+      { "waktu": "Tanaman produktif", "rincian": "Pupuk organik granul 800 g/pohon/tahun, dibagi 2 kali; parit pupuk berjarak 100–150 cm dari pohon pada umur lebih dari 3 tahun. Bersihkan piringan dari gulma sebelum memupuk." }
+    ],
+    "keterangan": "Pedoman Kementan memupuk aren dua kali setahun pada awal dan akhir musim hujan. Untuk bibit, pedoman yang sama memberi urea dan SP-36 setiap dua bulan ditambah pupuk organik 300 g per bibit; takaran pupuk anorganik untuk aren di lapangan belum dibakukan, jadi ikuti uji tanah dan anjuran penyuluh."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.200–3.500 mm/tahun; aren tumbuh baik di lembah dan dekat aliran sungai yang lembap.",
+    "kritis": "Bibit peka kekeringan dan sinar matahari langsung, sehingga pembibitan diberi naungan 50–60%."
+  },
+  "opt_utama": {
+    "hama": ["Kumbang badak (Oryctes rhinoceros)", "Kumbang sagu (Rhynchophorus ferrugineus)", "Tikus dan tupai (pada tandan dan buah)"],
+    "penyakit": ["Bercak daun Helminthosporium sp.", "Bercak daun Pestalotiopsis"]
+  },
+  "varietas": [
+    { "nama": "Aren Dalam", "keterangan": "Tinggi batang ≥ 10 m; mulai berproduksi umur 8–10 tahun; nira > 20 liter per mayang per hari; 10–15 mayang per pohon" },
+    { "nama": "Aren Genjah", "keterangan": "Tinggi batang 3–4 m; mulai berproduksi umur 5–6 tahun; nira ±12 liter per mayang per hari; 6–8 mayang per pohon" },
+    { "nama": "Aren Genjah Kutim", "keterangan": "Varietas unggul asal Kutai Timur, Kalimantan Timur, yang dilepas Menteri Pertanian pada 2012" }
+  ],
+  "sumber": [
+    { "judul": "Lampiran Peraturan Menteri Pertanian Nomor 133/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Aren (Arenga pinnata Merr.) yang Baik (berstatus berlaku menurut JDIH BPK)", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2013, "url": "https://peraturan.bpk.go.id/Download/152999/Lamp.%20Permentan%20Nomor%20133%20Tahun%202013.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 133/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Aren yang Baik (metadata dan status)", "penerbit": "JDIH BPK RI", "tahun": 2013, "url": "https://peraturan.bpk.go.id/Details/160408" }
+  ]
+}

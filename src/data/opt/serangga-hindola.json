@@ -1,0 +1,53 @@
+{
+  "slug": "serangga-hindola",
+  "nama": "Serangga Hindola",
+  "nama_lain": ["serangga penular BPKC", "tube-building cercopoid"],
+  "nama_ilmiah": "Hindola spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Machaerotidae",
+  "tanaman_inang": ["cengkeh"],
+  "bagian_diserang": ["ranting", "tunas muda"],
+  "fase_rentan": "Serangga makan pada ranting muda pohon cengkeh; penyakit yang ditularkannya di lapangan terutama mematikan pohon yang sudah besar dan berproduksi.",
+  "ringkas": "Serangga kecil pengisap cairan pembuluh kayu ranting cengkeh yang nimfanya hidup dalam tabung kapur; penular bakteri penyebab penyakit BPKC (penyakit Sumatra) yang mematikan pohon cengkeh.",
+  "gejala": [
+    "Kerusakan langsung akibat isapan serangga ini umumnya tidak berarti; bahaya utamanya adalah menularkan bakteri pembuluh kayu cengkeh (BPKC).",
+    "Pada ranting muda tampak tabung-tabung kecil berkapur yang melekat, tempat nimfa hidup.",
+    "Pohon di kebun yang dihuni _Hindola_ dapat menunjukkan gejala BPKC: daun menguning dan gugur dari tajuk atas, ranting mati, lalu pohon layu dan mati."
+  ],
+  "tanda": "Nimfa hidup di dalam tabung kecil berkapur yang melekat pada ranting. Serangga dewasa berukuran kecil dan mengisap cairan pembuluh kayu (xilem) ranting muda. Dua spesies yang berperan di Indonesia adalah _Hindola fulva_ Baker, 1927 di Sumatra dan _H. striata_ Maa, 1963 di Jawa.",
+  "bioekologi": "_Hindola_ termasuk serangga pengisap cairan xilem dari superfamili Cercopoidea, kerabat serangga busa (spittlebug). Penelitian penularan menunjukkan serangga ini memperoleh bakteri _Ralstonia syzygii_ subsp. _syzygii_ dalam 4 jam makan pada tanaman sakit dan dapat menularkannya dalam 4 jam makan pada tanaman sehat. Penularan bersifat persisten (serangga tetap mampu menularkan dalam waktu lama), dimulai dalam 24 jam, dengan masa laten yang singkat. Bakteri ditemukan pada 67% serangga yang berhasil menularkan penyakit dan hanya 3% pada serangga yang tidak menularkan. Bibit yang tertular mati dengan median sekitar 200 hari (bibit muda) sampai 280 hari (bibit lebih tua).",
+  "faktor_pemicu": [
+    "Pohon sakit BPKC yang dibiarkan berdiri sebagai sumber bakteri",
+    "Kebun cengkeh di daerah endemis BPKC di Sumatra dan Jawa",
+    "Daerah yang lebih tinggi, tempat BPKC lebih parah dan menyebar lebih cepat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tebang dan musnahkan pohon cengkeh yang terserang BPKC berat agar _Hindola_ tidak memperoleh bakteri dari pohon sakit.",
+      "Jangan membawa bibit cengkeh dari daerah endemis BPKC ke daerah lain.",
+      "Pantau keberadaan tabung nimfa pada ranting secara berkala, terutama di kebun dekat pohon sakit, dan laporkan ke petugas perlindungan tanaman."
+    ],
+    "mekanis_fisik": [
+      "Pada pohon muda yang terjangkau, potong ranting yang dipenuhi tabung nimfa lalu musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Pengendalian _Hindola_ secara kimiawi pernah diteliti di Indonesia untuk menekan penularan BPKC, tetapi tidak menyembuhkan pohon yang sudah sakit. Bila petugas perlindungan tanaman menganjurkan pengendalian vektor, pakai insektisida yang terdaftar untuk cengkeh dan ikuti petunjuk pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting cengkeh (penular BPKC)"],
+  "sebaran": "Sumatra (_H. fulva_) dan Jawa (_H. striata_), mengikuti sebaran penyakit BPKC.",
+  "terkait": ["bakteri-pembuluh-kayu-cengkeh", "penggerek-batang-cengkeh", "cacar-daun-cengkeh"],
+  "halaman_terkait": ["/perkebunan/cengkeh/"],
+  "catatan": "Halaman ini membahas _Hindola_ sebagai penular penyakit. Gejala, sebaran, dan pengendalian penyakitnya dibahas lebih lengkap pada halaman bakteri pembuluh kayu cengkeh.",
+  "sumber": [
+    { "judul": "Characteristics of the transmission of Sumatra disease of cloves by tube-building cercopoids, Hindola spp.", "penerbit": "Plant Pathology 41(6): 702–712 (S.J. Eden-Green, R. Balfas, T. Sutarjo, Jamalius)", "tahun": 1992, "url": "https://doi.org/10.1111/j.1365-3059.1992.tb02553.x" },
+    { "judul": "Kajian Hindola fulva sebagai Vektor Penyakit Bakteri Pembuluh Kayu Cengkeh (BPKC)", "penerbit": "Buletin Penelitian Tanaman Rempah dan Obat 6(1) (A. Asman)", "tahun": 1991, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/624141" },
+    { "judul": "Pengendalian Hindola striata Maa. secara Kimiawi", "penerbit": "Buletin Penelitian Tanaman Rempah dan Obat 4(2) (T.L. Mardiningsih, Siswanto, T. Sutarjo, C.J. Lomer)", "tahun": 1989, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/625109" },
+    { "judul": "Association of a xylem-limited bacterium with Sumatra disease of cloves in Indonesia", "penerbit": "Plant Pathology 34(4): 487–494 (C.P.A. Bennett, P. Hunt, A. Asman)", "tahun": 1985, "url": "https://doi.org/10.1111/j.1365-3059.1985.tb01398.x" }
+  ],
+  "diperbarui": "2026-11-19"
+}

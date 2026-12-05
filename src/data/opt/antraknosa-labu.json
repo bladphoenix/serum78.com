@@ -1,0 +1,66 @@
+{
+  "slug": "antraknosa-labu",
+  "nama": "Antraknosa labu-labuan",
+  "nama_lain": ["antraknosa semangka", "antraknosa mentimun", "cucurbit anthracnose"],
+  "nama_ilmiah": "Colletotrichum orbiculare",
+  "penulis_takson": "Damm, P.F. Cannon & Crous",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["semangka", "mentimun"],
+  "inang_lain": "Melon, labu, labu air, oyong, gambas, pare, dan labu-labuan liar.",
+  "bagian_diserang": ["daun", "tangkai daun", "batang", "buah"],
+  "fase_rentan": "Sejak bibit sampai pembuahan, terutama saat tanaman tumbuh rimbun pada musim hujan.",
+  "ringkas": "Penyakit jamur semangka dan mentimun: bercak cokelat sampai hitam pada daun yang kemudian berlubang, bercak memanjang pada batang, dan bercak cekung berspora jingga pada buah.",
+  "gejala": [
+    "Daun: bercak kecil kebasahan yang membesar menjadi bercak bulat atau bersudut, berwarna cokelat pada mentimun dan hitam pada semangka; bagian tengah bercak mengering, robek, dan berlubang.",
+    "Bercak menyatu sehingga daun mengering seperti terbakar dan tanaman kehilangan banyak daun.",
+    "Tangkai daun dan batang: bercak memanjang, cekung, berwarna cokelat muda sampai gelap; bagian di atas bercak dapat mati.",
+    "Buah: bercak bulat cekung, kebasahan, dan gelap; saat lembap pusat bercak tertutup massa spora jingga sampai merah muda; buah muda dapat menghitam, mengerut, dan gugur.",
+    "Bercak pada buah membuka jalan bagi busuk lunak sehingga buah tidak layak jual."
+  ],
+  "tanda": "Aservulus gelap dengan rambut halus (seta) dan massa konidia berlendir berwarna jingga sampai merah muda di pusat bercak.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman labu-labuan yang sakit, labu-labuan liar, dan biji dari buah sakit. Konidia disebarkan percikan air hujan dan siraman, aliran air, alat, tangan pekerja, serta serangga yang bergerak di antara tanaman basah. Infeksi memerlukan permukaan daun yang basah; cuaca hangat dan lembap dengan hujan berulang membuat penyakit meluas cepat, sehingga antraknosa paling merugikan pertanaman semangka dan mentimun pada musim hujan. _Colletotrichum orbiculare_ termasuk kompleks spesies yang menyerang tanaman budi daya dan gulma (Damm dkk., 2013).",
+  "faktor_pemicu": [
+    "Hujan berulang dan kelembapan tinggi",
+    "Penyiraman dari atas tajuk",
+    "Sisa tanaman sakit dan labu-labuan liar di sekitar lahan",
+    "Benih dari buah sakit",
+    "Penanaman labu-labuan berturut-turut di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat bersertifikat dan varietas yang lebih tahan bila tersedia.",
+      "Gilir dengan tanaman bukan labu-labuan dan musnahkan sisa tanaman setelah panen.",
+      "Utamakan penanaman pada musim kemarau; gunakan mulsa plastik dan irigasi alur atau tetes, bukan siraman dari atas.",
+      "Atur jarak tanam dan arah rambatan agar tajuk cepat kering, dan bersihkan labu-labuan liar di sekitar lahan.",
+      "Jangan bekerja di antara tanaman ketika daun basah."
+    ],
+    "hayati": [
+      "Agens antagonis _Trichoderma_ spp. dan _Bacillus_ spp. dapat dipakai sebagai pelengkap pada media semai dan tanaman, tetapi kurang ampuh pada musim hujan bila tidak disertai sanitasi."
+    ],
+    "mekanis_fisik": [
+      "Petik daun dan buah bergejala sejak dini, lalu musnahkan di luar lahan.",
+      "Alasi buah semangka dengan mulsa atau jerami kering agar tidak bersentuhan langsung dengan tanah basah."
+    ],
+    "kimia": {
+      "catatan": "Fungisida pelindung dipakai sejak cuaca lembap atau bercak pertama terlihat. Gunakan fungisida yang terdaftar untuk antraknosa pada labu-labuan, ikuti dosis dan batas waktu sebelum panen di label, terutama pada mentimun yang dipanen hampir setiap hari, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting semangka dan mentimun"],
+  "sebaran": "Terdapat di sentra semangka dan mentimun Indonesia, terutama pada pertanaman musim hujan; tersebar di daerah penanaman labu-labuan di seluruh dunia.",
+  "terkait": ["embun-bulu-labu", "embun-tepung-labu", "busuk-batang-berblendok", "antraknosa-buah"],
+  "halaman_terkait": ["/hortikultura/semangka/", "/hortikultura/mentimun/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lama yang masih banyak dipakai: _Colletotrichum lagenarium_. Bercak bersudut pada daun mentimun mirip embun bulu (_Pseudoperonospora cubensis_), tetapi embun bulu menimbulkan lapisan kelabu keunguan di bawah daun dan tidak membuat bercak cekung pada buah.",
+  "sumber": [
+    { "judul": "Colletotrichum orbiculare (anthracnose of cucurbits)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.14917" },
+    { "judul": "The Colletotrichum orbiculare species complex: Important pathogens of field crops and weeds", "penerbit": "U. Damm dkk. — Fungal Diversity 61: 29–59", "tahun": 2013, "url": "https://doi.org/10.1007/s13225-013-0255-4" },
+    { "judul": "Colletotrichum orbiculare (COLLLA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/COLLLA" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

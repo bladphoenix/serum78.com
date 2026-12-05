@@ -1,0 +1,70 @@
+{
+  "slug": "layu-fusarium-tomat",
+  "nama": "Layu fusarium tomat",
+  "nama_lain": ["layu Fusarium", "Fusarium wilt of tomato", "Fol"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. lycopersici",
+  "penulis_takson": "(Sacc.) Snyder & Hansen",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["tomat"],
+  "inang_lain": "Khusus tomat (_Solanum lycopersicum_) dan kerabat liarnya.",
+  "bagian_diserang": ["akar", "pangkal batang", "jaringan pembuluh", "daun"],
+  "fase_rentan": "Sejak bibit; gejala paling banyak muncul saat tanaman mulai berbunga dan berbuah.",
+  "ringkas": "Jamur tular tanah yang menyumbat pembuluh tomat: daun bawah menguning, sering pada satu sisi tanaman, lalu layu dan mati, dengan pembuluh batang cokelat. Pilih varietas tahan dan gilir tanaman.",
+  "gejala": [
+    "Daun bagian bawah menguning, sering hanya pada satu sisi tanaman atau satu sisi tangkai daun, lalu layu dan mengering.",
+    "Pada bibit, daun lembaga menguning dan layu, ujung daun mengering, lalu daun lembaga gugur dan tanaman kerdil.",
+    "Tanaman layu pada siang hari; lama-kelamaan layu menjadi permanen dan tanaman mati.",
+    "Potongan batang menunjukkan jaringan pembuluh cokelat; tidak keluar lendir bakteri bila potongan dicelup ke air bening.",
+    "Buah sedikit dan kecil."
+  ],
+  "tanda": "Pada pangkal batang yang mati dalam cuaca lembap kadang tampak miselium putih sampai merah muda.",
+  "bioekologi": "Jamur bertahan bertahun-tahun di tanah sebagai klamidospora dan pada sisa tanaman. Ia menginfeksi melalui ujung akar atau luka akar, tumbuh di pembuluh kayu, dan menyumbat aliran air sehingga daun menguning, layu, dan tanaman kerdil (Michielse & Rep, 2009). Penyebaran terjadi melalui tanah, air, alat, bibit, dan sisa tanaman. Jamur ini memiliki beberapa ras, sehingga varietas tahan harus sesuai dengan ras setempat. Isolat dari beberapa daerah di Indonesia berbeda keganasannya: dalam uji rumah kaca, dua isolat paling ganas menimbulkan penyakit 75–78% pada varietas Roma dan 85–92% pada Money Maker (Ambar dkk., 2010). Serangan makin berat bila akar juga dilukai nematoda puru akar.",
+  "faktor_pemicu": [
+    "Menanam tomat berulang di lahan yang sama atau di bekas pertanaman tomat yang terserang",
+    "Suhu tanah hangat",
+    "Tanah masam berpasir dan drainase buruk",
+    "Varietas rentan",
+    "Luka akar oleh nematoda puru akar"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas yang tahan layu fusarium; lihat keterangan ketahanan pada kemasan benih.",
+      "Gilir dengan tanaman bukan inang, misalnya padi, jagung, atau kubis-kubisan, dan jangan menanam tomat berulang di lahan yang sama.",
+      "Gunakan bibit sehat dari media semai bersih dan bedengan berdrainase baik; beri kapur bila tanah masam.",
+      "Tambahkan bahan organik matang dan pupuk secara berimbang.",
+      "Di lahan yang sudah tertular berat, sambung tomat pada batang bawah yang tahan."
+    ],
+    "hayati": [
+      "Kompos yang diperkaya jamur antagonis _Trichoderma_ sp. dan _Paecilomyces fumosoroseus_ serta jamur endofit _Papulaspora_ sp., diberikan ke media semai dan lubang tanam, menekan gejala di dalam batang (pembuluh cokelat) sebesar 77–88% (Istifadah dkk., 2008).",
+      "Aplikasikan _Trichoderma_ spp. yang terdaftar bersama pupuk kandang sejak persemaian.",
+      "Fungi mikoriza arbuskula serta bakteri antagonis seperti _Bacillus_ sp. dan _Pseudomonas fluorescens_ juga diteliti untuk menekan layu fusarium tomat."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman layu beserta akarnya sedini mungkin dan musnahkan di luar lahan.",
+      "Bersihkan alat, ajir, dan alas kaki yang terkena tanah dari petak sakit.",
+      "Solarisasi tanah dengan plastik bening pada musim kemarau sebelum tanam."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak menyembuhkan tanaman yang sudah layu. Bila diperlukan, pakai fungisida yang terdaftar untuk layu fusarium pada tomat sebagai perlakuan bibit atau media sesuai label, dan tetap utamakan varietas tahan serta rotasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp.", "_Paecilomyces fumosoroseus_", "_Bacillus_ sp.", "_Pseudomonas fluorescens_"],
+  "status": ["OPT penting tomat"],
+  "sebaran": "Tersebar di sentra tomat Indonesia; isolat yang diuji keganasannya antara lain berasal dari Jawa Tengah, Sulawesi Selatan, dan DI Yogyakarta.",
+  "terkait": ["layu-bakteri", "layu-fusarium-cabai", "nematoda-puru-akar", "virus-kuning-keriting"],
+  "halaman_terkait": ["/hortikultura/tomat/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/", "/budidaya/pola-tanam-dan-rotasi/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Fusarium oxysporum f. sp. lycopersici (FUSALY)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/FUSALY" },
+    { "judul": "Pathogen profile update: Fusarium oxysporum", "penerbit": "C.B. Michielse & M. Rep — Molecular Plant Pathology 10(3): 311–324", "tahun": 2009, "url": "https://doi.org/10.1111/j.1364-3703.2009.00538.x" },
+    { "judul": "Virulensi 9 Isolat Fusarium oxysporum f.sp. lycopersici dan Perkembangan Gejala Layu Fusarium pada Dua Varietas Tomat di Rumah Kaca", "penerbit": "A.A. Ambar, A. Priyatmojo, B. Hadisutrisno & N. Pusposendjojo — Agrin 14(2), Universitas Jenderal Soedirman", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/747161" },
+    { "judul": "Kemampuan Kompos Plus dalam Menekan Penyakit Layu Fusarium (Fusarium oxysporum f.sp. lycopersici) pada Tanaman Tomat", "penerbit": "N. Istifadah, T. Sunarto, D.E. Kartiwa & D. Herdiyantoro — Agrikultura 19(1), Universitas Padjadjaran", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1549262" },
+    { "judul": "Keefektifan Bacillus sp. dan Pseudomonas fluorescens Mengendalikan Fusarium oxysporum f.sp. lycopersici dan Meloidogyne sp. Penyebab Penyakit Layu pada Tomat secara In Vitro", "penerbit": "R.F. Rahayuniati & E. Mugiastuti — Jurnal Pembangunan Pedesaan 12(1)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/308250" }
+  ],
+  "diperbarui": "2026-11-19"
+}

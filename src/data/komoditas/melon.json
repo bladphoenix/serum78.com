@@ -1,0 +1,76 @@
+{
+  "slug": "melon",
+  "nama": "Melon",
+  "nama_latin": "Cucumis melo L.",
+  "famili": "Cucurbitaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/melon/",
+  "ringkas": "Buah semusim bernilai tinggi yang dirambatkan pada ajir di bedengan bermulsa plastik; satu tanaman umumnya dipelihara untuk satu buah dan dipanen sekitar 2–3 bulan setelah tanam.",
+  "umur_panen": { "min": 60, "max": 85, "satuan": "hari", "keterangan": "setelah tanam (HST); melon jala umumnya lebih lama daripada melon tanpa jala" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 900],
+    "suhu_c": [25, 30],
+    "ph": [6.0, 7.0],
+    "penyinaran": "Penuh sepanjang hari",
+    "drainase": "Baik; bedengan tinggi dan parit agar tidak tergenang",
+    "tanah_cocok": ["aluvial", "regosol", "latosol", "grumusol"],
+    "catatan": "Umum ditanam di dataran rendah–menengah beriklim kering pada musim kemarau berpengairan, atau di rumah tanam (greenhouse) dengan irigasi tetes. Hujan dan kelembapan tinggi memicu embun tepung, embun bulu, dan buah pecah. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "baris-ganda-60x60", "nama": "Baris ganda 60 × 60 cm (bedengan 100 cm + parit 60 cm)", "tipe": "baris-ganda", "jarak_cm": [60, 60], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Dua baris berselang-seling per bedengan, tanaman dirambatkan pada ajir; ±20.833 tanaman/ha" },
+    { "id": "baris-ganda-60x50", "nama": "Baris ganda 60 × 50 cm (bedengan 100 cm + parit 60 cm)", "tipe": "baris-ganda", "jarak_cm": [60, 50], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Lebih rapat untuk varietas berbuah kecil; 25.000 tanaman/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "sulam_persen": 10,
+    "persemaian": "Benih direndam beberapa jam, diperam sampai berkecambah, lalu disemai satu per lubang di tray atau polibag kecil di bawah naungan plastik. Bibit dipindah pada umur ±10–14 hari setelah semai dengan 2–3 daun.",
+    "keterangan": "Gunakan benih hibrida dari produsen resmi; satu bibit per lubang. Siapkan cadangan ±10% untuk sulaman."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kisaran anjuran umum melon bermulsa plastik dari pustaka budidaya melon — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [250, 350], "satuan": "kg/ha", "waktu": "Pupuk dasar 7 hari sebelum tanam, di bawah mulsa" },
+      { "pupuk": "sp-36", "dosis": [250, 350], "satuan": "kg/ha", "waktu": "Pupuk dasar 7 hari sebelum tanam, di bawah mulsa" },
+      { "pupuk": "kcl", "dosis": [200, 250], "satuan": "kg/ha", "waktu": "Pupuk dasar 7 hari sebelum tanam, di bawah mulsa" },
+      { "pupuk": "npk-16-16-16", "dosis": [250, 450], "satuan": "kg/ha", "waktu": "Susulan dikocor: larutan 5–10 g/l, ±250 ml per tanaman tiap 5–7 hari mulai 7 HST sampai ±50 HST" },
+      { "pupuk": "kno3", "dosis": [50, 100], "satuan": "kg/ha", "waktu": "Saat pembesaran buah (±30–55 HST), dikocor atau disemprot sesuai anjuran" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [15, 20], "satuan": "t/ha", "waktu": "Saat pembuatan bedengan, 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 6,0; ditabur saat pengolahan tanah 2–4 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "14 hari sebelum tanam", "rincian": "Dolomit (bila perlu) dan pupuk kandang dicampur dengan tanah bedengan." },
+      { "waktu": "7 hari sebelum tanam", "rincian": "ZA, SP-36, dan KCl ditabur merata di bedengan atau dalam alur, dicampur tanah, disiram, lalu ditutup mulsa plastik hitam perak." },
+      { "waktu": "7–50 HST", "rincian": "Kocor NPK 16-16-16 (5–10 g/l, ±250 ml per tanaman) tiap 5–7 hari; konsentrasi dinaikkan bertahap mengikuti umur tanaman." },
+      { "waktu": "30–55 HST", "rincian": "Pembesaran buah: tambahkan KNO₃ untuk mutu dan rasa manis; kurangi N." }
+    ],
+    "keterangan": "Takaran kocor dan konsentrasi disesuaikan dengan pertumbuhan; daun yang terlalu rimbun menandakan N berlebih. Di rumah tanam dengan irigasi tetes, pupuk diberikan sebagai larutan nutrisi (fertigasi)."
+  },
+  "air": {
+    "kebutuhan": "Pengairan teratur dengan leb di parit, kocor, atau irigasi tetes; tanah lembap tetapi tidak becek. Kurangi air 7–10 hari menjelang panen.",
+    "kritis": "Pembungaan, pembentukan jala, dan pembesaran buah; perubahan kelembapan mendadak membuat buah pecah."
+  },
+  "hasil": { "potensi": [20, 30], "satuan": "t/ha", "bentuk": "buah segar", "rata_nasional": { "nilai": 16.74, "satuan": "t/ha", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 117.794 ton dari 7.039 ha luas panen" } },
+  "opt_utama": {
+    "hama": ["Kutu kebul (Bemisia tabaci), penular virus kuning", "Thrips", "Kutu daun", "Oteng-oteng atau kumbang daun (Aulacophora spp.)", "Lalat buah"],
+    "penyakit": ["Embun tepung (Podosphaera xanthii)", "Embun bulu (Pseudoperonospora cubensis)", "Layu Fusarium (Fusarium oxysporum f.sp. melonis)", "Busuk batang berblendok (Didymella bryoniae)", "Virus kuning dan mosaik"]
+  },
+  "varietas": [
+    { "nama": "Melon jala (netted)", "keterangan": "Kulit berjaring, daging jingga atau hijau, aroma kuat; jala terbentuk saat buah membesar" },
+    { "nama": "Melon tanpa jala (honeydew)", "keterangan": "Kulit mulus putih kehijauan atau kuning; lebih tahan simpan" },
+    { "nama": "Melon kulit kuning (golden)", "keterangan": "Kulit kuning cerah, daging putih renyah" },
+    { "nama": "Melon premium rumah tanam", "keterangan": "Dibudidayakan satu batang satu buah dengan irigasi tetes untuk pasar modern" }
+  ],
+  "sumber": [
+    { "judul": "Budi Daya Melon Unggul (Sobir & Siregar, F.D.)", "penerbit": "Penebar Swadaya", "tahun": 2010 },
+    { "judul": "Melon: Pemeliharaan secara Intensif dan Kiat Sukses Beragribisnis (Prajnanta, F.)", "penerbit": "Penebar Swadaya" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.1–3.3 (luas panen, produksi, dan produktivitas melon)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Plant Resources of South-East Asia No. 8: Vegetables (Siemonsma, J.S. & Kasem Piluek, ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1993 }
+  ]
+}

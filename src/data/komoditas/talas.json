@@ -1,0 +1,68 @@
+{
+  "slug": "talas",
+  "nama": "Talas",
+  "nama_latin": "Colocasia esculenta (L.) Schott",
+  "famili": "Araceae",
+  "kelompok": "pangan",
+  "kategori": "Umbi-umbian",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/talas/",
+  "ringkas": "Umbi talas-talasan yang menyukai tanah lembap; dapat ditanam di lahan kering maupun sawah dan dipanen umur 6–9 bulan.",
+  "umur_panen": { "min": 6, "max": 9, "satuan": "bulan", "keterangan": "setelah tanam, menurut jenis dan tempat tumbuh" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1300],
+    "suhu_c": [21, 27],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Penuh sampai naungan ringan",
+    "drainase": "Tanah lembap dan kaya bahan organik; jenis talas tertentu tahan tergenang (talas sawah)",
+    "tanah_cocok": ["aluvial", "latosol", "andosol", "regosol"],
+    "catatan": "Membutuhkan air cukup sepanjang pertumbuhan; di lahan kering tanam pada awal musim hujan atau sediakan pengairan."
+  },
+  "pola_tanam": [
+    { "id": "baris-75x50", "nama": "Baris 75 × 50 cm (1 bibit)", "tipe": "persegi", "jarak_cm": [75, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "26.667 tanaman/ha" },
+    { "id": "baris-50x50", "nama": "Baris 50 × 50 cm (1 bibit)", "tipe": "persegi", "jarak_cm": [50, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "40.000 tanaman/ha; jenis bertajuk kecil" },
+    { "id": "baris-100x75", "nama": "Baris 100 × 75 cm (1 bibit)", "tipe": "persegi", "jarak_cm": [100, 75], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "13.333 tanaman/ha; jenis berumbi besar seperti talas bentul" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 5,
+    "keterangan": "Bibit berupa anakan (sulur), umbi kecil, atau bonggol: pangkal pelepah dengan sedikit bagian atas umbi (±1–2 cm) dari tanaman yang dipanen. Pilih bibit dari tanaman sehat; daun dipotong sebagian untuk mengurangi penguapan."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kisaran anjuran umum talas (BSIP/dinas pertanian daerah) — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [100, 150], "satuan": "kg/ha", "waktu": "2 kali: 1/3 umur ±1 bulan, 2/3 umur ±3 bulan" },
+      { "pupuk": "sp-36", "dosis": [75, 100], "satuan": "kg/ha", "waktu": "Seluruhnya saat tanam" },
+      { "pupuk": "kcl", "dosis": [75, 100], "satuan": "kg/ha", "waktu": "2 kali: 1/2 umur ±1 bulan, 1/2 umur ±3 bulan" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "t/ha", "waktu": "Di lubang tanam atau saat olah tanah" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang dan seluruh SP-36 di lubang tanam, dicampur tanah." },
+      { "waktu": "Umur ±1 bulan", "rincian": "1/3 urea + 1/2 KCl melingkar ±10 cm dari tanaman, ditutup tanah." },
+      { "waktu": "Umur ±3 bulan", "rincian": "2/3 urea + 1/2 KCl, disertai penyiangan dan pembumbunan." }
+    ],
+    "keterangan": "Talas tanggap terhadap bahan organik dan kalium. Pembumbunan membantu umbi berkembang besar."
+  },
+  "air": {
+    "kebutuhan": "Tanah selalu lembap; di lahan kering airi saat kemarau. Talas sawah ditanam pada tanah tergenang dangkal.",
+    "kritis": "Bulan-bulan awal pertumbuhan dan pembesaran umbi."
+  },
+  "hasil": { "potensi": [15, 25], "satuan": "t/ha", "bentuk": "umbi segar" },
+  "opt_utama": {
+    "hama": ["Ulat grayak", "Kutu daun", "Belalang"],
+    "penyakit": ["Hawar daun talas (Phytophthora colocasiae)", "Busuk umbi"]
+  },
+  "varietas": [
+    { "nama": "Talas bogor (bentul, ketan, sutera, mentega)", "keterangan": "Jenis lokal populer di Jawa Barat; bentul berumbi besar" },
+    { "nama": "Talas pandan", "keterangan": "Beraroma pandan" },
+    { "nama": "Jenis lokal daerah", "keterangan": "Banyak kultivar lokal di Papua, Maluku, dan Nusa Tenggara" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi budidaya talas", "penerbit": "Badan Standardisasi Instrumen Pertanian (BSIP) / Balai Pengkajian Teknologi Pertanian, Kementerian Pertanian" },
+    { "judul": "Budidaya aneka umbi: talas, ganyong, garut", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" }
+  ]
+}

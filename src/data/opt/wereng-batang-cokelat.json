@@ -1,0 +1,79 @@
+{
+  "slug": "wereng-batang-cokelat",
+  "nama": "Wereng batang cokelat",
+  "nama_lain": ["WBC", "wereng cokelat", "brown planthopper", "BPH"],
+  "nama_ilmiah": "Nilaparvata lugens",
+  "penulis_takson": "(Stål, 1854)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Delphacidae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo"],
+  "inang_lain": "Monofag pada padi dan kerabat liarnya (_Oryza_ spp.); rumput _Leersia hexandra_ dapat menjadi inang alternatif.",
+  "bagian_diserang": ["pangkal batang", "pelepah daun"],
+  "fase_rentan": "Sejak fase anakan sampai menjelang panen; populasi sering meningkat tajam menjelang bunting.",
+  "ringkas": "Wereng kecil yang mengisap cairan pangkal batang padi hingga rumpun kering seperti terbakar (hopperburn) serta menularkan virus kerdil rumput dan kerdil hampa.",
+  "gejala": [
+    "Daun menguning mulai dari bagian bawah, lalu rumpun mengering dengan cepat.",
+    "Muncul titik-titik tanaman kering berbentuk melingkar seperti terbakar (hopperburn) di dalam hamparan yang kemudian meluas.",
+    "Pangkal rumpun dipenuhi nimfa dan wereng dewasa; pada serangan berat batang melemah dan rumpun rebah.",
+    "Tanaman yang tertular virus kerdil rumput menjadi kerdil dengan anakan sangat banyak seperti rumput; virus kerdil hampa membuat daun bergerigi dan malai hampa.",
+    "Embun madu di pangkal batang dapat ditumbuhi jamur jelaga berwarna hitam."
+  ],
+  "tanda": "Nimfa dan wereng dewasa berwarna cokelat, berukuran kecil, bergerombol di pangkal rumpun dekat permukaan air, dan meloncat bila rumpun disentuh. Wereng dewasa ada yang bersayap panjang (makroptera, biasanya pendatang) dan bersayap pendek (brakiptera, berkembang biak di petak).",
+  "bioekologi": "WBC hanya berkembang pada padi, memiliki keperidian tinggi, dan mampu bermigrasi jarak jauh sehingga populasinya bisa meledak (Chaerani, 2017). Wereng bersayap panjang datang dari pertanaman lain, lalu keturunannya yang bersayap pendek berkembang biak di petak; dalam satu musim tanam dapat terbentuk beberapa generasi. Telur diletakkan berkelompok di dalam jaringan pelepah daun. WBC mudah beradaptasi terhadap varietas tahan sehingga ketahanan varietas dapat patah bila ditanam terus-menerus (muncul biotipe baru). Nimfa dan imago WBC dapat menularkan virus kerdil rumput setelah mengisap tanaman sakit selama sekitar 30 menit; ledakan kerdil rumput dan kerdil hampa di Pantura Jawa Barat pada 2017 menyebabkan sekitar 2.000 ha padi puso (Rachman, 2026). Insektisida yang dipakai pada dosis di bawah anjuran dapat memicu resurjensi, yaitu populasi wereng justru naik setelah disemprot karena musuh alami mati, tanaman menjadi lebih bergizi bagi wereng, atau reproduksi wereng terangsang (Ratna dkk., 2009).",
+  "faktor_pemicu": [
+    "Penggunaan insektisida yang berlebihan dan tidak tepat sehingga musuh alami mati dan terjadi resurjensi",
+    "Tanam tidak serempak dan padi ditanam terus-menerus sepanjang tahun",
+    "Varietas yang sama (gen ketahanan sama) ditanam terus-menerus",
+    "Pemupukan N berlebihan",
+    "Pertanaman rapat dan penggenangan terus-menerus sehingga pangkal rumpun lembap"
+  ],
+  "ambang": {
+    "teks": "Pedoman BBPOPT: insektisida dianjurkan bila WBC ≥1 ekor per tunas pada tanaman muda (tanam sampai anakan maksimum) atau >10 ekor per rumpun pada tanaman tua (primordia sampai berbunga); di persemaian 1 ekor per 10 ayunan jaring di daerah endemis kerdil rumput/kerdil hampa dan 50 ekor per 10 ayunan di luar daerah endemis. Pedoman lain memakai ≥10 ekor per rumpun (umur ≤40 HST) atau ≥40 ekor per rumpun (>40 HST) bila populasi masih tinggi setelah pengelolaan agroekosistem.",
+    "sumber": "BBPOPT, Ditjen Tanaman Pangan (2026); Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (2026), merujuk buku Teknik Mengendalikan Hama Penyakit Tanaman Padi"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dan gilir padi dengan palawija atau beri masa bera agar siklus WBC terputus.",
+      "Tanam varietas tahan WBC, mis. Inpari 13 atau Inpari 33 (tahan biotipe 1, 2, dan 3) atau Inpari 47, dan pergilirkan varietas berdasarkan tingkat ketahanan dan biotipe WBC setempat.",
+      "Pupuk N secukupnya dengan panduan bagan warna daun; hindari N berlebihan.",
+      "Terapkan jajar legowo dan pengairan berselang agar pangkal rumpun tidak terus lembap.",
+      "Cabut dan musnahkan tanaman bergejala kerdil rumput dan kerdil hampa."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti laba-laba serigala (_Pardosa pseudoannulata_), kepik _Cyrtorhinus lividipennis_, dan kumbang _Paederus_ dengan tidak menyemprot sebelum ambang tercapai.",
+      "Semprotkan jamur entomopatogen (_Beauveria bassiana_, _Metarhizium anisopliae_, _M. rileyi_, atau _Hirsutella citriformis_) ke pangkal rumpun pada sore hari, mulai dari persemaian dan saat wereng pendatang tiba (1–4 minggu setelah tanam).",
+      "Parasitoid telur (mis. _Anagrus_ spp.) membantu menekan populasi sejak fase telur."
+    ],
+    "mekanis_fisik": [
+      "Pasang lampu perangkap untuk memantau kedatangan wereng bersayap panjang.",
+      "Keringkan petak beberapa hari (pengairan berselang) saat populasi mulai naik, lalu amati kembali."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida hanya bila populasi melampaui ambang setelah cara lain dijalankan. Pakai insektisida yang terdaftar untuk WBC, arahkan semprotan ke pangkal rumpun, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC). Insektisida kontak dipakai bila populasi sangat tinggi, sedangkan penghambat pergantian kulit seperti buprofezin cocok bila populasi masih sedikit dan didominasi nimfa; amati lagi setelah penyemprotan. Hindari insektisida yang tidak terdaftar untuk wereng padi, terutama beberapa piretroid sintetik, serta penyemprotan dengan dosis di bawah anjuran karena dapat memicu resurjensi.",
+      "bahan_aktif": ["buprofezin", "tiametoksam", "BPMC (fenobukarb)"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Pardosa pseudoannulata_ (laba-laba serigala)",
+    "_Cyrtorhinus lividipennis_ (kepik predator telur dan nimfa)",
+    "_Paederus fuscipes_ (kumbang predator)",
+    "_Anagrus_ spp. (parasitoid telur)",
+    "_Metarhizium anisopliae_ dan _Beauveria bassiana_ (jamur entomopatogen)"
+  ],
+  "status": ["OPT utama padi"],
+  "sebaran": "Seluruh sentra padi Indonesia. Luas serangan WBC tercatat 6.068,21 ha pada musim tanam 2022/2023 dan 5.698,63 ha pada MT 2025/2026 (data Direktorat Perlindungan Tanaman Pangan, dikutip Rachman, 2026, dan BBPOPT, 2026). Ledakan WBC pada pertengahan 1980-an melatarbelakangi Inpres No. 3 Tahun 1986 yang menjadikan PHT kebijakan perlindungan padi.",
+  "terkait": ["kerdil-rumput-padi", "kerdil-hampa-padi", "wereng-hijau", "walang-sangit"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/pangan/padi-gogo/", "/pupuk/bagan-warna-daun/", "/opt/pengamatan-dan-ambang-ekonomi/"],
+  "catatan": "Istilah biotipe dipakai untuk mengelompokkan populasi WBC menurut kemampuannya mematahkan varietas tahan; pilihan varietas tahan sebaiknya mengikuti informasi biotipe dari petugas setempat.",
+  "sumber": [
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (Rachman)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Virulensi Wereng Batang Cokelat (Nilaparvata lugens Stål) dan Strategi Pengelolaannya", "penerbit": "Jurnal AgroBiogen 13(1): 53–66, Kementerian Pertanian (Chaerani)", "tahun": 2017 },
+    { "judul": "Resurjensi Serangga Hama karena Perubahan Fisiologi Tanaman dan Serangga Sasaran setelah Aplikasi Insektisida", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 15(2), Universitas Gadjah Mada (Ratna, Trisyono, Untung, Indradewa)", "tahun": 2009, "url": "https://journal.ugm.ac.id/jpti/article/view/11766" },
+    { "judul": "Instruksi Presiden Nomor 3 Tahun 1986 tentang Peningkatan Pengendalian Hama Wereng Coklat pada Tanaman Padi", "penerbit": "Pemerintah Republik Indonesia", "tahun": 1986 },
+    { "judul": "Nilaparvata lugens (NILALU)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/NILALU" }
+  ],
+  "diperbarui": "2026-11-19"
+}

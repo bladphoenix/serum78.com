@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /aplikasi/
+Disallow: /api/
+Disallow: /cari/
+
+Sitemap: https://serum78.com/sitemap.xml

@@ -1,0 +1,52 @@
+{
+  "slug": "podsolik-merah-kuning",
+  "nama": "Podsolik Merah Kuning",
+  "nama_lain": ["PMK", "Podsolik", "Tanah merah masam", "Ultisol"],
+  "klasifikasi": {
+    "usda": "Ultisols (mis. Hapludults, Kandiudults, Paleudults)",
+    "fao_wrb": "Acrisols (sebagian Alisols)",
+    "nasional": "Podsolik Merah Kuning (Dudal-Soepraptohardjo 1957); Podsolik (PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah merah sampai kuning yang sudah lapuk lanjut dan tercuci kuat: masam, miskin hara, beraluminium tinggi, tetapi merupakan tanah masam terluas di Indonesia.",
+  "bahan_induk": "Batuan sedimen masam (batu pasir, batu liat), granit, dan tuf vulkanis tua di daerah bercurah hujan tinggi",
+  "warna": "Merah, merah kekuningan, sampai kuning; lapisan atas cokelat kekuningan",
+  "tekstur": "Lempung berpasir di lapisan atas, liat di lapisan bawah (horizon argilik)",
+  "ph": [4.0, 5.5],
+  "kesuburan": "Rendah",
+  "bahan_organik": "Rendah (C-organik sekitar 1–2%)",
+  "ktk": "Rendah (liat kaolinit beraktivitas rendah)",
+  "kejenuhan_basa": "Rendah (kurang dari 50%; Ultisol kurang dari 35%)",
+  "drainase": "Baik sampai sedang; lapisan atas peka erosi",
+  "ciri": [
+    "Horizon B argilik: liat tercuci dari lapisan atas dan menumpuk di lapisan bawah, tampak sebagai selaput liat",
+    "Fraksi pasir didominasi kuarsa; fraksi liat didominasi kaolinit, goetit, dan hematit",
+    "Masam dengan kejenuhan Al tinggi; Al-dd dapat melebihi 5 cmol(+)/kg",
+    "Hara N, P, K, Ca, dan Mg rendah; KTK dan kejenuhan basa rendah",
+    "Umumnya terbentuk di daerah bercurah hujan tinggi (lebih dari 2.000 mm/tahun)"
+  ],
+  "kendala": [
+    "Keracunan aluminium dan pH rendah yang menghambat akar",
+    "Fosfat terikat oleh Al dan Fe sehingga pupuk P kurang efisien",
+    "Miskin hara dan bahan organik; hara mudah tercuci",
+    "Lapisan atas tipis dan peka erosi di lahan berombak sampai bergelombang"
+  ],
+  "pengelolaan": [
+    "Kapur atau dolomit berdasarkan Al-dd; takaran besar diberikan bertahap",
+    "Bahan organik: pupuk kandang, kompos, pangkasan tanaman pagar, biochar",
+    "Pupuk P lebih efektif setelah kemasaman diperbaiki; fosfat alam cocok untuk tanah masam",
+    "Konservasi: tanam searah kontur, teras gulud, tanaman penutup tanah"
+  ],
+  "cocok_untuk": ["karet", "kelapa-sawit", "nanas", "lada", "ubi-kayu", "padi-gogo", "jagung", "kedelai", "kacang-tanah", "durian", "rambutan", "pisang"],
+  "sebaran": ["Kalimantan", "Sumatera", "Papua dan Maluku", "Sulawesi", "Jawa bagian barat (Banten, Bogor, Sukabumi)"],
+  "luas": { "nilai": 45.09, "satuan": "juta ha", "sumber": "luas Ultisol, Hidayat dan Mulyani 2005" },
+  "halaman": "/tanah/podsolik-merah-kuning/",
+  "sumber": [
+    { "judul": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam (A. Kasno)", "penerbit": "Jurnal Sumberdaya Lahan 13(1): 27–40", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "judul": "Mineralogi Liat dan Mikromorfologi Ultisols pada Sekuen Curah Hujan: Studi Kasus di Kalimantan Timur (Makhrawie dkk.)", "penerbit": "Jurnal Tanah dan Iklim 46(1): 75–90", "tahun": 2022, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3290/3328" },
+    { "judul": "Karakteristik, Potensi, dan Teknologi Pengelolaan Tanah Ultisol untuk Pengembangan Pertanian Lahan Kering di Indonesia (B.H. Prasetyo dan D.A. Suriadikarta)", "penerbit": "Jurnal Litbang Pertanian 25(2)", "tahun": 2006 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Podsolik)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Acrisols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e08a.htm" }
+  ]
+}

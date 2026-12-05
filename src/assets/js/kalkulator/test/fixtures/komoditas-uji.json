@@ -1,0 +1,65 @@
+[
+  {
+    "_catatan": "DATA UJI kalkulator — salinan ringkas padi sawah per 19-11-2026, bukan data acuan.",
+    "slug": "padi-sawah",
+    "nama": "Padi sawah",
+    "kelompok": "pangan",
+    "tipe_tanaman": "semusim",
+    "halaman": "/pangan/padi/",
+    "umur_panen": { "min": 105, "max": 125, "satuan": "hari", "keterangan": "setelah semai (HSS)" },
+    "pola_tanam": [
+      { "id": "jarwo-2-1", "nama": "Jajar legowo 2:1", "tipe": "legowo", "jarak_cm": [25, 12.5], "lorong_cm": 50, "baris_per_unit": 2, "isi_per_lubang": [2, 3], "satuan_tanam": "rumpun", "populasi_ha": 213333, "default": true },
+      { "id": "tegel-25x25", "nama": "Tegel 25 × 25 cm", "tipe": "persegi", "jarak_cm": [25, 25], "isi_per_lubang": [2, 3], "satuan_tanam": "rumpun" }
+    ],
+    "benih": { "bahan_tanam": "bibit", "kebutuhan_kg_ha": [20, 25], "bobot_1000_butir_g": [25, 30], "daya_tumbuh_min_persen": 80, "persemaian": "Persemaian basah" },
+    "pupuk": {
+      "basis": "ha",
+      "sumber": "uji",
+      "anorganik": [
+        { "pupuk": "urea", "dosis": [200, 300], "satuan": "kg/ha", "waktu": "3 kali: 7–10, 21–28, 35–42 HST" },
+        { "pupuk": "sp-36", "dosis": [50, 100], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [50, 100], "satuan": "kg/ha" }
+      ],
+      "alternatif": [ { "nama": "Berimbang", "anorganik": [ { "pupuk": "npk-phonska", "dosis": [300, 300], "satuan": "kg/ha" }, { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha" } ] } ],
+      "organik": [ { "pupuk": "pupuk-kandang", "dosis": [2, 5], "satuan": "t/ha" } ],
+      "jadwal": [
+        { "waktu": "Pengolahan tanah terakhir", "rincian": "Pupuk organik" },
+        { "waktu": "0–10 HST", "rincian": "SP-36" },
+        { "waktu": "7–10 HST", "rincian": "Pemupukan I" },
+        { "waktu": "21–28 HST", "rincian": "Pemupukan II" },
+        { "waktu": "35–42 HST", "rincian": "Pemupukan III" }
+      ]
+    },
+    "hasil": { "potensi": [6, 9], "satuan": "t/ha", "bentuk": "GKG" },
+    "sumber": [ { "judul": "uji" } ]
+  },
+  {
+    "_catatan": "DATA UJI — tanaman tahunan rekaan untuk menguji dosis per pohon.",
+    "slug": "uji-tahunan",
+    "nama": "Uji tahunan",
+    "kelompok": "perkebunan",
+    "tipe_tanaman": "tahunan",
+    "halaman": "/perkebunan/uji/",
+    "umur_panen": { "min": 30, "max": 36, "satuan": "bulan", "keterangan": "setelah tanam" },
+    "pola_tanam": [ { "id": "segitiga-9m", "nama": "Segitiga 9 m", "tipe": "segitiga", "jarak_m": [9], "satuan_tanam": "pohon", "populasi_ha": 143, "default": true } ],
+    "benih": { "bahan_tanam": "bibit", "sulam_persen": 10 },
+    "pupuk": { "basis": "pohon", "anorganik": [ { "pupuk": "urea", "dosis": [1, 2], "satuan": "kg/pohon/tahun" } ] },
+    "hasil": { "potensi": [20, 30], "satuan": "t TBS/ha/tahun", "bentuk": "TBS" },
+    "penyiangan": [ { "waktu": "1 BST", "rincian": "Bersihkan piringan" } ],
+    "sumber": [ { "judul": "uji" } ]
+  },
+  {
+    "_catatan": "DATA UJI — jagung rekaan untuk menguji koreksi daya tumbuh.",
+    "slug": "uji-jagung",
+    "nama": "Uji jagung",
+    "kelompok": "pangan",
+    "tipe_tanaman": "semusim",
+    "halaman": "/pangan/jagung/",
+    "pola_tanam": [ { "id": "baris-75x20", "nama": "Baris 75 × 20 cm", "tipe": "persegi", "jarak_cm": [75, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true } ],
+    "benih": { "bahan_tanam": "benih", "kebutuhan_kg_ha": [15, 20], "bobot_1000_butir_g": [250, 350], "daya_tumbuh_min_persen": 90 },
+    "pupuk": { "basis": "ha", "anorganik": [ { "pupuk": "urea", "dosis": [300, 350], "satuan": "kg/ha", "waktu": "2 MST" } ], "jadwal": [ { "waktu": "2 MST", "rincian": "Pemupukan susulan" }, { "waktu": "Saat tanam", "rincian": "Pupuk dasar" } ] },
+    "hasil": { "potensi": [8, 12], "satuan": "t/ha", "bentuk": "pipilan kering" },
+    "umur_panen": { "min": 95, "max": 110, "satuan": "hari", "keterangan": "setelah tanam (HST)" },
+    "sumber": [ { "judul": "uji" } ]
+  }
+]

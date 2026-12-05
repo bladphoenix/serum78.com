@@ -1,0 +1,70 @@
+{
+  "slug": "ubi-jalar",
+  "nama": "Ubi jalar",
+  "nama_latin": "Ipomoea batatas (L.) Lam.",
+  "famili": "Convolvulaceae",
+  "kelompok": "pangan",
+  "kategori": "Umbi-umbian",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/ubi-jalar/",
+  "ringkas": "Umbi berumur 3,5–5 bulan yang ditanam dari setek pucuk di guludan; daging umbi putih, kuning, oranye, atau ungu.",
+  "umur_panen": { "min": 3.5, "max": 5, "satuan": "bulan", "keterangan": "setelah tanam; dataran rendah 3,5–4 bulan, dataran sedang 3,5–5 bulan, dataran tinggi 6–8 bulan (Balitkabi)" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [21, 27],
+    "ph": [5.5, 7.5],
+    "penyinaran": "Penuh; dalam tumpang sari naungan tidak lebih dari 30% (Balitkabi)",
+    "drainase": "Baik; tanah gembur atau berpasir, tidak tergenang",
+    "tanah_cocok": ["regosol", "latosol", "andosol", "aluvial"],
+    "catatan": "Umumnya ditanam di dataran rendah sampai menengah; di pegunungan Papua ubi jalar menjadi pangan pokok sampai dataran tinggi. Tanah liat berat membuat umbi kecil dan bentuknya jelek."
+  },
+  "pola_tanam": [
+    { "id": "guludan-100x25", "nama": "Guludan 100 × 25 cm (1 setek)", "tipe": "persegi", "jarak_cm": [100, 25], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak antarpuncak guludan 100 cm, dalam baris 25 cm; 40.000 tanaman/ha (Balitkabi: antarguludan 80 atau 100 cm, dalam baris 20–30 cm)" },
+    { "id": "guludan-100x30", "nama": "Guludan 100 × 30 cm (1 setek)", "tipe": "persegi", "jarak_cm": [100, 30], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "33.333 tanaman/ha; varietas berumbi besar atau tanah subur" },
+    { "id": "guludan-80x25", "nama": "Guludan 80 × 25 cm (1 setek)", "tipe": "persegi", "jarak_cm": [80, 25], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "50.000 tanaman/ha; batas atas populasi anjuran Balitkabi (33.000–50.000 tanaman/ha)" }
+  ],
+  "benih": {
+    "bahan_tanam": "setek",
+    "satuan_benih": "setek",
+    "sulam_persen": 5,
+    "keterangan": "Balitkabi: setek pucuk 20–25 cm dari tanaman sehat berumur 2 bulan atau lebih, dipotong pagi hari dengan pisau tajam dan sebagian daunnya dibuang. Bila tidak selesai ditanam sehari, ikat per 100 setek dan simpan tanpa ditumpuk di tempat teduh 1–3 hari. Tanam tegak atau miring dengan 2–3 ruas terbenam."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Balitkabi (Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar, cetakan 2015): 100–200 kg urea + 100 kg SP-36 + 100 kg KCl per ha, ditambah pupuk kandang saat membuat guludan — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [100, 200], "satuan": "kg/ha", "waktu": "2 kali: 1/3 pada 1 minggu setelah tanam, 2/3 pada umur 1,5 bulan" },
+      { "pupuk": "sp-36", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "Seluruhnya pada 1 minggu setelah tanam" },
+      { "pupuk": "kcl", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "2 kali: 1/3 pada 1 minggu setelah tanam, 2/3 pada umur 1,5 bulan" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [2, 5], "satuan": "t/ha", "waktu": "Anjuran umum: dicampur ke dalam guludan saat pembuatan guludan; tanah berat (berlempung) perlu ±10 t bahan organik/ha" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat membuat guludan", "rincian": "Pupuk kandang dicampur merata ke dalam guludan." },
+      { "waktu": "±7 HST", "rincian": "1/3 urea + seluruh SP-36 + 1/3 KCl di alur sepanjang guludan, 7–10 cm dari setek, lalu ditutup tanah." },
+      { "waktu": "Umur 1,5 bulan (±45 HST)", "rincian": "2/3 urea + 2/3 KCl, disertai penyiangan dan pembumbunan guludan." }
+    ],
+    "keterangan": "Kalium penting untuk pembentukan dan mutu umbi; nitrogen berlebihan membuat tanaman rimbun tetapi umbi kecil."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap pada bulan pertama agar setek berakar; selanjutnya cukup dari hujan, hindari genangan. Pada musim kemarau airi setiap 2–3 minggu atau minimal tiga kali selama pertumbuhan (Balitkabi).",
+    "kritis": "Satu bulan pertama (pengakaran) dan masa pembentukan umbi."
+  },
+  "hasil": { "potensi": [25, 35], "satuan": "t/ha", "bentuk": "umbi segar" },
+  "opt_utama": {
+    "hama": ["Hama boleng/lanas (Cylas formicarius)", "Ulat daun", "Tikus"],
+    "penyakit": ["Kudis (Elsinoe batatas)", "Virus", "Busuk umbi"]
+  },
+  "varietas": [
+    { "nama": "Antin 1, Antin 2, Antin 3", "keterangan": "Varietas Balitbangtan berdaging ungu (kaya antosianin; Antin 1 sembur ungu); hasil 26–37,5 t/ha, umur 4–4,5 bulan, agak tahan boleng dan kudis" },
+    { "nama": "Beta 1 dan Beta 2", "keterangan": "Varietas Balitbangtan berdaging oranye (kaya beta karoten); hasil 25–35 t/ha, umur 4–4,5 bulan" },
+    { "nama": "Sari dan Sukuh", "keterangan": "Varietas unggul Balitbangtan: Sari berdaging kuning, manis, 30–35 t/ha, umur 3,5–4 bulan; Sukuh berdaging putih, bahan kering 35%, baik untuk tepung dan pati" },
+    { "nama": "Cilembu", "keterangan": "Ubi lokal Sumedang yang manis bila dipanggang" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar (cetakan kesembilan)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Balitbangtan", "tahun": 2015, "url": "https://kikp-pertanian.id/brmptanpangan/uploaded_files/temporary/DigitalCollection/MmE0MTAwNmYzMjYyMmViYWQxZWQ5MDk4NmQ4YWMwYWIwMzMxMmQ4Mw==.pdf" },
+    { "judul": "Petunjuk teknis budidaya ubi jalar dan deskripsi varietas unggul ubi jalar", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" },
+    { "judul": "Teknologi produksi ubi jalar", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Kementerian Pertanian" }
+  ]
+}

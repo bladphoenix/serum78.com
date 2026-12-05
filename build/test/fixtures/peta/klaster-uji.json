@@ -1,0 +1,46 @@
+{
+ "catatan": "FIXTURE UJI — data rekaan untuk build/test/peta.test.mjs, bukan data sebenarnya. p01–p09 dinilai, p10 pangsa < 0,05% (kecil), p11 produksi 0, p12 tanpa baris, p13 produksi null, p14 luas panen 0.",
+ "provinsi": [
+  { "slug": "p01", "nama": "Provinsi Satu" },
+  { "slug": "p02", "nama": "Provinsi Dua" },
+  { "slug": "p03", "nama": "Provinsi Tiga" },
+  { "slug": "p04", "nama": "Provinsi Empat" },
+  { "slug": "p05", "nama": "Provinsi Lima" },
+  { "slug": "p06", "nama": "Provinsi Enam" },
+  { "slug": "p07", "nama": "Provinsi Tujuh" },
+  { "slug": "p08", "nama": "Provinsi Delapan" },
+  { "slug": "p09", "nama": "Provinsi Sembilan" },
+  { "slug": "p10", "nama": "Provinsi Sepuluh" },
+  { "slug": "p11", "nama": "Provinsi Sebelas" },
+  { "slug": "p12", "nama": "Provinsi Dua Belas" },
+  { "slug": "p13", "nama": "Provinsi Tiga Belas" },
+  { "slug": "p14", "nama": "Provinsi Empat Belas" }
+ ],
+ "konfigurasi": {
+  "bobot": { "produktivitas": 0.45, "kesuburan": 0.30, "skala_produksi": 0.25 },
+  "ambang_pangsa_minimum_persen": 0.05,
+  "skor_kesuburan": { "tinggi": 3, "sedang": 2, "rendah": 1 },
+  "kolom": { "provinsi": "prov", "luas_panen": "luas", "produksi": "prod", "produktivitas": "ku_ha" },
+  "faktor_produktivitas_t_ha": 0.1
+ },
+ "kesuburan": {
+  "p01": "tinggi", "p02": "tinggi", "p03": "sedang", "p04": "sedang", "p05": "sedang",
+  "p06": "rendah", "p07": "rendah", "p08": "rendah", "p09": null, "p10": "sedang",
+  "p11": "tinggi", "p12": "sedang", "p13": "rendah", "p14": "sedang"
+ },
+ "baris": [
+  { "prov": "Provinsi Satu", "luas": 166667, "prod": 1000000, "ku_ha": 60 },
+  { "prov": "PROVINSI  DUA", "luas": 137931, "prod": 800000, "ku_ha": 58 },
+  { "prov": "Provinsi Tiga.", "luas": 109091, "prod": 600000, "ku_ha": 55 },
+  { "prov": "provinsi empat", "luas": 80000, "prod": 400000, "ku_ha": 50 },
+  { "prov": "Provinsi Lima", "luas": 41667, "prod": 200000, "ku_ha": 48 },
+  { "prov": "Provinsi Enam", "luas": 22222, "prod": 100000, "ku_ha": 45 },
+  { "prov": "Provinsi Tujuh", "luas": 12500, "prod": 50000, "ku_ha": 40 },
+  { "prov": "Provinsi Delapan", "luas": 5714, "prod": 20000, "ku_ha": null },
+  { "prov": "Provinsi Sembilan", "luas": 3333, "prod": 10000, "ku_ha": 30 },
+  { "prov": "Provinsi Sepuluh", "luas": 50, "prod": 100, "ku_ha": 20 },
+  { "prov": "Provinsi Sebelas", "luas": 0, "prod": 0, "ku_ha": null },
+  { "prov": "Provinsi Tiga Belas", "luas": 1200, "prod": null, "ku_ha": null },
+  { "prov": "Provinsi Empat Belas", "luas": 0, "prod": 900, "ku_ha": null }
+ ]
+}

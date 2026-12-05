@@ -1,0 +1,64 @@
+{
+  "slug": "lalat-pengorok-daun-bawang",
+  "nama": "Lalat pengorok daun bawang",
+  "nama_lain": ["lalat penggorok daun bawang", "stone leek leafminer"],
+  "nama_ilmiah": "Liriomyza chinensis",
+  "penulis_takson": "(Kato, 1949)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Agromyzidae",
+  "tanaman_inang": ["bawang-merah", "bawang-putih"],
+  "inang_lain": "Khusus tanaman bawang (_Allium_ spp.): juga bawang daun dan bawang bombay.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Sejak daun muncul sampai sekitar 5 minggu setelah tanam (MST); kedatangan imago memuncak pada 3 MST dan populasi larva pada 5 MST.",
+  "ringkas": "Lalat kecil yang larvanya menggorok daun bawang merah dari dalam sehingga daun penuh alur putih, mengering, dan umbi yang dihasilkan kecil.",
+  "gejala": [
+    "Bintik-bintik putih bekas tusukan betina pada daun.",
+    "Alur korokan putih memanjang pada daun; larva dapat masuk ke rongga daun bawang yang berlubang.",
+    "Daun yang penuh korokan memutih, layu, lalu mengering dari ujung; pada serangan berat hamparan tampak putih seperti terbakar.",
+    "Umbi kecil karena daun cepat mati."
+  ],
+  "tanda": "Lalat sangat kecil berwarna hitam-kuning yang aktif terbang pada pagi hari; larva kuning pucat di dalam korokan daun.",
+  "bioekologi": "Betina menusuk daun untuk makan dan meletakkan telur di dalam jaringan daun; larva yang menetas menggorok daun dari dalam, lalu berkepompong. Pengamatan di Bali menunjukkan imago mulai datang sejak daun muncul, kedatangannya memuncak pada 3 minggu setelah tanam, dan aktivitas terbangnya tertinggi pukul 08.00–11.00; populasi larva mulai tampak pada 3 MST dan memuncak pada 5 MST. Kelima varietas bawang merah yang diuji (Bima Brebes, Bauji, Tajuk, Probo, Bali Karet) semuanya terserang, dengan persentase serangan rata-rata 9,7–13,6% dan intensitas serangan 15,6–20,2%; Bauji paling sedikit terserang. Laju perkembangan lalat ini dipengaruhi suhu.",
+  "faktor_pemicu": [
+    "Penanaman bawang bersambung sepanjang tahun di satu hamparan",
+    "Sisa daun bawang yang dibiarkan setelah panen",
+    "Penyemprotan insektisida berlebihan yang mematikan parasitoid",
+    "Musim kemarau"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Rotasi dengan tanaman bukan bawang (mis. padi atau jagung) dan tanam serempak satu hamparan.",
+      "Bersihkan dan musnahkan sisa daun bawang setelah panen; olah tanah untuk mematikan pupa.",
+      "Pilih varietas yang lebih sedikit terserang bila tersedia; dalam uji di Bali, Bauji lebih sedikit terserang daripada Bima Brebes dan Bali Karet.",
+      "Pemupukan berimbang dan pengairan cukup agar tanaman cepat pulih."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid lalat pengorok (famili Eulophidae dan Braconidae) dengan mengurangi insektisida berspektrum luas.",
+      "Tanam tanaman berbunga di pematang sebagai sumber pakan musuh alami."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat sejak awal tanam, sebelum umur 3 minggu ketika imago mulai banyak datang.",
+      "Petik dan musnahkan daun yang penuh korokan pada awal serangan.",
+      "Pada pertanaman kecil atau pembibitan, kasa penutup dapat mencegah imago bertelur."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida terdaftar untuk lalat pengorok daun pada bawang hanya bila serangan meningkat, terutama pada umur 3–5 minggu, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC). Larva terlindung di dalam daun sehingga penyemprotan berlebihan biasanya tidak efektif dan mematikan musuh alami.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Parasitoid larva famili Eulophidae", "Parasitoid larva-pupa famili Braconidae", "Laba-laba dan predator umum"],
+  "status": ["OPT utama bawang merah"],
+  "sebaran": "Asia Timur dan Asia Tenggara. Di Indonesia ditemukan di sentra bawang merah, misalnya di Bali.",
+  "terkait": ["lalat-pengorok-daun"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/hortikultura/bawang-putih/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Flight behavior, development of population and attack of stone leek leafminer Liriomyza chinensis Kato (Diptera: Agromyzidae) towards five varieties of onion (Allium cepa L.) (Hamid, Supartha, Susila & Sudiarta)", "penerbit": "International Journal of Life Sciences 2(2): 51–63; Universitas Udayana", "tahun": 2018, "url": "https://doi.org/10.29332/ijls.v2n2.157", "catatan": "Puncak imago 3 MST, larva 5 MST; aktivitas terbang pukul 08.00–11.00; serangan pada lima varietas bawang merah di Bali" },
+    { "judul": "Effects of temperature on the immature development of the stone leek leafminer Liriomyza chinensis (Diptera: Agromyzidae) (Tran, Ridland & Takagi)", "penerbit": "Environmental Entomology 36(1): 40–45", "tahun": 2007, "url": "https://doi.org/10.1093/ee/36.1.40" },
+    { "judul": "Leafminers in vegetables, ornamental plants and weeds in Indonesia: surveys of host crops, species composition and parasitoids (Rauf, Shepard & Johnson)", "penerbit": "International Journal of Pest Management 46(4): 257–266", "tahun": 2000, "url": "https://doi.org/10.1080/09670870050206028" }
+  ],
+  "diperbarui": "2026-11-19"
+}

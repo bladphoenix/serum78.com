@@ -1,0 +1,75 @@
+{
+  "slug": "thrips-bawang",
+  "nama": "Thrips bawang",
+  "nama_lain": ["trips bawang", "onion thrips"],
+  "nama_ilmiah": "Thrips tabaci",
+  "penulis_takson": "Lindeman, 1889",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Thysanoptera: Thripidae",
+  "tanaman_inang": ["bawang-merah", "bawang-putih"],
+  "inang_lain": "Sangat polifag: bawang daun, bawang bombai, bawang prei, kapas, dan banyak tanaman hias serta gulma dari sedikitnya 25 famili tumbuhan.",
+  "bagian_diserang": ["daun", "pangkal daun", "bunga"],
+  "fase_rentan": "Fase vegetatif sampai pembentukan umbi, terutama pada musim kemarau yang panas dan kering; bibit muda paling mudah mati.",
+  "ringkas": "Serangga sangat kecil yang mengisap cairan daun bawang sehingga daun berbercak putih keperakan, ujungnya mengering, dan umbi mengecil; populasinya meledak pada kemarau panas.",
+  "gejala": [
+    "Bercak atau garis putih keperakan pada daun karena sel daun kosong terisi udara; dari kejauhan pertanaman tampak keputihan.",
+    "Bintik hitam kecil (kotoran thrips) di sekitar bercak.",
+    "Ujung daun menguning, layu, lalu mengering; daun dapat terpuntir.",
+    "Pada serangan berat tanaman layu karena kehilangan air, bibit dapat mati, dan umbi yang terbentuk kecil.",
+    "Thrips bersembunyi di lipatan dan pangkal daun muda sehingga sering baru terlihat bila daun dibuka."
+  ],
+  "tanda": "Imago kuning sampai kecokelatan, panjang sekitar 1,5 mm, bersayap seperti rumbai; nimfa kuning pucat tanpa sayap. Keduanya bergerombol di pangkal dan lipatan daun muda; gunakan kaca pembesar untuk melihatnya.",
+  "bioekologi": "Betina dapat menghasilkan telur fertil tanpa kawin (partenogenesis); jantan jarang ditemukan. Telur berbentuk ginjal, panjang sekitar 0,25 mm, diletakkan di dalam jaringan daun dan menetas dalam 2–4 hari. Nimfa makan di daun, lalu turun ke tanah untuk berkepompong, dan beberapa hari kemudian menjadi imago. Pada suhu 30 °C satu generasi selesai dalam sekitar 11 hari sehingga populasi cepat meledak. Spesies ini membentuk populasi besar pada kondisi panas dan kering dan umumnya jarang di daerah tropis basah. Thrips berpindah dari gulma dan pertanaman tua di sekitarnya, dan imago dapat terbawa arus udara hangat sampai puluhan hingga ratusan kilometer.",
+  "faktor_pemicu": [
+    "Musim kemarau yang panas dan kering",
+    "Penanaman bawang terus-menerus tanpa pergiliran",
+    "Gulma, bawang tumbuh liar, dan sisa tanaman di sekitar lahan",
+    "Pertanaman tua yang terserang di dekat pertanaman baru",
+    "Insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir bawang dengan tanaman bukan inang, misalnya padi; pustaka menganjurkan jeda 2–3 tahun dari tanaman bawang bila memungkinkan.",
+      "Tanam pertanaman baru di sisi atas arah angin dari pertanaman tua yang terserang, dan jangan menanam berdempetan dengan pertanaman tua.",
+      "Periksa bibit (umbi atau semaian biji TSS) dan buang yang membawa thrips.",
+      "Bersihkan gulma, bawang tumbuh liar, dan sisa panen; gunakan mulsa untuk menekan gulma.",
+      "Amati pangkal dan lipatan daun seminggu sekali, lebih sering pada musim kemarau."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti kepik _Orius_ spp., kumbang koksi, larva lacewing, tungau predator, dan thrips predator.",
+      "Jamur entomopatogen _Lecanicillium lecanii_ (dahulu _Verticillium lecanii_) dapat dipakai sebagai agens hayati.",
+      "Mimba (_Azadirachta indica_) mengurangi aktivitas makan dan bertelur imago."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap lekat berwarna biru atau kuning sedikit di atas tajuk untuk memantau dan menangkap imago.",
+      "Cabut tanaman yang terserang sangat berat; setelah panen musnahkan atau benamkan sisa tanaman dan bawang tumbuh liar."
+    ],
+    "kimia": {
+      "catatan": "Semprotan minyak hortikultura atau sabun insektisida yang terdaftar dapat menekan populasi bila diulang beberapa kali; arahkan ke pangkal dan lipatan daun, sebaiknya sore hari. Bila populasi tetap tinggi, gunakan insektisida yang terdaftar untuk thrips pada bawang, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC) karena pemakaian berulang memicu resistensi. Hindari insektisida berspektrum luas seperti piretroid sintetis yang lebih banyak membunuh musuh alami daripada thrips.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Kepik _Orius_ spp. (predator)",
+    "Kumbang koksi (Coccinellidae)",
+    "Larva lacewing (Chrysopidae)",
+    "Tungau predator (Phytoseiidae)",
+    "Jamur _Lecanicillium lecanii_"
+  ],
+  "status": ["OPT penting bawang merah dan bawang putih, terutama pada musim kemarau"],
+  "sebaran": "Kosmopolitan dan termasuk thrips yang paling luas sebarannya di dunia. Di Indonesia serangan pada bawang terutama terjadi pada musim kemarau; survei thrips di Jawa (Sartiami dan Mound, 2013) hanya menemukan spesies ini di Cianjur.",
+  "terkait": ["thrips-cabai", "thrips-melon", "ulat-bawang", "lalat-pengorok-daun-bawang"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/hortikultura/bawang-putih/"],
+  "catatan": "_Thrips tabaci_ juga dikenal sebagai penular tospovirus, misalnya _Tomato spotted wilt virus_ pada tomat, cabai, dan selada, serta _Iris yellow spot virus_ (IYSV) pada bawang bombai di negara lain. Di Jawa thrips pada tanaman bawang juga mencakup spesies lain, misalnya _Thrips alliorum_ (Sartiami dan Mound, 2013); gejala dan cara pengendaliannya serupa, sehingga identifikasi spesies cukup diserahkan kepada laboratorium bila diperlukan.",
+  "sumber": [
+    { "judul": "Pengenalan HPT pada Tanaman Bawang Merah dan Pengendaliannya", "penerbit": "Balai Penelitian Tanaman Sayuran, Bandung (Udiarto, B.K., Setiawati, W., dan Suryaningsih, E.)", "tahun": 2005 },
+    { "judul": "Onion thrips (lembar fakta no. 117)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/onion_thrips_117.htm" },
+    { "judul": "Identification of the terebrantian thrips (Insecta, Thysanoptera) associated with cultivated plants in Java, Indonesia", "penerbit": "ZooKeys 306: 1–21 (Sartiami, D. dan Mound, L.A.)", "tahun": 2013, "url": "https://doi.org/10.3897/zookeys.306.5455" },
+    { "judul": "Allium: Budidaya, Perbenihan, serta Pengelolaan Hama dan Penyakit", "penerbit": "Pertanian Press, Kementerian Pertanian (Krestini, E.H. dkk.)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/301" },
+    { "judul": "Thrips tabaci (THRITB)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/THRITB" }
+  ],
+  "diperbarui": "2026-11-19"
+}

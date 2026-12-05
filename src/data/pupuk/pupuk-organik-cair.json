@@ -1,0 +1,21 @@
+{
+  "slug": "pupuk-organik-cair",
+  "nama": "Pupuk organik cair (POC)",
+  "nama_lain": ["POC", "Biourin", "Pupuk cair organik"],
+  "jenis": "organik",
+  "ringkas": "Pupuk organik berbentuk cairan hasil fermentasi urine ternak, sisa sayur dan buah, atau limbah organik lain; dipakai setelah diencerkan dengan cara disiram (dikocor) atau disemprot.",
+  "bentuk": "Cair",
+  "warna": "Cokelat kekuningan sampai cokelat tua",
+  "reaksi_tanah": "pH produk 4–9 (syarat mutu)",
+  "standar": "Kepmentan 261/KPTS/SR.310/M/4/2019 untuk POC yang diedarkan: C-organik minimal 10% (b/v), N-organik minimal 0,5%, N + P₂O₅ + K₂O 2–6%, pH 4–9, E. coli dan Salmonella kurang dari 1×10² MPN/mL, logam berat di bawah batas maksimum (mis. Pb 5 ppm, Cd 1 ppm)",
+  "kegunaan": "Pelengkap pupuk padat: menambah sedikit hara yang cepat tersedia, bahan organik terlarut, dan mikroba. POC buatan sendiri umumnya berkadar hara sangat rendah (penelitian mendapati N + P₂O₅ + K₂O di bawah 2%) sehingga berfungsi sebagai perangsang, bukan pengganti pupuk utama.",
+  "cara_aplikasi": "Encerkan sebelum dipakai, misalnya biourin 1 L dalam 10 L air lalu dikocor ke tanah dekat perakaran. POC pabrikan mengikuti label; contoh: 5 L/ha disemprot seminggu sekali. Semprot pagi atau sore, saring dulu agar nozel tidak tersumbat.",
+  "perhatian": "Larutan terlalu pekat dapat membakar daun dan akar muda. POC dari urine atau kotoran dapat membawa Salmonella, jadi jangan diberikan ke bagian sayuran yang dimakan mentah menjelang panen. Simpan dalam wadah tertutup di tempat teduh. POC yang dijual wajib terdaftar dan memenuhi persyaratan teknis minimal.",
+  "halaman": "/pupuk/pupuk-organik-cair/",
+  "sumber": [
+    { "judul": "Keputusan Menteri Pertanian Nomor 261/KPTS/SR.310/M/4/2019 tentang Persyaratan Teknis Minimal Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah", "penerbit": "Kementerian Pertanian", "tahun": 2019 },
+    { "judul": "Lampiran 1: Standar Pupuk Organik Cair Kepmentan RI No. 261 Tahun 2019", "penerbit": "Repositori Poltekkes Kemenkes Surabaya", "url": "https://repo.poltekkes-surabaya.ac.id/6933/18/LAMPIRAN%20KTI%20.pdf" },
+    { "judul": "Perbandingan Pengolahan Limbah Urin Sapi sebagai Pupuk Organik Cair (POC) dengan Metode Fermentasi Aerob dan Anaerob (NPK di bawah 2–6%; Salmonella di atas batas pada cara aerob)", "penerbit": "Jurnal Pengembangan Potensi Laboratorium, Politeknik Negeri Jember", "tahun": 2025, "url": "https://publikasi.polije.ac.id/jppl/article/view/5743" },
+    { "judul": "Pupuk Indonesia kenalkan dua varian produk pupuk subsidi terbaru (Phonska OCA 5 L/ha per minggu)", "penerbit": "Kontan", "tahun": 2021, "url": "https://industri.kontan.co.id/news/pupuk-indonesia-kenalkan-dua-varian-produk-pupuk-subsidi-terbaru" }
+  ]
+}

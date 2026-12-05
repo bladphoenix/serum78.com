@@ -1,0 +1,147 @@
+<!--meta
+{
+  "title": "Cara Menghitung Dosis Pupuk: Dari Kebutuhan Hara sampai Gram per Tanaman",
+  "summary": "Rumus dan contoh hitungan lengkap: mengubah kebutuhan hara menjadi kilogram pupuk, dosis per hektare menjadi per m², per tanaman, dan per pohon, memakai NPK lalu ditambal urea, mengubah P dan K menjadi P₂O₅ dan K₂O, serta satuan luas lokal.",
+  "group": "Prinsip Pemupukan",
+  "order": 2,
+  "tags": ["menghitung dosis pupuk", "rumus pupuk", "dosis per m2", "pupuk per tanaman", "pupuk per pohon", "konversi hara", "kg per hektar ke gram per meter"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/dosis-pupuk/", "/pupuk/prinsip-pemupukan-4t/", "/pupuk/pemupukan-berimbang/", "/pupuk/npk-majemuk/", "/budidaya/jarak-tanam-dan-populasi/", "/budidaya/satuan-luas-lahan/"],
+  "sources": [
+    { "title": "SNI 2801:2010 Pupuk urea", "publisher": "Badan Standardisasi Nasional", "year": 2010 },
+    { "title": "SNI 02-3769-2005 Pupuk SP-36", "publisher": "Badan Standardisasi Nasional", "year": 2005 },
+    { "title": "SNI 02-2805-2005 Pupuk kalium klorida", "publisher": "Badan Standardisasi Nasional", "year": 2005 },
+    { "title": "Pupuk Indonesia Kenalkan Dua Varian Produk Pupuk Subsidi Terbaru (NPK Phonska 15-10-12)", "publisher": "Kontan", "year": 2021, "url": "https://industri.kontan.co.id/news/pupuk-indonesia-kenalkan-dua-varian-produk-pupuk-subsidi-terbaru" },
+    { "title": "Petrokimia Gresik Anjurkan Pemupukan Berimbang (500 kg organik, 300 kg NPK, 200 kg urea per hektare)", "publisher": "PT Petrokimia Gresik", "year": 2019, "url": "https://petrokimia-gresik.com/news/petrokimia-gresik-anjurkan-pemupukan-berimbang?hl=en" },
+    { "title": "Petunjuk Teknis Pengelolaan Tanaman Terpadu (PTT) Padi Sawah", "publisher": "Badan Penelitian dan Pengembangan Pertanian, Kementerian Pertanian" }
+  ]
+}
+-->
+<p>Anjuran pupuk biasanya ditulis dalam satuan yang berbeda-beda: kebutuhan hara (kg N per hektare), kilogram pupuk per hektare, gram per tanaman, atau kilogram per pohon per tahun. Padahal di lapangan yang dibutuhkan adalah <strong>berapa karung untuk sawah saya</strong> atau <strong>berapa gram untuk satu lubang tanam</strong>. Halaman ini memberi rumus dasar dan delapan contoh hitungan lengkap yang bisa diikuti dengan kalkulator ponsel.</p>
+
+<h2 id="rumus-dasar">Rumus dasar</h2>
+<div class="formula">Pupuk (kg) = kebutuhan hara (kg) × 100 ÷ kadar hara pupuk (%)
+Hara (kg)  = pupuk (kg) × kadar hara pupuk (%) ÷ 100
+1 kg/ha = 0,1 g/m² = 100 g per 1.000 m²
+1 t/ha  = 0,1 kg/m² = 100 kg per 1.000 m²
+Populasi per ha = 10.000 ÷ (jarak antarbaris m × jarak dalam baris m)
+Pupuk per tanaman (g) = dosis (kg/ha) × 1.000 ÷ populasi per ha</div>
+<table>
+  <caption>Kadar hara pupuk yang paling sering dipakai</caption>
+  <thead><tr><th scope="col">Pupuk</th><th scope="col" class="num">N</th><th scope="col" class="num">P₂O₅</th><th scope="col" class="num">K₂O</th><th scope="col" class="num">Lain</th><th scope="col" class="num">Untuk 1 kg hara utama</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/pupuk/urea/">Urea</a></th><td class="num">46%</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">2,17 kg urea per kg N</td></tr>
+    <tr><th scope="row"><a href="/pupuk/za/">ZA</a></th><td class="num">21%</td><td class="num">–</td><td class="num">–</td><td class="num">S 24%</td><td class="num">4,76 kg ZA per kg N</td></tr>
+    <tr><th scope="row"><a href="/pupuk/sp-36/">SP-36</a></th><td class="num">–</td><td class="num">36%</td><td class="num">–</td><td class="num">–</td><td class="num">2,78 kg per kg P₂O₅</td></tr>
+    <tr><th scope="row"><a href="/pupuk/kcl/">KCl</a></th><td class="num">–</td><td class="num">–</td><td class="num">60%</td><td class="num">–</td><td class="num">1,67 kg per kg K₂O</td></tr>
+    <tr><th scope="row"><a href="/pupuk/npk-majemuk/">NPK 15-15-15</a></th><td class="num">15%</td><td class="num">15%</td><td class="num">15%</td><td class="num">–</td><td class="num">6,67 kg per kg N</td></tr>
+    <tr><th scope="row">NPK 15-10-12 (bersubsidi)</th><td class="num">15%</td><td class="num">10%</td><td class="num">12%</td><td class="num">–</td><td class="num">10 kg per kg P₂O₅</td></tr>
+  </tbody>
+</table>
+<p class="small">Kode N-P-K pada karung adalah persen berat N, P₂O₅, dan K₂O. Satu karung NPK 15-10-12 seberat 50 kg berisi 7,5 kg N, 5 kg P₂O₅, dan 6 kg K₂O.</p>
+
+<h2 id="contoh-1">Contoh 1 — Dari kebutuhan hara ke pupuk tunggal</h2>
+<p>Padi sawah 1 ha membutuhkan 115 kg N, 36 kg P₂O₅, dan 60 kg K₂O (contoh rekomendasi).</p>
+<div class="formula">Urea  = 115 × 100 ÷ 46 = 250 kg (5 sak)
+SP-36 = 36 × 100 ÷ 36  = 100 kg (2 sak)
+KCl   = 60 × 100 ÷ 60  = 100 kg (2 sak)</div>
+<table>
+  <thead><tr><th scope="col">Pupuk</th><th scope="col" class="num">Per ha</th><th scope="col" class="num">Per 1.000 m²</th><th scope="col" class="num">Per m²</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Urea</th><td class="num">250 kg</td><td class="num">25 kg</td><td class="num">25 g</td></tr>
+    <tr><th scope="row">SP-36</th><td class="num">100 kg</td><td class="num">10 kg</td><td class="num">10 g</td></tr>
+    <tr><th scope="row">KCl</th><td class="num">100 kg</td><td class="num">10 kg</td><td class="num">10 g</td></tr>
+  </tbody>
+</table>
+
+<h2 id="contoh-2">Contoh 2 — Per hektare ke per m², per baris, dan per tanaman</h2>
+<p>Jagung dengan jarak tanam 75 × 20 cm (1 tanaman per lubang) diberi urea 300 kg/ha (contoh anjuran).</p>
+<div class="formula">Populasi    = 10.000 ÷ (0,75 × 0,20) = 66.667 tanaman/ha (6,67 per m²)
+Per m²      = 300 × 0,1 = 30 g/m²
+Per tanaman = 300 × 1.000 ÷ 66.667 = 4,5 g
+Panjang baris per ha = 10.000 ÷ 0,75 = 13.333 m
+Per 10 m baris = 300.000 g ÷ 13.333 × 10 = 225 g</div>
+<p>Bila urea diberikan dua kali dengan bagian sama, setiap pemberian 2,25 g per tanaman atau ±112 g per 10 m baris. Menakar per meter baris jauh lebih praktis daripada per tanaman.</p>
+
+<h2 id="contoh-3">Contoh 3 — Padi jajar legowo: per rumpun atau per petak?</h2>
+<p>Pada jajar legowo 2:1 (25 × 12,5 × 50 cm) terdapat 213.333 rumpun/ha. Urea 250 kg/ha dibagi tiga kali pemberian.</p>
+<div class="formula">Per rumpun (total) = 250.000 g ÷ 213.333 = 1,17 g
+Per rumpun per pemberian = 1,17 ÷ 3 = 0,39 g
+Per petak 1.000 m² per pemberian = 25 kg ÷ 3 = 8,3 kg</div>
+<p>Angka 0,39 g per rumpun mustahil ditakar satu per satu. Karena itu pupuk padi disebar per petak: timbang 8,3 kg urea untuk setiap 1.000 m², bagi menjadi beberapa wadah sesuai jumlah lajur, lalu sebar merata saat air macak-macak.</p>
+
+<h2 id="contoh-4">Contoh 4 — Memakai NPK lalu ditambal pupuk tunggal</h2>
+<p>Kebutuhan sama dengan Contoh 1 (115 kg N, 36 kg P₂O₅, 60 kg K₂O per ha). Pupuk majemuk dihitung dari hara yang <strong>paling cepat terpenuhi</strong> (biasanya P), lalu kekurangan N dan K ditambal pupuk tunggal.</p>
+<table>
+  <caption>Dua pilihan NPK untuk kebutuhan yang sama (per hektare)</caption>
+  <thead><tr><th scope="col">Langkah</th><th scope="col">NPK 15-10-12</th><th scope="col">NPK 15-15-15</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">NPK untuk 36 kg P₂O₅</th><td>36 × 100 ÷ 10 = <strong>360 kg</strong></td><td>36 × 100 ÷ 15 = <strong>240 kg</strong></td></tr>
+    <tr><th scope="row">N dari NPK</th><td>360 × 15% = 54 kg</td><td>240 × 15% = 36 kg</td></tr>
+    <tr><th scope="row">K₂O dari NPK</th><td>360 × 12% = 43,2 kg</td><td>240 × 15% = 36 kg</td></tr>
+    <tr><th scope="row">Tambal N dengan urea</th><td>(115 − 54) ÷ 0,46 = <strong>133 kg</strong></td><td>(115 − 36) ÷ 0,46 = <strong>172 kg</strong></td></tr>
+    <tr><th scope="row">Tambal K₂O dengan KCl</th><td>(60 − 43,2) ÷ 0,60 = <strong>28 kg</strong></td><td>(60 − 36) ÷ 0,60 = <strong>40 kg</strong></td></tr>
+    <tr><th scope="row">Per m²</th><td>36 g NPK + 13,3 g urea + 2,8 g KCl</td><td>24 g NPK + 17,2 g urea + 4 g KCl</td></tr>
+  </tbody>
+</table>
+<p>Dengan HET 2026, 360 kg NPK bersubsidi (Rp1.840/kg) dan 133 kg urea (Rp1.800/kg) berharga Rp662.400 + Rp239.400 = Rp901.800 per hektare, belum termasuk KCl nonsubsidi. Lihat <a href="/pupuk/pupuk-bersubsidi/">ketentuan pupuk bersubsidi</a>.</p>
+
+<h2 id="contoh-5">Contoh 5 — Kebalikannya: berapa hara dalam satu paket pupuk?</h2>
+<p>Paket anjuran berimbang padi 300 kg NPK 15-10-12 + 200 kg urea per hektare memberikan:</p>
+<div class="formula">N    = 300 × 15% + 200 × 46% = 45 + 92 = 137 kg N/ha
+P₂O₅ = 300 × 10% = 30 kg/ha
+K₂O  = 300 × 12% = 36 kg/ha
+Per m²: N 13,7 g, P₂O₅ 3 g, K₂O 3,6 g</div>
+<p>Cara ini dipakai untuk memeriksa apakah paket pupuk sudah sesuai rekomendasi hasil <a href="/tanah/uji-tanah/">uji tanah</a>.</p>
+
+<h2 id="contoh-6">Contoh 6 — Pupuk per pohon</h2>
+<p>Kebun kakao berjarak 3 × 3 m. Rekomendasi (contoh) 100 kg N/ha/tahun diberikan dalam dua kali.</p>
+<div class="formula">Populasi   = 10.000 ÷ (3 × 3) = 1.111 pohon/ha
+Urea per ha = 100 ÷ 0,46 = 217 kg/tahun
+Per pohon   = 217.000 g ÷ 1.111 = 195 g/tahun → 2 × ±98 g
+Sebaliknya: 195 g × 1.111 pohon = 217 kg/ha</div>
+<p>Untuk tanaman tahunan, pupuk ditaburkan melingkar di bawah tepi tajuk (bukan di pangkal batang), lalu ditutup tanah tipis. Dosis per pohon berubah menurut umur; ikuti tabel per umur di halaman komoditas masing-masing.</p>
+
+<h2 id="contoh-7">Contoh 7 — Rekomendasi dalam P dan K (unsur), bukan oksida</h2>
+<p>Sebagian laporan penelitian menulis hara sebagai P dan K, sedangkan label pupuk Indonesia memakai P₂O₅ dan K₂O.</p>
+<div class="formula">P₂O₅ = P × 2,2914        P = P₂O₅ × 0,4364
+K₂O  = K × 1,2046        K = K₂O × 0,8301
+Contoh: 20 kg P/ha = 20 × 2,2914 = 45,8 kg P₂O₅ → SP-36 = 45,8 ÷ 0,36 = 127 kg/ha
+        50 kg K/ha = 50 × 1,2046 = 60,2 kg K₂O → KCl = 60,2 ÷ 0,60 = 100 kg/ha</div>
+
+<h2 id="contoh-8">Contoh 8 — Luas dalam satuan lokal dan jumlah karung</h2>
+<p>Sawah 100 bata. Dengan patokan 1 bata = 14 m² (nilai setempat dapat berbeda), luasnya 1.400 m² atau 0,14 ha. Anjuran urea 250 kg/ha.</p>
+<div class="formula">Urea = 250 kg/ha × 0,14 ha = 35 kg (±¾ sak 50 kg)
+Per pemberian (3 kali) = 35 ÷ 3 = ±11,7 kg</div>
+<p>Konversi satuan lain ada di <a href="/budidaya/satuan-luas-lahan/">satuan luas lahan</a> dan <a href="/kalkulator/konversi-luas/">kalkulator konversi luas</a>.</p>
+
+<div data-widget="kalkulator" data-kalkulator="dosis-pupuk">
+  <p class="noscript-note">Kalkulator memerlukan JavaScript. Buka <a href="/kalkulator/dosis-pupuk/">kalkulator dosis pupuk</a>.</p>
+</div>
+
+<h2 id="kesalahan">Kesalahan hitung yang sering terjadi</h2>
+<ul class="crosslist">
+  <li>Menganggap "300 kg NPK" sama dengan 300 kg hara. NPK 15-10-12 hanya berisi 37% hara (15 + 10 + 12).</li>
+  <li>Lupa membagi dosis per hektare dengan 10 saat mengubah ke gram per m² (1 kg/ha = 0,1 g/m², bukan 1 g/m²).</li>
+  <li>Mencampur P dengan P₂O₅ atau K dengan K₂O sehingga dosis meleset lebih dari dua kali.</li>
+  <li>Menghitung per tanaman tanpa memperhitungkan jumlah tanaman per lubang atau per rumpun.</li>
+  <li>Menakar pupuk dengan genggaman tanpa pernah ditimbang. Timbang sekali isi gelas atau sendok takar yang dipakai.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Bagaimana mengubah kg per hektare menjadi gram per meter persegi?</summary>
+  <p>Bagi dengan 10. Contoh: 250 kg urea/ha = 25 g urea/m² = 25 kg per 1.000 m².</p>
+</details>
+<details class="faq">
+  <summary>Berapa gram urea untuk satu tanaman jagung?</summary>
+  <p>Tergantung dosis dan jarak tanam. Pada 300 kg urea/ha dan jarak 75 × 20 cm (66.667 tanaman/ha), setiap tanaman mendapat 4,5 g, dibagi dalam dua atau tiga kali pemberian.</p>
+</details>
+<details class="faq">
+  <summary>Berapa kg urea untuk mendapatkan 1 kg nitrogen?</summary>
+  <p>100 ÷ 46 = 2,17 kg urea. Untuk ZA perlu 4,76 kg, dan untuk NPK 15-15-15 perlu 6,67 kg.</p>
+</details>
+<details class="faq">
+  <summary>Kalau memakai NPK, apakah masih perlu urea?</summary>
+  <p>Hampir selalu ya. Kebutuhan N tanaman pangan jauh lebih besar daripada P dan K, sehingga NPK yang takarannya disesuaikan dengan kebutuhan P biasanya perlu ditambal urea (lihat Contoh 4).</p>
+</details>

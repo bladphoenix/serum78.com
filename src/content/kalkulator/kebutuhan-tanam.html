@@ -1,0 +1,87 @@
+<!--meta
+{
+  "title": "Kalkulator Kebutuhan Tanam: Bibit, Benih, Pupuk, dan Hasil per Luas Lahan",
+  "summary": "Hitung jumlah titik tanam, bibit, benih, pupuk per jenis, unsur hara, dan perkiraan hasil untuk luas lahan Anda — lengkap dengan ringkasan per 1 m² untuk padi, jagung, sayuran, dan tanaman perkebunan.",
+  "group": "Tanam, Bibit & Air",
+  "order": 1,
+  "tags": ["kebutuhan bibit", "berapa bibit padi per meter", "kebutuhan pupuk per luas", "kebutuhan benih", "jajar legowo", "hitung pupuk 1000 m2", "kalkulator tanam"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/populasi-tanaman/", "/kalkulator/dosis-pupuk/", "/kalkulator/jadwal-tanam/", "/pangan/padi/", "/budidaya/jarak-tanam-dan-populasi/"],
+  "sources": [
+    { "title": "Data komoditas Serum78 (pola tanam, benih, anjuran pupuk, hasil)", "publisher": "Serum78 — dihimpun dari Kementan, BPS, dan pustaka di halaman tiap komoditas", "note": "Kalkulator selalu memakai data terbaru di /data/komoditas.json dan /data/pupuk.json" }
+  ]
+}
+-->
+<p>Pertanyaan yang paling sering diajukan petani: <em>di lahan saya muat berapa tanaman, butuh berapa bibit dan benih, pupuknya apa dan berapa kilogram, lalu hasilnya kira-kira berapa?</em> Kalkulator ini menjawab semuanya sekaligus dari data komoditas Serum78, lalu menerjemahkannya ke ukuran yang mudah dibayangkan: per lubang tanam, per 1 m², per luas lahan Anda, dan per hektare.</p>
+
+<div data-widget="kalkulator" data-kalkulator="kebutuhan-tanam">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan tabel contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li><strong>Pilih komoditas.</strong> Daftar dikelompokkan menjadi tanaman pangan, hortikultura, dan perkebunan. Pilih <em>Kustom</em> bila tanaman Anda belum ada.</li>
+  <li><strong>Pilih pola tanam</strong> dari data (misalnya jajar legowo 2:1 atau tegel 25 × 25 cm), atau pilih <em>Kustom</em> lalu isi tipe pola dan jaraknya sendiri.</li>
+  <li><strong>Isi luas lahan</strong> dan satuannya. Selain m², are, dan hektare, tersedia satuan lokal seperti bata, tumbak, ru, bau, dan rante.</li>
+  <li><strong>Periksa jumlah bibit per lubang</strong> (boleh rentang, misalnya 2–3) dan cadangan sulaman. Isi daya tumbuh benih dari label bila ingin kebutuhan benih dikoreksi.</li>
+  <li>Hasil berubah otomatis. Gunakan <em>Salin tautan hasil</em> untuk membagikan hitungan, atau <em>Cetak</em> untuk dibawa ke lahan atau kios pupuk.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Titik tanam per m²   = 10.000 ÷ (a × b)                       pola persegi, a dan b dalam cm
+                    = 10.000 ÷ (s² × 0,866)                   pola segitiga
+                    = Σ(100 ÷ bᵢ) × 100 ÷ ((k − 1) × a + L)   jajar legowo / baris ganda
+Titik tanam di lahan = titik per m² × luas (m²)
+Bibit               = titik tanam × bibit per lubang × (1 + % sulaman)
+Benih (kg)          = anjuran benih (kg/ha) × luas (ha) × daya tumbuh acuan ÷ daya tumbuh benih Anda
+                      × bibit per m² pola pilihan ÷ bibit per m² pola acuan   (bila pola atau isi per lubang diubah)
+Pupuk (kg)          = dosis (kg/ha) × luas (ha)
+Pupuk per m² (g)    = dosis (kg/ha) ÷ 10
+Pupuk per tanaman (g) = dosis (kg/ha) × 1.000 ÷ populasi per ha
+Hara (kg)           = pupuk (kg) × kadar hara (%) ÷ 100</div>
+<p>Bila data komoditas mencantumkan populasi resmi (misalnya 213.333 rumpun/ha untuk jajar legowo 2:1), angka resmi itulah yang dipakai.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: <strong>padi sawah</strong>, pola jajar legowo 2:1 (25 × 12,5 × 50 cm, 213.333 rumpun/ha), lahan <strong>1.000 m²</strong>, 2–3 bibit per lubang, tanpa sulaman. Anjuran pupuk yang dipakai: urea 200–300 kg/ha, SP-36 50–100 kg/ha, KCl 50–100 kg/ha, dan pupuk kandang 2–5 t/ha.</p>
+<table>
+  <caption>Kebutuhan padi sawah jajar legowo 2:1</caption>
+  <thead><tr><th scope="col">Kebutuhan</th><th scope="col" class="num">Per 1 m²</th><th scope="col" class="num">Lahan 1.000 m²</th><th scope="col" class="num">Per hektare</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Titik tanam (rumpun)</th><td class="num">21,3</td><td class="num">21.333</td><td class="num">213.333</td></tr>
+    <tr><th scope="row">Bibit (2–3 per rumpun)</th><td class="num">43–64</td><td class="num">42.667–64.000</td><td class="num">426.666–639.999</td></tr>
+    <tr><th scope="row">Benih</th><td class="num">2–2,5 g</td><td class="num">2–2,5 kg</td><td class="num">20–25 kg</td></tr>
+    <tr><th scope="row">Urea</th><td class="num">20–30 g</td><td class="num">20–30 kg</td><td class="num">200–300 kg</td></tr>
+    <tr><th scope="row">SP-36</th><td class="num">5–10 g</td><td class="num">5–10 kg</td><td class="num">50–100 kg</td></tr>
+    <tr><th scope="row">KCl</th><td class="num">5–10 g</td><td class="num">5–10 kg</td><td class="num">50–100 kg</td></tr>
+    <tr><th scope="row">Pupuk kandang</th><td class="num">200–500 g</td><td class="num">200–500 kg</td><td class="num">2–5 t</td></tr>
+    <tr><th scope="row">Hara N</th><td class="num">9,2–13,8 g</td><td class="num">9,2–13,8 kg</td><td class="num">92–138 kg</td></tr>
+    <tr><th scope="row">Hara P<sub>2</sub>O<sub>5</sub></th><td class="num">1,8–3,6 g</td><td class="num">1,8–3,6 kg</td><td class="num">18–36 kg</td></tr>
+    <tr><th scope="row">Hara K<sub>2</sub>O</th><td class="num">3–6 g</td><td class="num">3–6 kg</td><td class="num">30–60 kg</td></tr>
+    <tr><th scope="row">Potensi hasil (GKG)</th><td class="num">0,6–0,9 kg</td><td class="num">600–900 kg</td><td class="num">6–9 t</td></tr>
+  </tbody>
+</table>
+<p>Per rumpun, urea yang diberikan sekitar 0,94–1,41 g (200–300 kg/ha × 1.000 ÷ 213.333 rumpun). Untuk lahan 1.000 m², urea 20–30 kg setara 0,4–0,6 karung 50 kg. Benih 2–2,5 kg kira-kira 66.667–100.000 butir bila bobot 1.000 butir 25–30 g.</p>
+<div class="callout note">
+  <p class="callout-title">Angka mengikuti data terbaru</p>
+  <p>Kalkulator membaca anjuran dari basis data Serum78 setiap kali dibuka. Bila data anjuran diperbarui, hasil di kalkulator ikut berubah; tabel di atas ditulis berdasarkan data pada tanggal pembaruan halaman ini.</p>
+</div>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Dosis pupuk adalah <strong>anjuran umum</strong>. Dosis yang paling tepat berasal dari uji tanah (laboratorium atau PUTS), Bagan Warna Daun untuk urea padi, dan rekomendasi spesifik lokasi dari penyuluh.</li>
+  <li>Jumlah titik tanam dihitung dari luas bersih. Pematang, saluran, dan jalan kebun mengurangi luas tanam sebenarnya.</li>
+  <li>Kebutuhan benih dari data sudah memperhitungkan benih yang tidak tumbuh dan bibit yang disortir, sehingga lebih banyak daripada jumlah bibit yang ditanam.</li>
+  <li>Anjuran benih di data berlaku untuk pola acuan (bertanda "acuan" di daftar pola). Bila Anda memilih pola lain atau mengubah jumlah bibit per lubang, kebutuhan benih disesuaikan menurut jumlah bibit per m². Contoh: tegel 25 × 25 cm memuat 16 rumpun/m², sehingga benihnya 16 ÷ 21,33 = 0,75 kali anjuran legowo 2:1.</li>
+  <li>Untuk tanaman tahunan (kelapa sawit, kopi, kakao, buah-buahan), kalkulator menampilkan ringkasan per pohon dan per hektare karena hitungan per m² terlalu kecil untuk dipakai.</li>
+  <li>Hara klorida (Cl) ikut terhitung karena terkandung dalam KCl. Tanaman yang peka klor (misalnya tembakau) sebaiknya memakai ZK sebagai sumber kalium.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/kalkulator/populasi-tanaman/">Populasi tanaman</a></li>
+  <li><a class="chip" href="/kalkulator/dosis-pupuk/">Dosis pupuk dari kebutuhan hara</a></li>
+  <li><a class="chip" href="/kalkulator/jadwal-tanam/">Jadwal pemupukan &amp; panen</a></li>
+  <li><a class="chip" href="/kalkulator/kebutuhan-kapur/">Kebutuhan kapur</a></li>
+  <li><a class="chip" href="/pangan/padi/">Budidaya padi sawah</a></li>
+  <li><a class="chip" href="/budidaya/jarak-tanam-dan-populasi/">Jarak tanam dan populasi</a></li>
+</ul>

@@ -1,0 +1,68 @@
+{
+  "slug": "belalang-kayu",
+  "nama": "Belalang kayu",
+  "nama_lain": ["belalang hijau", "Javanese grasshopper"],
+  "nama_ilmiah": "Valanga nigricornis",
+  "penulis_takson": "(Burmeister, 1838)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Orthoptera: Acrididae",
+  "tanaman_inang": ["kayu-putih", "jati", "akasia", "jambu-mete", "kelapa-sawit", "tembakau", "tebu"],
+  "inang_lain": "Sangat polifag; juga tercatat pada kopi, kakao, kelapa, jagung, pisang, mangga, kapuk, kapas, dan singkong (Agassi dkk., 2021). PROSEA menyebut _Valanga_ di antara serangga yang dapat merusak cendana, walaupun bukan hama serius yang meluas.",
+  "bagian_diserang": ["daun", "daun muda", "pucuk"],
+  "fase_rentan": "Daun muda dan pucuk paling disukai, sehingga bibit di pembibitan dan tanaman muda paling cepat rusak. Nimfa muncul pada awal musim hujan, dan ledakan belalang biasanya terjadi di akhir musim hujan setelah kemarau panjang.",
+  "ringkas": "Belalang besar polifag pemakan tepi daun dan pucuk. Terutama berkembang biak di hutan jati dan menyerang jati, kayu putih, akasia, jambu mete, bibit kelapa sawit, tembakau, dan tebu, terutama setelah kemarau panjang.",
+  "gejala": [
+    "Daun dimakan mulai dari tepinya sehingga tepi daun berlubang, sedangkan ibu tulang daun tidak dimakan (Novianto dkk., 2025; Wijaya dkk., 2025).",
+    "Daun muda dan pucuk paling disukai; pada populasi tinggi daun muda habis dan hanya tulang daunnya yang tersisa.",
+    "Pada serangan berat seluruh helai daun habis sehingga dari kejauhan tanaman tampak tinggal tulang daunnya seperti lidi.",
+    "Pada bibit kelapa sawit, tepi daun muda dimakan; kerusakan umumnya ringan, tetapi populasi tinggi dapat menghambat pertumbuhan bahkan mematikan bibit (Agassi dkk., 2021)."
+  ],
+  "tanda": "Belalang dewasa berukuran besar dan berwarna abu-abu kecokelatan; panjang tubuh betina 58–71 mm dan jantan 49–63 mm (Agassi dkk., 2021). Paha kaki belakangnya berbintik terang, betis (tibia) kaki belakang ungu kemerahan, dan ujung sayap belakang kemerahan (Novianto dkk., 2025). Nimfa muda berwarna hijau muda seperti rumput, lalu menjadi hijau kekuningan mulai instar ketiga atau keempat.",
+  "bioekologi": "Belalang kayu bermetamorfosis tidak sempurna: telur, nimfa, dan dewasa. Telur diletakkan di dalam tanah sedalam 5–8 cm dan terbungkus massa busa yang kemudian mengeras; telur umumnya menetas pada awal musim hujan (Oktober–November). Nimfa jantan umumnya melewati 6 instar dan nimfa betina 7 instar. Belalang ini terutama berkembang biak di hutan jati dan berpindah ke tanaman di sekitarnya bila tidak ada jati (Agassi dkk., 2021). Di hutan tanaman Indonesia ia muncul secara sporadis. Belalang ini sering terlihat dalam jumlah cukup banyak di tanaman _Acacia mangium_ dan memakan sampai ujung pucuk, dan dalam penilaian tahun 1997 termasuk tujuh hama penting akasia di Indonesia. Di hutan jati Jawa ia menimbulkan kerusakan yang terlihat secara berkala tetapi belum menjadi hama serius, dan paling aktif di perbatasan hutan dengan lahan terbuka (Nair & Sumardi, 2000). Pada 2019–2020 tercatat serangan ringan pada kelapa sawit di Aceh (10 ha) dan Kalimantan Selatan (32 ha) serta tembakau di Jawa Tengah (15,34 ha), dan serangan pada jambu mete di Nusa Tenggara Barat seluas 735 ha, 227 ha di antaranya berat (Agassi dkk., 2021). Di petak kayu putih seluas 58,2 ha di RPH Kemuning, Gunungkidul, belalang ini termasuk tiga hama utama dan menjadi penyebab kerusakan daun; kerusakan daun per anak petak 2,8–11,9% (ringan), dan banyaknya gulma di sekitar tanaman memudahkan belalang menyebar dan berkembang biak (Wijaya dkk., 2025).",
+  "faktor_pemicu": [
+    "Kemarau panjang yang disusul musim hujan",
+    "Hutan jati atau tegakan di dekat kebun yang menjadi tempat belalang berkembang biak",
+    "Gulma yang lebat di sekitar tanaman",
+    "Perbatasan hutan dengan lahan terbuka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau nimfa dan belalang sejak awal musim hujan, terutama di kebun, pembibitan, dan petak yang berbatasan dengan hutan jati atau lahan terbuka.",
+      "Bersihkan gulma di sekitar tanaman karena gulma memudahkan belalang menyebar dan berkembang biak (Wijaya dkk., 2025).",
+      "Di lahan kebun, pengolahan tanah di tempat belalang bertelur dapat merusak kelompok telur yang terbenam 5–8 cm di dalam tanah."
+    ],
+    "hayati": [
+      "Jamur entomopatogen _Metarhizium anisopliae_ dianjurkan untuk mengendalikan belalang pada tebu (Novianto dkk., 2025).",
+      "Jamur _Beauveria bassiana_ dapat menekan belalang kayu, misalnya pada tembakau Deli (Setiawan, 2008 dalam Agassi dkk., 2021), tetapi dalam satu pengujian kematian belalang paling tinggi hanya 43,33% (Dewantara dkk., 2017 dalam Agassi dkk., 2021). Jamur ini peka panas dan sinar ultraviolet, padahal belalang suka berjemur, jadi semprotkan pada sore hari.",
+      "Lestarikan musuh alami: lalat parasitoid famili Sarcophagidae (Zulfahmi, 2013 dalam Agassi dkk., 2021) serta tungau, burung, dan tarsius, yang menurut buku saku Ditjenbun dapat mengendalikan belalang secara hayati (Novianto dkk., 2025).",
+      "Pestisida nabati dari campuran ekstrak batang brotowali, daun tembakau, dan daun sirsak mematikan sekitar 60% belalang kayu dalam pengujian (Role, 2019 dalam Agassi dkk., 2021)."
+    ],
+    "mekanis_fisik": [
+      "Di pembibitan dan tanaman muda, tangkap nimfa dan belalang dengan jaring atau tangan, terutama saat nimfa muda masih berkumpul."
+    ],
+    "kimia": {
+      "catatan": "Pada tegakan kayu putih, jati, dan akasia, penyemprotan insektisida umumnya tidak diperlukan karena kerusakannya biasanya ringan dan sporadis. Untuk tebu, Ditjenbun menganjurkan penyemprotan insektisida racun kontak atau lambung saat belalang masih nimfa muda, karena stadia ini paling peka, gerakannya terbatas, dan berkumpul di tanah terbuka pada siang hari, serta umpan daun nipah yang direndam insektisida di pinggir kebun yang berbatasan dengan sumber belalang (Novianto dkk., 2025). Cara serupa dapat dipertimbangkan pada kebun jambu mete atau pembibitan kelapa sawit yang populasi belalangnya tinggi. Pakai hanya insektisida yang terdaftar untuk belalang pada tanaman tersebut dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Lalat parasitoid famili Sarcophagidae",
+    "_Metarhizium anisopliae_ (jamur entomopatogen)",
+    "_Beauveria bassiana_ (jamur entomopatogen)",
+    "Tungau, burung, dan tarsius"
+  ],
+  "sebaran": "Serangan tercatat di hutan jati Jawa, tanaman akasia di hutan tanaman, kayu putih di Gunungkidul (DI Yogyakarta), tembakau di Jawa Tengah, kelapa sawit di Aceh dan Kalimantan Selatan, serta jambu mete di Nusa Tenggara Barat.",
+  "terkait": ["belalang-pedang", "rayap-macrotermes", "ulat-jati"],
+  "halaman_terkait": ["/kehutanan/kayu-putih/", "/kehutanan/jati/", "/kehutanan/akasia/", "/perkebunan/jambu-mete/", "/perkebunan/kelapa-sawit/", "/perkebunan/tembakau/", "/perkebunan/tebu/"],
+  "catatan": "Dalam tabel penelitian di RPH Kemuning, belalang ini tertulis termasuk ordo Isoptera, padahal _Valanga nigricornis_ termasuk ordo Orthoptera, famili Acrididae. Pada tebu, belalang lain yang dominan adalah belalang kembara (_Locusta migratoria manilensis_) dan _Gesonula punctata_ (Novianto dkk., 2025); pengendaliannya serupa. Di kayu putih RPH Kemuning juga ditemukan ulat pemakan daun yang oleh peneliti disebut ulat kepala bagong (_Carea angulata_) dan rayap tanah _Microtermes_ sp. (Wijaya dkk., 2025).",
+  "sumber": [
+    { "judul": "Tingkat Kerusakan Akibat Serangan Hama pada Tanaman Kayu Putih (Melaleuca cajuputi) di RPH Kemuning, BDH Playen, KPH Yogyakarta", "penerbit": "D.H. Wijaya, A. Prijono & D.S. Hadi — AGROFORETECH 3(2): 1340–1349, INSTIPER Yogyakarta", "tahun": 2025, "url": "https://jurnal.instiperjogja.ac.id/index.php/JOM/article/view/2029" },
+    { "judul": "Ancaman Serangga Valanga nigricornis (Belalang Kayu) pada Tanaman Perkebunan", "penerbit": "R. Agassi, H. Kurniawan & E. Lizarmi — Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://ditjenbun.pertanian.go.id/ancaman-serangga-valanga-nigricornis-belalang-kayu-pada-tanaman-perkebunan/" },
+    { "judul": "Buku Saku Pengelolaan OPT Tanaman Tebu", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Novianto dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/193" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "karat-kedelai",
+  "nama": "Karat kedelai",
+  "nama_lain": ["karat daun kedelai", "soybean rust", "Asian soybean rust"],
+  "nama_ilmiah": "Phakopsora pachyrhizi",
+  "penulis_takson": "Syd. & P. Syd., 1914",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Phakopsoraceae",
+  "tanaman_inang": ["kedelai"],
+  "inang_lain": "Banyak kacang-kacangan liar dan budi daya, antara lain bengkuang (_Pachyrhizus erosus_) dan kudzu (_Pueraria_ spp.). Beberapa gulma famili Leguminosae di sekitar lahan menjadi inang yang mempertahankan spora.",
+  "bagian_diserang": ["daun", "tangkai daun", "batang"],
+  "fase_rentan": "Mulai berbunga sampai pengisian polong; serangan berat sebelum polong terisi penuh paling merugikan.",
+  "ringkas": "Penyakit jamur yang membuat bercak kecil cokelat kemerahan bertepung di bawah daun kedelai; daun menguning dan gugur awal sehingga polong dan biji kecil. Kehilangan hasil 10–90%.",
+  "gejala": [
+    "Bercak kecil bersudut yang dibatasi tulang daun, mula-mula kelabu kehijauan lalu cokelat kemerahan sampai cokelat tua, terutama di permukaan bawah daun.",
+    "Di dalam bercak terdapat bintil sangat kecil (uredium) yang pecah dan mengeluarkan tepung spora berwarna krem sampai cokelat muda.",
+    "Gejala dimulai dari daun bawah lalu naik ke daun atas; bercak juga dapat muncul pada tangkai daun dan batang.",
+    "Daun menguning, mengering, dan gugur lebih awal; polong lebih sedikit, biji kecil dan keriput, dan tanaman lebih cepat masak."
+  ],
+  "tanda": "Tepung urediniospora berwarna krem sampai cokelat muda di permukaan bawah daun, tampak jelas dengan kaca pembesar.",
+  "bioekologi": "Parasit obligat. Spora disebarkan angin sampai jauh dan menginfeksi daun bila kelembapan udara tinggi (lebih dari 95%) dengan suhu optimal untuk infeksi sekitar 15–28 °C; di Indonesia kondisi ini umumnya terjadi pada musim kemarau. Siklus infeksinya singkat, sehingga bila cuaca lembap berlangsung lama, penyakit berlipat dalam beberapa minggu. Kacang-kacangan liar di sekitar lahan menjadi sumber spora di antara musim tanam kedelai. Besarnya kehilangan hasil sangat bergantung pada varietas dan kondisi agroklimat setempat.",
+  "faktor_pemicu": [
+    "Kelembapan udara tinggi dan embun panjang",
+    "Varietas peka",
+    "Pertanaman rapat",
+    "Gulma kacang-kacangan dan pertanaman kedelai tua bergejala di sekitar lahan",
+    "Tanam tidak serempak"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan atau agak tahan karat sesuai deskripsi varietas.",
+      "Tanam serempak dalam satu hamparan agar pertanaman muda tidak berdampingan dengan pertanaman tua yang sudah bergejala.",
+      "Atur jarak tanam agar tajuk cepat kering, dan bersihkan gulma kacang-kacangan di sekitar lahan.",
+      "Rotasi tanaman dan musnahkan sisa tanaman kedelai yang sakit setelah panen."
+    ],
+    "hayati": [
+      "Bakteri antagonis _Bacillus_ sp. dan jamur antagonis _Verticillium_ sp. dilaporkan dapat menekan karat kedelai.",
+      "Pupuk organik, misalnya kompos kotoran kambing, mendukung populasi _Bacillus_ sp. dan menurunkan keparahan karat.",
+      "Fungisida nabati minyak cengkih termasuk pilihan pengendalian yang ramah lingkungan."
+    ],
+    "kimia": {
+      "catatan": "Larutan terusi (tembaga sulfat) yang dicampur kapur menekan intensitas karat dalam uji lapang. Fungisida sintetis yang terdaftar untuk karat kedelai dipakai bila bercak mulai muncul menjelang atau saat berbunga dan cuaca terus lembap. Ikuti dosis label dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Bacillus_ sp. (bakteri antagonis)", "_Verticillium_ sp. (jamur antagonis)"],
+  "status": ["OPT utama kedelai"],
+  "sebaran": "Tersebar di sentra-sentra utama kedelai Indonesia.",
+  "terkait": ["virus-mosaik-kedelai", "karat-kacang-tanah", "karat-buncis"],
+  "halaman_terkait": ["/pangan/kedelai/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Kehilangan hasil akibat karat dilaporkan 10–90%, bergantung pada varietas dan kondisi agroklimat setempat.",
+  "sumber": [
+    { "judul": "Penyakit Karat pada Kedelai dan Cara Pengendaliannya yang Ramah Lingkungan", "penerbit": "Sumartini — Jurnal Penelitian dan Pengembangan Pertanian 29(3): 107–112, Badan Litbang Pertanian", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/600679" },
+    { "judul": "Efektivitas Pengendalian Penyakit Karat Kedelai dengan Fungisida Alami", "penerbit": "Heriyanto — Jurnal Ilmu-Ilmu Pertanian 23(1), Polbangtan Yogyakarta-Magelang", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4877194" },
+    { "judul": "Pengaruh Penambahan Pupuk Organik terhadap Populasi Bacillus sp. untuk Menekan Perkembangan Penyakit Karat Daun pada Tanaman Kedelai", "penerbit": "S.V. Vidyawati & R. Masnillah — Berkala Ilmiah Pertanian 5(1), Universitas Jember", "tahun": 2022, "url": "https://bip.journal.unej.ac.id/article/view/29666/" },
+    { "judul": "Phakopsora pachyrhizi (PHAKPA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHAKPA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

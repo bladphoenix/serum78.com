@@ -1,0 +1,61 @@
+{
+  "slug": "bercak-cokelat-padi",
+  "nama": "Bercak cokelat",
+  "nama_lain": ["bercak daun cokelat padi", "brown spot", "bercak Helminthosporium"],
+  "nama_ilmiah": "Bipolaris oryzae",
+  "penulis_takson": "(Breda de Haan) Shoemaker",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pleosporaceae",
+  "tanaman_inang": ["padi-gogo", "padi-sawah"],
+  "inang_lain": "Beberapa rumput-rumputan liar di sekitar pertanaman padi.",
+  "bagian_diserang": ["daun", "pelepah daun", "gabah", "bibit"],
+  "fase_rentan": "Persemaian dan tanaman yang kekurangan hara atau kekeringan; bercak pada gabah muncul sejak berbunga sampai pemasakan.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak cokelat bulat-lonjong seperti biji wijen pada daun dan gabah; berat pada tanah miskin hara, terutama padi gogo.",
+  "gejala": [
+    "Bercak kecil bulat sampai lonjong berwarna cokelat dengan bagian tengah keabu-abuan dan tepi cokelat kemerahan, sering dikelilingi lingkaran kuning.",
+    "Bercak tersebar merata di helaian daun dan bentuknya bulat-lonjong, berbeda dengan bercak blas yang berbentuk belah ketupat.",
+    "Pada serangan berat daun mengering dari ujung dan pertanaman tampak cokelat seperti terbakar.",
+    "Bibit dari benih yang terinfeksi dapat busuk atau mati (hawar bibit).",
+    "Gabah berbercak cokelat sampai hitam, pengisian tidak sempurna, dan beras berubah warna."
+  ],
+  "tanda": "Pada bercak tua dalam cuaca lembap tampak lapisan kehitaman berupa spora jamur.",
+  "bioekologi": "Jamur terbawa benih dan bertahan pada sisa tanaman serta rumput inang. Spora disebarkan angin dan percikan air, lalu menginfeksi daun yang basah. Penyakit berat pada tanaman yang tertekan, terutama di tanah miskin hara (kekurangan kalium, silika, nitrogen, atau mangan), tanah masam atau bergambut, dan tanaman yang kekeringan; karena itu sering parah pada padi gogo. Uji di Kalimantan Selatan menunjukkan padi beras merah, beras hitam, lokal Siam, dan Ciherang sama-sama tergolong rentan dengan keparahan 34–41% (Norjamilah dkk., 2021).",
+  "faktor_pemicu": [
+    "Tanah miskin hara, terutama kekurangan kalium dan silika",
+    "Kekeringan atau pengairan tidak teratur",
+    "Benih dari pertanaman sakit",
+    "Tanah masam dan lahan gambut",
+    "Kelembapan udara tinggi dan embun yang lama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Perbaiki kesuburan tanah: pupuk berimbang dengan kalium cukup, dan tambahkan bahan organik atau jerami yang sudah terurai.",
+      "Gunakan benih sehat bersertifikat; buang benih hampa yang mengapung saat direndam.",
+      "Perlakukan benih dengan fungisida terdaftar atau perlakuan air panas sebelum semai di daerah yang sering terserang.",
+      "Jaga ketersediaan air dan hindari tanaman kekeringan, terutama pada padi gogo.",
+      "Tanam varietas yang lebih tahan bila tersedia untuk daerah setempat."
+    ],
+    "mekanis_fisik": [
+      "Bersihkan sisa tanaman sakit dan rumput inang di sekitar petak."
+    ],
+    "kimia": {
+      "catatan": "Fungisida umumnya hanya diperlukan pada pertanaman benih atau bila serangan berat terus meluas setelah perbaikan hara. Pakai fungisida yang terdaftar untuk bercak cokelat pada padi sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting padi"],
+  "sebaran": "Seluruh daerah padi Indonesia, terutama lahan kering masam, lahan rawa dan gambut, serta sawah bertanah miskin hara.",
+  "terkait": ["blas", "hawar-pelepah", "hawar-daun-bakteri-padi"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi-gogo/", "/pangan/padi/", "/tanah/lahan-kering-masam/"],
+  "catatan": "Penyakit ini berbeda dari bercak cokelat sempit (_Cercospora oryzae_), yang bercaknya sempit memanjang sejajar tulang daun. Pustaka lama menyebut penyebabnya _Helminthosporium oryzae_ atau _Cochliobolus miyabeanus_.",
+  "sumber": [
+    { "judul": "Ketahanan Penyakit Bercak Coklat (Helminthosporium sp.) pada Padi Beras Merah, Padi Beras Hitam, Lokal Siam, dan Unggul Ciherang", "penerbit": "Jurnal Proteksi Tanaman Tropika 4(3), Universitas Lambung Mangkurat (Norjamilah, Mariana, Budi)", "tahun": 2021, "url": "https://doi.org/10.20527/jptt.v4i3.900" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2008 },
+    { "judul": "Rice Knowledge Bank: Brown spot", "penerbit": "International Rice Research Institute (IRRI)" },
+    { "judul": "Bipolaris oryzae (COCHMI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/COCHMI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

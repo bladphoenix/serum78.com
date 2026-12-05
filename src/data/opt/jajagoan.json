@@ -1,0 +1,71 @@
+{
+  "slug": "jajagoan",
+  "nama": "Jajagoan",
+  "nama_lain": ["jawan (Jawa)", "barnyard grass", "cockspur grass"],
+  "nama_ilmiah": "Echinochloa crus-galli",
+  "penulis_takson": "(L.) P.Beauv.",
+  "kategori": "gulma",
+  "golongan": "rumput",
+  "taksonomi": "Poaceae",
+  "tanaman_inang": ["padi-sawah"],
+  "inang_lain": "Juga tumbuh di pematang, saluran irigasi, tepi kolam, dan lahan basah lain; bijinya terbawa air irigasi dari satu petak ke petak lain.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Awal pertumbuhan padi sampai anakan maksimum; padi tanam benih langsung (tabela) paling rentan karena padi dan jajagoan tumbuh bersamaan.",
+  "ringkas": "Rumput semusim yang saat muda sangat mirip padi dan tumbuh bersamaan dengannya; pesaing berat di sawah, terutama pada tanam benih langsung dan petak yang airnya tidak menggenang rata.",
+  "ciri": [
+    "Saat muda sangat mirip bibit padi; bedanya, jajagoan tidak mempunyai lidah daun (ligula) dan telinga daun (aurikel) pada pertemuan helai daun dengan pelepahnya.",
+    "Rumput semusim yang tumbuh tegak atau pangkalnya agak rebah, merumpun, dan dapat setinggi padi atau lebih; pangkal batang pipih dan sering keunguan.",
+    "Malai tegak sampai merunduk, tersusun atas beberapa tandan bulir yang rapat; bulir kehijauan sampai keunguan, sering berbulu kaku atau berjarum.",
+    "Berkembang biak dengan biji yang sangat banyak; sebagian biji dorman dan bertahan beberapa musim di dalam tanah.",
+    "Menyukai tanah lembap sampai macak-macak; perkecambahannya tertekan bila tanah tergenang sejak awal."
+  ],
+  "dampak": "Jajagoan termasuk gulma padi yang paling merugikan di Asia. Karena bentuk, tinggi, dan umurnya mirip padi, jajagoan bersaing langsung merebut hara (terutama nitrogen), air, dan cahaya sehingga jumlah anakan dan malai padi berkurang. Biji jajagoan yang ikut terpanen menurunkan mutu gabah dan benih, dan petak yang dibiarkan bergulma menumpuk cadangan biji untuk musim berikutnya. Di beberapa negara Asia telah ditemukan populasi jajagoan yang kebal herbisida padi.",
+  "bioekologi": "Jajagoan berbiak hanya dengan biji. Biji berkecambah pada tanah lembap atau macak-macak, umumnya bersamaan dengan padi, dan sulit berkecambah di bawah genangan yang cukup dalam. Sebagai tumbuhan C4, jajagoan tumbuh cepat pada cahaya penuh dan suhu tinggi. Satu rumpun menghasilkan biji dalam jumlah sangat banyak yang rontok sebelum atau saat panen, lalu tersebar lewat air irigasi, benih padi yang tercemar, alat dan mesin pertanian, serta kotoran ternak. Sebagian biji dorman sehingga cadangan biji di tanah bertahan beberapa musim.",
+  "faktor_pemicu": [
+    "Tanam benih langsung (tabela) tanpa pengendalian gulma awal",
+    "Perataan lahan kurang baik sehingga bagian petak yang tinggi tidak tergenang",
+    "Benih padi tidak bersih dari biji gulma",
+    "Penyiangan terlambat sehingga jajagoan sempat berbiji",
+    "Herbisida dari kelompok cara kerja yang sama dipakai terus-menerus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih padi bersertifikat yang bersih dari biji gulma.",
+      "Olah dan lumpurkan tanah dengan sempurna serta ratakan petak agar air menggenang merata.",
+      "Tanam pindah bibit sehat, lalu pertahankan genangan dangkal yang merata setelah bibit kuat untuk menekan perkecambahan jajagoan.",
+      "Bersihkan traktor, perontok, dan mesin panen sebelum pindah petak, dan siangi pematang serta saluran sebelum gulma berbiji.",
+      "Gunakan jarak tanam yang membuat tajuk padi cepat menutup, misalnya jajar legowo."
+    ],
+    "hayati": [
+      "Itik yang digembalakan di sawah setelah padi cukup kuat membantu menekan gulma muda.",
+      "Penutup permukaan air seperti _Azolla_ menaungi permukaan tanah dan menghambat perkecambahan gulma."
+    ],
+    "mekanis_fisik": [
+      "Siangi pada periode kritis, sekitar 21 dan 42 HST pada padi sawah, dengan landak atau gasrok di antara barisan dan cabut tangan di dalam barisan.",
+      "Kenali jajagoan dari tidak adanya lidah daun dan telinga daun agar tidak tertukar dengan padi saat mencabut.",
+      "Cabut sisa jajagoan sebelum berbunga dan menjelang panen agar tidak menambah cadangan biji di tanah."
+    ],
+    "kimia": {
+      "catatan": "Bila perlu, gunakan herbisida padi sawah terdaftar yang labelnya mencantumkan _Echinochloa_: pratumbuh, diaplikasikan sesaat setelah tanam pada tanah macak-macak, atau purnatumbuh dini saat jajagoan masih berdaun sedikit. Atur air sesuai label, gilir kelompok cara kerja (kode HRAC) antarmusim untuk mencegah kekebalan, dan padukan dengan penyiangan.",
+      "bahan_aktif": ["pretilaklor", "bispiribak-natrium"]
+    }
+  },
+  "vektor": null,
+  "status": ["Gulma utama padi sawah"],
+  "sebaran": "Seluruh sentra padi sawah Indonesia, dari dataran rendah sampai dataran tinggi; paling banyak di sawah tabela dan sawah tadah hujan.",
+  "terkait": ["rumput-belulang", "teki"],
+  "halaman_terkait": [
+    "/budidaya/gulma-dan-pengendaliannya/",
+    "/pangan/padi/",
+    "/pangan/padi-jajar-legowo/",
+    "/pangan/padi-lahan-rawa/"
+  ],
+  "catatan": "Kerabatnya, _Echinochloa colona_ (tuton), lebih kecil, tidak berjarum, dan lebih banyak di sawah tadah hujan serta lahan lembap; cara pengendaliannya sama.",
+  "sumber": [
+    { "judul": "Echinochloa crus-galli (ECHCG)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ECHCG" },
+    { "judul": "A Practical Field Guide to Weeds of Rice in Asia, edisi kedua (B.P. Caton, M. Mortimer, J.E. Hill, D.E. Johnson)", "penerbit": "International Rice Research Institute (IRRI)", "tahun": 2010 },
+    { "judul": "Weed Management for Developing Countries (FAO Plant Production and Protection Paper 120; R. Labrada, J.C. Caseley, C. Parker, ed.)", "penerbit": "FAO", "tahun": 1994 }
+  ],
+  "diperbarui": "2026-11-19"
+}

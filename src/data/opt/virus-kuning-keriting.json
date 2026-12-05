@@ -1,0 +1,71 @@
+{
+  "slug": "virus-kuning-keriting",
+  "nama": "Virus kuning keriting",
+  "nama_lain": ["penyakit kuning", "virus gemini", "daun keriting kuning cabai", "PepYLCIV", "pepper yellow leaf curl"],
+  "nama_ilmiah": "Begomovirus (Pepper yellow leaf curl Indonesia virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Begomovirus (Geminiviridae)",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit", "tomat"],
+  "inang_lain": "Juga paprika serta gulma seperti babadotan (_Ageratum conyzoides_) yang menjadi tempat bertahan kutu kebul dan begomovirus di sekitar lahan.",
+  "bagian_diserang": ["daun", "pucuk", "seluruh tanaman"],
+  "fase_rentan": "Persemaian dan tanaman muda; makin muda tanaman tertular, makin besar kehilangan hasilnya.",
+  "ringkas": "Penyakit virus cabai dan tomat yang ditularkan kutu kebul: daun muda menguning cerah, keriting, dan mengecil; tanaman kerdil dan hampir tidak berbuah. Kuncinya bibit sehat dan pengendalian kutu kebul.",
+  "gejala": [
+    "Daun muda menguning cerah atau belang kuning, sering dimulai dari tulang daun.",
+    "Daun keriting, berkerut, mencekung ke atas, menebal, dan mengecil.",
+    "Tanaman kerdil, ruas memendek, dan pucuk tampak menggerombol.",
+    "Bunga rontok dan buah sedikit atau kecil; tanaman yang tertular sejak muda hampir tidak berbuah.",
+    "Pada tomat, daun menguning, keriting, dan menggulung."
+  ],
+  "tanda": "Tidak tampak tanda virus. Yang terlihat adalah kutu kebul putih kecil di permukaan bawah daun yang beterbangan bila tanaman digoyang.",
+  "bioekologi": "Virus ditularkan kutu kebul (_Bemisia tabaci_) secara persisten: kutu yang sudah membawa virus dapat menulari banyak tanaman selama hidupnya. Virus umumnya tidak menular lewat gesekan tangan atau alat, sehingga sumbernya adalah tanaman sakit dan gulma inang di sekitar lahan, serta bibit yang sudah tertular di persemaian terbuka. Di Bali, populasi imago kutu kebul memuncak pada 6 minggu setelah tanam dengan rata-rata 27 ekor per perangkap kuning, nimfa memuncak pada 8 minggu dengan 4,3 ekor per daun, dan kejadian penyakit mencapai 83% pada 12 minggu setelah tanam; virus pada kutu kebul dipastikan sebagai PepYLCIV (Temaja dkk., 2022). Virus ini dilaporkan dari banyak daerah, antara lain pada cabai dan tomat di Magelang, Jawa Tengah (Santosa dkk., 2024), cabai rawit di Tuban, Jawa Timur, dan cabai di Nusa Penida, Bali. Di lapangan sering terjadi infeksi campuran dengan virus lain, misalnya _Chilli veinal mottle virus_.",
+  "faktor_pemicu": [
+    "Populasi kutu kebul tinggi, terutama pada musim kemarau",
+    "Bibit dari persemaian terbuka tanpa kasa",
+    "Pertanaman cabai atau tomat bersambung sepanjang tahun dan tanam tidak serempak",
+    "Tanaman sakit dan gulma inang seperti babadotan dibiarkan di sekitar lahan",
+    "Varietas rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Semai bibit di persemaian yang ditutup kain kasa halus dan tanam hanya bibit tanpa gejala.",
+      "Tanam varietas yang tahan atau toleran bila tersedia; dari 29 genotipe cabai yang diuji di Bogor, 13 tergolong tahan, dan sebagian besar genotipe _Capsicum chinense_ menunjukkan ketahanan yang baik (Sayekti dkk., 2021).",
+      "Tanam tanaman pembatas yang tinggi seperti jagung di sekeliling lahan dan gunakan mulsa plastik hitam perak.",
+      "Tanam serempak, beri jeda tanpa cabai dan tomat, dan jangan menanam di dekat pertanaman tua yang sakit.",
+      "Bersihkan gulma inang, terutama babadotan, di dalam dan di sekitar lahan."
+    ],
+    "hayati": [
+      "Lestarikan pemangsa kutu kebul seperti kumbang koksi _Menochilus sexmaculatus_, serta parasitoid _Encarsia_ spp. dan _Eretmocerus_ spp.",
+      "Semprotkan jamur entomopatogen yang terdaftar, seperti _Beauveria bassiana_ atau _Lecanicillium lecanii_, ke permukaan bawah daun untuk menekan kutu kebul.",
+      "Jamur endofit penginduksi ketahanan sedang diteliti untuk membantu cabai bertahan terhadap penyakit ini."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat sejak persemaian untuk memantau dan mengurangi kutu kebul.",
+      "Cabut tanaman bergejala sedini mungkin, masukkan ke kantong plastik agar kutu tidak beterbangan, lalu musnahkan.",
+      "Gunakan rumah kasa untuk pembibitan dan produksi benih."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan dengan pestisida. Insektisida hanya menekan kutu kebul, terutama di persemaian dan tanaman muda, dan tidak cukup menghentikan penularan bila dipakai sendiri. Kutu kebul cepat kebal, jadi gunakan insektisida yang terdaftar untuk kutu kebul pada cabai atau tomat, semprotkan ke permukaan bawah daun, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu kebul (_Bemisia tabaci_), persisten.",
+  "musuh_alami": ["_Menochilus sexmaculatus_ (pemangsa kutu kebul)", "_Encarsia_ spp. (parasitoid kutu kebul)", "_Eretmocerus_ spp. (parasitoid kutu kebul)", "Jamur _Beauveria bassiana_", "Jamur _Lecanicillium lecanii_"],
+  "status": ["OPT utama cabai dan tomat"],
+  "sebaran": "Tersebar di sentra cabai dan tomat Indonesia, antara lain Jawa Barat (Bogor), Jawa Tengah (Magelang), Jawa Timur (Tuban), dan Bali (Bangli, Nusa Penida).",
+  "terkait": ["kutu-kebul", "babadotan", "virus-mosaik-mentimun", "thrips-cabai", "layu-fusarium-cabai"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/hortikultura/tomat/", "/budidaya/pembibitan-dan-persemaian/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Penyakit kuning pada cabai dan tomat di Indonesia dapat disebabkan beberapa begomovirus; _Pepper yellow leaf curl Indonesia virus_ adalah yang paling sering dilaporkan pada cabai. Diagnosis pasti memerlukan PCR.",
+  "sumber": [
+    { "judul": "Relationship between viruliferous Bemisia tabaci population and disease incidence of Pepper yellow leaf curl Indonesia virus in chili pepper", "penerbit": "I.G.R.M. Temaja, D.G.W. Selangga, T.A. Phabiola, K. Khalimi & Listihani — Biodiversitas 23(10): 5360–5366", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6534362" },
+    { "judul": "Updates on hosts and distribution of pepper yellow leaf curl Indonesia virus and squash leaf curl China virus in Central Java Province, Indonesia", "penerbit": "A.I. Santosa dkk. — Jurnal Ilmiah Pertanian 21(1), Universitas Lancang Kuning", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3978845" },
+    { "judul": "Morphological response and genetic variability of four species of chili pepper (Capsicum spp.) under infection of pepper yellow leaf curl virus", "penerbit": "T.W.D.A. Sayekti, M. Syukur, S.H. Hidayat & A. Maharijaya — Biodiversitas 22(11): 4758–4765", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6533519" },
+    { "judul": "Molecular Diversity of Pepper yellow leaf curl Indonesia virus (PepYLCIV) the Cause of Yellow Leaf Curl Disease in Chili Pepper (Capsicum frutescens) in Tuban Regency, East Java, Indonesia", "penerbit": "Nurenik & A. Rastono — Jurnal Perlindungan Tanaman Indonesia 29(1)", "tahun": 2025, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5353707" },
+    { "judul": "Molecular Identification of Pepper Yellow Leaf Curl Indonesia Virus on Chili Pepper in Nusa Penida Island", "penerbit": "D.G.W. Selangga & Listihani — Jurnal Hama dan Penyakit Tumbuhan Tropika 21(2)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2154602" },
+    { "judul": "Dual Infection of Pepper Yellow Leaf Curl Virus and Chilli Veinal Mottle Virus in Causing the Yellow Leaf Curl Disease on Chili", "penerbit": "J. Trisno, Jamsari & S.H. Hidayat — Jurnal Proteksi Tanaman 5(2)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5652113" },
+    { "judul": "Determination of Endophytic Fungi as Induce Resistance Agent of Chilli Pepper Against Pepper Yellow Leaf Curl Disease", "penerbit": "S.M. Lestari, S.H. Hidayat & Widodo — AGRIVITA Journal of Agricultural Science 40(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/631297" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "embun-bulu-labu",
+  "nama": "Embun bulu labu-labuan",
+  "nama_lain": ["embun bulu mentimun", "embun bulu melon", "downy mildew", "cucurbit downy mildew"],
+  "nama_ilmiah": "Pseudoperonospora cubensis",
+  "penulis_takson": "(Berk. & M.A. Curtis) Rostovzev, 1903",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["mentimun", "melon", "semangka"],
+  "inang_lain": "Labu-labuan lain seperti labu kuning, zukini, blewah, oyong, dan pare, serta labu-labuan liar.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Sejak tanaman berdaun banyak sampai pembuahan, terutama pada musim hujan atau saat embun pagi tebal.",
+  "ringkas": "Penyakit oomisetes daun mentimun, melon, dan semangka: bercak kuning bersudut dibatasi tulang daun, lapisan kelabu keunguan di bawah daun, daun cepat kering. Menyebar sangat cepat saat lembap.",
+  "gejala": [
+    "Bercak kuning pucat bersudut di permukaan atas daun yang dibatasi tulang-tulang daun, sehingga daun tampak seperti berpetak-petak; pada semangka bercak cenderung kurang bersudut.",
+    "Di permukaan bawah bercak, pada pagi hari yang lembap, tampak lapisan halus kelabu keunguan sampai kehitaman berisi spora.",
+    "Bercak berubah cokelat, mengering, dan menyatu; daun menggulung lalu mati, biasanya mulai dari daun tua.",
+    "Tanaman cepat kehilangan daun sehingga buah terbakar matahari, kecil, dan pada melon kurang manis; buahnya sendiri tidak terinfeksi.",
+    "Dalam uji inokulasi, gejala muncul 4,5–5 hari setelah inokulasi; bercak pada melon paling luas dan pada mentimun paling sempit (Anggraini dkk., 2018)."
+  ],
+  "tanda": "Lapisan halus kelabu keunguan di bawah daun berisi sporangium lonjong berwarna kelabu keunguan yang berkelompok di sekitar mulut daun (stomata).",
+  "bioekologi": "_Pseudoperonospora cubensis_ adalah oomisetes parasit obligat yang hanya hidup pada tanaman labu-labuan yang hidup. Sporangium terbentuk pada malam hari saat kelembapan tinggi, terbawa angin sampai jauh, lalu pada lapisan air di permukaan daun berkecambah membentuk zoospora yang masuk melalui mulut daun. Infeksi memerlukan daun yang basah oleh embun, hujan, atau penyiraman. Satu siklus penyakit dapat selesai dalam beberapa hari sehingga epidemi berkembang sangat cepat. Di daerah tropis, patogen bertahan dari musim ke musim pada pertanaman labu-labuan yang ditanam terus-menerus dan pada labu-labuan liar. Patogen ini cepat beradaptasi: ras baru dapat mematahkan ketahanan varietas, dan populasinya dikenal mudah kebal terhadap beberapa fungisida sistemik, termasuk metalaksil.",
+  "faktor_pemicu": [
+    "Musim hujan, embun pagi tebal, dan kelembapan udara tinggi",
+    "Penyiraman dari atas tajuk pada sore hari",
+    "Pertanaman rapat atau tanaman merambat di tanah",
+    "Penanaman labu-labuan bertahap tanpa jeda di satu hamparan",
+    "Sisa tanaman sakit dan labu-labuan liar di sekitar lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas yang tahan atau toleran embun bulu bila tersedia, terutama untuk mentimun.",
+      "Untuk melon dan semangka, tanam pada musim kemarau bila memungkinkan.",
+      "Atur jarak tanam cukup lebar dan rambatkan tanaman pada ajir atau para-para agar daun cepat kering.",
+      "Siram di pangkal tanaman atau gunakan irigasi tetes, dan hindari membasahi daun pada sore hari.",
+      "Bersihkan sisa tanaman setelah panen dan jangan menanam labu-labuan bertahap di dekat pertanaman yang sudah sakit."
+    ],
+    "mekanis_fisik": [
+      "Periksa permukaan bawah daun setiap pagi saat cuaca lembap untuk menemukan gejala sedini mungkin.",
+      "Petik dan musnahkan daun yang bergejala pertama, lalu cuci tangan dan alat sebelum memegang tanaman sehat."
+    ],
+    "kimia": {
+      "catatan": "Fungisida paling efektif bila dimulai sebelum gejala menyebar, terutama pada musim hujan, dan diulang sesuai label. Gunakan bahan aktif yang bekerja terhadap oomisetes dan terdaftar untuk embun bulu pada tanaman tersebut. Karena patogen mudah kebal, jangan memakai satu fungisida sistemik terus-menerus; gilir atau padukan dengan fungisida kontak sesuai label dan rotasi kelompok cara kerja (FRAC). Dalam uji laboratorium, campuran benalaksil dan mankozeb bersifat sinergis merusak sporangium patogen (Permatasari dkk., 2021).",
+      "bahan_aktif": ["mankozeb", "klorotalonil", "benalaksil + mankozeb"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama mentimun, melon, dan semangka"],
+  "sebaran": "Tersebar di seluruh daerah penanaman labu-labuan di dunia. Di Indonesia menjadi faktor pembatas utama produksi semangka (Permatasari dkk., 2021) dan menyerang melon serta mentimun.",
+  "terkait": ["embun-tepung-labu", "antraknosa-labu", "busuk-batang-berblendok", "layu-fusarium-melon", "virus-mosaik-mentimun", "oteng-oteng"],
+  "halaman_terkait": ["/hortikultura/mentimun/", "/hortikultura/melon/", "/hortikultura/semangka/", "/budidaya/penyakit-tanaman/", "/opt/resistensi-dan-rotasi-pestisida/"],
+  "catatan": "Embun bulu berbeda dengan embun tepung: embun bulu (oomisetes) menimbulkan bercak kuning bersudut dengan lapisan kelabu di bawah daun dan memerlukan daun basah, sedangkan embun tepung (jamur) membentuk lapisan putih seperti tepung di atas daun dan justru berkembang saat cuaca tidak hujan.",
+  "sumber": [
+    { "judul": "Uji Kisaran Inang Penyakit Downy Mildew (Pseudoperonospora cubensis) dan Antraknosa (Colletotrichum sp.) pada Beberapa Tanaman Cucurbitaceae", "penerbit": "E. Anggraini, A. Muslim, A. Zuriana, C. Irsan & B. Gunawan — Jurnal Lahan Suboptimal 7(2): 213–224", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1399937" },
+    { "judul": "Efikasi Fungisida Majemuk (Bahan Aktif: Benalaxyl 8% dan Mancozeb 65%) terhadap Penyakit Downy Mildew (Pseudoperonospora cubensis) pada Tanaman Semangka secara In Vitro", "penerbit": "I.S. Permatasari, L. Sulistyowati & M.A. Syibli — Jurnal HPT (Hama dan Penyakit Tumbuhan) 9(4), Universitas Brawijaya", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2996061" },
+    { "judul": "The cucurbit downy mildew pathogen Pseudoperonospora cubensis", "penerbit": "E.A. Savory, L.L. Granke, L.M. Quesada-Ocampo, M. Varbanova, M.K. Hausbeck & B. Day — Molecular Plant Pathology 12(3): 217–226", "tahun": 2011, "url": "https://doi.org/10.1111/j.1364-3703.2010.00670.x" },
+    { "judul": "Pseudoperonospora cubensis (PSPECU)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PSPECU" }
+  ],
+  "diperbarui": "2026-11-19"
+}

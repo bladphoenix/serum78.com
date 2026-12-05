@@ -1,0 +1,71 @@
+{
+  "slug": "pengorok-daun-jeruk",
+  "nama": "Pengorok daun jeruk",
+  "nama_lain": ["peliang daun jeruk", "citrus leafminer", "CLM"],
+  "nama_ilmiah": "Phyllocnistis citrella",
+  "penulis_takson": "Stainton, 1856",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Gracillariidae",
+  "tanaman_inang": ["jeruk"],
+  "inang_lain": "Semua jenis jeruk (_Citrus_ spp.) termasuk jeruk nipis, jeruk besar, jeruk asam, dan kumkuat, serta kerabat Rutaceae lain.",
+  "bagian_diserang": ["daun muda", "tunas", "batang tunas muda"],
+  "fase_rentan": "Masa bertunas (flush), terutama bibit di pembibitan dan tanaman muda yang belum berbuah.",
+  "ringkas": "Ulat ngengat sangat kecil yang membuat alur berkelok keperakan di daun muda jeruk sehingga daun keriting, tunas terhambat, dan luka mudah terinfeksi kanker jeruk.",
+  "gejala": [
+    "Alur berkelok berwarna putih keperakan di bawah kulit daun muda, kebanyakan di permukaan bawah, panjangnya 5–10 cm, dengan garis kotoran hitam tipis di tengah alur.",
+    "Daun terserang terpuntir, menggulung seperti mangkuk, menyempit seperti tali, dan mengeras; tepi daun sering terlipat menutupi kepompong.",
+    "Pada populasi tinggi alur juga muncul di batang tunas muda.",
+    "Tunas baru tumbuh kerdil; bibit dan tanaman muda paling dirugikan karena luas daun berkurang.",
+    "Daun yang cacat menjadi tempat berlindung kutu sisik, kutu putih, dan tungau."
+  ],
+  "tanda": "Ulat kuning pucat transparan berada di ujung alur, di dalam daun. Kepompong berada di dalam lipatan tepi daun. Ngengat putih keperakan sangat kecil, panjang sekitar 2 mm dengan rentang sayap 4 mm, aktif senja sampai malam.",
+  "bioekologi": "Ngengat betina meletakkan sekitar 50 telur satu per satu pada daun yang masih sangat muda selama masa hidupnya 7–20 hari. Telur berukuran sekitar 0,3 mm dan menetas dalam 1–2 hari; ulat langsung masuk ke bawah kulit daun dan melewati empat instar dalam 6–7 hari (instar terakhir tidak makan dan menyiapkan kepompong). Sekitar 6 hari kemudian ngengat keluar, sehingga satu generasi hanya sekitar dua minggu. Hama ini hanya berkembang pada daun yang sedang tumbuh, sehingga populasinya naik mengikuti munculnya tunas baru.",
+  "faktor_pemicu": [
+    "Pertunasan tidak serempak sehingga daun muda selalu tersedia",
+    "Pemupukan nitrogen berlebihan dan pemangkasan yang memacu tunas air",
+    "Pembibitan terbuka tanpa kasa",
+    "Insektisida berspektrum luas yang membunuh parasitoid"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit jeruk sehat bersertifikat dari pembibitan berkasa (rumah kasa).",
+      "Atur pemangkasan, pemupukan, dan pengairan agar tunas tumbuh serempak sehingga masa rawan singkat dan mudah dipantau.",
+      "Buang tunas air dan tunas yang tumbuh di luar masa bertunas utama.",
+      "Pantau tunas muda secara rutin selama masa bertunas, terutama di pembibitan dan kebun muda."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid seperti _Ageniaspis citricola_, _Citrostichus phyllocnistoides_, _Cirrospilus quadristriatus_, dan _Semielacher petiolatus_; sekitar 50 jenis musuh alami tercatat menyerang hama ini, kebanyakan tawon kalsid.",
+      "Predator umum seperti laba-laba, semut, dan larva lacewing (Chrysopidae) ikut memangsa ulat dan kepompong.",
+      "Hindari insektisida berspektrum luas yang sangat beracun bagi parasitoid."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan tunas atau daun yang terserang berat pada bibit dan tanaman muda.",
+      "Pusatkan pengendalian pada bibit dan tanaman muda, karena di sanalah kerugian terbesar terjadi."
+    ],
+    "kimia": {
+      "catatan": "Bila banyak alur baru pada tunas muda, semprot tunas pada awal masa bertunas utama dengan minyak hortikultura atau sabun insektisida yang terdaftar; minyak membuat ngengat enggan bertelur dan biasanya perlu diulang. Uji dulu pada beberapa tanaman dan jangan menyemprot minyak atau sabun pada suhu di atas 35 °C. Bila memakai insektisida sintetis, pilih yang terdaftar untuk sasaran ini pada jeruk, ikuti label, dan rotasi kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Ageniaspis citricola_ (parasitoid)",
+    "_Citrostichus phyllocnistoides_ (parasitoid)",
+    "_Cirrospilus quadristriatus_ (parasitoid)",
+    "_Semielacher petiolatus_ (parasitoid)",
+    "Laba-laba, semut, dan larva lacewing (predator)"
+  ],
+  "status": ["OPT penting jeruk, terutama di pembibitan dan kebun muda"],
+  "sebaran": "Terdapat di sentra jeruk Indonesia; tersebar luas di Asia dan kini di hampir semua negara penghasil jeruk.",
+  "terkait": ["kutu-loncat-jeruk", "tungau-karat-jeruk"],
+  "halaman_terkait": ["/hortikultura/jeruk/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "Penyakit kanker jeruk (_Xanthomonas citri_) cenderung lebih parah pada pohon yang terserang pengorok daun karena luka alur memudahkan infeksi. Kutu loncat jeruk (_Diaphorina citri_), penular CVPD, juga berkembang pada tunas muda, sehingga pemantauan tunas sebaiknya mencakup keduanya.",
+  "sumber": [
+    { "judul": "Citrus leafminer (lembar fakta no. 240)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/citrus_leafminer_240.htm" },
+    { "judul": "Phyllocnistis citrella (PHYNCI)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/PHYNCI" },
+    { "judul": "Pengelolaan Terpadu Kebun Jeruk Sehat (PTKJS)", "penerbit": "Balai Penelitian Tanaman Jeruk dan Buah Subtropika (Balitjestro), Kementerian Pertanian" }
+  ],
+  "diperbarui": "2026-11-19"
+}

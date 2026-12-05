@@ -1,0 +1,49 @@
+{
+  "slug": "regosol",
+  "nama": "Regosol",
+  "nama_lain": ["Tanah pasir", "Tanah pasir vulkanis", "Tanah pasir pantai"],
+  "klasifikasi": {
+    "usda": "Entisols (Psamments, Orthents), sebagian Inceptisols",
+    "fao_wrb": "Regosols, Arenosols",
+    "nasional": "Regosol (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah muda berbutir kasar dari pasir vulkanis atau pasir pantai yang belum membentuk horizon jelas; gembur dan mudah diolah tetapi boros air dan hara.",
+  "bahan_induk": "Abu dan pasir vulkanis muda, endapan pasir pantai (gumuk pasir), dan batu pasir",
+  "warna": "Kelabu, cokelat kelabu, sampai cokelat kekuningan; pasir pantai kelabu kehitaman sampai putih",
+  "tekstur": "Pasir sampai lempung berpasir (fraksi pasir 60% atau lebih pada kedalaman 25–100 cm)",
+  "kesuburan": "Rendah sampai sedang; regosol vulkanis kaya cadangan mineral; pH beragam menurut bahan asal",
+  "bahan_organik": "Rendah",
+  "ktk": "Rendah",
+  "kejenuhan_basa": "Sedang sampai tinggi pada regosol vulkanis",
+  "drainase": "Cepat sampai sangat cepat",
+  "ciri": [
+    "Butiran kasar dan lepas; tidak lengket, mudah diolah sepanjang tahun",
+    "Profil belum berkembang: hanya lapisan atas tipis di atas bahan induk",
+    "Daya simpan air dan hara rendah; cepat kering",
+    "Regosol vulkanis mengandung banyak mineral mudah lapuk yang melepas hara secara perlahan"
+  ],
+  "kendala": [
+    "Kekeringan dan kebutuhan air yang tinggi",
+    "Hara mudah tercuci; bahan organik dan N rendah",
+    "Erosi angin dan butir garam di pesisir; suhu permukaan tinggi",
+    "Di lereng gunung api rawan erosi dan tertimbun bahan erupsi baru"
+  ],
+  "pengelolaan": [
+    "Pupuk kandang atau kompos dalam jumlah besar; sayuran sekitar 20 t/ha (2 kg/m²)",
+    "Pupuk diberikan sedikit-sedikit tetapi sering; irigasi tetes atau siram teratur",
+    "Mulsa jerami atau plastik untuk menahan lengas dan menurunkan suhu tanah",
+    "Tanaman penahan angin di pesisir dan teras di lereng"
+  ],
+  "cocok_untuk": ["kacang-tanah", "ubi-jalar", "jagung", "ubi-kayu", "kedelai", "kacang-hijau", "talas", "porang", "salak", "tembakau", "cabai-merah", "bawang-merah", "semangka", "melon", "kelapa"],
+  "sebaran": ["Lereng Merapi (Sleman, Magelang, Klaten)", "Pesisir selatan DI Yogyakarta dan Jawa Tengah", "Bali dan Lombok", "Pantai berpasir di Sumatera, Sulawesi, dan pulau lain"],
+  "halaman": "/tanah/regosol/",
+  "sumber": [
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Regosol)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Karakteristik Tanah-tanah dari Bahan Induk Abu Volkan Muda di Jawa Barat dan Jawa Tengah (cadangan mineral mudah lapuk 41–84%)", "penerbit": "Jurnal Tanah dan Iklim 42(1)", "tahun": 2018, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3214/3249" },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Regosols dan Arenosols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e07.htm" }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "thrips-burik-manggis",
+  "nama": "Thrips burik manggis",
+  "nama_lain": ["chilli thrips", "yellow tea thrips", "Assam thrips"],
+  "nama_ilmiah": "Scirtothrips dorsalis",
+  "penulis_takson": "Hood, 1919",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Thysanoptera: Thripidae",
+  "tanaman_inang": ["manggis"],
+  "inang_lain": "Sangat polifag; di Jawa juga ditemukan pada jambu-jambuan (_Syzygium_ sp.). Di negara lain dikenal pada stroberi dan berbagai tanaman hias.",
+  "bagian_diserang": ["buah muda", "bunga", "daun muda", "pucuk"],
+  "fase_rentan": "Sejak bunga mekar sampai buah masih muda; di Bogor burik paling banyak terbentuk pada buah berumur 2–3 minggu setelah bunga mekar.",
+  "ringkas": "Thrips sangat kecil yang mengisap kulit buah muda, bunga, dan pucuk manggis sehingga kulit buah menjadi burik (bergores kasar kecokelatan) dan mutunya turun untuk pasar segar dan ekspor.",
+  "gejala": [
+    "Kulit buah bergores atau berbercak kasar kecokelatan seperti kudis (burik); pada buah tua bekas luka tetap terlihat.",
+    "Pada serangan berat goresan menyatu menutupi sebagian besar kulit buah sehingga buah tidak memenuhi mutu ekspor walaupun daging buahnya tidak rusak.",
+    "Daun dan pucuk muda keperakan atau kecokelatan, menggulung, dan pertumbuhan tunas terhambat.",
+    "Bunga dan buah sangat muda yang terserang berat dapat gugur."
+  ],
+  "tanda": "Imago sangat kecil (kurang dari 1 mm), kuning pucat dengan pita gelap melintang di punggung perut; nimfa kuning pucat. Ketukkan bunga atau buah muda di atas kertas putih, atau gunakan kaca pembesar untuk melihatnya.",
+  "bioekologi": "Telur diletakkan di dalam jaringan muda daun, bunga, dan buah. Nimfa makan pada bagian tanaman yang masih muda, lalu berkepompong di serasah atau celah-celah tanaman. Perkembangan cepat sehingga beberapa generasi terjadi selama satu masa pembungaan dan pembentukan buah. Thrips terbawa angin dan berpindah dari tanaman inang lain di sekitar kebun. Spesies ini disebut sebagai hama yang tersebar luas pada berbagai tanaman, dan di India dikenal sebagai penular tospovirus.",
+  "faktor_pemicu": [
+    "Cuaca kering saat pembungaan dan pembentukan buah",
+    "Pembungaan tidak serempak sehingga bunga dan buah muda selalu tersedia",
+    "Tanaman inang lain dan gulma di sekitar kebun",
+    "Insektisida berspektrum luas yang membunuh predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau bunga dan buah muda seminggu sekali sejak bunga mekar sampai buah muda, karena serangan pada masa ini yang meninggalkan burik.",
+      "Atur pemupukan dan pengairan agar pembungaan serempak sehingga masa rawan singkat.",
+      "Pangkas ringan tajuk yang terlalu rimbun dan bersihkan gulma di bawah tajuk.",
+      "Bersihkan serasah, bunga, dan buah muda yang gugur di bawah tajuk."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti kepik _Orius_ spp., tungau predator (Phytoseiidae), larva lacewing, dan kumbang koksi.",
+      "Jamur entomopatogen _Beauveria bassiana_ dapat dipakai sebagai agens hayati.",
+      "Hindari insektisida berspektrum luas yang membunuh predator."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap lekat kuning atau biru di tajuk untuk memantau kedatangan thrips menjelang dan selama pembungaan."
+    ],
+    "kimia": {
+      "catatan": "Karena burik terbentuk sejak buah sangat muda, peneliti di Bogor menyarankan perlindungan dimulai menjelang masa berbunga. Bila banyak thrips ditemukan pada bunga atau buah muda, semprot dengan insektisida yang terdaftar untuk thrips pada manggis atau tanaman buah, arahkan ke bunga dan buah muda, dan ulangi sesuai label. Rotasi kelompok cara kerja (IRAC) untuk mencegah resistensi, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Kepik _Orius_ spp. (predator)",
+    "Tungau predator (Phytoseiidae)",
+    "Larva lacewing (Chrysopidae)",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT penting manggis (berkaitan dengan burik kulit buah)"],
+  "sebaran": "Tersebar luas di Asia termasuk Indonesia; di Jawa tercatat pada manggis di Bogor (Sartiami dan Mound, 2013). Spesies ini juga telah masuk ke Israel dan kawasan Karibia.",
+  "terkait": ["thrips-cabai", "thrips-melon", "thrips-bawang"],
+  "halaman_terkait": ["/hortikultura/manggis/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Penelitian di Bogor menemukan _S. dorsalis_ bersama _Thrips hawaiiensis_ pada pucuk, kuncup, bunga, dan buah manggis; burik hanya merusak lapisan luar kulit buah dan paling banyak muncul ketika populasi thrips tertinggi (Fardedi dkk., 2012). Gangguan lain seperti tungau juga dapat merusak kulit buah, jadi periksa dengan kaca pembesar sebelum memilih insektisida atau akarisida. Di negara lain _S. dorsalis_ dikenal sebagai hama cabai (chilli thrips) dan teh (yellow tea thrips).",
+  "sumber": [
+    { "judul": "Identification of the terebrantian thrips (Insecta, Thysanoptera) associated with cultivated plants in Java, Indonesia", "penerbit": "ZooKeys 306: 1–21 (Sartiami, D. dan Mound, L.A.)", "tahun": 2013, "url": "https://doi.org/10.3897/zookeys.306.5455" },
+    { "judul": "Trips (Thysanoptera: Thripidae) pada Bunga dan Buah Manggis serta Hubungannya dengan Kejadian Burik", "penerbit": "Jurnal Hortikultura 22(2): 120–129 (Fardedi, Maryana, N., Manuwoto, S., dan Poerwanto, R.)", "tahun": 2012 },
+    { "judul": "Gejala burik pada buah manggis: asosiasi trips (Thysanoptera: Thripidae) dengan bunga dan buah manggis (Garcinia mangostana)", "penerbit": "Disertasi, Institut Pertanian Bogor (Fardedi)", "tahun": 2012, "url": "https://repository.ipb.ac.id/handle/123456789/61123" },
+    { "judul": "Scirtothrips dorsalis (SCITDO)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/SCITDO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "kutu-perisai-rimpang",
+  "nama": "Kutu perisai rimpang",
+  "nama_lain": ["kutu sisik rimpang", "yam scale", "ginger scale"],
+  "nama_ilmiah": "Aspidiella hartii",
+  "penulis_takson": "(Cockerell, 1895)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Diaspididae",
+  "tanaman_inang": ["jahe", "kunyit"],
+  "inang_lain": "Inang utamanya di dunia adalah uwi dan gembili (_Dioscorea_ spp.); juga tercatat pada talas (_Colocasia esculenta_), ubi jalar, dan gandasuli (_Hedychium_). Catatan inang pada temulawak belum ditemukan.",
+  "bagian_diserang": ["rimpang", "umbi"],
+  "fase_rentan": "Menjelang panen dan terutama selama penyimpanan rimpang bibit.",
+  "ringkas": "Kutu perisai kecil yang menempel bergerombol pada kulit rimpang dan mengisap cairannya sehingga rimpang keriput, terutama selama rimpang bibit disimpan.",
+  "gejala": [
+    "Kulit rimpang tertutup sisik-sisik kecil bulat keabu-abuan sampai cokelat muda, sering berkerumun di sekitar mata tunas dan lekukan rimpang.",
+    "Rimpang simpanan mengerut, kering, dan bobotnya susut.",
+    "Rimpang bibit yang terserang berat tumbuh lemah atau tidak bertunas.",
+    "Mutu dan harga jual turun karena kulit rimpang tampak kotor bersisik."
+  ],
+  "tanda": "Perisai betina bulat pipih, kecil, abu-abu sampai cokelat muda, melekat erat pada kulit rimpang; bila perisai diangkat tampak tubuh kutu yang lunak di bawahnya.",
+  "bioekologi": "Kutu perisai (famili Diaspididae) hidup menetap di bawah perisai lilin dan mengisap cairan sel rimpang atau umbi. Hanya nimfa instar pertama (crawler) yang bisa berjalan dan menyebar ke rimpang di sekitarnya; sesudah itu kutu menetap seumur hidup. Kutu ini terus berkembang biak di gudang dan menutupi permukaan umbi atau rimpang, sehingga kerusakan terberat terjadi pada bahan tanam yang disimpan lama. Perpindahan ke lahan dan daerah baru terutama melalui rimpang atau umbi bibit yang terinfestasi.",
+  "faktor_pemicu": [
+    "Penyimpanan rimpang bibit yang lama tanpa seleksi",
+    "Rimpang bibit dari pertanaman atau gudang yang sudah terserang",
+    "Gudang kotor dengan sisa rimpang musim lalu"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan rimpang bibit yang bersih dari sisik; seleksi bibit sebelum disimpan dan sebelum ditanam.",
+      "Pisahkan dan musnahkan rimpang yang terserang berat; jangan disimpan bersama rimpang sehat.",
+      "Bersihkan gudang dari sisa rimpang musim lalu sebelum menyimpan hasil panen baru.",
+      "Rotasi tanaman; jangan menanam jahe, kunyit, atau jahe-jahean lain berturut-turut di lahan yang sama."
+    ],
+    "hayati": [
+      "Parasitoid _Adelencyrtus moderatus_ (Encyrtidae) dan _Coccobius comperei_ (Aphelinidae) tercatat menyerang kutu ini di India; batasi insektisida agar parasitoid kutu perisai setempat bertahan."
+    ],
+    "mekanis_fisik": [
+      "Simpan rimpang bibit di tempat kering dan berventilasi baik. Di beberapa negara, penyimpanan umbi dalam serbuk gergaji, sekam, atau abu kayu dipakai untuk menekan kutu perisai.",
+      "Sikat rimpang bibit yang bersisik ringan sebelum ditanam."
+    ],
+    "kimia": {
+      "catatan": "Di Indonesia belum ada rekomendasi insektisida khusus untuk kutu perisai rimpang. Bila perlakuan rimpang bibit diperlukan, gunakan hanya pestisida yang terdaftar untuk perlakuan bibit tanaman tersebut dan ikuti label. Jangan memberi pestisida pada rimpang untuk konsumsi atau bahan jamu.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Adelencyrtus moderatus_ (parasitoid, Encyrtidae)", "_Coccobius comperei_ (parasitoid, Aphelinidae)"],
+  "status": ["Hama rimpang simpanan"],
+  "sebaran": "Tersebar di daerah tropis: India, Sri Lanka, Thailand, Malaysia, Filipina, Papua Nugini dan kepulauan Pasifik, Afrika Barat, serta Karibia. Katalog ScaleNet dan basis data Diaspididae of the World belum mencantumkan Indonesia, sehingga laporan kutu perisai pada rimpang di Indonesia perlu dipastikan spesiesnya.",
+  "terkait": ["lalat-rimpang", "kutu-putih-nanas"],
+  "halaman_terkait": ["/hortikultura/jahe/", "/hortikultura/kunyit/"],
+  "catatan": "Kutu pada rimpang jahe di Indonesia tidak selalu kutu perisai. Kutu putih _Dysmicoccus brevipes_ (tubuh lunak bertepung putih, bukan berperisai) dilaporkan menyerang berat rimpang jahe di Kabupaten Ende, Flores. Kirim contoh ke laboratorium perlindungan tanaman untuk memastikan jenisnya sebelum memilih cara pengendalian.",
+  "sumber": [
+    { "judul": "Aspidiella hartii (Cockerell, 1895)", "penerbit": "ScaleNet: A Literature-based Model of Scale Insect Biology and Systematics", "url": "https://scalenet.info/catalogue/Aspidiella%20hartii/", "catatan": "Inang, sebaran (Indonesia tidak tercantum), kepentingan ekonomi, cara penyimpanan umbi, dan musuh alami. Diakses 19 November 2026" },
+    { "judul": "Aspidiella hartii (Cockerell, 1895)", "penerbit": "Diaspididae of the World 2.0, Naturalis Biodiversity Center", "url": "https://diaspididae.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=113048", "catatan": "Sebaran (Indonesia tidak tercantum), inang Zingiberaceae, parasitoid Adelencyrtus moderatus dan Coccobius comperei di India. Diakses 19 November 2026" },
+    { "judul": "Populasi dan tingkat serangan hama kutu putih Dysmicoccus brevipes (Hemiptera: Pseudococcidae) pada tanaman jahe (Zingiber officinale Rosc) di Desa Nuamuri Kecamatan Kelimutu (Adus & Pu'u)", "penerbit": "Agrica: Journal of Sustainable Dryland Agriculture 14(1), Universitas Flores", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2235656", "catatan": "Pembeda: kutu putih pada rimpang jahe di Flores" }
+  ],
+  "diperbarui": "2026-11-19"
+}

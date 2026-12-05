@@ -1,0 +1,70 @@
+{
+  "slug": "hawar-daun-bakteri-padi",
+  "nama": "Hawar daun bakteri",
+  "nama_lain": ["HDB", "kresek", "bacterial leaf blight", "BLB"],
+  "nama_ilmiah": "Xanthomonas oryzae pv. oryzae",
+  "penulis_takson": "(Ishiyama 1922) Swings et al. 1990",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Xanthomonadaceae",
+  "tanaman_inang": ["padi-sawah"],
+  "inang_lain": "Padi liar dan beberapa rumput di sekitar sawah, mis. _Leersia_ spp., dapat menjadi tempat bertahan bakteri.",
+  "bagian_diserang": ["daun", "seluruh tanaman muda (kresek)"],
+  "fase_rentan": "Sejak fase anakan sampai pemasakan; kresek menyerang tanaman muda tidak lama setelah tanam pindah.",
+  "ringkas": "Penyakit bakteri utama padi: daun mengering dari tepi dengan batas bergelombang kuning, dan pada tanaman muda menyebabkan layu (kresek).",
+  "gejala": [
+    "Gejala awal berupa garis kebasahan berwarna kuning atau kemerahan di tepi daun, biasanya mulai dari ujung.",
+    "Bercak meluas sepanjang tepi daun dengan batas bergelombang, lalu berubah kelabu keputihan dan daun mengering.",
+    "Pada tanaman muda daun menggulung, berwarna hijau kelabu, layu, dan tanaman dapat mati (kresek).",
+    "Pada pagi hari tampak tetesan lendir bakteri kekuningan pada daun yang bergejala.",
+    "Serangan berat saat berbunga sampai pengisian menyebabkan gabah hampa dan hasil turun."
+  ],
+  "tanda": "Tetesan eksudat bakteri berwarna putih susu sampai kekuningan pada permukaan daun yang sakit; potongan daun sakit yang dicelupkan ke dalam air jernih mengeluarkan aliran keruh berisi bakteri.",
+  "bioekologi": "Bakteri bertahan pada jerami, tunggul, singgang, benih, dan rumput inang. Bakteri menyebar melalui air hujan, angin, air irigasi, alat pertanian, dan bibit terinfeksi, lalu masuk ke daun melalui luka dan pori di tepi daun. Penyakit berkembang pesat pada musim hujan yang disertai angin, pemupukan N tinggi, dan penggenangan terus-menerus. Bakteri ini memiliki banyak patotipe; di Karawang, patotipe III, IV, dan VIII mendominasi, dan komposisinya berubah antarmusim serta antarsistem pengairan (Yuliani & Sudir, 2017). Karena itu varietas tahan perlu disesuaikan dengan patotipe setempat.",
+  "faktor_pemicu": [
+    "Pupuk N berlebihan",
+    "Musim hujan dengan angin kencang",
+    "Penggenangan terus-menerus",
+    "Luka pada daun, mis. akibat memotong ujung daun bibit saat tanam pindah",
+    "Varietas yang rentan terhadap patotipe setempat",
+    "Jerami sakit yang belum terurai dikembalikan ke sawah"
+  ],
+  "ambang": {
+    "teks": "Bakterisida dianjurkan bila intensitas penyakit terus meningkat dan melampaui ambang pengendalian, yaitu gejala hawar daun bakteri lebih dari 1%.",
+    "sumber": "BBPOPT, Ditjen Tanaman Pangan, Kementerian Pertanian (2026)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan atau agak tahan sesuai patotipe setempat, mis. Inpari 32 HDB dan Inpari 42, dan pergilirkan varietas.",
+      "Berikan pupuk N sesuai takaran dengan panduan bagan warna daun, dan cukupi kalium.",
+      "Terapkan pengairan berselang dan, di daerah endemis, jajar legowo 2:1 atau 4:1; hindari penggenangan terus-menerus.",
+      "Pilih benih sehat: seleksi benih dengan larutan air garam untuk membuang bulir hampa, lalu beri perlakuan benih dengan agens hayati sesuai petunjuk petugas.",
+      "Bersihkan tanggul dan jerami terinfeksi; bila jerami dikomposkan, pastikan sudah terurai sempurna sebelum tanam pindah."
+    ],
+    "hayati": [
+      "Rendam benih yang mulai berkecambah dalam suspensi bakteri antagonis _Paenibacillus polymyxa_ atau _Pseudomonas fluorescens_, lalu semprotkan lagi di persemaian (10–15 hari setelah semai) dan di pertanaman (14, 28, 42, dan 56 HST) pada sore hari sesuai anjuran petugas."
+    ],
+    "mekanis_fisik": [
+      "Jangan memotong ujung daun bibit saat tanam pindah agar tidak banyak luka.",
+      "Keringkan petak sementara bila gejala mulai meluas."
+    ],
+    "kimia": {
+      "catatan": "Pengendalian kimia kurang efektif terhadap hawar daun bakteri; utamakan varietas tahan serta pengelolaan hara dan air. Bila penyakit terus meluas melewati ambang dan dianjurkan petugas, pakai bakterisida yang terdaftar untuk hawar daun bakteri pada padi sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama padi"],
+  "sebaran": "Seluruh sentra padi Indonesia, terutama sawah irigasi. Luas serangan tercatat 22.630 ha pada musim tanam 2022/2023 dan 15.654,65 ha pada MT 2025/2026, ketika curah hujan tinggi memudahkan bakteri menyebar lewat saluran irigasi dan aliran air (data Direktorat Perlindungan Tanaman Pangan, dikutip Rachman, 2026, dan BBPOPT, 2026).",
+  "terkait": ["blas", "bercak-cokelat-padi", "tungro"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/pupuk/bagan-warna-daun/", "/budidaya/penyakit-tanaman/"],
+  "sumber": [
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (Rachman)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Komposisi dan Dominasi Patotipe Xanthomonas oryzae pv. oryzae Penyebab Penyakit Hawar Daun Bakteri pada Tanaman Padi dengan Sistem Pengairan Berbeda di Kabupaten Karawang", "penerbit": "Berita Biologi 16(3), LIPI (Yuliani & Sudir)", "tahun": 2017 },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2008 },
+    { "judul": "Rice Knowledge Bank: Bacterial blight", "penerbit": "International Rice Research Institute (IRRI)" },
+    { "judul": "Xanthomonas oryzae pv. oryzae (XANTOR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/XANTOR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

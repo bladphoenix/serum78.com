@@ -1,0 +1,67 @@
+{
+  "slug": "porang",
+  "nama": "Porang",
+  "nama_latin": "Amorphophallus muelleri Blume",
+  "famili": "Araceae",
+  "kelompok": "pangan",
+  "kategori": "Umbi-umbian",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/porang/",
+  "ringkas": "Umbi penghasil glukomanan yang tumbuh di bawah naungan; tumbuh pada musim hujan, dorman pada musim kemarau, dan dipanen setelah satu sampai tiga periode tumbuh.",
+  "umur_panen": { "min": 6, "max": 24, "satuan": "bulan", "keterangan": "satu periode tumbuh (±5–6 bulan) dari bibit umbi besar; 2–3 periode bila dari bibit katak" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 800],
+    "suhu_c": [25, 35],
+    "curah_hujan_mm_th": [1000, 1500],
+    "ph": [6.0, 7.0],
+    "penyinaran": "Perlu naungan sedang (kira-kira 30–60%; intensitas cahaya ±60–70% sudah memadai), misalnya di bawah jati, sengon, mahoni, atau tanaman perkebunan",
+    "drainase": "Baik; tanah gembur atau lempung berpasir yang subur dan tidak becek (umbi mudah busuk)",
+    "tanah_cocok": ["latosol", "regosol", "andosol", "mediteran"],
+    "catatan": "Umumnya di lahan kering sampai ±800 m dpl; terbaik pada 100–600 m dpl (Litbang Pertanian 2015, dikutip Jurnal Biologi Tropis 2022). Sebagian sumber menyebut sampai 1.000 m dpl. Tumbuh aktif pada musim hujan, lalu daun layu dan tanaman dorman pada musim kemarau. Cocok untuk agroforestri dan lahan di bawah tegakan hutan rakyat."
+  },
+  "pola_tanam": [
+    { "id": "baris-50x50", "nama": "50 × 50 cm (bibit katak atau umbi kecil)", "tipe": "persegi", "jarak_cm": [50, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "40.000 tanaman/ha pada lahan terbuka bernaungan merata" },
+    { "id": "baris-60x60", "nama": "60 × 60 cm", "tipe": "persegi", "jarak_cm": [60, 60], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "27.778 tanaman/ha" },
+    { "id": "baris-100x50", "nama": "100 × 50 cm (bibit umbi besar)", "tipe": "persegi", "jarak_cm": [100, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "20.000 tanaman/ha; di sela tegakan populasi menyesuaikan ruang kosong" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "keterangan": "Bibit berupa katak (bulbil) yang tumbuh di ketiak daun, umbi kecil, atau biji dari buah. Katak dan umbi bibit harus sudah melewati masa dorman (bertunas) dan sehat, tanpa luka dan busuk."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Anjuran umum pedoman budidaya porang (Kementerian Pertanian dan dinas daerah) — dosis anorganik sangat beragam, sesuaikan dengan kondisi tanah",
+    "anorganik": [
+      { "pupuk": "npk-phonska", "dosis": [200, 300], "satuan": "kg/ha", "waktu": "2 kali: ±1 bulan dan ±2–3 bulan setelah tunas muncul" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "t/ha", "waktu": "Di lubang tanam saat tanam atau awal musim hujan setiap periode tumbuh" }
+    ],
+    "jadwal": [
+      { "waktu": "Awal musim hujan (tanam)", "rincian": "Pupuk kandang atau kompos matang dicampur tanah lubang tanam (±125–250 g per lubang pada jarak 50 × 50 cm)." },
+      { "waktu": "±1 bulan setelah tunas", "rincian": "Separuh NPK ditabur melingkar ±10 cm dari batang lalu ditutup tanah." },
+      { "waktu": "±2–3 bulan setelah tunas", "rincian": "Sisa NPK dengan cara yang sama, disertai penyiangan." }
+    ],
+    "keterangan": "Porang sangat tanggap terhadap bahan organik. Pada periode tumbuh berikutnya pemupukan diulang saat tunas baru muncul di awal musim hujan."
+  },
+  "air": {
+    "kebutuhan": "Dari hujan selama musim tumbuh; tanah lembap tetapi tidak becek.",
+    "kritis": "Awal pertunasan dan pembesaran umbi pada musim hujan."
+  },
+  "hasil": { "potensi": [10, 20], "satuan": "t/ha", "bentuk": "umbi segar (periode tumbuh ke-2 atau ke-3)" },
+  "opt_utama": {
+    "hama": ["Ulat daun", "Belalang", "Kutu daun"],
+    "penyakit": ["Busuk pangkal batang dan umbi (Sclerotium rolfsii)", "Busuk lunak bakteri", "Layu"]
+  },
+  "varietas": [
+    { "nama": "Porang lokal (Jawa Timur, Jawa Tengah, NTB, Sulawesi)", "keterangan": "Sebagian besar pertanaman memakai bibit lokal; pilih bibit dari tanaman yang sehat dan umbinya besar" }
+  ],
+  "sumber": [
+    { "judul": "Pedoman budidaya porang", "penerbit": "Kementerian Pertanian" },
+    { "judul": "Budidaya dan pascapanen porang (Amorphophallus muelleri)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" },
+    { "judul": "Preliminary Study: Habitat Characteristics of Amorphophallus spp. to Support Cultivation Development in East Lombok (mengutip Litbang Pertanian 2015: lahan kering sampai 800 m dpl, terbaik 100–600 m dpl, suhu 25–35 °C, hujan 1.000–1.500 mm/tahun)", "penerbit": "Jurnal Biologi Tropis 22(1), Universitas Mataram", "tahun": 2022, "url": "https://jurnalfkip.unram.ac.id/index.php/JBT/article/download/3102/2082" },
+    { "judul": "Arahan Pengembangan Tanaman Porang di Kecamatan Pulau Besar Kabupaten Bangka Selatan (pH 6–7, tanah gembur tidak becek, intensitas cahaya 60–70%)", "penerbit": "Jurnal Agroristek 6(2), Universitas Jabal Ghafur", "tahun": 2023, "url": "https://journal.unigha.ac.id/index.php/JAR/article/download/1784/1285" }
+  ]
+}

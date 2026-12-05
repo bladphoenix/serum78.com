@@ -1,0 +1,63 @@
+{
+  "slug": "antraknosa-buncis",
+  "nama": "Antraknosa buncis",
+  "nama_lain": ["antraknosa kacang buncis", "bean anthracnose"],
+  "nama_ilmiah": "Colletotrichum lindemuthianum",
+  "penulis_takson": "(Sacc. & Magnus) Briosi & Cavara",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["buncis"],
+  "inang_lain": "Kacang merah dan kacang jogo (kultivar lain _Phaseolus vulgaris_), kacang lima (_P. lunatus_), dan kadang-kadang kacang-kacangan genus _Vigna_.",
+  "bagian_diserang": ["daun", "tulang daun", "batang", "tangkai", "polong", "biji"],
+  "fase_rentan": "Sejak kecambah (dari benih tertular) sampai pembentukan polong; polong muda paling peka.",
+  "ringkas": "Penyakit jamur tular benih pada buncis: tulang daun di sisi bawah menghitam memanjang dan polong berbercak cekung cokelat kemerahan berisi spora merah muda; biji ikut tertular.",
+  "gejala": [
+    "Kecambah dari benih sakit: bercak cokelat tua cekung pada keping biji dan pangkal batang; kecambah dapat mati.",
+    "Daun: tulang daun di permukaan bawah berubah cokelat kemerahan sampai hitam memanjang; kemudian tampak juga dari atas, daun keriput dan mudah robek.",
+    "Batang dan tangkai: bercak memanjang, cekung, berwarna cokelat gelap.",
+    "Polong: bercak bulat cekung berwarna cokelat kemerahan sampai kehitaman dengan tepi lebih gelap; saat lembap pusatnya berisi massa spora merah muda atau jingga.",
+    "Biji dari polong sakit berbercak cokelat sampai hitam dan keriput, lalu menjadi sumber penyakit pada musim berikutnya."
+  ],
+  "tanda": "Massa konidia berlendir merah muda atau jingga dan aservulus dengan rambut halus hitam (seta) di pusat bercak polong dan batang.",
+  "bioekologi": "Jamur terbawa di dalam dan di permukaan biji serta bertahan pada sisa tanaman sakit. Benih tertular menjadi sumber infeksi utama: kecambah sakit menghasilkan konidia yang disebarkan percikan air hujan, embun, alat, serta orang yang bekerja ketika tanaman basah. Penyakit berkembang pada suhu sejuk sampai sedang dengan kelembapan tinggi, sehingga sering berat di sentra buncis dataran tinggi pada musim hujan. Jamur ini memiliki banyak ras, sehingga ketahanan suatu varietas dapat patah bila ras di lapangan berbeda.",
+  "faktor_pemicu": [
+    "Benih dari polong sakit atau benih simpanan sendiri tanpa seleksi",
+    "Hujan, embun, dan kelembapan tinggi di dataran tinggi",
+    "Bekerja, menyiangi, atau memanen saat tanaman basah",
+    "Penanaman buncis terus-menerus dan sisa tanaman sakit dibiarkan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat bersertifikat atau benih dari polong yang bebas bercak; jangan memakai benih dari pertanaman yang terserang.",
+      "Gilir dengan tanaman bukan kacang-kacangan selama beberapa musim.",
+      "Benamkan atau musnahkan sisa tanaman sakit setelah panen.",
+      "Jangan bekerja, menyiangi, atau memanen ketika daun masih basah oleh embun atau hujan.",
+      "Tanam varietas yang lebih tahan bila tersedia, dengan jarak tanam dan ajir yang memudahkan sirkulasi udara."
+    ],
+    "hayati": [
+      "Perlakuan benih dan penyemprotan agens antagonis seperti _Trichoderma_ spp. atau _Bacillus_ spp. dapat membantu sebagai pelengkap, tetapi tidak cukup bila benih sudah tertular."
+    ],
+    "mekanis_fisik": [
+      "Sortir benih: buang biji yang berbercak, keriput, atau berubah warna.",
+      "Cabut kecambah atau tanaman muda yang bergejala, petik polong yang bercak, lalu musnahkan di luar lahan."
+    ],
+    "kimia": {
+      "catatan": "Perlakuan benih dengan fungisida terdaftar dan penyemprotan saat cuaca lembap dapat menekan penyebaran. Gunakan fungisida yang terdaftar untuk antraknosa pada buncis, ikuti dosis dan batas waktu sebelum panen di label karena buncis dipanen berkali-kali, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting buncis"],
+  "sebaran": "Dijumpai di sentra buncis Indonesia, terutama di dataran tinggi yang sejuk dan lembap; penyakit ini tersebar di hampir semua daerah penanaman buncis di dunia.",
+  "terkait": ["karat-buncis", "virus-mosaik-kacang", "penggerek-polong-kacang"],
+  "halaman_terkait": ["/hortikultura/buncis/", "/budidaya/benih-dan-varietas/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Bercak cekung berwarna karat pada polong dan tulang daun bawah yang menghitam adalah ciri khas yang membedakannya dari karat buncis (bintil-bintil cokelat berserbuk pada daun) dan bercak daun lain.",
+  "sumber": [
+    { "judul": "Colletotrichum lindemuthianum (anthracnose of bean)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.14918" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

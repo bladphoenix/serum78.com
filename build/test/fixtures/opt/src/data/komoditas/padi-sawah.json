@@ -1,0 +1,13 @@
+{
+  "slug": "padi-sawah",
+  "nama": "Padi sawah",
+  "nama_latin": "Oryza sativa L.",
+  "kelompok": "pangan",
+  "kategori": "Serealia",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/padi/",
+  "pola_tanam": [
+    { "id": "tegel-25x25", "nama": "Tegel 25 × 25 cm", "tipe": "persegi", "jarak_cm": [25, 25], "isi_per_lubang": [2, 3], "satuan_tanam": "rumpun", "default": true }
+  ],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "penyakit-diplodia",
+  "nama": "Penyakit diplodia",
+  "nama_lain": ["blendok", "kulit diplodia", "busuk batang diplodia", "busuk pangkal buah", "mati pucuk", "stem-end rot", "dieback"],
+  "nama_ilmiah": "Lasiodiplodia theobromae",
+  "penulis_takson": "(Pat.) Griffon & Maubl.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Botryosphaeriaceae",
+  "tanaman_inang": ["jeruk", "mangga", "manggis", "jambu-mete", "pala", "karet", "jabon", "mahoni"],
+  "inang_lain": "Sangat polifag di daerah tropis; di Indonesia jamur ini juga diisolasi dari kakao, pisang, alpukat, dan cendana, serta banyak tanaman berkayu lain.",
+  "bagian_diserang": ["kulit batang", "cabang", "ranting", "pucuk", "buah"],
+  "fase_rentan": "Tanaman yang tertekan (kekeringan, kurang hara, atau banyak luka) paling rentan; pada mangga, buah paling rentan saat panen dan penyimpanan; pada jabon, bibit di persemaian.",
+  "ringkas": "Jamur yang masuk lewat luka dan menyerang kulit batang, ranting, dan buah: pada jeruk kulit batang mengeluarkan blendok, pada mangga buah busuk dari pangkal, pada bibit jabon pucuk mati.",
+  "gejala": [
+    "Pada jeruk dikenal dua bentuk. Diplodia basah: kulit batang atau cabang mengeluarkan blendok (getah) kuning keemasan dan kulit di bawahnya membusuk cokelat. Diplodia kering: kulit batang mengering, retak-retak, lalu mengelupas tanpa banyak blendok.",
+    "Cabang atau ranting di atas bagian yang sakit layu, daunnya menguning dan gugur; serangan berat yang tidak dikendalikan dapat mematikan pohon jeruk.",
+    "Pada mangga, buah membusuk mulai dari pangkal tangkai (busuk pangkal buah), berwarna cokelat sampai hitam, dan meluas cepat setelah panen.",
+    "Pada pala dan bibit jabon, ranting dan pucuk mati dari ujung (mati pucuk) dan menghitam; pada karet terbentuk kanker pada kulit batang.",
+    "Pada bagian yang mati tampak bintik-bintik hitam kecil di permukaan kulit."
+  ],
+  "tanda": "Piknidium (badan buah) hitam sebesar titik pada kulit yang mati; dalam cuaca lembap keluar massa spora. Spora muda tidak bersekat dan tidak berwarna, sedangkan spora matang berwarna cokelat gelap dan bersekat satu.",
+  "bioekologi": "Jamur ini terutama menginfeksi melalui luka, misalnya bekas pangkasan, retakan kulit, luka serangga, atau luka panen, dan berkembang cepat pada tanaman yang tertekan. Di Kalimantan Selatan, inokulumnya bertahan pada biji, kulit buah, tunggul, dan cabang, tetapi tidak ditemukan di tanah; penyebarannya melalui serangga (kumbang Nitidulidae dan _Euphoria_ sp.), udara, percikan air hujan, dan pelukaan jaringan (Salamiah, 2008). Isolat dari jeruk Siam Banjar juga menginfeksi jambu mete dan alpukat dengan masa inkubasi 39 hari, sedangkan pada jeruk 64 hari (Salamiah dkk., 2008). Isolat dari jeruk, kakao, karet, manggis, dan pisang di Indonesia beragam secara morfologi dan molekuler (Sandra dkk., 2021). Busuk buah oleh jamur ini merupakan penyakit pascapanen utama mangga di Indonesia (Sugiprihatini dkk., 2011) dan jamur ini termasuk jamur dominan pada buah mangga Chokanan yang busuk pangkal buah (Widiastuti dkk., 2024). Jamur yang sama menyebabkan mati ranting pala yang meluas di Aceh Selatan (Susanna dkk., 2018), mati pucuk bibit jabon di persemaian (Yanti dkk., 2015), dan kanker batang karet yang tergolong penyakit baru di Indonesia (Febbiyanti dkk., 2019).",
+  "faktor_pemicu": [
+    "Luka pada batang, cabang, dan buah akibat pangkasan, alat, atau serangga",
+    "Tanaman tertekan karena kekeringan, kurang hara, atau berbuah terlalu lebat",
+    "Kebun lembap, rimbun, dan jarang dipangkas",
+    "Ranting, kulit, dan buah sakit dibiarkan di kebun",
+    "Penanganan buah yang kasar saat panen dan penyimpanan pada suhu hangat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pelihara kesehatan tanaman dengan pemupukan berimbang, pengairan cukup pada musim kemarau, dan drainase yang baik.",
+      "Hindari luka pada batang dan cabang; tutup bekas pangkasan besar dengan bahan penutup luka atau fungisida terdaftar.",
+      "Pangkas tajuk agar kebun tidak terlalu lembap, lalu kumpulkan dan musnahkan ranting, kulit, dan buah yang sakit.",
+      "Pada mangga, panen dengan hati-hati, sisakan tangkai buah, hindari luka, dan simpan buah di tempat sejuk.",
+      "Gunakan bibit sehat; untuk jeruk, pilih bibit berlabel dari penangkar resmi.",
+      "Di persemaian jabon dan tanaman hutan lain, hindari melukai batang bibit dan singkirkan bibit yang mati pucuk."
+    ],
+    "hayati": [
+      "Jamur antagonis _Trichoderma harzianum_, _T. virens_, _T. asperellum_, dan _Talaromyces pinophilus_ asal kebun pala Aceh Selatan menghambat pertumbuhan jamur ini 66–100% di laboratorium (Susanna dkk., 2018).",
+      "Khamir antagonis, terutama _Cryptococcus albidus_, menekan busuk buah mangga dalam pengujian pada buah (Sugiprihatini dkk., 2011).",
+      "Jamur rizosfer kebun jeruk, _Trichoderma_ spp., dan bakteri endofit sedang dikembangkan untuk mengendalikan diplodia jeruk."
+    ],
+    "mekanis_fisik": [
+      "Pada jeruk, kerok kulit batang yang sakit sampai batas jaringan sehat, kumpulkan dan musnahkan kerokannya, lalu olesi bekas kerokan dengan bubur California atau fungisida terdaftar.",
+      "Potong cabang atau ranting yang mati sampai beberapa sentimeter di bawah bagian yang sakit, lalu musnahkan; bersihkan gunting setelah dipakai.",
+      "Pada bibit jabon atau tanaman lain di persemaian, pisahkan dan musnahkan bibit yang sakit."
+    ],
+    "kimia": {
+      "catatan": "Fungisida hanya pelengkap sanitasi dan pemeliharaan. Pada jeruk, pengolesan bubur California setelah pengerokan lazim dipakai; dalam uji di Barito Kuala, Kalimantan Selatan, luas serangan turun lebih banyak daripada tanpa perlakuan, walau perbedaannya belum nyata secara statistik. Gunakan hanya fungisida yang terdaftar untuk sasaran dan tanaman tersebut, termasuk untuk perlakuan buah pascapanen, dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma harzianum_", "_Trichoderma virens_", "_Trichoderma asperellum_", "_Talaromyces pinophilus_", "Khamir _Cryptococcus albidus_"],
+  "status": ["OPT penting jeruk dan mangga"],
+  "sebaran": "Tersebar luas di sentra jeruk Indonesia, antara lain Kalimantan Selatan, Jawa Timur (Pasuruan, Magetan), dan Kalimantan Timur; juga pada mangga di Jawa, kebun pala di Aceh Selatan, persemaian jabon, dan perkebunan karet.",
+  "terkait": ["cvpd", "antraknosa-buah", "kanker-batang-buah-naga", "jamur-upas"],
+  "halaman_terkait": ["/hortikultura/jeruk/", "/hortikultura/mangga/", "/hortikultura/manggis/", "/perkebunan/jambu-mete/", "/perkebunan/pala/", "/perkebunan/karet/", "/kehutanan/jabon/", "/kehutanan/mahoni/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Dalam pustaka Indonesia jamur ini sering disebut dengan nama lamanya, _Botryodiplodia theobromae_. Pada mahoni, busuk batang oleh jamur ini tercatat di Asia Tenggara (Filipina), dan jamurnya juga dapat terbawa benih mahoni (PROSEA); catatan serangannya pada mahoni di Indonesia masih terbatas.",
+  "sumber": [
+    { "judul": "Jenis Tanaman Inang dan Masa Inkubasi Patogen Botryodiplodia theobromae Pat. Penyebab Penyakit Kulit Diplodia pada Jeruk", "penerbit": "Salamiah, Badruzsaufari & M. Arsyad — Jurnal Hama dan Penyakit Tumbuhan Tropika 8(2)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482119" },
+    { "judul": "Studi Sumber Inokulum dan Cara Penyebaran Patogen Botryodiplodia theobromae Penyebab Penyakit Kulit Diplodia pada Jeruk Siam Banjar", "penerbit": "Salamiah — Agrin 12(1)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/747277" },
+    { "judul": "Perkembangan Penyakit Diplodia pada Tiga Isolat Botryodiplodia theobromae Path dan Peran Toksin dalam Menekan Penyakit pada Jeruk (Citrus spp.)", "penerbit": "M.E. Dwiastuti, G.N.K. Budiarta & L. Soesanto — Jurnal Hortikultura 27(2)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/593226" },
+    { "judul": "Pengendalian Penyakit Diplodia pada Tanaman Jeruk dengan Bubur California dan Campuran antara Insektisida, Fungisida & Zat Pengatur Tumbuh", "penerbit": "T. Anggraini, Salamiah & Zairin — Agroekotek View 1(1), Universitas Lambung Mangkurat", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1674492" },
+    { "judul": "Keragaman Morfologi dan Molekuler Lasiodiplodia theobromae dari Tanaman Jeruk, Kakao, Karet, Manggis, dan Pisang", "penerbit": "F.K. Sandra, Y.S. Nurhasanah, K. Mutaqin, S. Wiyono & E.T. Tondok — Jurnal Fitopatologi Indonesia 17(2)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2158618" },
+    { "judul": "Selection of Yeasts Antagonists as Biocontrol Agent of Mango Fruit Rot caused by Botryodiplodia theobromae", "penerbit": "D. Sugiprihatini, S. Wiyono & Widodo — Microbiology Indonesia 5(4)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2718986" },
+    { "judul": "Diversity of the fungal community on mango associated with stem end rot and anthracnose diseases based on amplicon targeted metagenomics", "penerbit": "A. Widiastuti, Suryanti, A.C. Giovanni & N.R. Paramita — Journal of Plant Protection Research 64(1): 42–51", "tahun": 2024, "url": "https://doi.org/10.24425/jppr.2024.149160" },
+    { "judul": "Utilization of In Situ Antagonistic Fungus as A Biocontrol Agent of Lasiodiplodia theobromae Causes of Dieback Disease on The Nutmeg Tree in Aceh Selatan", "penerbit": "Susanna, M.S. Sinaga, S. Wiyono & H. Triwidodo — Jurnal Pertanian Tropik 5(3)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2965886" },
+    { "judul": "Resistency of White and Red Jabon Seedlings (Anthocephalus spp.) to Botryodiplodia theobromae (Pat.) Causing Dieback Disease", "penerbit": "L.A. Yanti, Achmad & N. Khumaida — Jurnal Silvikultur Tropika 6(2)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2175362" },
+    { "judul": "Pengaruh pH dan Waktu Penyimpanan terhadap Pertumbuhan Lasiodiplodia theobromae Penyebab Kanker Batang Tanaman Karet", "penerbit": "T.R. Febbiyanti, Widodo, S. Wiyono & S. Yahya — Jurnal Penelitian Karet 37(1)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2380236" },
+    { "judul": "Swietenia (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Swietenia_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

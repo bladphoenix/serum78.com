@@ -1,0 +1,28 @@
+{
+  "slug": "npk-phonska",
+  "nama": "NPK Phonska 15-15-15",
+  "nama_lain": ["Phonska", "Phonska Plus", "NPK majemuk 15-15-15", "NPK berimbang"],
+  "jenis": "anorganik-majemuk",
+  "ringkas": "Pupuk majemuk berimbang yang mengandung N, P₂O₅, dan K₂O masing-masing 15% serta belerang; formula subsidi lama yang kini beredar sebagai pupuk nonsubsidi.",
+  "kandungan": { "N": 15, "P2O5": 15, "K2O": 15, "S": [9, 10] },
+  "bentuk": "Granul",
+  "warna": "Merah muda (Phonska lama) atau putih (Phonska Plus nonsubsidi)",
+  "higroskopis": true,
+  "kelarutan": "Larut dalam air",
+  "standar": "SNI 2803:2024 Pupuk NPK padat (wajib; menggantikan SNI 2803:2012)",
+  "subsidi": {
+    "status": false,
+    "catatan": "Formula 15-15-15 tidak lagi disubsidi sejak 2021, diganti NPK 15-10-12. Versi nonsubsidi Phonska Plus memuat 15-15-15 + 9% S + 2.000 ppm Zn."
+  },
+  "kegunaan": "Pupuk dasar praktis untuk tanaman pangan, hortikultura, dan perkebunan muda di tanah berstatus P dan K rendah; menyediakan tiga hara makro sekaligus ditambah belerang.",
+  "cara_aplikasi": "Diberikan sebagai pupuk dasar dan susulan pertama, dilengkapi urea untuk memenuhi kebutuhan nitrogen. Contoh pada padi sawah (pola 5:3:2 Petrokimia): 500 kg pupuk organik + 300 kg NPK + 200 kg urea per hektare.",
+  "perhatian": "Di tanah sawah yang status P dan K-nya sudah sedang–tinggi, kadar P dan K formula ini cenderung berlebih; gunakan formula yang sesuai hasil uji tanah. Periksa angka formula di karung karena beberapa merek NPK berbeda kadar.",
+  "halaman": "/pupuk/npk-majemuk/",
+  "sumber": [
+    { "judul": "Phonska Plus — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/phonska-plus?hl=en" },
+    { "judul": "Fertilizer use by crop in Indonesia (Ponska 15-15-15)", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e08.htm" },
+    { "judul": "Pupuk Indonesia Kenalkan Dua Varian Produk Pupuk Subsidi Terbaru (perubahan formula 15-15-15 menjadi 15-10-12)", "penerbit": "Kontan", "tahun": 2021, "url": "https://industri.kontan.co.id/news/pupuk-indonesia-kenalkan-dua-varian-produk-pupuk-subsidi-terbaru" },
+    { "judul": "Petrokimia Gresik Anjurkan Pemupukan Berimbang", "penerbit": "PT Petrokimia Gresik", "tahun": 2019, "url": "https://petrokimia-gresik.com/news/petrokimia-gresik-anjurkan-pemupukan-berimbang?hl=en" },
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Tabel 2: SNI 2803:2024)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" }
+  ]
+}

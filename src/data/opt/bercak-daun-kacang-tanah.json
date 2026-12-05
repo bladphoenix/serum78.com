@@ -1,0 +1,69 @@
+{
+  "slug": "bercak-daun-kacang-tanah",
+  "nama": "Bercak daun kacang tanah",
+  "nama_lain": ["bercak daun awal (early leaf spot)", "bercak daun akhir (late leaf spot)", "bercak daun Cercospora"],
+  "nama_ilmiah": "Cercospora arachidicola dan Nothopassalora personata",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["kacang-tanah"],
+  "bagian_diserang": ["daun", "tangkai daun", "batang"],
+  "fase_rentan": "Mulai akhir fase vegetatif; bercak meningkat cepat saat berbunga sampai pengisian polong.",
+  "ringkas": "Dua penyakit jamur yang menimbulkan bercak cokelat sampai hitam pada daun kacang tanah sehingga daun gugur lebih awal dan polong berkurang.",
+  "gejala": [
+    "Bercak daun awal (_C. arachidicola_): bercak bulat cokelat kemerahan sampai cokelat tua di permukaan atas daun, umumnya dikelilingi lingkaran kuning; di permukaan bawah warnanya lebih terang.",
+    "Bercak daun akhir (_N. personata_): bercak bulat lebih gelap sampai hitam dengan lingkaran kuning yang tidak jelas; di permukaan bawah daun tampak titik-titik hitam kasar tersusun melingkar.",
+    "Bercak bertambah banyak dan menyatu, lalu daun menguning dan gugur mulai dari daun bawah.",
+    "Pada serangan berat bercak juga muncul pada tangkai daun dan batang.",
+    "Gugur daun menyebabkan polong sedikit, banyak polong hampa, dan biji kecil."
+  ],
+  "tanda": "Kumpulan spora jamur tampak sebagai titik-titik halus di permukaan atas bercak (bercak daun awal) atau titik hitam kasar di permukaan bawah daun (bercak daun akhir).",
+  "bioekologi": "Kedua jamur bertahan pada sisa tanaman kacang tanah dan tanaman yang tumbuh sendiri (voluntir). Spora disebarkan angin dan percikan air hujan, lalu menginfeksi daun saat kelembapan tinggi dan daun lama basah. Penanaman kacang tanah terus-menerus di lahan yang sama menumpuk sumber penyakit. Dalam uji Balitkabi, serangan bercak daun bersama karat daun menurunkan bobot polong hingga 72,5% dan jumlah polong hingga 68%, dan semua 13 genotipe yang diuji tergolong sangat rentan bercak daun (Inayati & Yusnawan, 2016). Kehilangan hasil pada varietas lokal dapat mencapai 50%, sedangkan pada varietas unggul 12–22% (BBPOPT, 2026); bercak daun akhir juga dilaporkan dapat menurunkan produksi hingga 50% (Neuw dkk., 2024).",
+  "faktor_pemicu": [
+    "Kelembapan tinggi dan hujan berkepanjangan",
+    "Kacang tanah ditanam terus-menerus tanpa pergiliran",
+    "Sisa tanaman dan tanaman voluntir yang sakit",
+    "Varietas rentan",
+    "Kekurangan kalium"
+  ],
+  "ambang": {
+    "teks": "Semprot fungisida bila intensitas serangan bercak daun lebih dari 20% (daun tertutup bercak).",
+    "sumber": "BBPOPT, Ditjen Tanaman Pangan, Kementerian Pertanian (2026)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir kacang tanah dengan tanaman bukan kacang-kacangan, mis. padi atau jagung.",
+      "Bersihkan sisa tanaman dan tanaman kacang tanah yang tumbuh sendiri setelah panen, lalu olah tanah dengan baik.",
+      "Pilih varietas yang lebih tahan bercak daun sesuai rekomendasi setempat, dan tetap padukan dengan cara lain karena banyak genotipe masih rentan.",
+      "Pupuk berimbang: cukupi kalium, karena tanpa kalium intensitas bercak daun paling tinggi, dan hindari nitrogen berlebihan.",
+      "Atur jarak tanam agar tajuk tidak terlalu lembap, dan jaga pengairan agar tanaman tidak tercekam kekeringan."
+    ],
+    "hayati": [
+      "Gunakan agens hayati yang dianjurkan untuk bercak daun kacang tanah, yaitu bakteri _Paenibacillus polymyxa_ atau _Pseudomonas fluorescens_, atau jamur _Lecanicillium lecanii_ (dulu _Verticillium lecanii_).",
+      "Ekstrak daun kemangi sudah diuji di Jember: keparahan bercak daun tidak berbeda nyata dengan perlakuan fungisida sintetis (Meliyana dkk., 2019). Pakai fungisida nabati sebagai pelengkap, bukan pengganti pergiliran tanaman dan sanitasi."
+    ],
+    "mekanis_fisik": [
+      "Benamkan atau musnahkan sisa tanaman sakit setelah panen."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan fungisida dilakukan bila intensitas bercak daun melewati ambang, terutama bila bercak meluas cepat sebelum pengisian polong di daerah endemis. Gunakan fungisida yang terdaftar untuk bercak daun kacang tanah, ikuti dosis label, dan rotasi kelompok cara kerja (FRAC).",
+      "bahan_aktif": ["mankozeb", "metil tiofanat", "propineb"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kacang tanah"],
+  "sebaran": "Seluruh sentra kacang tanah di Indonesia, terutama pada musim hujan.",
+  "terkait": ["karat-kacang-tanah", "bercak-cercospora-kacang", "busuk-batang-sclerotium"],
+  "halaman_terkait": ["/pangan/kacang-tanah/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lama penyebab bercak daun akhir adalah _Cercosporidium personatum_ atau _Phaeoisariopsis personata_ (kini _Nothopassalora personata_); fase seksual bercak daun awal dikenal sebagai _Mycosphaerella arachidis_. Bercak daun sering muncul bersamaan dengan karat daun.",
+  "sumber": [
+    { "judul": "Tanggap Genotipe Kacang Tanah terhadap Penyakit Bercak Daun Cercospora dan Karat Daun Puccinia", "penerbit": "Jurnal Fitopatologi Indonesia 12(1) (Inayati & Yusnawan, Balitkabi)", "tahun": 2016, "url": "https://journal.ipb.ac.id/index.php/jfiti/article/view/11461" },
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "Pengaruh dosis kalium terhadap intensitas penyakit bercak daun yang disebabkan oleh Cercospora personata pada tanaman kacang tanah", "penerbit": "Agrotek 11(2), Universitas Papua (Neuw dkk.)", "tahun": 2024 },
+    { "judul": "Efikasi Ekstrak Daun Kemangi (Ocimum basilicum) terhadap Penyakit Bercak Daun (Cercospora arachidicola) pada Tanaman Kacang Tanah", "penerbit": "Agriprima 3(1), Politeknik Negeri Jember (Meliyana dkk.)", "tahun": 2019, "url": "https://doi.org/10.25047/agriprima.v3i1.143" },
+    { "judul": "Mycosphaerellaceae – Chaos or clarity?", "penerbit": "Studies in Mycology 87 (Videira dkk.)", "tahun": 2017, "url": "https://doi.org/10.1016/j.simyco.2017.09.003" },
+    { "judul": "Cercospora arachidicola (MYCOAR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/MYCOAR" },
+    { "judul": "Nothopassalora personata (MYCOBE)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/MYCOBE" }
+  ],
+  "diperbarui": "2026-11-19"
+}

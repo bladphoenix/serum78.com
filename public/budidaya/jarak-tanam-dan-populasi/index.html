@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarak Tanam dan Populasi: Rumus Tegel, Segitiga, Legowo, dan Baris Ganda — Serum78</title>
+<meta name="description" content="Cara menghitung jumlah tanaman per m², per 1.000 m², dan per hektare dari jarak tanam pola tegel, segitiga, jajar legowo, dan bedengan baris ganda, lengkap dengan denah dan contoh berbagai komoditas.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://serum78.com/budidaya/jarak-tanam-dan-populasi/">
+<meta name="theme-color" content="#2f6b3f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Serum78">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Jarak Tanam dan Populasi: Rumus Tegel, Segitiga, Legowo, dan Baris Ganda">
+<meta property="og:description" content="Cara menghitung jumlah tanaman per m², per 1.000 m², dan per hektare dari jarak tanam pola tegel, segitiga, jajar legowo, dan bedengan baris ganda, lengkap dengan denah dan contoh berbagai komoditas.">
+<meta property="og:url" content="https://serum78.com/budidaya/jarak-tanam-dan-populasi/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/app.css?v=bd4a9823a3">
+<link rel="stylesheet" href="/assets/css/kalkulator.css?v=bd4a9823a3">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://serum78.com/"},{"@type":"ListItem","position":2,"name":"Budidaya & Proses","item":"https://serum78.com/budidaya/"},{"@type":"ListItem","position":3,"name":"Jarak Tanam dan Populasi: Rumus Tegel, Segitiga, Legowo, dan Baris Ganda"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Jarak Tanam dan Populasi: Rumus Tegel, Segitiga, Legowo, dan Baris Ganda","description":"Cara menghitung jumlah tanaman per m², per 1.000 m², dan per hektare dari jarak tanam pola tegel, segitiga, jajar legowo, dan bedengan baris ganda, lengkap dengan denah dan contoh berbagai komoditas.","inLanguage":"id","dateModified":"2026-11-19","mainEntityOfPage":"https://serum78.com/budidaya/jarak-tanam-dan-populasi/","author":{"@type":"Organization","name":"Serum78","url":"https://serum78.com"},"publisher":{"@type":"Organization","name":"Serum78","url":"https://serum78.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa jumlah tanaman per hektare bila jarak tanamnya 3 × 3 meter?","acceptedAnswer":{"@type":"Answer","text":"10.000 ÷ (3 × 3) = 1.111 pohon per hektare, atau 111 pohon per 1.000 m². Setiap pohon menempati 9 m². Tambahkan 5–10% bibit cadangan untuk sulaman."}},{"@type":"Question","name":"Mengapa pola segitiga memuat lebih banyak tanaman?","acceptedAnswer":{"@type":"Answer","text":"Karena barisnya lebih rapat (0,866 × s) dan tanaman di baris sebelah digeser setengah jarak. Setiap tanaman tetap berjarak s ke enam tetangganya, tetapi lahan terisi lebih efisien: sekitar 15,5% lebih banyak titik dibanding pola persegi berjarak sama."}},{"@type":"Question","name":"Apakah jajar legowo selalu menambah populasi?","acceptedAnswer":{"@type":"Answer","text":"Tidak selalu. Populasi bertambah bila jarak dalam baris dirapatkan (tanaman sisipan). Legowo 2:1 padi dengan sisipan 12,5 cm berisi 21,3 rumpun/m², lebih banyak dari tegel 25 × 25 cm (16 rumpun/m²). Legowo jagung 50 × 20 × 100 cm justru sama dengan baris 75 × 20 cm, yaitu 66.667 tanaman/ha; keuntungannya ada pada efek tanaman pinggir dan kemudahan perawatan."}},{"@type":"Question","name":"Bagaimana menghitung populasi pada bedengan?","acceptedAnswer":{"@type":"Answer","text":"Jadikan lebar bedengan + parit sebagai satu unit. Hitung L = lebar unit − (jumlah baris − 1) × jarak antarbaris, lalu pakai rumus baris ganda. Contoh cabai bedengan 110 cm + parit 50 cm dengan 2 baris 60 × 60 cm memberi 2,08 tanaman per m² atau ±20.833 per hektare."}},{"@type":"Question","name":"Berapa bibit padi dalam 1 m² sawah legowo 2:1?","acceptedAnswer":{"@type":"Answer","text":"Ada 21,3 rumpun per m². Dengan 2–3 bibit per rumpun, jumlahnya 43–64 bibit per m², atau 42.667–64.000 bibit per 1.000 m²."}}],"url":"https://serum78.com/budidaya/jarak-tanam-dan-populasi/"}</script>
+<script type="module" src="/assets/js/app.js?v=bd4a9823a3"></script>
+<script type="module" src="/assets/js/kalkulator/index.js?v=bd4a9823a3"></script>
+</head>
+<body>
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Serum78 — beranda"><img src="/assets/img/favicon.svg" alt="" width="34" height="34"><span class="brand-text"><span>Serum78</span><span class="brand-sub">Ensiklopedia &amp; Aplikasi Pertanian Indonesia</span></span></a>
+    <nav class="nav-primary" aria-label="Utama">
+      <button type="button" data-menu-toggle aria-controls="menu" aria-expanded="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-buku"></use></svg>Ensiklopedia</button>
+      <a href="/peta-potensi/"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-peta"></use></svg>Peta Potensi</a>
+      <a href="/kalkulator/"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-kalkulator"></use></svg>Kalkulator</a>
+      <a href="/data/"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-data"></use></svg>Data Riset</a>
+      <a class="btn-app" href="/aplikasi/"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-aplikasi"></use></svg>Aplikasi</a>
+    </nav>
+    <div class="header-search"><a href="/cari/" aria-label="Cari"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-cari"></use></svg></a></div>
+    <a class="menu-btn" href="/peta-situs/" data-menu-toggle aria-controls="menu" aria-expanded="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-menu"></use></svg><span>Menu</span></a>
+  </div>
+  <div class="nav-panel" id="menu" hidden>
+  <div class="wrap">
+    <nav aria-label="Semua bagian"><div class="nav-grid"><a class="nav-item" href="/tanah/"><span class="ico-box soil"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-tanah"></use></svg></span><div><strong>Tanah</strong><span>Jenis tanah, sifat, uji tanah, lahan khusus</span></div></a><a class="nav-item" href="/hara/"><span class="ico-box info"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-hara"></use></svg></span><div><strong>Unsur Hara</strong><span>17 unsur hara esensial dan gejala kekurangannya</span></div></a><a class="nav-item" href="/pupuk/"><span class="ico-box gold"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-pupuk"></use></svg></span><div><strong>Pupuk</strong><span>Anorganik, organik, hayati, dosis, dan subsidi</span></div></a><a class="nav-item" href="/pangan/"><span class="ico-box "><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-pangan"></use></svg></span><div><strong>Tanaman Pangan</strong><span>Padi, jagung, kedelai, kacang, umbi</span></div></a><a class="nav-item" href="/hortikultura/"><span class="ico-box "><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-horti"></use></svg></span><div><strong>Hortikultura</strong><span>Sayuran, buah, tanaman obat</span></div></a><a class="nav-item" href="/perkebunan/"><span class="ico-box "><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-kebun"></use></svg></span><div><strong>Perkebunan</strong><span>Sawit, karet, kopi, kakao, teh, rempah</span></div></a><a class="nav-item" href="/kehutanan/"><span class="ico-box "><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-hutan"></use></svg></span><div><strong>Kehutanan</strong><span>Silvikultur, jenis pohon, agroforestri</span></div></a><a class="nav-item" href="/budidaya/"><span class="ico-box "><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-budidaya"></use></svg></span><div><strong>Budidaya &amp; Proses</strong><span>Olah tanah, tanam, air, hama, panen</span></div></a><a class="nav-item" href="/opt/"><span class="ico-box soil"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-hama"></use></svg></span><div><strong>Hama, Penyakit &amp; Gulma (OPT)</strong><span>Organisme pengganggu semua tanaman</span></div></a><a class="nav-item" href="/riset/"><span class="ico-box info"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-riset"></use></svg></span><div><strong>Riset &amp; Metodologi</strong><span>Metode penelitian dan sumber data</span></div></a><a class="nav-item" href="/kalkulator/"><span class="ico-box gold"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-kalkulator"></use></svg></span><div><strong>Kalkulator</strong><span>Hitung bibit, pupuk, kapur, hasil, biaya</span></div></a>
+      <a class="nav-item" href="/peta-potensi/"><span class="ico-box info"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-peta"></use></svg></span><div><strong>Peta Potensi</strong><span>Klaster A/B/C padi, bawang merah, cabai</span></div></a>
+      <a class="nav-item" href="/data/"><span class="ico-box info"><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-data"></use></svg></span><div><strong>Data &amp; Unduhan</strong><span>Tabel riset, CSV, dan API</span></div></a>
+      <a class="nav-item" href="/aplikasi/"><span class="ico-box "><svg class="" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-aplikasi"></use></svg></span><div><strong>Aplikasi Pendataan</strong><span>Catat lahan, tanam, pupuk, panen</span></div></a>
+    </div></nav>
+    <div class="nav-extra">
+      <a class="chip" href="/glosarium/">Glosarium</a>
+      <a class="chip" href="/cari/">Pencarian</a>
+      <a class="chip" href="/peta-situs/">Peta situs</a>
+      <a class="chip" href="/tentang/">Tentang</a>
+    </div>
+  </div>
+</div>
+</header>
+<main id="konten">
+<div class="wrap">
+<header class="page-head">
+<nav class="breadcrumb" aria-label="Remah roti"><ol><li><a href="/">Beranda</a></li><li><a href="/budidaya/">Budidaya &amp; Proses</a></li><li><span aria-current="page">Jarak Tanam dan Populasi: Rumus Tegel, Segitiga, Legowo, dan Baris Ganda</span></li></ol></nav>
+<h1>Jarak Tanam dan Populasi: Rumus Tegel, Segitiga, Legowo, dan Baris Ganda</h1>
+<p class="lead">Cara menghitung jumlah tanaman per m², per 1.000 m², dan per hektare dari jarak tanam pola tegel, segitiga, jajar legowo, dan bedengan baris ganda, lengkap dengan denah dan contoh berbagai komoditas.</p>
+<div class="page-meta"><span><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-kalender"></use></svg>Diperbarui 19 November 2026</span><span><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-buku"></use></svg>10 menit baca</span></div>
+</header>
+<div class="article-layout">
+<article class="prose">
+<p>Jarak tanam menentukan berapa banyak tanaman yang tumbuh di sebidang lahan, dan dari situ berapa bibit, benih, serta pupuk per tanaman yang dibutuhkan. Halaman ini menjelaskan rumus untuk semua pola tanam yang dipakai di Serum78 — tegel (persegi), segitiga, jajar legowo, dan bedengan baris ganda — beserta denah, cara menerapkannya di lahan sendiri, dan tabel contoh untuk tanaman pangan, sayuran, perkebunan, dan pohon hutan.</p>
+
+<div class="stat-grid">
+  <div class="stat"><span class="stat-value">16</span><span class="stat-unit">rumpun/m²</span><span class="stat-label">padi tegel 25 × 25 cm</span></div>
+  <div class="stat"><span class="stat-value">21,3</span><span class="stat-unit">rumpun/m²</span><span class="stat-label">padi jajar legowo 2:1</span></div>
+  <div class="stat gold"><span class="stat-value">6,67</span><span class="stat-unit">tanaman/m²</span><span class="stat-label">jagung 75 × 20 cm</span></div>
+  <div class="stat soil"><span class="stat-value">143</span><span class="stat-unit">pohon/ha</span><span class="stat-label">kelapa sawit segitiga 9 m</span></div>
+</div>
+
+<h2 id="konsep">Konsep: setiap tanaman punya ruang tumbuh</h2>
+<p>Bayangkan lahan dibagi menjadi petak-petak kecil yang sama besar, dan satu titik tanam berada di tengah setiap petak. Luas petak itu disebut <strong>ruang tumbuh</strong>. Jumlah titik tanam per luas lahan selalu sama dengan luas lahan dibagi ruang tumbuh per titik. Satu meter persegi berisi 10.000 cm², dan satu hektare berisi 10.000 m².</p>
+<p>Bedakan tiga hal yang sering tertukar:</p>
+<ul>
+  <li><strong>Titik tanam</strong> (lubang, rumpun, atau pohon): tempat menanam. Inilah yang dihitung rumus di bawah.</li>
+  <li><strong>Isi per lubang</strong>: jumlah bibit atau benih yang dimasukkan ke satu titik, misalnya 2–3 bibit padi atau 2 biji kedelai.</li>
+  <li><strong>Bahan tanam total</strong> = titik tanam × isi per lubang, ditambah cadangan sulaman.</li>
+</ul>
+
+<h2 id="rumus">Rumus untuk setiap pola tanam</h2>
+<div class="formula">TEGEL / PERSEGI (juga persegi panjang dan baris tunggal)
+  titik per m² = 10.000 ÷ (a × b)          a, b dalam cm
+  titik per ha = 10.000 ÷ (a × b)          a, b dalam meter
+  a = jarak antarbaris, b = jarak dalam baris
+
+SEGITIGA SAMA SISI ("mata lima" yang digeser setengah jarak)
+  titik per m² = 10.000 ÷ (s² × 0,866)     s dalam cm
+  titik per ha = 10.000 ÷ (s² × 0,866)     s dalam meter
+  jarak antarbaris = 0,866 × s
+
+JAJAR LEGOWO DAN BEDENGAN BARIS GANDA
+  titik per m² = Σ(100 ÷ bᵢ) × 100 ÷ ((k − 1) × a + L)
+  k  = jumlah baris dalam satu unit (bedengan atau legowo)
+  a  = jarak antarbaris di dalam unit (cm)
+  bᵢ = jarak dalam baris ke-i (cm)
+       bila semua baris sama: Σ(100 ÷ bᵢ) = k × 100 ÷ b
+  L  = lorong (cm), diukur dari baris terakhir satu unit
+       ke baris pertama unit berikutnya
+  lebar satu unit = (k − 1) × a + L = lebar bedengan + parit
+
+KONVERSI
+  per 1.000 m² = titik per m² × 1.000
+  per hektare  = titik per m² × 10.000
+  ruang tumbuh per titik (m²) = 1 ÷ titik per m²</div>
+<p>Angka 0,866 adalah sin 60°, yaitu tinggi segitiga sama sisi bersisi 1. Akibatnya, pola segitiga memuat <strong>15,5% lebih banyak tanaman</strong> daripada pola persegi dengan jarak yang sama (1 ÷ 0,866 = 1,155), padahal setiap tanaman tetap berjarak s dari enam tetangganya. Rumus yang sama dipakai oleh panel "Dalam 1 m² lahan" di setiap halaman komoditas dan oleh <a href="/kalkulator/populasi-tanaman/">kalkulator populasi tanaman</a>.</p>
+
+<figure class="diagram">
+  <svg viewBox="0 0 520 250" role="img" aria-labelledby="jt-pola-judul jt-pola-ket">
+    <title id="jt-pola-judul">Denah pola tegel dan pola segitiga</title>
+    <desc id="jt-pola-ket">Kiri: tanaman di sudut-sudut kotak berukuran a kali b. Kanan: tanaman pada baris yang digeser setengah jarak sehingga membentuk segitiga sama sisi bersisi s; jarak antarbaris 0,866 kali s.</desc>
+    <g class="d-fill-primary"><rect x="65" y="75" width="50" height="50" rx="3"/><polygon points="300,100 300,150 343.3,125"/></g>
+    <g class="d-gold" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 3"><rect x="65" y="75" width="50" height="50" rx="3"/><polygon points="300,100 300,150 343.3,125"/></g>
+    <g class="d-primary" fill="currentColor">
+      <circle cx="40" cy="50" r="6"/><circle cx="40" cy="100" r="6"/><circle cx="40" cy="150" r="6"/><circle cx="40" cy="200" r="6"/>
+      <circle cx="90" cy="50" r="6"/><circle cx="90" cy="100" r="6"/><circle cx="90" cy="150" r="6"/><circle cx="90" cy="200" r="6"/>
+      <circle cx="140" cy="50" r="6"/><circle cx="140" cy="100" r="6"/><circle cx="140" cy="150" r="6"/><circle cx="140" cy="200" r="6"/>
+      <circle cx="190" cy="50" r="6"/><circle cx="190" cy="100" r="6"/><circle cx="190" cy="150" r="6"/><circle cx="190" cy="200" r="6"/>
+      <circle cx="300" cy="50" r="6"/><circle cx="300" cy="100" r="6"/><circle cx="300" cy="150" r="6"/><circle cx="300" cy="200" r="6"/>
+      <circle cx="343.3" cy="75" r="6"/><circle cx="343.3" cy="125" r="6"/><circle cx="343.3" cy="175" r="6"/>
+      <circle cx="386.6" cy="50" r="6"/><circle cx="386.6" cy="100" r="6"/><circle cx="386.6" cy="150" r="6"/><circle cx="386.6" cy="200" r="6"/>
+      <circle cx="429.9" cy="75" r="6"/><circle cx="429.9" cy="125" r="6"/><circle cx="429.9" cy="175" r="6"/>
+      <circle cx="473.2" cy="50" r="6"/><circle cx="473.2" cy="100" r="6"/><circle cx="473.2" cy="150" r="6"/><circle cx="473.2" cy="200" r="6"/>
+    </g>
+    <g class="d-muted" stroke="currentColor" stroke-width="1.2" fill="none">
+      <path d="M40 222h50M40 217v10M90 217v10"/>
+      <path d="M18 50v50M13 50h10M13 100h10"/>
+      <path d="M300 222h43.3M300 217v10M343.3 217v10"/>
+      <path d="M278 100v50M273 100h10M273 150h10"/>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="115" y="22">Tegel: ruang tumbuh a × b</text>
+      <text x="390" y="22">Segitiga: jarak s ke segala arah</text>
+      <text x="65" y="241">a</text>
+      <text x="9" y="79">b</text>
+      <text x="322" y="241">0,866 s</text>
+      <text x="267" y="129">s</text>
+      <text x="355" y="104">s</text>
+    </g>
+  </svg>
+  <figcaption>Pada jarak yang sama (a = b = s), pola segitiga memuat 15,5% lebih banyak titik tanam karena barisnya lebih rapat (0,866 × s) dan tanaman di baris sebelah digeser setengah jarak.</figcaption>
+</figure>
+
+<h3 id="legowo">Jajar legowo: baris rapat diselingi lorong</h3>
+<p>Pada jajar legowo, beberapa baris tanaman (k) dibuat berdekatan lalu diselingi satu lorong lebar. Jarak dalam baris biasanya dirapatkan, sehingga populasinya bisa lebih tinggi daripada tegel walaupun ada lorong kosong. Contoh padi sawah dengan jarak dasar 25 cm, sisipan 12,5 cm, dan lorong 50 cm:</p>
+<div class="formula">Legowo 2:1     = 2 × (100 ÷ 12,5) × 100 ÷ (1 × 25 + 50)
+               = 1.600 ÷ 75 = 21,33 rumpun/m²
+Legowo 4:1 t.1 = 4 × (100 ÷ 12,5) × 100 ÷ (3 × 25 + 50)
+               = 3.200 ÷ 125 = 25,6 rumpun/m²
+Legowo 4:1 t.2 = (8 + 4 + 4 + 8) × 100 ÷ 125
+               = 2.400 ÷ 125 = 19,2 rumpun/m²
+               (sisipan 12,5 cm hanya di dua baris pinggir,
+               dua baris tengah tetap 25 cm)
+Tegel 25 × 25  = 10.000 ÷ 625 = 16 rumpun/m²</div>
+<p>Dibandingkan tegel 25 × 25 cm, populasi legowo 2:1 naik 33%, legowo 4:1 tipe 1 naik 60%, dan tipe 2 naik 20%. Cara membuat barisnya dengan caplak dibahas di <a href="/pangan/padi-jajar-legowo/">padi jajar legowo</a>.</p>
+
+<h3 id="bedengan">Bedengan baris ganda: parit ikut dihitung</h3>
+<p>Sayuran seperti cabai, tomat, dan bawang merah ditanam di bedengan yang dipisahkan parit. Agar angka per hektare sesuai kenyataan, parit harus ikut dihitung sebagai bagian dari unit. Caranya: anggap lebar bedengan + parit sebagai satu unit, lalu L = lebar unit − (k − 1) × a.</p>
+<figure class="diagram">
+  <svg viewBox="0 0 520 260" role="img" aria-labelledby="jt-bed-judul jt-bed-ket">
+    <title id="jt-bed-judul">Denah bedengan baris ganda cabai merah</title>
+    <desc id="jt-bed-ket">Tiga bedengan selebar 110 cm dipisahkan parit 50 cm. Setiap bedengan berisi dua baris tanaman berjarak 60 cm dengan tanaman zigzag berjarak 60 cm dalam baris. Lorong L dari baris kedua ke baris pertama bedengan berikutnya 100 cm.</desc>
+    <g class="d-fill-soil"><rect x="40" y="45" width="110" height="180" rx="6"/><rect x="200" y="45" width="110" height="180" rx="6"/><rect x="360" y="45" width="110" height="180" rx="6"/></g>
+    <g class="d-primary" fill="currentColor">
+      <circle cx="65" cy="65" r="7"/><circle cx="65" cy="125" r="7"/><circle cx="65" cy="185" r="7"/>
+      <circle cx="125" cy="95" r="7"/><circle cx="125" cy="155" r="7"/><circle cx="125" cy="215" r="7"/>
+      <circle cx="225" cy="65" r="7"/><circle cx="225" cy="125" r="7"/><circle cx="225" cy="185" r="7"/>
+      <circle cx="285" cy="95" r="7"/><circle cx="285" cy="155" r="7"/><circle cx="285" cy="215" r="7"/>
+      <circle cx="385" cy="65" r="7"/><circle cx="385" cy="125" r="7"/><circle cx="385" cy="185" r="7"/>
+      <circle cx="445" cy="95" r="7"/><circle cx="445" cy="155" r="7"/><circle cx="445" cy="215" r="7"/>
+    </g>
+    <g class="d-muted" stroke="currentColor" stroke-width="1.2" fill="none">
+      <path d="M65 30h60M65 25v10M125 25v10"/>
+      <path d="M125 30h100M225 25v10"/>
+      <path d="M40 240h160M40 235v10M200 235v10"/>
+      <path d="M492 65v60M487 65h10M487 125h10"/>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="95" y="19">a = 60 cm</text>
+      <text x="175" y="19">L = 100 cm</text>
+      <text x="120" y="256">1 unit = bedengan 110 + parit 50 = 160 cm</text>
+      <text x="175" y="140">parit</text>
+      <text x="335" y="140">parit</text>
+      <text x="505" y="100">b</text>
+    </g>
+  </svg>
+  <figcaption>Cabai merah: 2 × (100 ÷ 60) × 100 ÷ (60 + 100) = 2,08 tanaman per m², atau ±20.833 tanaman per hektare termasuk luas parit. Bila parit diabaikan (hanya luas bedengan), angkanya menjadi 3,03 per m² — terlalu tinggi untuk perencanaan bibit.</figcaption>
+</figure>
+
+<h2 id="langkah">Langkah menghitung populasi di lahan sendiri</h2>
+<ol class="steps">
+  <li><h3 id="tentukan-pola-dan-jarak">Tentukan pola dan jarak</h3><p>Ambil jarak anjuran dari halaman komoditas atau penyuluh. Tulis dalam satuan yang sama: cm untuk tanaman semusim, meter untuk pohon.</p></li>
+  <li><h3 id="hitung-titik-tanam-per-m2">Hitung titik tanam per m²</h3><p>Pakai rumus pola yang sesuai. Untuk bedengan dan legowo, pastikan lorong atau parit sudah masuk ke dalam L.</p></li>
+  <li><h3 id="ukur-luas-tanam-bersih">Ukur luas tanam bersih</h3><p>Kurangi luas pematang, saluran, jalan kebun, dan tepi petak yang tidak ditanami. Pada sawah kecil, pematang bisa menyita beberapa persen luas petak.</p></li>
+  <li><h3 id="kalikan-dengan-luas">Kalikan dengan luas</h3><p>Jumlah titik = titik per m² × luas bersih (m²). Kalikan dengan isi per lubang untuk mendapat jumlah bibit atau benih.</p></li>
+  <li><h3 id="tambah-cadangan-sulaman">Tambah cadangan sulaman</h3><p>Siapkan 5–10% bahan tanam cadangan untuk mengganti tanaman yang mati, sesuai anjuran tiap komoditas. Untuk benih, koreksi juga dengan daya tumbuh (lihat <a href="/budidaya/benih-dan-varietas/">benih dan varietas</a>).</p></li>
+  <li><h3 id="ubah-ke-berat-benih">Ubah ke berat benih</h3><p>Berat benih (g) = jumlah butir × bobot 1.000 butir (g) ÷ 1.000. Bobot 1.000 butir tercantum pada deskripsi varietas.</p></li>
+</ol>
+
+<h2 id="tabel-semusim">Tabel contoh: tanaman semusim</h2>
+<p>Angka berikut dihitung langsung dari data pola tanam acuan di halaman tiap komoditas (bedengan sudah termasuk parit).</p>
+<div class="table-wrap"><table>
+  <caption>Populasi menurut pola tanam acuan tanaman semusim</caption>
+  <thead><tr><th scope="col">Komoditas dan pola</th><th scope="col" class="num">Per m²</th><th scope="col" class="num">Per 1.000 m²</th><th scope="col" class="num">Per hektare</th><th scope="col" class="num">Bibit/benih per m²</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/pangan/padi/">Padi sawah</a>, legowo 2:1 (25 × 12,5 × 50 cm)</th><td class="num">21,3</td><td class="num">21.333</td><td class="num">213.333</td><td class="num">43–64 bibit (2–3/rumpun)</td></tr>
+    <tr><th scope="row">Padi sawah, legowo 4:1 tipe 1</th><td class="num">25,6</td><td class="num">25.600</td><td class="num">256.000</td><td class="num">51–77 bibit</td></tr>
+    <tr><th scope="row">Padi sawah, tegel 25 × 25 cm</th><td class="num">16</td><td class="num">16.000</td><td class="num">160.000</td><td class="num">32–48 bibit</td></tr>
+    <tr><th scope="row"><a href="/pangan/jagung/">Jagung</a>, 75 × 20 cm</th><td class="num">6,67</td><td class="num">6.667</td><td class="num">66.667</td><td class="num">6,7 benih (1/lubang)</td></tr>
+    <tr><th scope="row"><a href="/pangan/kedelai/">Kedelai</a>, 40 × 15 cm</th><td class="num">16,7</td><td class="num">16.667</td><td class="num">166.667</td><td class="num">33 biji (2/lubang)</td></tr>
+    <tr><th scope="row"><a href="/pangan/kacang-tanah/">Kacang tanah</a>, 40 × 15 cm</th><td class="num">16,7</td><td class="num">16.667</td><td class="num">166.667</td><td class="num">17–33 biji (1–2/lubang)</td></tr>
+    <tr><th scope="row"><a href="/pangan/ubi-kayu/">Ubi kayu</a>, 100 × 80 cm</th><td class="num">1,25</td><td class="num">1.250</td><td class="num">12.500</td><td class="num">1,25 setek</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/bawang-merah/">Bawang merah</a>, bedengan 150 + parit 50 cm, 20 × 15 cm</th><td class="num">23,3</td><td class="num">23.333</td><td class="num">233.333</td><td class="num">23 umbi bibit</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/cabai-merah/">Cabai merah</a>, bedengan 110 + parit 50 cm, 2 baris 60 × 60 cm</th><td class="num">2,08</td><td class="num">2.083</td><td class="num">20.833</td><td class="num">2,1 bibit</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/tomat/">Tomat</a>, bedengan 110 + parit 50 cm, 2 baris 60 × 50 cm</th><td class="num">2,5</td><td class="num">2.500</td><td class="num">25.000</td><td class="num">2,5 bibit</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/kubis/">Kubis</a>, 60 × 50 cm</th><td class="num">3,33</td><td class="num">3.333</td><td class="num">33.333</td><td class="num">3,3 bibit</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/sawi-dan-pakcoy/">Sawi</a>, bedengan 100 + parit 30 cm, 5 baris 20 × 20 cm</th><td class="num">19,2</td><td class="num">19.231</td><td class="num">192.308</td><td class="num">19 bibit</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/kentang/">Kentang</a>, guludan 80 × 30 cm</th><td class="num">4,17</td><td class="num">4.167</td><td class="num">41.667</td><td class="num">4,2 umbi bibit</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="tabel-tahunan">Tabel contoh: perkebunan, buah, dan pohon hutan</h2>
+<p>Untuk tanaman tahunan, angka per m² terlalu kecil untuk dibayangkan, sehingga lebih praktis memakai luas lahan per pohon dan jumlah pohon per hektare.</p>
+<div class="table-wrap"><table>
+  <caption>Kebutuhan bibit tanaman tahunan menurut jarak tanam umum (belum termasuk sulaman)</caption>
+  <thead><tr><th scope="col">Komoditas dan pola</th><th scope="col" class="num">Luas per pohon</th><th scope="col" class="num">Per 1.000 m²</th><th scope="col" class="num">Per hektare</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/perkebunan/kelapa-sawit/">Kelapa sawit</a>, segitiga 9 m</th><td class="num">±70 m²</td><td class="num">14</td><td class="num">143</td></tr>
+    <tr><th scope="row"><a href="/perkebunan/kelapa/">Kelapa dalam</a>, segitiga 9 m</th><td class="num">±70 m²</td><td class="num">14</td><td class="num">143</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/durian/">Durian</a>, 10 × 10 m</th><td class="num">100 m²</td><td class="num">10</td><td class="num">100</td></tr>
+    <tr><th scope="row"><a href="/perkebunan/karet/">Karet</a>, 6 × 3 m</th><td class="num">18 m²</td><td class="num">56</td><td class="num">556</td></tr>
+    <tr><th scope="row"><a href="/perkebunan/kakao/">Kakao</a>, 3 × 3 m</th><td class="num">9 m²</td><td class="num">111</td><td class="num">1.111</td></tr>
+    <tr><th scope="row"><a href="/perkebunan/kopi-robusta/">Kopi robusta</a>, 2,5 × 2,5 m</th><td class="num">6,25 m²</td><td class="num">160</td><td class="num">1.600</td></tr>
+    <tr><th scope="row"><a href="/kehutanan/jati/">Jati</a>, 3 × 3 m</th><td class="num">9 m²</td><td class="num">111</td><td class="num">1.111</td></tr>
+    <tr><th scope="row"><a href="/kehutanan/sengon/">Sengon</a>, 3 × 2 m</th><td class="num">6 m²</td><td class="num">167</td><td class="num">1.667</td></tr>
+  </tbody>
+</table></div>
+<p>Pada kelapa sawit, segitiga 9 m menghasilkan jarak antarbaris 9 × 0,866 = 7,8 m dan 10.000 ÷ (81 × 0,866) = 142,6, dibulatkan menjadi 143 pohon/ha. Dengan jarak yang sama, pola persegi 9 × 9 m hanya memuat 123 pohon/ha. Kebutuhan bibit pohon termasuk sulaman dapat dihitung dengan <a href="/kalkulator/bibit-pohon/">kalkulator bibit pohon</a>.</p>
+
+<h2 id="contoh-hitungan">Contoh hitungan lengkap</h2>
+<h3 id="contoh-jagung">Jagung di lahan 1.000 m²</h3>
+<div class="formula">Titik per m²   = 10.000 ÷ (75 × 20) = 6,667 lubang
+Lahan 1.000 m² = 6,667 × 1.000 = 6.667 lubang (1 benih per lubang)
+Cadangan 5%    = 6.667 × 1,05 = 7.000 benih
+Bobot 1.000 butir 280 g → 7.000 × 280 ÷ 1.000 = 1.960 g ≈ 2 kg benih
+Setara per hektare ≈ 20 kg benih (sesuai kisaran anjuran 15–20 kg/ha)</div>
+<h3 id="contoh-cabai">Cabai merah di lahan 1.000 m²</h3>
+<div class="formula">Unit bedengan + parit = 110 + 50 = 160 cm; k = 2; a = 60 cm; b = 60 cm
+L = 160 − (2 − 1) × 60 = 100 cm
+Titik per m² = 2 × (100 ÷ 60) × 100 ÷ 160 = 2,083
+Lahan 1.000 m² = 2.083 tanaman; + sulaman 10% = 2.292 bibit
+Panjang bedengan ≈ 1.000 m² ÷ 1,6 m = 625 m (dua baris → 1.250 m baris)</div>
+<h3 id="contoh-sawit">Kelapa sawit 1 hektare</h3>
+<div class="formula">Titik per ha = 10.000 ÷ (9² × 0,866) = 142,6 → 143 pohon
+Ruang tumbuh per pohon = 10.000 ÷ 143 ≈ 70 m²
+Cadangan sulaman 5% → 143 × 1,05 ≈ 150 bibit siap tanam</div>
+
+<div data-widget="kalkulator" data-kalkulator="populasi-tanaman">
+  <p class="noscript-note">Kalkulator memerlukan JavaScript. Buka <a href="/kalkulator/populasi-tanaman/">kalkulator populasi tanaman</a>.</p>
+</div>
+
+<h2 id="memilih-jarak">Memilih jarak tanam yang tepat</h2>
+<p>Tidak ada satu jarak tanam terbaik untuk semua keadaan. Anjuran resmi adalah titik awal, lalu disesuaikan dengan kondisi berikut:</p>
+<ul>
+  <li><strong>Varietas dan bentuk tajuk.</strong> Varietas beranakan banyak, bertajuk lebar, atau berumur panjang butuh jarak lebih lebar; varietas genjah dan tegak boleh lebih rapat.</li>
+  <li><strong>Kesuburan tanah.</strong> Di tanah subur tanaman tumbuh besar sehingga jarak dapat dilebarkan; di tanah kurang subur, populasi dinaikkan untuk mengejar hasil per luas.</li>
+  <li><strong>Musim.</strong> Pada musim hujan, jarak sedikit lebih lebar memperbaiki sirkulasi udara dan menekan penyakit jamur. Contohnya, bawang merah musim hujan ditanam 20 × 20 cm, bukan 20 × 15 cm.</li>
+  <li><strong>Mekanisasi.</strong> Mesin tanam, alat siang, dan mesin panen membutuhkan lebar baris tertentu; tentukan jarak antarbaris mengikuti alat yang tersedia (lihat <a href="/budidaya/mekanisasi-pertanian/">mekanisasi pertanian</a>).</li>
+  <li><strong>Tumpang sari.</strong> Baris tanaman pokok sering dilebarkan atau dibuat legowo agar tanaman sela mendapat cahaya (lihat <a href="/budidaya/pola-tanam-dan-rotasi/">pola tanam dan rotasi</a>).</li>
+</ul>
+<div class="callout info">
+  <p class="callout-title">Untuk mahasiswa dan peneliti</p>
+  <p>Hubungan kerapatan dengan hasil umumnya berbentuk dua macam: <em>asimtotik</em> (hasil biomassa naik lalu mendatar pada kerapatan tinggi) dan <em>parabolik</em> (hasil biji atau buah naik sampai kerapatan optimum lalu turun karena persaingan antartanaman). Selain kerapatan, susunan tanaman juga berpengaruh: makin mendekati bujur sangkar atau segitiga, persaingan antartanaman makin merata. Uji jarak tanam biasanya disusun dalam <a href="/riset/rancangan-percobaan/">rancangan percobaan</a> faktorial dengan varietas atau dosis pupuk, dan hasilnya diukur dengan <a href="/riset/ubinan/">ubinan</a>.</p>
+</div>
+
+<h2 id="kesalahan-umum">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Mencampur satuan, misalnya jarak dalam meter tetapi rumus per m² dipakai dengan cm (hasilnya meleset 10.000 kali).</li>
+  <li>Menghitung bedengan tanpa parit sehingga kebutuhan bibit per hektare terlalu besar.</li>
+  <li>Menganggap jarak antarbaris pola segitiga sama dengan s; yang benar 0,866 × s.</li>
+  <li>Memakai luas kotor petak, termasuk pematang, saluran, dan jalan kebun.</li>
+  <li>Tidak menyediakan cadangan sulaman dan tidak mengoreksi daya tumbuh benih.</li>
+  <li>Menyamakan jumlah titik tanam dengan jumlah bibit, padahal satu lubang bisa berisi beberapa bibit.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Berapa jumlah tanaman per hektare bila jarak tanamnya 3 × 3 meter?</summary>
+  <p>10.000 ÷ (3 × 3) = 1.111 pohon per hektare, atau 111 pohon per 1.000 m². Setiap pohon menempati 9 m². Tambahkan 5–10% bibit cadangan untuk sulaman.</p>
+</details>
+<details class="faq">
+  <summary>Mengapa pola segitiga memuat lebih banyak tanaman?</summary>
+  <p>Karena barisnya lebih rapat (0,866 × s) dan tanaman di baris sebelah digeser setengah jarak. Setiap tanaman tetap berjarak s ke enam tetangganya, tetapi lahan terisi lebih efisien: sekitar 15,5% lebih banyak titik dibanding pola persegi berjarak sama.</p>
+</details>
+<details class="faq">
+  <summary>Apakah jajar legowo selalu menambah populasi?</summary>
+  <p>Tidak selalu. Populasi bertambah bila jarak dalam baris dirapatkan (tanaman sisipan). Legowo 2:1 padi dengan sisipan 12,5 cm berisi 21,3 rumpun/m², lebih banyak dari tegel 25 × 25 cm (16 rumpun/m²). Legowo jagung 50 × 20 × 100 cm justru sama dengan baris 75 × 20 cm, yaitu 66.667 tanaman/ha; keuntungannya ada pada efek tanaman pinggir dan kemudahan perawatan.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana menghitung populasi pada bedengan?</summary>
+  <p>Jadikan lebar bedengan + parit sebagai satu unit. Hitung L = lebar unit − (jumlah baris − 1) × jarak antarbaris, lalu pakai rumus baris ganda. Contoh cabai bedengan 110 cm + parit 50 cm dengan 2 baris 60 × 60 cm memberi 2,08 tanaman per m² atau ±20.833 per hektare.</p>
+</details>
+<details class="faq">
+  <summary>Berapa bibit padi dalam 1 m² sawah legowo 2:1?</summary>
+  <p>Ada 21,3 rumpun per m². Dengan 2–3 bibit per rumpun, jumlahnya 43–64 bibit per m², atau 42.667–64.000 bibit per 1.000 m².</p>
+</details>
+
+<section class="sources" id="sumber"><h2 id="sumber-judul">Sumber &amp; rujukan</h2><ol><li>Sistem Tanam Legowo (petunjuk teknis tipe 2:1, 4:1 tipe 1, dan 4:1 tipe 2) — Balai Besar Penelitian Tanaman Padi, Badan Litbang Pertanian, 2013</li><li>Petunjuk teknis budidaya jagung hibrida (jarak tanam 75 × 20 cm, satu benih per lubang) — Balai Penelitian Tanaman Serealia, Kementerian Pertanian</li><li>Peraturan Menteri Pertanian Nomor 131/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Kelapa Sawit yang Baik — Kementerian Pertanian, 2013</li><li>Budidaya Tanaman Cabai Merah (Panduan Teknis PTT Cabai Merah) — Balai Penelitian Tanaman Sayuran (Sumarni dan Muharam), 2005</li><li>Budidaya Bawang Merah (Panduan Teknis PTT Bawang Merah) — Balai Penelitian Tanaman Sayuran (Sumarni dan Hidayat), 2005</li><li>The quantitative relationships between plant population and crop yield (R.W. Willey dan S.B. Heath), Advances in Agronomy 21: 281–321 — Academic Press, 1969</li><li>Data pola tanam komoditas dan jenis pohon Serum78 dengan rumus populasiPerM2 (src/assets/js/agro.js) — Serum78. <span class="small">Semua angka tabel dihitung dari data dan rumus yang sama dengan panel per m² dan kalkulator; sumber asli tiap pola ada di halaman komoditasnya.</span></li></ol></section>
+<section class="related" aria-labelledby="terkait-judul"><h2 id="terkait-judul">Baca juga</h2><div class="cards"><a class="card" href="/kalkulator/populasi-tanaman/"><h3>Kalkulator Populasi Tanaman: Jumlah Titik Tanam per m² dan per Hektare</h3><p>Hitung jumlah tanaman per meter persegi, per hektare, dan untuk luas lahan Anda dari pola tegel (persegi), segitiga, jajar legowo, atau baris ganda, lengkap dengan pratinjau denah tanam.</p><span class="card-meta">Kalkulator</span></a><a class="card" href="/kalkulator/kebutuhan-tanam/"><h3>Kalkulator Kebutuhan Tanam: Bibit, Benih, Pupuk, dan Hasil per Luas Lahan</h3><p>Hitung jumlah titik tanam, bibit, benih, pupuk per jenis, unsur hara, dan perkiraan hasil untuk luas lahan Anda — lengkap dengan ringkasan per 1 m² untuk padi, jagung, sayuran, dan tanaman perkebunan.</p><span class="card-meta">Kalkulator</span></a><a class="card" href="/kalkulator/bibit-pohon/"><h3>Kalkulator Kebutuhan Bibit Pohon: Lubang Tanam, Sulaman, dan Cadangan</h3><p>Hitung jumlah lubang tanam, bibit yang ditanam, bibit sulaman, cadangan persemaian, dan volume galian lubang untuk penanaman pohon hutan, kebun, atau rehabilitasi lahan dari jarak tanam dan luas.</p><span class="card-meta">Kalkulator</span></a><a class="card" href="/pangan/padi-jajar-legowo/"><h3>Jajar Legowo Padi: Tipe 2:1 dan 4:1, Populasi, Cara Tanam, dan Caplak</h3><p>Sistem tanam jajar legowo padi sawah: perbedaan tipe 2:1, 4:1 tipe 1, dan 4:1 tipe 2, cara menghitung jumlah rumpun dan bibit per m² dan per hektare, cara memakai caplak, dan kesalahan umum.</p><span class="card-meta">Tanaman Pangan</span></a><a class="card" href="/budidaya/teknik-penanaman/"><h3>Teknik Penanaman: Tugal, Larikan, Tabur, Tanam Pindah, Waktu Tanam, dan Penyulaman</h3><p>Cara menanam yang benar untuk benih, bibit, setek, dan umbi: tugal, larikan, tabur, tanam pindah, kedalaman tanam berbagai komoditas, waktu tanam, perlakuan benih, penyulaman, penjarangan, dan hitungan lubang serta benih per luas lahan.</p><span class="card-meta">Budidaya &amp; Proses</span></a><a class="card" href="/budidaya/benih-dan-varietas/"><h3>Benih dan Varietas: Kelas Benih, Warna Label, Sertifikasi, dan Uji Daya Kecambah</h3><p>Memilih varietas unggul dan benih bermutu: jenis varietas (inbrida, hibrida, komposit, klon), kelas benih dan warna labelnya, proses sertifikasi, membaca label, uji daya kecambah sederhana di rumah, koreksi kebutuhan benih, dan cara menyimpan benih.</p><span class="card-meta">Budidaya &amp; Proses</span></a></div></section>
+<p class="disclaimer"><svg class="ico" aria-hidden="true" focusable="false"><use href="/assets/img/ikon.svg#i-info"></use></svg> Angka dosis, jarak tanam, dan hasil di situs ini adalah acuan umum dari pustaka resmi. Kondisi tiap lahan berbeda; gunakan hasil uji tanah dan rekomendasi penyuluh setempat sebelum mengambil keputusan.</p>
+</article>
+<aside class="toc-aside" aria-label="Daftar isi"><details class="toc" open><summary>Daftar isi</summary><ol><li><a href="#konsep">Konsep: setiap tanaman punya ruang tumbuh</a></li><li><a href="#rumus">Rumus untuk setiap pola tanam</a></li><li><a href="#langkah">Langkah menghitung populasi di lahan sendiri</a></li><li><a href="#tabel-semusim">Tabel contoh: tanaman semusim</a></li><li><a href="#tabel-tahunan">Tabel contoh: perkebunan, buah, dan pohon hutan</a></li><li><a href="#contoh-hitungan">Contoh hitungan lengkap</a></li><li><a href="#memilih-jarak">Memilih jarak tanam yang tepat</a></li><li><a href="#kesalahan-umum">Kesalahan umum</a></li><li><a href="#faq">Pertanyaan umum</a></li><li><a href="#sumber-judul">Sumber &amp; rujukan</a></li></ol></details></aside>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="" width="30" height="30"><span>Serum78</span></a>
+        <p class="muted small">Panduan lengkap pertanian, perkebunan, dan kehutanan Indonesia: jenis tanah, unsur hara, pupuk, budidaya per meter persegi, kalkulator, data riset, dan aplikasi pendataan usaha tani.</p>
+      </div>
+      <div><h2>Ensiklopedia</h2><ul><li><a href="/tanah/">Tanah</a></li><li><a href="/hara/">Unsur Hara</a></li><li><a href="/pupuk/">Pupuk</a></li><li><a href="/pangan/">Tanaman Pangan</a></li><li><a href="/hortikultura/">Hortikultura</a></li><li><a href="/perkebunan/">Perkebunan</a></li><li><a href="/kehutanan/">Kehutanan</a></li><li><a href="/budidaya/">Budidaya &amp; Proses</a></li><li><a href="/opt/">Hama, Penyakit &amp; Gulma (OPT)</a></li><li><a href="/riset/">Riset &amp; Metodologi</a></li></ul></div>
+      <div><h2>Alat</h2><ul>
+        <li><a href="/peta-potensi/">Peta potensi lahan</a></li>
+        <li><a href="/kalkulator/">Kalkulator pertanian</a></li>
+        <li><a href="/data/">Data &amp; unduhan</a></li>
+        <li><a href="/data/#api">API data terbuka</a></li>
+        <li><a href="/aplikasi/">Aplikasi pendataan</a></li>
+        <li><a href="/glosarium/">Glosarium</a></li>
+      </ul></div>
+      <div><h2>Informasi</h2><ul>
+        <li><a href="/tentang/">Tentang Serum78</a></li>
+        <li><a href="/kebijakan-privasi/">Kebijakan privasi</a></li>
+        <li><a href="/syarat-penggunaan/">Syarat penggunaan</a></li>
+        <li><a href="/peta-situs/">Peta situs</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Serum78. Konten edukasi; bukan pengganti rekomendasi penyuluh setempat.</span>
+      <span>Dibangun 19 November 2026</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "slug": "penggerek-batang-gmelina",
+  "nama": "Penggerek batang gmelina",
+  "nama_lain": ["penggerek batang melina", "kumbang sungut panjang", "longhorn beetle"],
+  "nama_ilmiah": "Acalolepta rusticatrix",
+  "penulis_takson": "(Fabricius, 1801)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Cerambycidae",
+  "tanaman_inang": ["gmelina"],
+  "inang_lain": "Sumber Indonesia yang dirujuk baru mencatatnya pada melina (_Gmelina arborea_) di hutan tanaman Kalimantan Timur (Triyogo dkk., 2010).",
+  "bagian_diserang": ["batang", "kulit batang", "kambium"],
+  "fase_rentan": "Tegakan umur 2 tahun ke atas. Kumbang ini ditemukan pada semua umur yang diamati (2–7 tahun), dan luas serta intensitas serangannya makin tinggi pada tegakan yang lebih tua.",
+  "ringkas": "Larva kumbang sungut panjang yang menggerek batang melina lalu hidup di bawah kulit sampai berkepompong. Di Kalimantan Timur menyerang tegakan umur 2–7 tahun, sampai 64% pohon pada umur 7 tahun.",
+  "gejala": [
+    "Lubang gerek pada batang dengan serpihan kayu yang kasar dan kering di sekitarnya. Ciri ini membedakannya dari serangan oleng-oleng (_Duomitus ceramicus_), yang mengeluarkan partikel kayu lebih halus, kadang dengan rajutan benang seperti sutra (Triyogo dkk., 2010).",
+    "Bila kulit di sekitar lubang dikupas, tampak bekas gerekan serta larva atau kepompong di bawah kulit.",
+    "Kumbang dewasa dapat keluar dari lubang yang berbeda dari lubang masuk larva, sehingga satu batang bisa berlubang di beberapa tempat.",
+    "Makin banyak lubang gerek, batang makin lemah. Pada skala kerusakan yang dipakai peneliti, serangan berat berupa lebih dari dua lubang gerek disertai sebagian kecil tajuk menguning (klorosis), dan serangan sangat berat berupa batang patah, pohon roboh, atau sebagian besar tajuk menguning."
+  ],
+  "tanda": "Larva tanpa kaki perut, berkepala keras dengan rahang kuat, dan panjangnya sampai 3 cm. Kepompong bertipe bebas (eksarat, kaki dan sayap calonnya tidak melekat ke tubuh), berwarna cokelat muda kekuningan lalu cokelat gelap menjelang menjadi kumbang, tidak terbungkus kokon, dan panjangnya sampai 3 cm. Kumbang dewasa memanjang dan agak silindris dengan sungut 11 ruas; sungut jantan dapat mencapai tiga kali panjang tubuhnya, sedangkan sungut betina kira-kira sepanjang tubuh (Triyogo dkk., 2010).",
+  "bioekologi": "Larva menggerek ke dalam batang, lalu tinggal dan makan di bagian di bawah kulit (subkortikal, yaitu kulit bagian dalam, kambium, dan kayu muda yang paling kaya hara) sampai berkepompong; kumbang dewasa kemudian keluar, dapat melalui lubang yang berbeda dari lubang masuk. Di hutan tanaman melina PT Sumalindo, Kalimantan Timur, kumbang ini ditemukan di semua petak yang diamati dalam fase larva muda sampai kepompong, tetapi telurnya tidak ditemukan. Luas serangan (persentase pohon terserang) dan intensitas serangan berturut-turut 10,3–10,4% dan 6,3–7,6% pada tegakan umur 2 tahun, 12,2–17% dan 10–12% pada umur 3 tahun, 42,2% dan 31,7% pada umur 5 tahun, serta 64,4% dan 54,8% pada umur 7 tahun (Triyogo dkk., 2010). Intensitas serangan meningkat mengikuti umur tegakan, pohon terserang tersebar secara acak, dan satu pohon dapat dihuni beberapa serangga (Triyogo, 2009). Lama siklus hidup dan musuh alaminya belum dilaporkan dalam sumber yang dirujuk.",
+  "faktor_pemicu": [
+    "Umur tegakan yang makin tua (luas dan intensitas serangan meningkat dengan umur)",
+    "Hamparan melina seumur dan sejenis yang luas",
+    "Pohon terserang yang dibiarkan di tegakan sebagai sumber kumbang baru"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Mulai pemantauan sejak tegakan berumur 2 tahun, karena pada umur ini penggerek batang sudah mulai menyerang (Triyogo dkk., 2010).",
+      "Periksa batang untuk mencari lubang gerek baru yang berserpih kayu kasar dan kering, lalu nilai tingkat serangan dengan skor 0 (sehat) sampai 5 (mati) agar perkembangan serangan per petak dapat dipantau.",
+      "Jadikan penjarangan sebagai tindakan sanitasi: tebang lebih dahulu pohon yang terserang berat, lalu keluarkan dan olah kayunya sebelum kumbang keluar.",
+      "Hindari melukai batang saat pemeliharaan dan jaga kesehatan tegakan."
+    ],
+    "hayati": [
+      "Musuh alami penggerek ini belum dilaporkan, dan peneliti menyarankan agar perannya dikaji (Triyogo dkk., 2010). Sementara itu, hindari insektisida berspektrum luas agar musuh alami yang ada tetap hidup."
+    ],
+    "mekanis_fisik": [
+      "Pada serangan awal di pohon bernilai tinggi, kupas kulit di sekitar lubang gerek, lalu cungkil dan bunuh larva yang masih berada di bawah kulit.",
+      "Tebang pohon yang terserang berat, lalu kupas, belah, atau olah segera batangnya agar larva dan kepompong di dalamnya mati."
+    ],
+    "kimia": {
+      "catatan": "Belum ada insektisida yang dianjurkan untuk penggerek ini, dan larvanya terlindung di bawah kulit batang. Utamakan pemantauan dan sanitasi. Bila petugas perlindungan hutan menganjurkan insektisida, pakai hanya produk yang terdaftar untuk sasaran ini dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting gmelina (Kalimantan Timur)"],
+  "sebaran": "Tercatat di hutan tanaman melina PT Sumalindo, Kalimantan Timur (Triyogo dkk., 2010); keberadaannya di daerah penanaman melina lain di Indonesia belum dilaporkan.",
+  "terkait": ["oleng-oleng", "boktor-sengon", "penggerek-batang-pala", "penggerek-batang-cengkeh"],
+  "halaman_terkait": ["/kehutanan/gmelina/", "/kehutanan/pemeliharaan-tegakan/"],
+  "catatan": "Di lokasi yang sama juga ditemukan oleng-oleng (_Duomitus ceramicus_, dahulu _Xyleutes ceramica_), tetapi hanya pada tegakan umur 2–3 tahun; larvanya menggerek sampai empulur, dan ngengatnya keluar dari lubang yang sama dengan meninggalkan kulit kepompong (Triyogo dkk., 2010). Tinjauan hama hutan Indonesia sebelumnya menyatakan belum ada hama serangga utama pada melina di Indonesia (Nair & Sumardi, 2000), sehingga temuan di Kalimantan Timur ini perlu dipantau di daerah penanaman lain.",
+  "sumber": [
+    { "judul": "Identifikasi Hama Penggerek Batang dan Deskripsi Kerusakan pada Tanaman Melina (Gmelina arborea)", "penerbit": "A. Triyogo, Sumardi & Y.A. Trisyono — Biota 15(1): 141–148, Universitas Atma Jaya Yogyakarta", "tahun": 2010, "url": "https://doi.org/10.24002/biota.v15i1.2659" },
+    { "judul": "Serangan penggerek batang (Xyleutes ceramica Walker dan Acalolepta rusticatrix) pada tanaman melina (Gmelina arborea Roxb.) di PT. Sumalindo, Kalimantan Timur", "penerbit": "A. Triyogo — Tesis S2 Ilmu Kehutanan, Universitas Gadjah Mada", "tahun": 2009, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/40921" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" }
+  ],
+  "diperbarui": "2026-11-19"
+}

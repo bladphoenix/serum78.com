@@ -1,0 +1,69 @@
+{
+  "slug": "virus-mosaik-mentimun",
+  "nama": "Virus mosaik mentimun",
+  "nama_lain": ["CMV", "mosaik ketimun", "cucumber mosaic"],
+  "nama_ilmiah": "Cucumovirus (Cucumber mosaic virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Cucumovirus (Bromoviridae)",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit", "tomat", "mentimun", "tembakau"],
+  "inang_lain": "Inangnya sangat luas, lebih dari seribu spesies tumbuhan, antara lain labu-labuan, terung-terungan, kacang-kacangan, dan banyak gulma. Gulma gewor (_Commelina_ spp.) di pertanaman cabai di Bali terbukti menjadi inang CMV, dan gamal (_Gliricidia sepium_) yang dipakai sebagai tanaman pembatas juga dapat terinfeksi.",
+  "bagian_diserang": ["daun", "pucuk", "buah"],
+  "fase_rentan": "Tanaman muda di persemaian sampai menjelang berbunga; infeksi dini menyebabkan kerdil dan kehilangan hasil terbesar.",
+  "ringkas": "Virus berinang sangat luas yang ditularkan kutu daun: daun belang mosaik, menyempit atau keriting, tanaman kerdil, dan buah kecil belang. Pada cabai sering bercampur dengan virus lain.",
+  "gejala": [
+    "Daun muda belang mosaik hijau muda dan hijau tua atau kekuningan, kadang disertai lepuh.",
+    "Helai daun menyempit dan mengecil seperti tali (pada tomat dikenal sebagai daun pakis), tepinya keriting.",
+    "Tanaman kerdil dengan ruas memendek; bunga sedikit dan mudah gugur.",
+    "Buah kecil, belang, atau berbintil dan berubah bentuk; pada mentimun buah belang kuning-hijau dan berbintil.",
+    "Pada cabai kadang muncul bercak cincin atau garis cokelat (nekrotik) pada daun dan batang.",
+    "Pada tembakau, daun belang mosaik sehingga hasil dan mutu daun turun."
+  ],
+  "tanda": "Tidak tampak tanda patogen. Kepastian infeksi memerlukan uji serologi (DAS-ELISA) atau RT-PCR.",
+  "bioekologi": "CMV ditularkan oleh banyak jenis kutu daun secara nonpersisten: virus terambil dan berpindah hanya dalam waktu singkat saat kutu mencoba mengisap, sehingga kutu daun bersayap yang singgah sebentar sudah dapat menyebarkan penyakit. Virus juga menular secara mekanis melalui cairan tanaman, tangan, dan alat. Karena inangnya sangat luas, gulma dan tanaman lain di sekitar lahan menjadi sumber virus sepanjang tahun. Di pertanaman cabai Indonesia CMV sering ditemukan bersama _Chilli veinal mottle virus_ (ChiVMV): di Rejang Lebong, Bengkulu, kejadian infeksi tunggal CMV 20–50% dan infeksi campuran CMV dengan ChiVMV juga 20–50%, dengan _Aphis gossypii_ sebagai kutu daun yang dijumpai di lapangan.",
+  "faktor_pemicu": [
+    "Populasi kutu daun bersayap tinggi pada awal pertumbuhan",
+    "Gulma inang di dalam dan sekitar lahan, misalnya gewor (_Commelina_ spp.)",
+    "Penanaman tanaman inang terus-menerus dan bertumpang-tindih dalam satu hamparan",
+    "Bibit dari persemaian terbuka yang sudah tertular",
+    "Varietas peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Semai bibit di bawah sungkup atau rumah kasa rapat agar bibit tidak tertular kutu daun sebelum tanam.",
+      "Bersihkan gulma inang, terutama gewor (_Commelina_ spp.), di dalam dan di sekitar lahan.",
+      "Tanam tanaman pembatas yang tinggi, misalnya jagung, di sekeliling lahan untuk menghalangi kutu daun bersayap; pilih tanaman pembatas yang bukan inang CMV.",
+      "Pilih varietas yang lebih tahan bila tersedia; ketahanan kultivar cabai terhadap CMV berbeda-beda.",
+      "Jangan menanam berdampingan atau bersambung dengan pertanaman inang yang sedang sakit, dan gilir dengan tanaman bukan inang."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu daun seperti kumbang koksi, larva lalat Syrphidae, dan tawon parasitoid dengan menghindari insektisida berspektrum luas.",
+      "Vaksin Carna-5 (RNA satelit CMV yang melemahkan gejala) diuji Balittas pada tembakau cerutu dan menekan perkembangan penyakit sampai sekitar 65%, tetapi belum menjadi anjuran umum."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala sedini mungkin, lalu cuci tangan dan alat dengan sabun sebelum memegang tanaman sehat.",
+      "Pasang mulsa plastik hitam perak untuk mengurangi hinggapnya kutu daun dan perangkap kuning berperekat untuk memantau kutu daun bersayap.",
+      "Pada pembibitan dan rumah kasa, gunakan kasa rapat agar kutu daun tidak masuk."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan. Insektisida kurang efektif mencegah penularan nonpersisten; bila populasi kutu daun tinggi, gunakan insektisida terdaftar untuk tanaman tersebut, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC). Andalkan bibit sehat, sanitasi gulma, dan penghalang fisik.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun, antara lain _Aphis gossypii_ dan _Myzus persicae_ (lebih dari 80 spesies kutu daun dapat menularkan CMV); nonpersisten. Juga menular secara mekanis melalui cairan tanaman.",
+  "status": ["OPT penting cabai, tomat, mentimun, dan tembakau"],
+  "sebaran": "Tersebar luas di sentra cabai, sayuran, dan tembakau Indonesia, antara lain Bengkulu (Rejang Lebong), Bali, dan Jawa.",
+  "terkait": ["kutu-daun-kapas", "kutu-daun-persik", "kutu-daun-kacang", "virus-kuning-keriting", "virus-mosaik-kacang", "mosaik-tembakau"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/hortikultura/tomat/", "/hortikultura/mentimun/", "/perkebunan/tembakau/", "/budidaya/penyakit-tanaman/", "/opt/gejala-dan-diagnosis-opt/"],
+  "catatan": "Gejala mosaik pada cabai juga disebabkan ChiVMV, _Tobacco mosaic virus_, atau infeksi campuran, sedangkan daun keriting kuning umumnya akibat begomovirus yang ditularkan kutu kebul; pada tembakau, gejalanya mirip mosaik akibat _Tobacco mosaic virus_. Pastikan dengan uji laboratorium. Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Cucumovirus CMV_.",
+  "sumber": [
+    { "judul": "Infeksi Cucumber mosaic virus dan Chilli veinal mottle virus pada Cabai di Kabupaten Rejang Lebong, Bengkulu", "penerbit": "M. Sutrawati, Djamilah & A. Kinata — Jurnal Fitopatologi Indonesia 8(4): 110", "tahun": 2012, "url": "https://doi.org/10.14692/jfi.8.4.110" },
+    { "judul": "Deteksi Cucumber Mosaic Virus (CMV) dan Chili Veinal Mottle Virus (ChiVMV) pada Gulma Commelina spp. di Pertanaman Cabai (Capsicum spp.) Melalui Teknik Uji Serologi dan Molekuler", "penerbit": "N.K. Veniari, K.A. Yuliadhi, I.D.N. Nyana & G. Suastika — E-Jurnal Agroekoteknologi Tropika 4(1)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1375685" },
+    { "judul": "Deteksi Molekuler Cucumber Mosaic Virus (CMV) pada Tanaman Gamal (Gliricidia sepium) sebagai Barier pada Pertanaman Cabai", "penerbit": "I.B.G. Pranatayana dkk. — E-Jurnal Agroekoteknologi Tropika 3(3)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1375532" },
+    { "judul": "Ketahanan Beberapa Kultivar Cabai terhadap Cucumber Mosaic Virus dan Chilli Veinal Mottle Virus", "penerbit": "M. Taufik, S.H. Hidayat, S. Sujiprihati, G. Suastika & S.M. Sumar — Jurnal Hama dan Penyakit Tumbuhan Tropika 7(2)", "tahun": 2007, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/481985" },
+    { "judul": "Efektivitas Vaksin Carna-5 (Cucumber Mosaic Virus Associated RNA-5) terhadap Infeksi Cucumber Mosaic Virus (CMV) pada Tanaman Tembakau Cerutu (Nicotiana tabacum L.)", "penerbit": "C. Suhara & T. Yulianti — Buletin Tanaman Tembakau, Serat & Minyak Industri 9(1), Balittas", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/627577" },
+    { "judul": "Cucumovirus CMV (CMV000)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CMV000" }
+  ],
+  "diperbarui": "2026-11-19"
+}

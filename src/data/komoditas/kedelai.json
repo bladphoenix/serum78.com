@@ -1,0 +1,94 @@
+{
+  "slug": "kedelai",
+  "nama": "Kedelai",
+  "nama_latin": "Glycine max (L.) Merr.",
+  "famili": "Fabaceae",
+  "kelompok": "pangan",
+  "kategori": "Kacang-kacangan",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/kedelai/",
+  "ringkas": "Kacang-kacangan sumber protein bahan tahu, tempe, dan kecap; dapat mengikat nitrogen udara lewat bintil akar.",
+  "umur_panen": { "min": 75, "max": 90, "satuan": "hari", "keterangan": "setelah tanam (HST); varietas genjah kurang dari 80 hari" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [23, 30],
+    "ph": [5.8, 7.0],
+    "penyinaran": "Penuh; tanaman hari pendek. Varietas tertentu (seri Dena) dirakit toleran naungan",
+    "drainase": "Baik; tidak tahan genangan, kecuali varietas toleran jenuh air",
+    "tanah_cocok": ["aluvial", "regosol", "grumusol", "latosol", "andosol", "mediteran"],
+    "catatan": "Paling baik di dataran rendah (di bawah ±500 m dpl). Butuh air cukup sekitar 100–200 mm/bulan, terutama saat berbunga dan mengisi polong. Pada tanah masam (pH < 5,5) perlu kapur agar bintil akar terbentuk."
+  },
+  "pola_tanam": [
+    { "id": "baris-40x15", "nama": "Baris 40 × 15 cm (2 biji/lubang)", "tipe": "persegi", "jarak_cm": [40, 15], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "default": true, "keterangan": "Anjuran Balitkabi: lahan sawah 40 × 10–15 cm, lahan kering masam dan pasang surut 40 × 15 cm, 2 biji/lubang" },
+    { "id": "baris-40x10", "nama": "Baris 40 × 10 cm (2 biji/lubang)", "tipe": "persegi", "jarak_cm": [40, 10], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "keterangan": "Batas rapat anjuran Balitkabi untuk lahan sawah; kebutuhan benih lebih banyak" },
+    { "id": "baris-30x20", "nama": "Baris 30 × 20 cm (2 biji/lubang)", "tipe": "persegi", "jarak_cm": [30, 20], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "keterangan": "Alternatif anjuran Balitkabi di lahan kering masam; populasi sama dengan 40 × 15 cm" }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [55, 75],
+    "bobot_1000_butir_g": [90, 180],
+    "daya_tumbuh_min_persen": 85,
+    "keterangan": "Balitkabi: benih kecil–sedang (9–12 g per 100 biji) 55–60 kg/ha, benih besar (14–18 g per 100 biji) 65–75 kg/ha; daya tumbuh minimal 85%. Campur benih dengan inokulan rhizobium sesuai label sebelum tanam, terutama di lahan yang belum pernah ditanami kedelai. Benih kedelai cepat turun daya tumbuhnya bila disimpan lembap."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Balitkabi (Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar, cetakan 2015): lahan sawah kesuburan sedang–rendah tanpa jerami/pupuk kandang — urea 50–75 (kurang subur) atau 25–50 (cukup subur), SP-36 75–100 atau 50–75, KCl 100 kg/ha; dosis per kecamatan lahan sawah ada di Permentan No. 13 Tahun 2022",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [25, 75], "satuan": "kg/ha", "waktu": "Saat tanam, paling lambat 14 HST (starter); bintil akar mencukupi N selanjutnya" },
+      { "pupuk": "sp-36", "dosis": [50, 100], "satuan": "kg/ha", "waktu": "Saat tanam, paling lambat 14 HST" },
+      { "pupuk": "kcl", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "Saat tanam, paling lambat 14 HST" }
+    ],
+    "alternatif": [
+      { "nama": "Sawah + mulsa jerami 5 t/ha (Balitkabi)", "anorganik": [
+        { "pupuk": "urea", "dosis": [25, 50], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [50, 100], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [75, 75], "satuan": "kg/ha" }
+      ] },
+      { "nama": "Sawah + pupuk kandang 2 t/ha (Balitkabi)", "anorganik": [
+        { "pupuk": "urea", "dosis": [25, 25], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [50, 75], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [50, 75], "satuan": "kg/ha" }
+      ] },
+      { "nama": "Lahan kering masam (Balitkabi; + dolomit sesuai Al-dd)", "anorganik": [
+        { "pupuk": "urea", "dosis": [75, 75], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [100, 100], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [100, 100], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [1, 2.5], "satuan": "t/ha", "waktu": "Opsional: 2 t/ha di sawah (dosis anorganik diturunkan, lihat alternatif), 2,5 t/ha di lahan kering masam, 1 t/ha dicampur dolomit di lahan pasang surut" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 1.5], "satuan": "t/ha", "syarat": "lahan kering masam: ½ × Al-dd, umumnya 1–1,5 t/ha, disebar saat olah tanah kedua atau paling lambat 2–7 hari sebelum tanam; dengan pupuk kandang 2,5 t/ha cukup ¼ × Al-dd (500–750 kg/ha)" },
+    "jadwal": [
+      { "waktu": "Sebelum tanam", "rincian": "Dolomit (lahan masam) dan pupuk kandang bila dipakai. Campur benih dengan inokulan rhizobium sesaat sebelum tanam, jangan terkena sinar matahari langsung." },
+      { "waktu": "Saat tanam – 14 HST", "rincian": "Seluruh urea, SP-36, dan KCl dalam larikan 5–7 cm di samping barisan lalu ditutup tanah." },
+      { "waktu": "25–35 HST", "rincian": "Periksa bintil akar: bintil aktif berwarna merah muda di dalam. Bila tanaman pucat dan bintil sedikit, beri urea susulan sedikit menurut anjuran penyuluh." }
+    ],
+    "keterangan": "Pada sawah subur atau bekas padi yang dipupuk dosis tinggi, Balitkabi menyatakan kedelai tidak perlu tambahan pupuk NPK. N berlebihan menghambat pembentukan bintil akar."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap tetapi tidak tergenang; di sawah sesudah padi buat saluran drainase setiap 3–4 m.",
+    "kritis": "Umur 15–21 hari, saat berbunga (25–35 hari), dan pengisian polong (55–70 hari) menurut Balitkabi; kekeringan saat pengisian polong membuat polong hampa dan biji kecil."
+  },
+  "hasil": { "potensi": [2, 3], "satuan": "t/ha", "bentuk": "biji kering" },
+  "opt_utama": {
+    "hama": ["Lalat kacang", "Ulat grayak", "Penggerek polong", "Kepik pengisap polong", "Kutu kebul"],
+    "penyakit": ["Karat daun", "Virus mosaik", "Busuk akar dan rebah kecambah", "Antraknosa"]
+  },
+  "varietas": [
+    { "nama": "Anjasmoro", "keterangan": "Biji besar (±16 g per 100 biji); 82–92 hari; potensi 3,7 t/ha; tahan rebah, agak tahan karat daun, polong tidak mudah pecah" },
+    { "nama": "Grobogan", "keterangan": "Biji besar (±18 g per 100 biji); genjah ±76 hari; potensi 3,4 t/ha; sesuai lahan kering awal musim hujan" },
+    { "nama": "Dega 1", "keterangan": "Genjah dan berbiji besar" },
+    { "nama": "Dena 1", "keterangan": "Toleran naungan 50%; 71–85 hari; potensi 2,9 t/ha; untuk tumpang sari atau lahan di bawah tegakan" },
+    { "nama": "Detam 1", "keterangan": "Kedelai hitam untuk kecap; ±84 hari; potensi 3,5 t/ha; protein tinggi, agak tahan pengisap polong" },
+    { "nama": "Deja 1", "keterangan": "Toleran kondisi jenuh air" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar (cetakan kesembilan)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Balitbangtan", "tahun": 2015, "url": "https://kikp-pertanian.id/brmptanpangan/uploaded_files/temporary/DigitalCollection/MmE0MTAwNmYzMjYyMmViYWQxZWQ5MDk4NmQ4YWMwYWIwMzMxMmQ4Mw==.pdf" },
+    { "judul": "Petunjuk teknis budidaya kedelai dan deskripsi varietas unggul kedelai", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 13 Tahun 2022 tentang Penggunaan Dosis Pupuk N, P, K untuk Padi, Jagung, dan Kedelai pada Lahan Sawah", "penerbit": "Kementerian Pertanian", "tahun": 2022, "url": "https://peraturan.go.id/files/bn745-2022.pdf" },
+    { "judul": "Pengelolaan tanaman terpadu kedelai", "penerbit": "Badan Penelitian dan Pengembangan Pertanian, Kementerian Pertanian" },
+    { "judul": "Pengembangan varietas tahan naungan untuk mendukung peningkatan produksi tanaman pangan (kedelai Dena 1 dan Dena 2)", "penerbit": "Politeknik Negeri Lampung", "tahun": 2020, "url": "https://jurnal.polinela.ac.id/index.php/jps/article/view/1601" }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "cendana",
+  "nama": "Cendana",
+  "nama_latin": "Santalum album L.",
+  "famili": "Santalaceae",
+  "nama_lain": ["sandalwood (Inggris)", "chandan (India)"],
+  "ringkas": "Pohon semiparasit akar penghasil kayu teras dan minyak wangi bernilai tinggi; tumbuh di daerah bermusim kemarau panjang seperti Timor dan Sumba dan memerlukan tanaman inang.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "curah_hujan_mm_th": [600, 2000],
+    "tanah_cocok": ["litosol", "laterit", "grumusol", "mediteran"],
+    "catatan": "Curah hujan optimum 850–1.350 mm/tahun dengan musim kemarau tegas dan musim hujan pendek 2–3 bulan; curah hujan sampai 2.500 mm hanya dapat ditoleransi di tanah yang sangat porous. Kayu teras terbaik dari ketinggian 600–900 m dpl. Di Timor dan Sumba kini umumnya tumbuh di tanah dangkal berbatu dan juga di tanah laterit, sementara sebagian besar tanahnya liat berat asal endapan laut; tidak tahan tanah bergaram dan tanah yang sangat berkapur."
+  },
+  "jarak_tanam": [
+    { "id": "4x2.5", "nama": "4 × 2,5 m", "tipe": "persegi", "jarak_m": [4, 2.5], "default": true, "keterangan": "Jarak lapangan yang dicatat PROSEA; ditanam bersama tanaman inang" }
+  ],
+  "riap": {
+    "nilai": [0.5, 1],
+    "satuan": "cm/tahun (riap diameter)",
+    "keterangan": "Kayu teras mulai terbentuk sekitar umur 10 tahun pada diameter ±7,5 cm (data India), meningkat sekitar umur 20 tahun, dan maksimum pada umur 30–60 tahun dengan diameter 40–75 cm. Satu pohon umumnya menghasilkan 75–150 kg kayu teras."
+  },
+  "kayu": {
+    "berat_jenis": [0.9, 1.14],
+    "kelas_kuat": "I",
+    "keterangan": "Berat jenis 0,90–1,14; kelas kuat diturunkan dari berat jenis. Kayu teras tahan rayap. Kadar minyak: akar sampai 10%, batang 4–8%, cabang 2–4%; rata-rata dari potongan batang dan akar bermutu 4,5–6,25%.",
+    "kegunaan": ["ukiran dan patung", "dupa dan setanggi", "bahan penyulingan minyak cendana"]
+  },
+  "benih": {
+    "butir_per_kg": [5000, 8000],
+    "keterangan": "Benih dari buah merah yang masak fisiologis berkecambah ±80%; benih dari buah hitam dorman dan berkecambah tidak serempak; di lapangan hanya 30–40% benih yang berkecambah. Perkecambahan dirangsang cahaya."
+  },
+  "kegunaan": [
+    "Minyak cendana untuk parfum dan aromaterapi",
+    "Dupa, setanggi, dan keperluan upacara",
+    "Ukiran dan kerajinan",
+    "Penahan angin dan tanaman hias dalam agroforestri"
+  ],
+  "perbanyakan": "Benih ditabur bersama benih tanaman inang primer di persemaian; bibit dipindah pada umur ±1 tahun (tinggi 25–30 cm) dengan naungan sekitar 50%. Di lapangan, tanaman inang sekunder ditanam lebih dahulu; penaburan langsung ±5 benih per lubang di dekat inang setelah hujan pertama.",
+  "hama_penyakit": [
+    "Penyakit spike (fitoplasma, dahulu disebut organisme mirip mikoplasma, yang ditularkan serangga), ancaman terberat di India",
+    "Penyakit puru daun (konmeo) yang sesekali muncul di Indonesia",
+    "Penggerek Zeuzera coffeae (hama minor)"
+  ],
+  "halaman": "/kehutanan/cendana/",
+  "sumber": [
+    { "judul": "Santalum album (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Santalum_album_(PROSEA)" },
+    { "judul": "Peraturan Konstruksi Kayu Indonesia NI-5 (PKKI 1961)", "penerbit": "Departemen Pekerjaan Umum", "tahun": 1961 },
+    { "judul": "Species+: Santalum album (tidak tercantum dalam apendiks CITES)", "penerbit": "UNEP-WCMC dan Sekretariat CITES", "url": "https://speciesplus.net/api/v1/taxon_concepts/107394.json" }
+  ]
+}

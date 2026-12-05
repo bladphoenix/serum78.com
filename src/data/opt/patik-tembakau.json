@@ -1,0 +1,61 @@
+{
+  "slug": "patik-tembakau",
+  "nama": "Bercak daun patik",
+  "nama_lain": ["patik", "penyakit patik", "frogeye leaf spot", "frog-eye"],
+  "nama_ilmiah": "Cercospora nicotianae",
+  "penulis_takson": "Ellis & Everh.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["tembakau"],
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Daun bawah dan daun tua menjelang panen; tembakau cerutu paling dirugikan karena daun pembungkusnya harus bebas bercak.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak kecil bulat berpusat putih seperti mata katak pada daun tembakau; walau kecil, bercak patik sangat menurunkan mutu, terutama daun pembungkus cerutu.",
+  "gejala": [
+    "Bercak kecil bulat berwarna cokelat dengan pusat putih kelabu seperti mata katak, sering dibatasi tepi cokelat tua.",
+    "Bercak umumnya muncul lebih dulu pada daun bawah yang lebih tua, lalu pada daun di atasnya.",
+    "Pada serangan berat bercak bersatu, jaringan mengering, dan daun mudah sobek.",
+    "Gejala dapat terus berkembang cepat selama penyimpanan daun, sehingga mutu dan harga daun turun."
+  ],
+  "tanda": "Dalam keadaan lembap, pusat bercak ditumbuhi lapisan kelabu berisi konidiofor dan konidium jamur.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman tembakau yang sakit. Konidium dipencarkan angin dan percikan air; kecepatan angin dan kelembapan udara memengaruhi pemencarannya. Epidemi patik sangat dipengaruhi cuaca, sehingga pengaturan waktu tanam menjadi salah satu strategi untuk menghasilkan daun pembungkus cerutu yang bermutu. Daun pembungkus cerutu harus bebas bercak dan lubang, berwarna rata, berukuran seragam, tipis, dan elastis, sehingga bercak kecil pun menurunkan nilainya.",
+  "faktor_pemicu": [
+    "Cuaca lembap dan sering hujan",
+    "Angin yang memencarkan konidium",
+    "Pertanaman rapat sehingga daun bawah lama lembap",
+    "Sisa tanaman sakit tertinggal di lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Atur waktu tanam agar masa pertumbuhan daun tidak bertepatan dengan periode cuaca yang paling mendukung patik.",
+      "Gunakan jarak tanam yang cukup agar pertanaman tidak terlalu lembap.",
+      "Musnahkan sisa tanaman tembakau setelah panen dan lakukan pergiliran tanaman.",
+      "Pupuk berimbang sesuai anjuran."
+    ],
+    "hayati": [
+      "Bakteri _Pseudomonas_ kelompok pendar fluor menunjukkan kemampuan menekan jamur patik melalui antibiosis dan peningkatan ketahanan tanaman pada percobaan rumah kaca; penggunaannya di lapangan perlu mengikuti anjuran petugas."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan daun bawah yang bergejala agar sumber spora berkurang."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipakai bila cuaca sangat mendukung penyakit dan mutu daun harus dijaga. Pakai fungisida yang terdaftar untuk bercak daun pada tembakau, ikuti dosis pada label, dan patuhi batas waktu sebelum panen agar residu pada daun tidak melampaui batas.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting tembakau"],
+  "sebaran": "Sentra tembakau cerutu Deli (sekitar Medan, Sumatra Utara), Vorstenlanden (Klaten, Surakarta, dan Yogyakarta), dan Besuki (Jember, Jawa Timur), serta pertanaman tembakau lain.",
+  "terkait": ["lanas", "mosaik-tembakau", "layu-bakteri", "bercak-daun-kopi", "bercak-daun-cabai"],
+  "halaman_terkait": ["/perkebunan/tembakau/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Sebagian pakar taksonomi memasukkan _Cercospora nicotianae_ ke dalam kompleks _Cercospora apii_ dalam arti luas, tetapi nama _C. nicotianae_ masih umum dipakai untuk penyebab patik.",
+  "sumber": [
+    { "judul": "Cuaca dan Kaitannya dengan Epidemi Penyakit Patik (Cercospora nicotianae) pada Tembakau: Salah Satu Strategi Menentukan Waktu Tanam Tembakau Cerutu", "penerbit": "Jurnal Pertanian Tropik 3(3), Universitas Sumatera Utara (A.R. Tantawi)", "tahun": 2016, "url": "https://doi.org/10.32734/jpt.v3i3.2979" },
+    { "judul": "Hubungan Kecepatan Angin dan Kelembaban Udara terhadap Pemencaran Konidium Cercospora nicotianae pada Tembakau", "penerbit": "Agritrop 26(4) (A.R. Tantawi)", "tahun": 2007, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1341674" },
+    { "judul": "Pengendalian Penyakit Patik (Cercospora nicotianae) pada Tembakau Na Oogst secara In-Vivo dengan Ekstrak Daun Gulma Kipahit (Tithonia diversifolia)", "penerbit": "Berkala Ilmiah Pertanian 1(2), Universitas Jember (A.R. Apriyadi, W.S. Wahyuni, V. Supartini)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1023882" },
+    { "judul": "Aktivitas Pseudomonas Pendar Fluor dalam Mengendalikan Penyebab Penyakit Patik (Cercospora nicotianae) pada Tembakau", "penerbit": "Jurnal Pengendalian Hayati 1(2), Universitas Jember (H.S. Addy)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1379135" },
+    { "judul": "Cercospora nicotianae (frog-eye leaf spot of tobacco)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.12251" }
+  ],
+  "diperbarui": "2026-11-19"
+}

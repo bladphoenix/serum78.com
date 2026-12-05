@@ -1,0 +1,90 @@
+<!--meta
+{
+  "title": "Kalkulator Intensitas Serangan Hama dan Penyakit Tanaman (OPT)",
+  "summary": "Hitung intensitas serangan OPT dari hasil pengamatan: kerusakan mutlak (unit terserang dibagi unit diamati) atau tidak mutlak berdasarkan skor 0–4 dan 0–5, lengkap dengan kategori ringan, sedang, berat, dan puso.",
+  "group": "Hama & Penyakit",
+  "order": 1,
+  "tags": ["intensitas serangan", "kerusakan mutlak", "kerusakan tidak mutlak", "skor kerusakan", "keparahan penyakit", "persentase serangan", "pengamatan OPT", "kategori serangan", "puso", "hama", "penyakit tanaman"],
+  "updated": "2026-11-19",
+  "related": ["/opt/", "/budidaya/pengendalian-hama-terpadu/", "/riset/pengamatan-pertumbuhan-tanaman/", "/kalkulator/larutan-semprot/"],
+  "sources": [
+    { "title": "Petunjuk Teknis Pengamatan dan Pelaporan Organisme Pengganggu Tumbuhan dan Dampak Perubahan Iklim (OPT-DPI)", "publisher": "Direktorat Perlindungan Tanaman Pangan, Direktorat Jenderal Tanaman Pangan, Kementerian Pertanian", "year": 2018, "note": "Kriteria intensitas serangan: ringan ≤ 25%, sedang > 25–50%, berat > 50–85%, puso > 85%" },
+    { "title": "Intensitas Serangan dan Fluktuasi Populasi Wereng Batang Coklat Nilaparvata lugens dengan Beberapa Teknik Pengendalian pada Tanaman Padi (Raihan, Afifah, Purnomo & Irfan)", "publisher": "AGRICA: Journal of Sustainable Dryland Agriculture 16(2): 164–172", "year": 2023, "url": "https://doi.org/10.37478/agr.v16i2.3038", "note": "Tabel 1 mereproduksi kriteria penilaian intensitas serangan dari Direktorat Perlindungan Tanaman Pangan (2018)" },
+    { "title": "Methods for estimating losses caused by diseases in fungicide experiments (Townsend, G.R. & Heuberger, J.W.)", "publisher": "The Plant Disease Reporter 27: 340–343", "year": 1943, "note": "Rumus intensitas berdasarkan skor kerusakan: Σ(n × v) ÷ (Z × N) × 100%" }
+  ]
+}
+-->
+<p>Intensitas serangan menyatakan seberapa berat organisme pengganggu tanaman (OPT) — hama atau penyakit — merusak pertanaman, dalam persen. Angka ini dipakai petugas pengamat untuk laporan berkala, dan oleh petani atau peneliti untuk membandingkan petak, varietas, atau cara pengendalian dari waktu ke waktu. Kalkulator ini menghitung kerusakan mutlak maupun tidak mutlak beserta kategori serangannya.</p>
+
+<div data-widget="kalkulator" data-kalkulator="intensitas-serangan">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah untuk menghitung secara manual.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih jenis kerusakan. <strong>Mutlak</strong> dipakai bila unit yang terserang rusak seluruhnya atau dianggap rusak seluruhnya, misalnya tanaman layu atau mati, rumpun padi bergejala sundep atau beluk, dan buah busuk. <strong>Tidak mutlak</strong> dipakai bila kerusakan bertingkat, misalnya bercak atau lubang pada daun, yang dinilai dengan skor.</li>
+  <li>Pilih unit yang diamati: tanaman, rumpun, batang, daun, buah, dan sebagainya.</li>
+  <li>Untuk kerusakan mutlak, isi jumlah unit yang diamati (N) dan jumlah unit yang terserang (n).</li>
+  <li>Untuk kerusakan tidak mutlak, pilih skala skor 0–4 atau 0–5, lalu isi jumlah unit pada setiap skor. Skor 0 berarti sehat dan skor tertinggi berarti kerusakan terberat; batas tiap skor mengikuti pedoman pengamatan OPT yang Anda pakai.</li>
+  <li>Ambil unit contoh menyebar di seluruh petak sesuai pedoman pengamatan, dan catat hasil tiap pengamatan agar perkembangan serangan dapat dibandingkan.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Kerusakan mutlak:
+  I = n ÷ N × 100%
+  n = jumlah unit terserang, N = jumlah unit yang diamati
+
+Kerusakan tidak mutlak (skor):
+  I = Σ(nᵢ × vᵢ) ÷ (Z × N) × 100%
+  nᵢ = jumlah unit dengan skor vᵢ
+  vᵢ = nilai skor (0, 1, 2, … Z)
+  Z  = skor tertinggi pada skala (4 atau 5)
+  N  = jumlah seluruh unit yang diamati = Σnᵢ</div>
+<p>Pada kerusakan tidak mutlak, satu daun yang rusak berat dihitung lebih besar daripada satu daun dengan bercak kecil. Karena itu intensitasnya selalu sama dengan atau lebih kecil daripada persentase unit yang bergejala (skor 1 ke atas), yang juga ditampilkan kalkulator.</p>
+<table>
+  <caption>Kriteria intensitas serangan (Direktorat Perlindungan Tanaman Pangan, 2018)</caption>
+  <thead><tr><th scope="col">Kategori</th><th scope="col">Intensitas serangan (I)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Ringan</th><td>≤ 25%</td></tr>
+    <tr><th scope="row">Sedang</th><td>&gt; 25–50%</td></tr>
+    <tr><th scope="row">Berat</th><td>&gt; 50–85%</td></tr>
+    <tr><th scope="row">Puso</th><td>&gt; 85%</td></tr>
+  </tbody>
+</table>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator untuk kerusakan mutlak: dari 50 tanaman cabai yang diamati, 8 tanaman layu.</p>
+<div class="formula">I = 8 ÷ 50 × 100% = 16% → kategori Ringan (≤ 25%)
+Tanaman tidak terserang = 50 − 8 = 42 tanaman</div>
+<p>Untuk kerusakan tidak mutlak (pilih <em>Tidak mutlak</em>, skala 0–4), 25 tanaman dinilai keparahan gejala daunnya dengan sebaran skor berikut.</p>
+<table>
+  <caption>Contoh pengamatan skor kerusakan (skala 0–4)</caption>
+  <thead><tr><th scope="col">Skor (v)</th><th scope="col" class="num">Jumlah tanaman (n)</th><th scope="col" class="num">n × v</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">0</th><td class="num">5</td><td class="num">0</td></tr>
+    <tr><th scope="row">1</th><td class="num">6</td><td class="num">6</td></tr>
+    <tr><th scope="row">2</th><td class="num">7</td><td class="num">14</td></tr>
+    <tr><th scope="row">3</th><td class="num">4</td><td class="num">12</td></tr>
+    <tr><th scope="row">4</th><td class="num">3</td><td class="num">12</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Jumlah</th><td class="num">25</td><td class="num">44</td></tr></tfoot>
+</table>
+<div class="formula">I = 44 ÷ (4 × 25) × 100% = 44 ÷ 100 × 100% = 44% → kategori Sedang (&gt; 25–50%)
+Tanaman bergejala (skor ≥ 1) = 20 dari 25 = 80%</div>
+<p>Contoh kedua memperlihatkan bedanya: 80% tanaman bergejala, tetapi karena sebagian besar gejalanya ringan sampai sedang, intensitas serangannya 44%.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Kriteria kategori di atas berasal dari petunjuk teknis pengamatan OPT tanaman pangan. Untuk hortikultura, perkebunan, atau kehutanan, pakai kriteria pedoman komoditas itu bila ada.</li>
+  <li>Kategori serangan bukan ambang pengendalian. Keputusan mengendalikan memakai ambang ekonomi atau ambang pengendalian masing-masing OPT, yang dinyatakan dalam kepadatan hama (misalnya ekor per rumpun) atau persentase kerusakan tertentu. Ambang tiap OPT, bila tersedia, tercantum di halamannya dalam <a href="/opt/">basis data OPT</a>.</li>
+  <li>Hasil dari sedikit unit contoh kurang mewakili petak. Ikuti jumlah dan pola pengambilan contoh dalam pedoman, dan ulangi pengamatan secara berkala, misalnya mingguan, untuk melihat perkembangan serangan.</li>
+  <li>Skala skor (0–4, 0–5, atau 0–9 seperti pada sistem evaluasi baku IRRI untuk padi) harus ditetapkan sebelum pengamatan dan dipakai sama untuk semua petak dan waktu pengamatan. Penjelasan cara mengamati ada di <a href="/riset/pengamatan-pertumbuhan-tanaman/">pengamatan pertumbuhan tanaman</a>.</li>
+  <li>Bila pengendalian dengan pestisida diperlukan, utamakan prinsip <a href="/budidaya/pengendalian-hama-terpadu/">pengendalian hama terpadu</a> dan pakai pestisida terdaftar sesuai label; takaran larutannya dapat dihitung dengan <a href="/kalkulator/larutan-semprot/">kalkulator larutan semprot</a>.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/opt/">Hama, penyakit &amp; gulma (OPT)</a></li>
+  <li><a class="chip" href="/budidaya/pengendalian-hama-terpadu/">Pengendalian hama terpadu</a></li>
+  <li><a class="chip" href="/kalkulator/larutan-semprot/">Kalkulator larutan semprot</a></li>
+</ul>

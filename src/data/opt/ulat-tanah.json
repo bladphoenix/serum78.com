@@ -1,0 +1,72 @@
+{
+  "slug": "ulat-tanah",
+  "nama": "Ulat tanah",
+  "nama_lain": ["black cutworm", "greasy cutworm"],
+  "nama_ilmiah": "Agrotis ipsilon",
+  "penulis_takson": "(Hufnagel, 1766)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Noctuidae",
+  "tanaman_inang": ["kentang", "kubis", "wortel", "bawang-merah", "jagung", "tembakau"],
+  "inang_lain": "Sangat polifag: seledri, lobak, bit gula, bunga matahari, serta rumput dan gulma yang juga menjadi tempat bertelur.",
+  "bagian_diserang": ["pangkal batang", "batang bibit", "daun muda"],
+  "fase_rentan": "Bibit dan tanaman muda pada minggu-minggu pertama setelah tanam atau pindah tanam; pada jagung terutama fase 1–4 daun.",
+  "ringkas": "Ulat gelap berminyak yang bersembunyi di tanah pada siang hari dan pada malam hari memotong pangkal batang bibit dan tanaman muda, sehingga tanaman rebah dan mati, biasanya berkelompok dalam petak.",
+  "gejala": [
+    "Bibit atau tanaman muda terpotong di pangkal batang dekat permukaan tanah dan rebah; kerusakan terjadi pada malam hari.",
+    "Pada tanah kering ulat menggerogoti batang di bawah permukaan tanah sehingga tanaman layu lalu mati.",
+    "Bagian tanaman yang terpotong kadang ditarik ke dalam lubang di tanah.",
+    "Ulat muda membuat lubang-lubang kecil pada daun sebelum turun ke tanah.",
+    "Kerusakan biasanya berkelompok dalam petak; di lahan yang terserang kehilangan tanaman dapat mencapai 20–80%."
+  ],
+  "tanda": "Ulat kelabu gelap sampai hitam kecokelatan, kulitnya tampak berminyak, panjang dewasa sampai 45 mm, dan melingkar seperti huruf C bila diganggu; pada siang hari bersembunyi di dalam tanah atau di bawah sisa tanaman dekat pangkal tanaman yang rusak. Ngengat cokelat dengan rentang sayap 40–55 mm, aktif pada malam hari.",
+  "bioekologi": "Telur putih berbentuk kubah berdiameter sekitar 0,5 mm diletakkan dalam kelompok berisi 30 butir atau lebih pada tanaman inang, rumput, gulma, dan sisa tanaman. Ulat berganti kulit 5–6 kali; ulat muda makan daun, sedangkan ulat besar hidup di dalam tanah dan keluar pada malam hari. Kepompong dibentuk di dalam tanah. Ngengat penerbang kuat dan dapat bermigrasi jauh terbawa angin. Serangan lebih berat di lahan bergulma, di bagian lahan yang basah, dan di lahan bekas padang rumput atau yang sebelumnya terserang.",
+  "faktor_pemicu": [
+    "Gulma dan rumput di lahan sebelum tanam, tempat ngengat bertelur",
+    "Pengolahan tanah yang kurang sempurna",
+    "Bagian lahan yang basah atau drainasenya buruk",
+    "Lahan dengan riwayat serangan ulat tanah atau bekas padang rumput"
+  ],
+  "ambang": {
+    "teks": "Periksa pertanaman setiap minggu, terutama jagung pada fase 1–4 daun. Pertimbangkan insektisida bila sekitar 5% tanaman rusak dan ulat masih ditemukan (kira-kira satu ulat setiap 3–4 tanaman).",
+    "sumber": "Pacific Pests, Pathogens, Weeds & Pesticides, lembar fakta Black cutworm (ACIAR–Lucidcentral, 2023)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Olah tanah dengan sempurna dan bersihkan gulma beberapa waktu sebelum tanam agar telur dan ulat kehilangan makanan.",
+      "Perbaiki drainase lahan dan musnahkan sisa tanaman setelah panen.",
+      "Hindari menanam tanaman rentan di lahan yang baru dibuka dari padang rumput atau yang berulang kali terserang.",
+      "Periksa barisan tanaman muda setiap pagi selama minggu-minggu pertama setelah tanam."
+    ],
+    "hayati": [
+      "Lestarikan tawon parasitoid dan kumbang predator; tanaman berbunga di sekitar lahan membantu menarik parasitoid.",
+      "Mimba efektif terhadap ulat muda.",
+      "_Bacillus thuringiensis_ kurang efektif terhadap ulat tanah karena ulat besar makan di dalam tanah."
+    ],
+    "mekanis_fisik": [
+      "Cari dan pungut ulat di sekitar tanaman yang terpotong pada pagi hari dengan menggali tanah di dekatnya.",
+      "Lindungi pangkal batang bibit dengan gelang dari kertas timah atau plastik, atau tutup bedengan dengan jaring atau kain penutup.",
+      "Pasang perangkap ngengat berisi campuran gula, air, dan cuka (6:10:3) setinggi sekitar 1,5 m untuk memantau kedatangan ngengat."
+    ],
+    "kimia": {
+      "catatan": "Bila ambang terlampaui, gunakan umpan atau insektisida yang terdaftar untuk ulat tanah pada tanaman tersebut, aplikasikan di sekitar pangkal tanaman pada sore hari, dan ikuti dosis serta batas waktu sebelum panen di label. Banyak insektisida yang umum dipakai ikut membunuh musuh alami, jadi batasi penggunaannya pada petak yang benar-benar terserang.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Tawon parasitoid (Hymenoptera)",
+    "Kumbang predator (Carabidae)"
+  ],
+  "status": ["OPT penting tanaman muda sayuran dataran tinggi, jagung, dan tembakau"],
+  "sebaran": "Kosmopolitan; di Indonesia terdapat di sentra sayuran dataran tinggi maupun dataran rendah serta di pertanaman jagung dan tembakau.",
+  "terkait": ["ulat-grayak", "ulat-bawang", "uret"],
+  "halaman_terkait": ["/hortikultura/wortel/", "/hortikultura/kubis/", "/hortikultura/kentang/", "/pangan/jagung/", "/budidaya/pengolahan-tanah/"],
+  "catatan": "Selain inang di atas, ulat tanah juga merusak bibit tomat, cabai, kacang-kacangan, labu-labuan, dan selada. Gejala tanaman terpotong di pangkal mirip serangan uret atau orong-orong; pastikan dengan menggali tanah di sekitar tanaman yang rebah.",
+  "sumber": [
+    { "judul": "Black cutworm (lembar fakta no. 297)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/black_cutworm_297.htm" },
+    { "judul": "Agrotis ipsilon (AGROYP)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/AGROYP" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

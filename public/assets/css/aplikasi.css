@@ -1,0 +1,278 @@
+/* =====================================================================
+   Serum78 — gaya tambahan aplikasi pendataan (melengkapi app.css).
+   Tanpa gaya sebaris (CSP style-src 'self'); memakai token warna app.css.
+   ===================================================================== */
+
+/* ---------- Tata letak ---------- */
+/* app.css: `.app-layout { padding: 1.25rem 0 3rem }` menimpa padding samping `.wrap`; kembalikan gutter. */
+.wrap.app-layout { padding-left: 16px; padding-right: 16px; }
+@media (min-width: 720px) { .wrap.app-layout { padding-left: 24px; padding-right: 24px; } }
+
+/* ---------- Daftar ringkas (dasbor) ---------- */
+.daftar-ringkas { list-style: none; padding: 0; margin: 0 0 .75rem; }
+.daftar-ringkas li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem .75rem; padding: .6rem 0; margin: 0; border-bottom: 1px solid var(--c-border); }
+.daftar-ringkas li:last-child { border-bottom: 0; }
+.daftar-ringkas .utama { flex: 1 1 11rem; min-width: 0; }
+.daftar-ringkas .utama > a, .daftar-ringkas .utama > strong { font-weight: 650; }
+.daftar-ringkas .sub { display: block; font-size: .85rem; color: var(--c-muted); line-height: 1.35; }
+.daftar-ringkas .kanan { flex: none; margin-left: auto; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* ---------- Menu aplikasi ---------- */
+.app-nav .nav-siapa { margin: .15rem .35rem .45rem; font-size: .88rem; }
+.app-nav .user-pill { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.app-nav a, .app-nav .nav-tombol { min-height: 44px; }
+.app-nav form { margin: 0; }
+.app-nav .nav-tombol {
+  display: flex; align-items: center; gap: .5rem; width: 100%; padding: .55rem .7rem; border: 0; border-radius: var(--radius-sm);
+  background: none; color: var(--c-text); font: inherit; font-weight: 600; font-size: .94rem; cursor: pointer; text-align: left;
+}
+.app-nav .nav-tombol:hover { background: var(--c-danger-soft); color: var(--c-danger); }
+@media (max-width: 959px) {
+  .app-nav { padding: .35rem; }
+  .app-nav .nav-siapa { display: none; }
+  .app-nav ul { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .app-nav li { flex: none; }
+  .app-nav a, .app-nav .nav-tombol { white-space: nowrap; }
+}
+
+/* ---------- Kepala halaman & umum ---------- */
+.app-main .app-toolbar h1 { margin-bottom: 0; }
+.app-main > .lead { margin-top: -.35rem; }
+.app-main h2 { margin-top: 1.8rem; }
+.app-main section > h2:first-child, .app-main .section-title h2 { margin-top: 1.8rem; }
+.app-main .section-title { margin-bottom: .6rem; }
+.h-kecil { font-size: 1.05rem; margin: 0 0 .6rem !important; }
+.wajib { color: var(--c-danger); font-weight: 700; }
+.tengah { justify-content: center; }
+.empty .btn-row { margin-top: .75rem; }
+.aksi-cepat { margin: 0 0 1.25rem; }
+.catatan-teks { margin: 1rem 0; }
+.catatan-teks p { white-space: pre-line; margin: 0; }
+.lompat { margin: 1.25rem 0 0; }
+.app-hero { padding: .25rem 0 .5rem; }
+.app-hero .lead { margin-bottom: 1rem; }
+.lencana-baris { display: inline-flex; flex-wrap: wrap; gap: .25rem; }
+fieldset > .form-grid { margin-top: .35rem; }
+/* Isian + satuan: angka mengisi ruang, pemilih satuan tidak melebar mengikuti opsi terpanjang. */
+.input-unit > input { flex: 1 1 auto; min-width: 0; }
+.input-unit > select { max-width: 9.5rem; }
+fieldset { background: var(--c-surface); }
+.form-actions .btn-ghost { margin-left: auto; }
+@media (max-width: 520px) { .form-actions .btn { flex: 1 1 100%; } .form-actions .btn-ghost { margin-left: 0; } }
+@media (pointer: coarse) {
+  .app-main .btn-sm { min-height: 44px; }
+  .app-main .lompat .chip { min-height: 44px; padding-left: .9rem; padding-right: .9rem; }
+}
+
+/* ---------- Kotak masuk/daftar ---------- */
+.auth-box form { margin-bottom: 1.1rem; }
+
+/* ---------- Kotak statistik ---------- */
+/* Nilai rupiah panjang (Rp12.165.000) tidak boleh terpotong di dua kolom ponsel. */
+.app-main .stat-value { font-size: clamp(1.05rem, 4.2vw + .1rem, 1.55rem); overflow-wrap: normal; word-break: keep-all; }
+
+/* ---------- Tabel data ---------- */
+.data-table td, .data-table th { vertical-align: middle; }
+@media (max-width: 640px) { .data-table td.num, .data-table th.num { white-space: normal; } }
+.data-table th .small, .data-table th .muted { font-weight: 400; }
+.data-table td .actions .btn-sm { min-width: 4.5rem; }
+.data-table caption { white-space: normal; }
+/* Tabel modul Data Petani (7–9 kolom di kolom isi bermenu): judul kolom & nilai boleh terlipat dan tombol aksi
+   ditumpuk, agar semua kolom — termasuk Ubah/Hapus di tabel lahan — terlihat tanpa menggulir tabel di desktop. */
+@media (min-width: 641px) {
+  .tabel-petani thead th, .tabel-petani td.num { white-space: normal; }
+  .tabel-petani .tak-putus { white-space: nowrap; }
+  .tabel-petani td .actions { flex-direction: column; align-items: stretch; }
+  .tabel-petani td .actions .btn-sm { min-width: 0; text-align: center; }
+}
+@media (min-width: 641px) and (max-width: 1100px) { .tabel-petani th, .tabel-petani td { padding-left: .5rem; padding-right: .5rem; } }
+
+/* Wadah gulir tabel menjadi blok penampung: teks .visually-hidden (position: absolute) di sel yang tergulir keluar
+   tidak lolos dari overflow wadah dan tidak membuat halaman bergulir mendatar. */
+.table-wrap-responsif { position: relative; }
+
+/* Tabel responsif: di layar sempit tiap baris menjadi kartu; label kolom dari atribut data-label. */
+@media (max-width: 640px) {
+  .table-wrap-responsif { border: 0; background: none; overflow: visible; }
+  .tabel-responsif thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .tabel-responsif, .tabel-responsif tbody, .tabel-responsif tfoot, .tabel-responsif tr { display: block; width: 100%; }
+  .tabel-responsif caption { display: block; border: 1px solid var(--c-border); border-radius: var(--radius-sm); margin-bottom: .5rem; }
+  .tabel-responsif tr { border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface); margin: 0 0 .6rem; padding: .35rem .8rem; }
+  .tabel-responsif tbody tr:nth-child(even) > * { background: none; }
+  .tabel-responsif td, .tabel-responsif tbody th { display: flex; justify-content: space-between; align-items: baseline; gap: .35rem 1rem; padding: .32rem 0; border: 0; text-align: right; white-space: normal; }
+  .tabel-responsif td + td, .tabel-responsif th + td { border-top: 1px dashed var(--c-border); }
+  .tabel-responsif td::before { content: attr(data-label); flex: none; max-width: 48%; text-align: left; font-weight: 650; font-size: .85rem; color: var(--c-muted); }
+  .tabel-responsif td[data-label=""]::before { content: none; }
+  .tabel-responsif td[data-label=""] { justify-content: flex-end; }
+  .tabel-responsif tbody tr > :first-child, .tabel-responsif tfoot tr > :first-child { display: block; text-align: left; font-weight: 700; font-size: 1rem; }
+  .tabel-responsif tr > td:first-child::before { content: none; }
+  .tabel-responsif tfoot tr { background: var(--c-surface-2); }
+  .tabel-responsif tfoot td { background: none; border-top: 0; }
+  .tabel-responsif tfoot td:empty { display: none; }
+  .tabel-responsif td:empty { display: none; }
+  .tabel-responsif td .actions { justify-content: flex-end; }
+  .tabel-responsif td > .sel { min-width: 0; }
+}
+
+/* ---------- Saringan & form sebaris ---------- */
+.filter-bar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: flex-end; margin: 0 0 1rem; }
+.filter-bar .field { flex: 0 1 260px; min-width: 160px; }
+@media (max-width: 520px) { .filter-bar .field { flex: 1 1 100%; } }
+.filter-bar .field-tombol { flex: 0 0 auto; }
+.form-status, .form-inline { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .25rem 0 1rem; }
+.form-status select, .form-inline select { width: auto; min-width: 10rem; }
+.admin-aksi { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; }
+.admin-aksi form { margin: 0; }
+
+/* ---------- Pratinjau (aplikasi.js) ---------- */
+.pratinjau-musim, .pratinjau-panen { margin-top: 1rem; padding: .85rem 1rem; border-radius: var(--radius-sm); background: var(--c-primary-soft); border: 1px solid var(--c-border); }
+.pratinjau-musim ul { margin: .35rem 0 .5rem; }
+.pratinjau-musim > :last-child, .pratinjau-panen > :last-child { margin-bottom: 0; }
+.pratinjau-judul { font-weight: 700; margin: 0 0 .25rem; }
+.gps-kotak { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.gps-kotak[hidden] { display: none; }
+
+/* ---------- Saran tafsir uji tanah ---------- */
+.saran-daftar { padding-left: 1.2rem; }
+.saran-daftar li { margin: .45rem 0; }
+.saran-tautan { display: inline; font-size: .9rem; white-space: normal; }
+
+/* ---------- Grafik batang SVG ---------- */
+.grafik-app { margin: 1rem 0 1.25rem; padding: .85rem 1rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-sm); }
+.grafik-app svg { display: block; width: 100%; max-width: 560px; height: auto; }
+.grafik-app .g-bar { fill: var(--c-primary); }
+.grafik-app .g-label { fill: var(--c-muted); font-family: var(--font); }
+.grafik-app .g-val { fill: var(--c-text); font-family: var(--font); }
+.grafik-app figcaption { margin-top: .5rem; }
+
+/* ---------- Galat & sandi sementara ---------- */
+.galat-kotak .kode-galat { font-size: 3rem; font-weight: 850; color: var(--c-primary); line-height: 1; margin: 0 0 .5rem; }
+.jejak-galat { white-space: pre-wrap; font-size: .8rem; background: var(--c-surface-2); padding: .75rem; border-radius: var(--radius-sm); overflow-x: auto; margin-top: 1rem; }
+.kode-sandi code { font-size: 1.35rem; letter-spacing: .06em; padding: .3rem .6rem; user-select: all; }
+
+/* =====================================================================
+   Pendataan petani (docs/SPEK-PENDATAAN-PETANI.md §4, §8)
+   Warna klaster sama dengan peta potensi (SPEK-PETA-POTENSI §4, tervalidasi); lencana selalu
+   disertai teks. Peta: provinsi rona hijau berurutan menurut jumlah petani, titik bidang lahan
+   berwarna klaster dengan cincin warna permukaan 2 px (ukuran tetap lewat non-scaling-stroke).
+   ===================================================================== */
+:root {
+  --kl-a: #1d5c30;
+  --kl-b: #3f8f52;
+  --kl-c: #86c08f;
+  --kl-na-isi: #ebe7da;
+  --kl-na-garis: #b9b3a1;
+  --kl-titik-na: #6f7a72;
+  --pj-0: var(--c-surface-3);
+  --pj-1: #c6e2bf;
+  --pj-2: #90c788;
+  --pj-3: #4f9a5c;
+  --pj-4: #24613a;
+}
+/* Selektor mode gelap sama dengan app.css. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --kl-a: #a6dcaf;
+    --kl-b: #5fae70;
+    --kl-c: #2f6e40;
+    --kl-na-isi: #223027;
+    --kl-na-garis: #3a4a3f;
+    --kl-titik-na: #8e9c92;
+    /* Langkah gelap: kelas sedikit jauh lebih terang dari "belum ada" (--c-surface-3), makin banyak makin terang. */
+    --pj-1: #33613f;
+    --pj-2: #478553;
+    --pj-3: #69ab75;
+    --pj-4: #a9dcb1;
+  }
+}
+
+/* Bagian bersyarat yang disembunyikan aplikasi.js (kelas .field memakai display: flex). */
+.app-main [hidden] { display: none !important; }
+
+/* Lencana klaster: sampel warna + teks berwarna teks biasa (kontras terjaga di kedua mode). */
+.klaster { display: inline-flex; align-items: center; gap: .4rem; font-weight: 650; font-size: .9rem; line-height: 1.3; }
+.klaster-sampel { flex: none; width: .95rem; height: .95rem; border-radius: 3px; border: 1px solid var(--c-border-strong); background: var(--kl-na-isi); }
+.klaster.k-a .klaster-sampel { background: var(--kl-a); }
+.klaster.k-b .klaster-sampel { background: var(--kl-b); }
+.klaster.k-c .klaster-sampel { background: var(--kl-c); }
+.klaster.k-na .klaster-sampel { background-color: var(--kl-na-isi); background-image: repeating-linear-gradient(45deg, var(--kl-na-garis) 0 1.5px, transparent 1.5px 4.5px); }
+.klaster.k-na { font-weight: 500; color: var(--c-muted); }
+.klaster-teks { min-width: 0; }
+.klaster-kode { white-space: nowrap; }
+/* Di sel tabel: "Klaster A" lalu artinya di baris kedua (tanpa tanda pisah). */
+.data-table .klaster { align-items: flex-start; }
+.data-table .klaster .klaster-sampel { margin-top: .2rem; }
+.data-table .klaster-pisah { display: none; }
+.data-table .klaster-arti { display: block; font-size: .8rem; font-weight: 400; color: var(--c-muted); }
+.klaster-sumber { display: block; margin-top: .15rem; font-size: .78rem; font-weight: 400; line-height: 1.35; color: var(--c-muted); }
+.klaster-ringkas { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.klaster-ringkas li { margin: 0; display: inline-flex; align-items: center; gap: .45rem; }
+.klaster-petani { margin: 0 0 1rem; }
+.klaster-petani-utama { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; margin: 0 0 .3rem; font-weight: 650; }
+.klaster-petani-utama .klaster { font-size: 1.02rem; }
+.kotak-petani { margin: 1.25rem 0; }
+.kotak-petani .stat-grid { margin-bottom: .75rem; }
+.data-table td .klaster { white-space: normal; }
+
+/* Formulir: satu kolom di ponsel, dua kolom ≥ 760 px. */
+.form-grid.dua-kolom { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .form-grid.dua-kolom { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.form-grid.dua-kolom > .bersyarat { min-width: 0; }
+.fieldset-lahan > .field { margin-bottom: .85rem; }
+.sub-fieldset { margin: 1rem 0; background: var(--c-surface-2); }
+.sub-fieldset > .field { margin-bottom: .85rem; }
+.sub-fieldset > .form-grid + .form-grid { margin-top: .9rem; }
+.uji-lahan { margin: 0 0 1rem; }
+.uji-lahan > .form-grid { margin-bottom: 1rem; }
+.lokasi-kotak { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.filter-petani .field { flex: 1 1 190px; }
+.filter-petani .field-tombol { display: flex; flex-direction: row; flex-wrap: wrap; gap: .5rem; }
+@media (pointer: coarse) {
+  .app-main .check { min-height: 44px; align-items: center; }
+  .app-main .check input { width: 1.4rem; height: 1.4rem; margin-top: 0; }
+}
+
+/* Peta SVG aplikasi */
+.peta-app { margin: 1rem 0 1.25rem; padding: .75rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius); min-width: 0; }
+.peta-app svg { display: block; width: 100%; height: auto; max-height: 72vh; }
+.peta-lokasi-app svg { max-height: 22rem; }
+.peta-app figcaption { margin-top: .6rem; font-size: .9rem; }
+.peta-app figcaption > p { margin: .35rem 0 0; }
+.peta-app .prov path { fill: var(--pj-0); stroke: var(--c-surface); stroke-width: .6px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.peta-app .prov.pj-1 path { fill: var(--pj-1); }
+.peta-app .prov.pj-2 path { fill: var(--pj-2); }
+.peta-app .prov.pj-3 path { fill: var(--pj-3); }
+.peta-app .prov.pj-4 path { fill: var(--pj-4); }
+.peta-app .prov.sorot path { fill: var(--c-primary-soft); stroke: var(--c-primary); stroke-width: 1px; }
+.peta-app .prov.redup path { fill: var(--c-surface-3); }
+.peta-app a.prov:hover path, .peta-app a.prov:focus-visible path { stroke: var(--c-text); stroke-width: 1.5px; }
+.peta-app a.prov:focus { outline: none; }
+.peta-app a.prov:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 1px; }
+.peta-app .titik path { fill: none; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.peta-app .titik .titik-cincin { stroke: var(--c-surface); stroke-width: 13px; }
+.peta-app .titik .titik-isi { stroke: var(--kl-titik-na); stroke-width: 9px; }
+.peta-app .titik.k-a .titik-isi { stroke: var(--kl-a); }
+.peta-app .titik.k-b .titik-isi { stroke: var(--kl-b); }
+.peta-app .titik.k-c .titik-isi { stroke: var(--kl-c); }
+.peta-legenda-app { list-style: none; padding: 0; margin: 0 0 .35rem; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+.peta-legenda-app li { margin: 0; display: inline-flex; align-items: center; gap: .45rem; line-height: 1.35; }
+.isi-sampel { flex: none; width: 1.05rem; height: 1.05rem; border-radius: 4px; border: 1px solid var(--c-border-strong); background: var(--pj-0); }
+.isi-sampel.pj-1 { background: var(--pj-1); }
+.isi-sampel.pj-2 { background: var(--pj-2); }
+.isi-sampel.pj-3 { background: var(--pj-3); }
+.isi-sampel.pj-4 { background: var(--pj-4); }
+.titik-sampel { flex: none; width: .75rem; height: .75rem; border-radius: 50%; background: var(--kl-titik-na); box-shadow: 0 0 0 2px var(--c-surface), 0 0 0 3px var(--c-border-strong); margin: 0 .1rem; }
+.titik-sampel.k-a { background: var(--kl-a); }
+.titik-sampel.k-b { background: var(--kl-b); }
+.titik-sampel.k-c { background: var(--kl-c); }
+.peta-atribusi { margin: .35rem 0 0; font-size: .76rem; line-height: 1.4; color: var(--c-muted); }
+.rincian-lahan .fact-grid { margin: .25rem 0 .5rem; }
+@media (forced-colors: active) {
+  .peta-app .prov path { stroke: CanvasText; }
+  .klaster-sampel, .isi-sampel, .titik-sampel { forced-color-adjust: none; }
+}
+
+@media print {
+  .app-nav, .app-toolbar .btn-row, .form-status, .lompat, .aksi-cepat, .filter-petani { display: none !important; }
+  .app-layout { display: block; }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "terung",
+  "nama": "Terung",
+  "nama_latin": "Solanum melongena L.",
+  "famili": "Solanaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran buah",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/terung/",
+  "ringkas": "Sayuran buah tahan panas yang ditanam dari bibit semaian di bedengan bermulsa, dipanen buah mudanya berulang mulai sekitar dua bulan setelah tanam.",
+  "umur_panen": { "min": 60, "max": 80, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai panen pertama; panen berulang 2–3 bulan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [22, 30],
+    "ph": [5.5, 6.8],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tidak tahan genangan",
+    "tanah_cocok": ["aluvial", "latosol", "regosol", "andosol"],
+    "catatan": "Kisaran umum: terung paling banyak ditanam di dataran rendah sampai menengah dan lebih tahan panas dibandingkan tomat; di dataran tinggi pertumbuhannya lebih lambat. Tanah gembur kaya bahan organik dengan drainase baik."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-110-2baris-60x60", "nama": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 60 cm", "tipe": "baris-ganda", "jarak_cm": [60, 60], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Dua baris per bedengan berjarak 60 cm, 60 cm dalam baris (boleh zigzag). Unit bedengan + parit 160 cm, populasi efektif ±20.800 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-120-2baris-70x70", "nama": "Bedengan 120 cm + parit 50 cm, 2 baris 70 × 70 cm", "tipe": "baris-ganda", "jarak_cm": [70, 70], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Untuk varietas hibrida bertajuk lebar; unit 170 cm, ±16.800 tanaman/ha." },
+    { "id": "rata-70x60", "nama": "Tanpa parit 70 × 60 cm", "tipe": "persegi", "jarak_cm": [70, 60], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Lahan berdrainase sangat baik atau pekarangan; ±23.800 tanaman/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [0.15, 0.25],
+    "sulam_persen": 10,
+    "persemaian": "Semai di baki semai atau bedeng beratap; bibit dipindah setelah berdaun 4–5 helai (±4–5 minggu setelah semai).",
+    "keterangan": "Siapkan cadangan bibit ±10%. Benih dari buah tanaman hibrida F1 tidak dianjurkan ditanam ulang karena keturunannya tidak seragam."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Pendekatan dari acuan Kementan/BSIP 2024 (Widowati dkk.) Tabel 31 untuk sayuran buah (ketimun, labu siam, tomat) — terung tidak tercantum tersendiri; rentang = status hara tinggi s.d. rendah. Sesuaikan dengan uji tanah dan penyuluh",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [250, 250], "satuan": "kg/ha", "waktu": "Dibagi 3–4 kali: pupuk dasar, 3–4 minggu, awal berbuah, dan saat panen berjalan" },
+      { "pupuk": "sp-36", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Setengah pupuk dasar, setengah saat awal berbuah" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea (pendekatan Tabel 31, status P dan K sedang)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [425, 425], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [125, 125], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Matang; dicampur ke bedengan 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + 1/2 KCl + 1/4 urea dicampur ke bedengan, lalu dipasang mulsa." },
+      { "waktu": "3–4 minggu setelah tanam", "rincian": "1/4 urea di lubang tugal 7–10 cm dari batang atau dikocor." },
+      { "waktu": "Awal berbuah (±6–7 minggu)", "rincian": "1/4 urea + sisa KCl." },
+      { "waktu": "Selama panen", "rincian": "Sisa urea agar tanaman tetap berbunga." }
+    ],
+    "keterangan": "Karena terung dipanen berulang selama 2–3 bulan, pupuk susulan selama masa panen menjaga ukuran dan jumlah buah. Contoh status sedang per ha: urea 250 + SP-36 100 + KCl 100 kg, atau NPK 15-10-12 425 + urea 125 kg. Terung bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata; leb atau siram 2–3 hari sekali saat kemarau.",
+    "kritis": "Pembungaan dan pembesaran buah; kekurangan air membuat buah kecil, bengkok, dan pahit."
+  },
+  "hasil": { "potensi": [15, 30], "satuan": "t/ha", "bentuk": "buah segar", "rata_nasional": { "nilai": 14.15, "satuan": "t/ha", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Penggerek buah dan pucuk (Leucinodes orbonalis)", "Kumbang daun (Henosepilachna spp.)", "Thrips", "Kutu daun", "Tungau", "Kutu kebul"],
+    "penyakit": ["Layu bakteri (Ralstonia solanacearum)", "Busuk buah Phomopsis", "Bercak daun", "Layu fusarium", "Virus"]
+  },
+  "varietas": [
+    { "nama": "Terung ungu panjang", "keterangan": "Paling banyak di pasar; buah ungu mengilap" },
+    { "nama": "Terung hijau", "keterangan": "Buah hijau lonjong atau bulat, untuk lalap dan sayur" },
+    { "nama": "Terung bulat dan terung kecil (gelatik)", "keterangan": "Untuk lalapan dan pasar khusus" },
+    { "nama": "Hibrida F1", "keterangan": "Berbuah lebat dan seragam; pilih yang tahan layu bakteri" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (Tabel 31, sayuran buah — dipakai sebagai pendekatan)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan 48/2009 tentang GAP buah dan sayur)", "penerbit": "Kementerian Pertanian, Berita Negara RI 2021 No. 699", "tahun": 2021, "url": "https://peraturan.go.id/files/bn699-2021.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas terung 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

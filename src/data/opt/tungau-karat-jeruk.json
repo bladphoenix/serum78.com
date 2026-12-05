@@ -1,0 +1,62 @@
+{
+  "slug": "tungau-karat-jeruk",
+  "nama": "Tungau karat jeruk",
+  "nama_lain": ["tungau karat", "citrus rust mite"],
+  "nama_ilmiah": "Phyllocoptruta oleivora",
+  "penulis_takson": "(Ashmead, 1879)",
+  "kategori": "hama",
+  "golongan": "tungau",
+  "taksonomi": "Trombidiformes: Eriophyidae",
+  "tanaman_inang": ["jeruk"],
+  "inang_lain": "Hanya jeruk dan kerabatnya (_Citrus_ spp.).",
+  "bagian_diserang": ["kulit buah", "daun", "ranting hijau"],
+  "fase_rentan": "Buah muda sampai buah setengah tua, terutama saat cuaca hangat dan lembap.",
+  "ringkas": "Tungau mikroskopis yang mengisap sel kulit buah dan daun jeruk sehingga kulit buah kusam cokelat seperti karat (burik), buah lebih kecil, dan tidak tahan disimpan.",
+  "gejala": [
+    "Kulit buah kusam dan agak kasar, berwarna cokelat kemerahan sampai kehitaman seperti karat (burik); pada jeruk lemon dan jeruk besar kulit tampak keperakan.",
+    "Kerusakan paling berat di sisi buah yang menghadap matahari, sehingga buah di bagian luar tajuk paling banyak terserang.",
+    "Buah lebih kecil dari normal dan tidak tahan disimpan.",
+    "Pada serangan berat daun dan ranting hijau berwarna perunggu dan pohon kurang bertenaga."
+  ],
+  "tanda": "Tungau berbentuk baji atau gelendong, kuning sampai kuning kecokelatan, dengan dua pasang kaki di bagian depan tubuh; panjang betina hanya sekitar 0,15 mm. Hanya terlihat dengan kaca pembesar 10 kali atau lebih, terutama di sekitar pangkal tangkai buah.",
+  "bioekologi": "Betina meletakkan sekitar 30 telur satu per satu di lekukan permukaan daun dan buah atau di celah kulit ranting. Nimfa mirip imago tetapi lebih pucat dan ramping. Satu generasi hanya 7–10 hari bergantung pada suhu, sehingga populasi dapat naik sangat cepat pada cuaca hangat dan lembap. Tungau menyebar secara lokal oleh percikan hujan, dan lebih jauh oleh angin, burung, serangga, alat kebun, pakaian pekerja, serta perdagangan bibit dan bagian tanaman.",
+  "faktor_pemicu": [
+    "Cuaca hangat dan lembap",
+    "Penyemprotan pestisida berspektrum luas yang membunuh tungau predator",
+    "Kebun tidak dipantau sehingga populasi terlambat diketahui",
+    "Alat kebun dan pekerja yang berpindah dari kebun terserang"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau buah muda secara berkala dengan kaca pembesar 10 kali atau lebih, terutama buah kecil di bagian dalam tajuk dan sekitar pangkal tangkai buah.",
+      "Kendalikan hanya pohon yang terserang agar tungau predator di pohon lain tetap hidup.",
+      "Gunakan bibit sehat dan bersihkan alat kebun sebelum berpindah dari kebun yang terserang.",
+      "Jaga kesehatan pohon dengan pemupukan dan pengairan yang cukup."
+    ],
+    "hayati": [
+      "Lestarikan tungau predator _Amblyseius_ spp. (putih pucat, sampai 0,4 mm, terlihat di sepanjang tulang daun atau di bawah kelopak buah) yang menjaga populasi tungau karat tetap rendah.",
+      "Kumbang koksi ikut memangsa, tetapi baru efektif bila populasi tungau sudah tinggi.",
+      "Hindari pestisida berspektrum luas yang membunuh tungau predator."
+    ],
+    "kimia": {
+      "catatan": "Bila tungau mudah ditemukan pada buah muda, semprot hanya pohon yang terserang dengan akarisida yang terdaftar untuk tungau pada jeruk, misalnya berbahan belerang (kapur belerang atau belerang basah) atau abamektin, atau dengan minyak hortikultura beberapa kali; ulangi setelah 3–4 minggu bila perlu. Beri jeda sedikitnya 30 hari antara kapur belerang dan minyak, jangan menyemprot minyak atau sabun pada suhu di atas 35 °C atau pada pohon yang kekurangan air, dan ingat belerang dapat membakar daun. Ikuti dosis label dan rotasi kelompok cara kerja (IRAC).",
+      "bahan_aktif": ["belerang", "abamektin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Tungau predator _Amblyseius_ spp. (Phytoseiidae)",
+    "Kumbang koksi (Coccinellidae)"
+  ],
+  "status": ["OPT penting jeruk (penyebab burik atau karat kulit buah)"],
+  "sebaran": "Terdapat di sentra jeruk Indonesia dan di hampir semua daerah penanaman jeruk di dunia.",
+  "terkait": ["tungau-kuning", "pengorok-daun-jeruk", "kutu-loncat-jeruk", "tungau-sapu-setan"],
+  "halaman_terkait": ["/hortikultura/jeruk/"],
+  "catatan": "Nama lama spesies ini _Eriophyes oleivorus_. Kulit buah keperakan pada jeruk juga dapat disebabkan tungau kuning (_Polyphagotarsonemus latus_, disebut juga citrus silver mite), sehingga pemeriksaan dengan kaca pembesar perlu untuk memastikan penyebabnya.",
+  "sumber": [
+    { "judul": "Citrus rust mite (lembar fakta no. 344)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G. dan Mua, M.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/citrus_rust_mite_344.htm" },
+    { "judul": "Pengelolaan Terpadu Kebun Jeruk Sehat (PTKJS)", "penerbit": "Balai Penelitian Tanaman Jeruk dan Buah Subtropika (Balitjestro), Kementerian Pertanian" }
+  ],
+  "diperbarui": "2026-11-19"
+}

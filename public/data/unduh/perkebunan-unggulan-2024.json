@@ -1,0 +1,126 @@
+{
+ "slug": "perkebunan-unggulan-2024",
+ "judul": "Luas areal dan produksi tujuh komoditas perkebunan unggulan 2024",
+ "deskripsi": "Luas areal (tebu: luas tanam) dan produksi kelapa sawit, kelapa, karet, kopi, kakao, teh, dan tebu di Indonesia pada 2024, gabungan perkebunan rakyat, perkebunan besar negara, dan perkebunan besar swasta, dengan produksi 2023 sebagai pembanding.",
+ "sumber": {
+  "nama": "Direktorat Jenderal Perkebunan, Kementerian Pertanian",
+  "judul": "Data Prioritas 2025: luas lahan perkebunan komoditas strategis dan jumlah produksi per komoditas (Portal Satu Data Pertanian, rilis 31 Desember 2025)",
+  "url": "https://satudata.pertanian.go.id/datasets/detail_data/505",
+  "diakses": "2026-11-19"
+ },
+ "tahun": [
+  2023,
+  2024
+ ],
+ "catatan": "Data Direktorat Jenderal Perkebunan yang dirilis di Portal Satu Data Pertanian pada 31 Desember 2025 (paket Data Prioritas 2025, berkas Excel per komoditas), mencakup perkebunan rakyat, perkebunan besar negara, dan perkebunan besar swasta. Untuk 2023 dan 2024, jumlah angka provinsi dalam setiap berkas sama dengan total Indonesia. Berkas tidak menandai status angka per tahun. Angka kopi 2024 sama dengan angka tetap 2024 dalam Outlook Kopi 2026, sedangkan produksi kakao 2024 sudah berbeda dari angka sementara 632.702 ton dalam Outlook Kakao 2025. Wujud produksi berbeda antarkomoditas, jadi jangan menjumlahkan produksinya. Ditjenbun menghitung produktivitas terhadap luas tanaman menghasilkan, bukan terhadap luas areal di tabel ini. Perubahan = persentase perubahan produksi 2024 terhadap 2023 sesuai rumus dalam berkas sumber. Angka disimpan dengan dua desimal seperti di berkas sumber dan ditampilkan dibulatkan.",
+ "kolom": [
+  {
+   "id": "komoditas",
+   "label": "Komoditas",
+   "tipe": "teks"
+  },
+  {
+   "id": "luas_2024",
+   "label": "Luas areal 2024",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_2023",
+   "label": "Produksi 2023",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_2024",
+   "label": "Produksi 2024",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "perubahan_persen",
+   "label": "Perubahan produksi",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "wujud",
+   "label": "Wujud produksi",
+   "tipe": "teks"
+  },
+  {
+   "id": "keterangan",
+   "label": "Keterangan",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "komoditas": "Kelapa sawit",
+   "luas_2024": 16833984.71,
+   "produksi_2023": 47084298.87,
+   "produksi_2024": 45436197,
+   "perubahan_persen": -3.5,
+   "wujud": "Minyak sawit (CPO)",
+   "keterangan": "Luas 2021–2024 bernilai sama; menurut catatan berkas, luas 2021–2023 adalah hasil reevaluasi luas tutupan kelapa sawit dengan penginderaan jauh"
+  },
+  {
+   "komoditas": "Kelapa",
+   "luas_2024": 3290755.06,
+   "produksi_2023": 2836200.68,
+   "produksi_2024": 2738524.61,
+   "perubahan_persen": -3.44,
+   "wujud": "Kopra",
+   "keterangan": ""
+  },
+  {
+   "komoditas": "Karet",
+   "luas_2024": 3149277,
+   "produksi_2023": 2240825.64,
+   "produksi_2024": 2132088,
+   "perubahan_persen": -4.85,
+   "wujud": "Karet kering",
+   "keterangan": ""
+  },
+  {
+   "komoditas": "Kopi",
+   "luas_2024": 1273918.14,
+   "produksi_2023": 758724.89,
+   "produksi_2024": 813345.5,
+   "perubahan_persen": 7.2,
+   "wujud": "Kopi berasan",
+   "keterangan": "Sama dengan angka tetap 2024 dalam Outlook Kopi 2026"
+  },
+  {
+   "komoditas": "Tebu",
+   "luas_2024": 523014.36,
+   "produksi_2023": 2271009.1,
+   "produksi_2024": 2465514.25,
+   "perubahan_persen": 8.56,
+   "wujud": "Gula kristal putih (hablur)",
+   "keterangan": "Luas = luas tanam, bukan luas areal"
+  },
+  {
+   "komoditas": "Teh",
+   "luas_2024": 97538.56,
+   "produksi_2023": 116506.28,
+   "produksi_2024": 116030.39,
+   "perubahan_persen": -0.41,
+   "wujud": "Daun kering",
+   "keterangan": "Outlook Teh 2026 mencatat luas areal 2024 sebesar 97.551 ha"
+  },
+  {
+   "komoditas": "Kakao",
+   "luas_2024": null,
+   "produksi_2023": 632117.42,
+   "produksi_2024": 617112.09,
+   "perubahan_persen": -2.37,
+   "wujud": "Biji kering",
+   "keterangan": "Luas areal 2024 tidak termasuk paket data ini; luas 2023 (angka tetap) 1.393.390 ha menurut Outlook Kakao 2025"
+  }
+ ]
+}

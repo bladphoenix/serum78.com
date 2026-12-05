@@ -1,0 +1,77 @@
+{
+  "slug": "nanas",
+  "nama": "Nanas",
+  "nama_latin": "Ananas comosus (L.) Merr.",
+  "famili": "Bromeliaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/nanas/",
+  "ringkas": "Herba menahun berdaun roset yang tahan tanah masam dan kering; ditanam rapat dalam baris ganda dari mahkota, slip, atau anakan, lalu pembungaannya diserempakkan dengan induksi bunga.",
+  "umur_panen": { "min": 12, "max": 24, "satuan": "bulan", "keterangan": "setelah tanam untuk panen pertama; buah matang ±5 bulan setelah induksi bunga; dengan bibit lambat (mahkota) atau induksi saat tanaman sudah besar dapat 18–24 bulan" },
+  "umur_ekonomis_tahun": [2, 4],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 800],
+    "suhu_c": [23, 32],
+    "curah_hujan_mm_th": [1000, 2500],
+    "ph": [4.5, 6.5],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tahan kering tetapi akar dan pucuk mudah busuk bila tergenang",
+    "tanah_cocok": ["podsolik-merah-kuning", "organosol", "latosol", "regosol"],
+    "catatan": "Nanas toleran tanah masam dan miskin hara sehingga banyak dikembangkan di lahan kering masam Lampung dan Sumatera Selatan serta lahan gambut di Riau, Jambi, dan Kalimantan Barat. Daerah dengan musim kering tegas tetap cocok karena daunnya menyimpan air. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "baris-ganda-60x30x90", "nama": "Baris ganda 60 × 30 cm, lorong 90 cm", "tipe": "baris-ganda", "jarak_cm": [60, 30], "lorong_cm": 90, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Dua baris berjarak 60 cm, 30 cm dalam baris, diselingi lorong 90 cm; ±44.444 tanaman/ha" },
+    { "id": "baris-ganda-60x25x90", "nama": "Baris ganda 60 × 25 cm, lorong 90 cm", "tipe": "baris-ganda", "jarak_cm": [60, 25], "lorong_cm": 90, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Kebun intensif dengan bibit seragam; ±53.333 tanaman/ha" },
+    { "id": "persegi-50x50", "nama": "Baris tunggal 50 × 50 cm", "tipe": "persegi", "jarak_cm": [50, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Pekarangan atau tumpang sari; 40.000 tanaman/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 5,
+    "persemaian": "Bibit vegetatif berupa mahkota (crown), tunas tangkai buah (slip), atau tunas batang/anakan (sucker). Kelompokkan menurut jenis dan ukuran agar pertumbuhan seragam, buang daun kering di pangkal, lalu kering-anginkan beberapa hari sebelum tanam.",
+    "keterangan": "Anakan paling cepat berbuah, slip sedang, mahkota paling lambat. Bibit kultur jaringan dipakai untuk menyebarkan varietas baru secara cepat dan bebas penyakit."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum dari pustaka budidaya nanas untuk satu siklus tanaman pertama. Buku Pedoman Budidaya Nenas (Direktorat Buah dan Florikultura, 2020) mencantumkan urea 300–400 kg/ha dan pupuk organik dasar 5–10 t/ha; kebun intensif dapat memakai takaran lebih tinggi (TNAU: 16 g N, 4 g P₂O₅, dan 12 g K₂O per tanaman) — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [10, 15], "satuan": "g/tanaman", "waktu": "Tiga kali: 1–2, 4, dan 6–7 BST; hentikan 1–2 bulan sebelum induksi bunga" },
+      { "pupuk": "sp-36", "dosis": [5, 10], "satuan": "g/tanaman", "waktu": "Seluruhnya saat tanam di alur atau lubang tanam" },
+      { "pupuk": "kcl", "dosis": [10, 15], "satuan": "g/tanaman", "waktu": "Tiga kali bersama urea" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "t/ha", "waktu": "Pemupukan dasar saat pengolahan tanah atau di alur tanam (Buku Pedoman Budidaya Nenas: 5–10 t/ha)" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "hanya bila pH tanah < 4,5 atau kadar Ca dan Mg sangat rendah" },
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang dan seluruh SP-36 di alur tanam." },
+      { "waktu": "1–2 BST", "rincian": "Pemupukan I: 1/3 urea + 1/3 KCl ditabur di pangkal tanaman atau dilarutkan dan dikocorkan ke ketiak daun bawah." },
+      { "waktu": "4 BST", "rincian": "Pemupukan II: 1/3 urea + 1/3 KCl." },
+      { "waktu": "6–7 BST", "rincian": "Pemupukan III: sisa urea + KCl; setelah ini pupuk N dihentikan sampai induksi bunga." }
+    ],
+    "keterangan": "Dosis per tanaman untuk satu siklus dari tanam sampai induksi bunga. Nanas menyerap pupuk lewat daun dengan baik, sehingga sebagian urea dan kalium sering diberikan sebagai larutan ke ketiak daun. KCl dapat diganti sebagian dengan ZK. Tanaman ratun (anakan setelah panen pertama) diberi sekitar separuh dosis."
+  },
+  "air": {
+    "kebutuhan": "Tahan kering karena daunnya menyimpan air; pada kemarau panjang perlu disiram agar tanaman tidak terhambat dan buah tidak kecil.",
+    "kritis": "Sekitar induksi bunga sampai pembentukan buah."
+  },
+  "hasil": { "potensi": [25, 60], "satuan": "t/ha", "bentuk": "buah segar bermahkota (tanaman pertama, tergantung varietas)" },
+  "opt_utama": {
+    "hama": ["Kutu putih nanas (Dysmicoccus brevipes), penular layu", "Semut yang memelihara kutu putih", "Nematoda", "Uret (larva kumbang)"],
+    "penyakit": ["Layu nanas (mealybug wilt)", "Busuk hati dan busuk akar (Phytophthora spp.)", "Busuk pangkal dan busuk buah (Ceratocystis paradoxa)"]
+  },
+  "varietas": [
+    { "nama": "Queen", "keterangan": "Buah kecil–sedang, kulit kuning, daging renyah manis; contoh: nanas Bogor, Palembang/Prabumulih, dan nanas madu Pemalang" },
+    { "nama": "Smooth Cayenne", "keterangan": "Buah besar, berair, cocok untuk olahan dan kalengan; sentra Subang dan Lampung" },
+    { "nama": "MD2", "keterangan": "Hibrida berbuah manis berwarna kuning keemasan untuk pasar segar dan ekspor" },
+    { "nama": "Nanas lokal lahan gambut", "keterangan": "Mis. nanas Tangkit (Jambi) dan nanas gambut Kalimantan Barat yang adaptif pada gambut" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Buku Pedoman Budidaya Nenas (bagian pemupukan dan jarak tanam)", "penerbit": "Direktorat Buah dan Florikultura, Direktorat Jenderal Hortikultura, Kementerian Pertanian", "tahun": 2020, "url": "https://hortikultura.pertanian.go.id/wp-content/uploads/2024/10/Buku-Pedoman-Budidaya-Nenas_watermark.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Pineapple — planting system, manures and fertilizers, flower induction, yield (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_pineapple.html" },
+    { "judul": "The Pineapple: Botany, Production and Uses (Bartholomew, D.P., Paull, R.E. & Rohrbach, K.G., ed.)", "penerbit": "CABI Publishing", "tahun": 2003 }
+  ]
+}

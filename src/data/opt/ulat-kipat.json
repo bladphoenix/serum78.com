@@ -1,0 +1,68 @@
+{
+  "slug": "ulat-kipat",
+  "nama": "Ulat kipat",
+  "nama_lain": ["ulat sutra emas", "cricula silkmoth"],
+  "nama_ilmiah": "Cricula trifenestrata",
+  "penulis_takson": "(Helfer, 1837)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Saturniidae",
+  "tanaman_inang": ["jambu-mete", "alpukat", "mangga", "kayu-manis"],
+  "inang_lain": "Polifag pada pohon dari berbagai famili, antara lain kedondong (_Spondias_ spp.), kenari (_Canarium_ spp.), dan kesambi (_Schleichera oleosa_).",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Pohon muda maupun dewasa, dan pada kayu manis juga bibit di pembibitan; ledakan populasi dapat menggunduli pohon dalam waktu singkat.",
+  "ringkas": "Ulat besar berbulu putih yang hidup bergerombol dan dapat menggunduli pohon jambu mete, alpukat, mangga, dan kayu manis; kepompongnya berupa kokon jala kuning keemasan yang berkelompok di ranting.",
+  "gejala": [
+    "Daun habis dimakan mulai dari tepi; pada serangan berat tinggal tulang daun dan ranting sehingga pohon tampak gundul.",
+    "Ulat ditemukan bergerombol di ranting dan daun, dan berpindah bersama dari satu cabang ke cabang lain.",
+    "Butiran kotoran ulat yang besar menumpuk di tanah di bawah tajuk.",
+    "Setelah ulat selesai makan, kokon kuning keemasan berbentuk jala tampak berkelompok di daun dan ranting.",
+    "Pohon yang gundul menghasilkan lebih sedikit bunga dan buah."
+  ],
+  "tanda": "Ulat instar akhir hitam dengan garis melintang jingga sampai merah tua dan bintik kuning kecil di punggung, tertutup bulu putih panjang. Kokon berupa jala kuning keemasan berlubang-lubang yang sering menyatu dalam gerombolan. Ngengat berukuran sedang dengan rentang sayap sekitar 65–70 mm (pengamatan di Thailand) dan bercak bening seperti jendela pada sayap depan.",
+  "bioekologi": "Di lapangan ngengat betina meletakkan telur berderet satu sampai tiga baris di sepanjang tepi daun. Ulat hidup bergerombol dan makan dengan rakus sampai siap memintal kokon. Dalam pengamatan di Thailand, sekitar 85% tempat berkepompong berupa gerombolan kokon yang dipintal bersama-sama. Pengamatan yang sama mencatat perkembangan dari telur sampai dewasa sekitar 56 hari di lapangan dan 62 hari di laboratorium, dengan masa kepompong sekitar 11–14 hari. Ngengat dewasa tidak makan dan hanya hidup sekitar 5 hari. Buku saku OPT kayu manis Kementan menyebut siklus hidupnya di daerah tropis 45–50 hari; pada kayu manis, ulat instar ketiga dan keempat paling rakus dan dapat membuat tanaman gundul (Ditjenbun, 2022).",
+  "faktor_pemicu": [
+    "Kebun tidak dipantau sehingga gerombolan ulat muda terlambat ditemukan",
+    "Pohon inang lain di sekitar kebun yang menjadi sumber ngengat",
+    "Insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa pohon secara rutin, terutama ranting dan permukaan bawah daun, untuk menemukan kelompok telur dan gerombolan ulat muda.",
+      "Pangkas ranting yang terlalu rimbun agar ulat dan kokon mudah terlihat dan dijangkau.",
+      "Kendalikan sejak ulat masih kecil dan bergerombol, sebelum menyebar ke seluruh tajuk."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami seperti tawon parasitoid, lalat parasitoid, dan burung pemakan ulat dengan menghindari insektisida berspektrum luas.",
+      "Insektisida hayati _Bacillus thuringiensis_ dapat dipakai pada ulat yang masih kecil.",
+      "Untuk kayu manis, buku saku OPT Kementan menganjurkan jamur _Beauveria bassiana_ serta pemanfaatan parasitoid telur (_Trichogramma_ sp. dan _Telenomus_ sp.), parasitoid ulat (_Xanthopimpla_ sp. dan _Amblyteles_ sp.), dan parasitoid kepompong (_Brachymeria criculae_)."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan kelompok telur dan gerombolan ulat; pakai sarung tangan, dan galah bergunting untuk ranting tinggi.",
+      "Pasang lampu perangkap untuk menangkap ngengat, yang aktif pada malam hari dan tertarik cahaya.",
+      "Potong dan musnahkan ranting yang dipenuhi gerombolan ulat.",
+      "Kumpulkan kokon dari ranting dan daun; kokon emas dapat dijual sebagai bahan sutra liar sehingga pengendalian sekaligus menambah pendapatan."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila serangan luas dan gerombolan ulat tidak dapat dikumpulkan secara manual. Pilih insektisida yang terdaftar untuk ulat pemakan daun pada tanaman tersebut, semprot tepat pada gerombolan ulat, ikuti dosis label, dan patuhi batas waktu sebelum panen, terutama bila pohon sedang berbuah.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kayu manis", "OPT penting jambu mete, alpukat, dan mangga"],
+  "sebaran": "Tersebar dari India dan Sri Lanka sampai Filipina; di Indonesia tercatat antara lain di Jawa, Sulawesi, dan Lombok, dan dikenal sebagai hama pohon buah dan perkebunan.",
+  "terkait": [],
+  "halaman_terkait": ["/perkebunan/jambu-mete/", "/hortikultura/alpukat/", "/hortikultura/mangga/", "/perkebunan/kayu-manis/"],
+  "catatan": "Survei di kebun alpukat Sembalun, Lombok Timur, mencatat rata-rata intensitas serangan ulat kipat 9,24%, dan pada varietas Hass mencapai 16,91% (Prasetya dkk., 2026). Direktorat Perlindungan Perkebunan menempatkan ulat kipat sebagai hama utama kayu manis di pembibitan dan pertanaman (Ditjenbun, 2022), dan serangannya pada kayu manis antara lain dilaporkan di Kebun Percobaan Cicurug, Sukabumi (Tarigan dkk., 2013); di Thailand kayu manis baru-baru ini juga dilaporkan sebagai inang baru. Kokon emasnya sejak 1990-an dimanfaatkan sebagai bahan sutra liar, termasuk oleh perajin di Jawa, sehingga pengumpulan kokon dapat dipadukan dengan pengendalian hama.",
+  "sumber": [
+    { "judul": "Life History Plasticity and Gregarious Cocooning Behavior of the Wild Silkmoth Cricula trifenestrata Helfer (Lepidoptera: Saturniidae) on a Novel Host Plant, Cinnamon, in Thailand", "penerbit": "Insects 16(9): 914 (Magnussen, K., Sumida, M., Promma, S., dkk.)", "tahun": 2025, "url": "https://doi.org/10.3390/insects16090914" },
+    { "judul": "External Morphology, Defensive Adaptations, Aposematic Coloration, and Sexual Dimorphism of the Fifth Instar Larva of Cricula Silkmoth, Cricula trifenestrata Helfer (Lepidoptera: Saturniidae) from Thailand", "penerbit": "Insects 16(2): 105 (Magnussen, K., Sumida, M., Kangrang, A., dkk.)", "tahun": 2025, "url": "https://doi.org/10.3390/insects16020105" },
+    { "judul": "Keberadaan Hama Ulat Kipat pada Beberapa Varietas Tanaman Alpukat (Persea americana) di Kawasan Agrowisata Sembalun Lombok Timur", "penerbit": "Jurnal Ilmiah Mahasiswa Agrokomplek 5(2): 210–219, Universitas Mataram (Prasetya, M.K., Supeno, B., dan Haryanto, H.)", "tahun": 2026, "url": "https://journal.unram.ac.id/index.php/jima/article/view/9441" },
+    { "judul": "The Fauna of British India, including Ceylon and Burma. Moths, Vol. I", "penerbit": "Taylor and Francis, London (Hampson, G.F.)", "tahun": 1892 },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 },
+    { "judul": "Buku Saku Pengenalan dan Pengendalian Organisme Pengganggu Tumbuhan (OPT) pada Tanaman Kayu Manis", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian (R. Siagian, C. Subarjah, R. Agassi, C. Daniati)", "tahun": 2022 },
+    { "judul": "Serangan hama Cricula trifenestrata pada tanaman kayu manis di Kebun Percobaan Cicurug, Sukabumi", "penerbit": "N. Tarigan, Sutrasman & H. Cipta — Warta Balittro 60: 4–6", "tahun": 2013, "catatan": "Dikutip dalam buku saku OPT kayu manis Direktorat Perlindungan Perkebunan (2022); tidak ditemukan versi daring" }
+  ],
+  "diperbarui": "2026-11-19"
+}

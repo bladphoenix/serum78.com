@@ -1,0 +1,39 @@
+﻿Provinsi;Pulau;Kesuburan tanah;Klaster padi;Skor padi;Catatan padi;Klaster bawang merah;Skor bawang merah;Catatan bawang merah;Klaster cabai besar (cabai merah);Skor cabai besar (cabai merah);Catatan cabai besar (cabai merah);Klaster cabai rawit;Skor cabai rawit;Catatan cabai rawit
+Aceh;Sumatera;sedang;B;0,716;;B;-0,198;;A;0,867;;A;0,986;
+Sumatera Utara;Sumatera;sedang;B;0,538;;B;0,442;dekat batas (bisa A);A;0,827;;A;0,859;
+Sumatera Barat;Sumatera;sedang;B;0,27;;A;0,637;dekat batas (bisa B);A;0,727;;B;0,386;
+Riau;Sumatera;rendah;C;-1,051;;C;;;C;-0,486;;C;-0,594;
+Jambi;Sumatera;rendah;C;-0,547;;C;-0,619;dekat batas (bisa B);A;0,956;"produktivitas 2,38× nasional; tanpa angka ini Klaster B";A;0,746;"produktivitas 2,73× nasional; tanpa angka ini Klaster B"
+Sumatera Selatan;Sumatera;rendah;B;0,439;;C;;;C;-0,542;;C;-0,519;
+Bengkulu;Sumatera;sedang;B;0,133;;C;;;B;0,397;;B;0,4;
+Lampung;Sumatera;rendah;B;0,304;;C;-1,164;;B;-0,287;;C;-0,474;
+Kepulauan Bangka Belitung;Sumatera;rendah;C;-1,246;;C;;;B;-0,148;;C;-0,316;dekat batas (bisa B)
+Kepulauan Riau;Sumatera;rendah;C;;;C;;;B;-0,2;;C;-0,81;
+DKI Jakarta;Jawa;sedang;C;;;C;;;C;;;C;;
+Jawa Barat;Jawa;tinggi;A;1,518;;A;0,733;;A;1,415;;A;1,493;
+Jawa Tengah;Jawa;tinggi;A;1,376;;A;0,854;;A;1,028;;A;1,231;
+DI Yogyakarta;Jawa;tinggi;B;0,651;;B;0,445;dekat batas (bisa A);A;1,066;;A;0,968;
+Jawa Timur;Jawa;tinggi;A;1,45;;A;0,621;;A;0,971;;A;1,046;
+Banten;Jawa;sedang;B;0,456;;C;-0,953;;B;0,055;;B;0,158;
+Bali;Bali & Nusa Tenggara;tinggi;A;1,131;;A;1,305;"produktivitas 2,66× nasional; tanpa angka ini Klaster B";A;0,834;;A;0,843;
+Nusa Tenggara Barat;Bali & Nusa Tenggara;sedang;B;0,528;;B;0,213;dekat batas (bisa A);B;0,255;;A;0,74;
+Nusa Tenggara Timur;Bali & Nusa Tenggara;rendah;C;-0,381;;C;-0,952;;C;-0,961;;C;-0,403;
+Kalimantan Barat;Kalimantan;rendah;C;-1,23;;C;;;C;-1,026;;C;-1,024;
+Kalimantan Tengah;Kalimantan;rendah;C;-1,324;;C;;;C;-1,108;;C;-0,59;
+Kalimantan Selatan;Kalimantan;rendah;C;-0,655;;C;;;B;-0,328;;C;-0,482;
+Kalimantan Timur;Kalimantan;rendah;C;-0,909;;C;;;C;-0,679;;C;-0,616;
+Kalimantan Utara;Kalimantan;rendah;C;-1,452;;C;;;B;0,343;;B;0,25;"produktivitas 2,04× nasional; tanpa angka ini Klaster C"
+Sulawesi Utara;Sulawesi;sedang;C;-0,274;dekat batas (bisa B);C;-1,048;;B;-0,036;;C;-0,406;
+Sulawesi Tengah;Sulawesi;sedang;B;0,071;;C;-1,053;;B;-0,027;;B;0,115;
+Sulawesi Selatan;Sulawesi;sedang;B;0,712;;B;0,478;dekat batas (bisa A);B;0,17;;B;0,145;
+Sulawesi Tenggara;Sulawesi;rendah;C;-0,491;;C;;;C;-1,114;;C;-1,194;
+Gorontalo;Sulawesi;sedang;B;0,171;;C;;;C;;;B;-0,096;
+Sulawesi Barat;Sulawesi;sedang;B;0,223;;C;;;C;-1,035;"produktivitas 0,08× nasional; tanpa angka ini Klaster B";C;-1,084;"produktivitas 0,10× nasional; tanpa angka ini Klaster B"
+Maluku;Maluku;sedang;C;-0,536;;C;;;C;-0,714;;C;-0,69;
+Maluku Utara;Maluku;sedang;C;;;C;;;B;-0,077;;C;-0,387;
+Papua Barat;Papua;sedang;C;;;C;;;C;;;C;;
+Papua Barat Daya;Papua;sedang;C;;;C;;;C;;;B;0,16;
+Papua;Papua;sedang;C;;;C;;;C;;;C;;
+Papua Selatan;Papua;sedang;B;-0,137;;C;;;C;;;B;-0,071;
+Papua Tengah;Papua;sedang;C;;;C;;;C;-0,457;dekat batas (bisa B);B;-0,149;
+Papua Pegunungan;Papua;sedang;C;;;C;;;C;;;C;;

@@ -1,0 +1,79 @@
+{
+  "slug": "kopi-arabika",
+  "nama": "Kopi arabika",
+  "nama_latin": "Coffea arabica L.",
+  "famili": "Rubiaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Penyegar",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/kopi-arabika/",
+  "ringkas": "Kopi bercita rasa halus untuk dataran tinggi di atas ±1.000 m dpl; menyerbuk sendiri sehingga dapat ditanam dari benih varietas unggul.",
+  "umur_panen": { "min": 2.5, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam sampai panen pertama; buah masak sekitar 6–8 bulan setelah bunga mekar" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [1000, 2000],
+    "suhu_c": [15, 24],
+    "curah_hujan_mm_th": [1250, 2500],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Perlu naungan sebagian dari pohon penaung; tanpa naungan tanaman cepat lelah berbuah",
+    "drainase": "Baik; tanah gembur, solum dalam, kaya bahan organik",
+    "tanah_cocok": ["andosol", "latosol", "regosol"],
+    "catatan": "Butuh 1–3 bulan kering (curah hujan < 60 mm/bulan) untuk merangsang pembungaan serempak. Di bawah ±1.000 m dpl serangan karat daun berat dan mutu cita rasa turun. Lereng curam perlu teras dan tanaman penguat teras."
+  },
+  "pola_tanam": [
+    { "id": "2-5x2-5", "nama": "Persegi 2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak anjuran umum untuk varietas bertajuk sedang" },
+    { "id": "2x2", "nama": "Persegi 2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2], "satuan_tanam": "pohon", "keterangan": "Varietas tipe katai (mis. Kartika 1 dan 2) yang tajuknya kecil" },
+    { "id": "3x3", "nama": "Persegi 3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "satuan_tanam": "pohon", "keterangan": "Varietas bertajuk besar, tanah subur, atau tumpang sari" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Benih disemai di bedeng pasir di bawah naungan, kecambah stadia kepelan dipindah ke polybag; bibit siap tanam umur sekitar 6–9 bulan dengan 4–6 pasang daun.",
+    "keterangan": "Arabika menyerbuk sendiri sehingga benih dari kebun induk varietas unggul bersertifikat menghasilkan tanaman yang mirip induknya. Bibit juga dapat berupa setek atau sambungan."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Anjuran umum Puslitkoka untuk kopi umur 5–10 tahun, dibagi 2 kali setahun; sesuaikan dengan analisis tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [300, 300], "satuan": "g/pohon/tahun", "waktu": "2 kali: awal dan akhir musim hujan" },
+      { "pupuk": "sp-36", "dosis": [160, 160], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" },
+      { "pupuk": "kcl", "dosis": [200, 200], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" },
+      { "pupuk": "kieserit", "dosis": [100, 100], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "kg/lubang", "waktu": "Dicampur tanah galian 1–2 bulan sebelum tanam; ulangi dengan kompos kulit kopi tiap tahun" }
+    ],
+    "jadwal": [
+      { "waktu": "Sebelum tanam", "rincian": "Pupuk kandang atau kompos dicampur tanah lapisan atas di lubang tanam yang dibuat 3–6 bulan sebelumnya." },
+      { "waktu": "Awal musim hujan", "rincian": "Separuh dosis tahunan urea, SP-36, KCl, dan kieserit, ditabur dalam alur melingkar di bawah tepi tajuk lalu ditutup tanah." },
+      { "waktu": "Akhir musim hujan", "rincian": "Separuh sisanya dengan cara yang sama; jangan memupuk saat tanah kering." }
+    ],
+    "keterangan": "Dosis untuk tanaman umur 5–10 tahun. Tanaman umur 1–4 tahun memakai dosis lebih kecil (lihat tabel per umur di artikel); dosis tanaman di atas 10 tahun disesuaikan dengan produksi dan hasil analisis tanah atau daun. Kulit buah kopi yang dikomposkan dikembalikan ke kebun sebagai sumber bahan organik dan kalium."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.250–2.500 mm/tahun dengan 1–3 bulan kering untuk memicu pembungaan.",
+    "kritis": "Kemarau panjang setelah bunga mekar menggugurkan bakal buah; hujan terus-menerus saat berbunga mengganggu penyerbukan."
+  },
+  "hasil": {
+    "potensi": [1, 2],
+    "satuan": "t kopi biji/ha/tahun",
+    "bentuk": "kopi biji (green bean) dari varietas unggul",
+    "keterangan": "Sekitar 5–6 kg buah merah menghasilkan 1 kg kopi biji."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek buah kopi (Hypothenemus hampei)", "Penggerek cabang (Xylosandrus spp.)", "Kutu hijau (Coccus viridis) dan kutu putih", "Nematoda parasit akar (Pratylenchus coffeae, Radopholus similis)"],
+    "penyakit": ["Karat daun (Hemileia vastatrix)", "Jamur upas (Corticium salmonicolor)", "Bercak daun (Cercospora coffeicola)", "Busuk akar"]
+  },
+  "varietas": [
+    { "nama": "Sigarar Utang", "keterangan": "Berasal dari Sumatera Utara; cepat berbuah" },
+    { "nama": "Gayo 1 dan Gayo 2", "keterangan": "Varietas dari dataran tinggi Gayo, Aceh" },
+    { "nama": "Andungsari 1 dan Andungsari 2K", "keterangan": "Varietas anjuran Puslitkoka" },
+    { "nama": "Kartika 1 dan Kartika 2", "keterangan": "Tipe katai (pendek), cocok untuk jarak tanam rapat" },
+    { "nama": "S 795 dan Abesinia 3", "keterangan": "Varietas lama yang masih banyak ditanam di Jawa Timur, Bali, dan Sulawesi" }
+  ],
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 49/Permentan/OT.140/4/2014 tentang Pedoman Teknis Budidaya Kopi yang Baik (Good Agriculture Practices/GAP on Coffee), berstatus berlaku", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2014, "url": "https://peraturan.bpk.go.id/Details/198391/permentan-no-49permentanot14042014-tahun-2014" },
+    { "judul": "Budidaya dan Pasca Panen Kopi (Prastowo dkk.)", "penerbit": "Pusat Penelitian dan Pengembangan Perkebunan, Kementerian Pertanian", "tahun": 2010 },
+    { "judul": "SNI 01-2907-2008 Biji kopi", "penerbit": "Badan Standardisasi Nasional", "tahun": 2008 }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "ulat-kuning-sengon",
+  "nama": "Ulat kuning sengon",
+  "nama_lain": ["ulat kupu-kupu kuning", "kupu-kupu kuning sengon", "yellow butterfly", "three-spot grass yellow (Eurema blanda)", "common grass yellow (Eurema hecabe)"],
+  "nama_ilmiah": "Eurema spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Pieridae",
+  "tanaman_inang": ["sengon"],
+  "inang_lain": "Kalshoven mencatat ulat _Eurema_ berkepala hitam yang hidup berkelompok, ciri khas _E. blanda_, menggunduli pohon tepi jalan, saga pohon (_Adenanthera_), dan _Pithecellobium_ (dikutip Irianto dkk., 1997). _E. hecabe_ memakan berbagai polong-polongan lain.",
+  "bagian_diserang": ["daun muda", "pucuk"],
+  "fase_rentan": "Saat sengon bertunas pada musim hujan. Penggundulan berat pernah terjadi pada tegakan muda umur 3 tahun maupun tegakan tua umur 11–14 tahun.",
+  "ringkas": "Ulat kupu-kupu kuning, terutama _Eurema blanda_, yang hidup berkelompok dan memakan daun sengon; ledakan pada akhir musim hujan pernah menggunduli lebih dari 200 ha tegakan.",
+  "gejala": [
+    "Daun muda dan pucuk habis dimakan sampai tinggal tulang daun (rakis) dan tangkainya; pada serangan berat tajuk tampak gundul.",
+    "Ulat ditemukan berkelompok pada tunas dan daun muda, dan butiran kotorannya berjatuhan ke tanah di bawah tajuk.",
+    "Setelah ledakan populasi, ribuan kupu-kupu kuning beterbangan di dalam dan sekitar tegakan, kadang bermigrasi massal ke satu arah pada pagi hari.",
+    "Kadang ranting dan cabang mati dari ujung setelah daunnya habis, tetapi pohon jarang sampai mati."
+  ],
+  "tanda": "Ulat _E. blanda_ berwarna hijau dengan kepala hitam dan hidup berkelompok; ulat _E. hecabe_ dan kerabatnya seluruhnya hijau dan hidup menyendiri. Kepompong berwarna hijau, menempel pada daun atau ranting. Kupu-kupu dewasa berwarna kuning cerah dengan tepi sayap hitam.",
+  "bioekologi": "Di hutan tanaman sengon di Sumatra, Jawa, dan Kalimantan ditemukan empat spesies _Eurema_: _E. blanda_, _E. hecabe_, _E. alitha_, dan _E. sari_. Penelitian Irianto dkk. (1997) menunjukkan bahwa penggundulan berat disebabkan oleh _E. blanda_. Laporan lama yang menyebut _E. hecabe_ sebagai perusak utama kemungkinan salah identifikasi; spesies lain hanya sedikit merugikan. Betina _E. blanda_ selalu bertelur pada tunas dan daun muda, sehingga populasinya naik sepanjang musim hujan ketika sengon banyak bertunas dan turun pada musim kemarau. Ledakan terjadi sesekali, biasanya pada akhir musim hujan. Pada ledakan di Benakat, Sumatra Selatan (Mei 1994), tegakan sengon umur 11–14 tahun seluas lebih dari 200 ha hampir gundul seluruhnya, dan populasi saat itu jelas luput dari serangan parasitoid: hanya sekitar 4% kepompong yang terparasit tawon _Brachymeria lasus_. Di tempat lain (Tebing Tinggi, Jambi), ledakan kecil menggunduli sekitar 60% daun tegakan muda umur 3 tahun. Saat populasi sangat padat, kupu-kupu dewasa bermigrasi massal ke satu arah setiap pagi, sehingga serangan dapat berpindah ke tegakan lain.",
+  "faktor_pemicu": [
+    "Musim hujan ketika sengon banyak bertunas dan daun muda melimpah",
+    "Populasi parasitoid yang rendah",
+    "Insektisida berspektrum luas yang mematikan parasitoid dan predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau tegakan dan persemaian sejak awal musim hujan, terutama saat sengon bertunas; perhatikan kelompok ulat berkepala hitam pada daun muda dan jumlah kupu-kupu kuning yang meningkat.",
+      "Bila memungkinkan, selingi sengon dengan jenis pohon lain (pola campuran atau agroforestri) agar tunas muda tidak tersedia serentak di hamparan yang luas.",
+      "Pelihara tanaman dengan baik (penyiangan, pemupukan sesuai kebutuhan) agar pohon cepat bertunas kembali setelah terserang."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami, misalnya tawon parasitoid kepompong _Brachymeria lasus_, kepik predator, laba-laba, dan burung pemakan ulat; hindari insektisida berspektrum luas.",
+      "Di persemaian dan tanaman muda, insektisida hayati _Bacillus thuringiensis_ dapat disemprotkan pada ulat yang masih kecil."
+    ],
+    "mekanis_fisik": [
+      "Pada bibit dan tanaman muda yang terjangkau, petik daun atau ranting yang dihuni kelompok ulat, lalu musnahkan.",
+      "Kumpulkan dan musnahkan kepompong yang menempel pada daun dan ranting bibit di persemaian."
+    ],
+    "kimia": {
+      "catatan": "Jarang diperlukan di tegakan karena pohon umumnya pulih. Bila serangan berat terjadi di persemaian atau pada tanaman muda bernilai tinggi, gunakan insektisida yang terdaftar untuk ulat pemakan daun, ikuti dosis dan cara pakai pada label, dan semprot hanya bagian yang terserang agar musuh alami tetap terjaga.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Brachymeria lasus_ (tawon parasitoid kepompong, Chalcididae)", "Kepik predator (Heteroptera)", "Laba-laba dan burung pemakan ulat"],
+  "status": ["OPT penting sengon"],
+  "sebaran": "Hutan tanaman sengon di Sumatra (Sumatra Selatan, Jambi), Jawa (Jawa Barat, Jawa Timur), dan Kalimantan Timur. Penggundulan sengon oleh _Eurema_ juga dilaporkan di Malaysia (Sabah) dan Filipina. Di persemaian di Bogor, ulat _E. blanda_ termasuk hama penting bibit sengon.",
+  "terkait": ["boktor-sengon", "karat-tumor-sengon", "jamur-upas", "jamur-akar-merah"],
+  "halaman_terkait": ["/kehutanan/sengon/", "/kehutanan/hutan-rakyat/", "/kehutanan/persemaian-dan-pembibitan/", "/budidaya/pengendalian-hama-terpadu/"],
+  "catatan": "Penggundulan dan mati ujung cabang kemungkinan lebih merugikan di kebun teh, kopi, dan kakao yang memakai sengon sebagai pohon penaung, karena penaung yang gundul tidak lagi melindungi tanaman pokok (Irianto dkk., 1997).",
+  "sumber": [
+    { "judul": "The Yellow Butterfly Species of the Genus Eurema Hübner Causing Severe Defoliation in the Forestry Plantations of Albizzia, Paraserianthes falcataria (L.) Nielsen, in the Western Part of Indonesia", "penerbit": "JIRCAS Journal 4: 41–49 (Irianto, R.S.B., Matsumoto, K., Mulyadi, K.)", "tahun": 1997, "url": "https://www.jircas.go.jp/publication/jircas_journal/4/41", "catatan": "Spesies Eurema di hutan tanaman sengon, ciri ulat E. blanda, musim ledakan, ledakan Benakat 1994 dan Tebing Tinggi, parasitoid Brachymeria lasus (3,95%), migrasi massal, dampak pada penaung teh, kopi, dan kakao" },
+    { "judul": "Keanekaragaman Serangga Fitofag pada Sengon Falcataria moluccana (Miq.) Barneby & J.W. Grimes dari Jawa dan Hawaii di Persemaian di Bogor", "penerbit": "Jurnal Ilmu Pertanian Indonesia 26(4): 490–498 (Setyawan, Y.P., Hidayat, P., Triwidodo, H., Puliafico, K.)", "tahun": 2021, "url": "https://doi.org/10.18343/jipi.26.4.490", "catatan": "Ulat E. blanda sebagai hama penting bibit sengon di persemaian" },
+    { "judul": "Paraserianthes falcataria (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Paraserianthes_falcataria_(PROSEA)", "catatan": "Eurema blanda dan E. hecabe sebagai ulat pemakan daun bibit dan pohon sengon" }
+  ],
+  "diperbarui": "2026-11-19"
+}

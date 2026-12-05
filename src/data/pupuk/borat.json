@@ -1,0 +1,26 @@
+{
+  "slug": "borat",
+  "nama": "Borat (boraks)",
+  "nama_lain": ["Boraks", "Natrium tetraborat", "Borax", "Pupuk boron"],
+  "jenis": "mikro",
+  "rumus": "Na₂B₄O₇·10H₂O (dekahidrat) atau Na₂B₄O₇·5H₂O (pentahidrat)",
+  "ringkas": "Pupuk mikro sumber boron (sekitar 11% B pada boraks dekahidrat dan 15% B pada pentahidrat) untuk pembungaan, pembentukan buah, dan pertumbuhan pucuk.",
+  "kandungan": { "B": [11, 15], "Na": [12, 16] },
+  "bentuk": "Kristal, serbuk, atau butiran",
+  "warna": "Putih",
+  "reaksi_tanah": "Basa lemah",
+  "kelarutan": "Larut dalam air (pentahidrat lebih pekat B-nya daripada dekahidrat)",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Mencegah dan mengatasi kekurangan boron: pucuk dan daun muda mengerdil atau berkerut, bunga gugur, buah dan biji tidak terbentuk sempurna. Tanaman yang kebutuhan B-nya relatif tinggi antara lain kelapa sawit, kubis-kubisan (brokoli, bunga kol), dan tanaman buah.",
+  "cara_aplikasi": "Ditabur tipis dan merata di sekitar perakaran bersama pupuk lain, atau disemprotkan ke daun dalam larutan sangat encer sesuai label. Untuk 1 kg B dibutuhkan ±9 kg boraks dekahidrat atau ±7 kg boraks pentahidrat.",
+  "perhatian": "Rentang antara cukup dan meracuni sangat sempit: kelebihan B menyebabkan tepi daun tua menguning lalu kering. Jangan menaikkan takaran tanpa hasil analisis tanah/daun, dan tebarkan merata (jangan menumpuk di satu titik).",
+  "halaman": "/pupuk/pupuk-mikro/",
+  "sumber": [
+    { "judul": "Marschner's Mineral Nutrition of Higher Plants, 3rd ed. (Bab boron dan unsur mikro)", "penerbit": "Marschner, P. (ed.) — Academic Press", "tahun": 2012 },
+    { "judul": "Micronutrients in Agriculture, 2nd ed. (SSSA Book Series No. 4)", "penerbit": "Mortvedt, J.J. dkk. (eds.) — Soil Science Society of America", "tahun": 1991 },
+    { "judul": "Kadar B dihitung dari rumus kimia (massa atom: B 10,81; Na 22,99; O 16,00; H 1,008)", "penerbit": "Perhitungan Serum78" }
+  ]
+}

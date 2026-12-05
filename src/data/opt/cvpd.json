@@ -1,0 +1,68 @@
+{
+  "slug": "cvpd",
+  "nama": "CVPD (huanglongbing)",
+  "nama_lain": ["huanglongbing", "HLB", "citrus vein phloem degeneration", "greening jeruk", "citrus greening"],
+  "nama_ilmiah": "_Candidatus_ Liberibacter asiaticus",
+  "penulis_takson": "Jagoueix, Bové & Garnier, 1994",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Rhizobiaceae",
+  "tanaman_inang": ["jeruk"],
+  "inang_lain": "Semua jeruk budi daya (_Citrus_ spp.) dapat terinfeksi, termasuk jeruk siam, keprok, manis, besar, dan nipis. Kemuning (_Murraya paniculata_) adalah inang kesukaan kutu loncat penularnya.",
+  "bagian_diserang": ["daun", "ranting", "buah", "akar"],
+  "fase_rentan": "Semua umur; bibit dan tanaman muda paling cepat bergejala dan rusak. Penularan terutama terjadi saat tanaman bertunas karena kutu loncat penular berkembang biak pada tunas muda.",
+  "ringkas": "Penyakit bakteri pembuluh tapis yang paling merusak jeruk di Indonesia: daun belang kuning tidak simetris, buah kecil dan miring, pohon merana lalu mati. Ditularkan kutu loncat dan bibit sakit; belum ada obatnya.",
+  "gejala": [
+    "Daun belang kuning tidak simetris (blotchy mottle): pola kuning dan hijau di kedua belahan daun tidak sama, berbeda dengan kekurangan hara yang polanya simetris.",
+    "Daun menguning mulai dari sepanjang tulang daun utama dan cabangnya; tulang daun dapat menebal dan menggabus.",
+    "Ranting lemah dengan daun kecil, tegak, dan menguning; satu atau beberapa cabang menguning lebih dulu, lalu ranting mati dari ujung, daun jarang, dan pohon merana.",
+    "Buah kecil, miring (tidak simetris), dan warnanya tidak merata: ujung buah tetap hijau sementara bagian dekat tangkai sudah berwarna; biji kecil, kempis, dan kehitaman, dan buah banyak gugur.",
+    "Gejala baru tampak 1–3 tahun setelah infeksi, sehingga pohon yang terlihat sehat bisa sudah tertular: pada jeruk siam, bakteri terdeteksi PCR pada 60% contoh daun tanpa gejala dan 80–86% daun yang menguning tidak merata (Himawan dkk., 2010)."
+  ],
+  "tanda": "Bakteri tidak terlihat dengan mata telanjang dan belum dapat dibiakkan murni pada media buatan. Diagnosis pasti memerlukan uji laboratorium (PCR) dari daun bergejala. Yang dapat diamati di kebun adalah vektornya, kutu loncat _Diaphorina citri_, pada tunas muda.",
+  "bioekologi": "_Candidatus_ Liberibacter asiaticus adalah bakteri yang hanya hidup di pembuluh tapis (floem) tanaman jeruk dan di dalam tubuh serangga penularnya. Bakteri mengganggu pengangkutan hasil fotosintesis sehingga daun belang, akar membusuk, dan pohon merana. Penularan terjadi melalui dua jalan. Pertama, kutu loncat jeruk _Diaphorina citri_ mengisap pohon sakit lalu pindah ke pohon sehat; sekali membawa bakteri, kutu loncat dapat menularkannya seumur hidup. Kedua, bibit, mata tempel, atau batang atas yang diambil dari pohon sakit; inilah jalan utama penyebaran jarak jauh. Penularan melalui biji belum terbukti. Bakteri ini tahan panas, dengan suhu optimum sekitar 24–32 °C. Gejala baru muncul 1–3 tahun setelah infeksi (lebih cepat pada tanaman muda), sehingga pohon sakit yang tidak dibongkar dapat menjadi sumber penularan selama bertahun-tahun.",
+  "faktor_pemicu": [
+    "Bibit jeruk tanpa label bebas penyakit, atau mata tempel dari pohon yang tidak jelas kesehatannya",
+    "Pohon sakit yang tidak dibongkar di dalam atau di sekitar kebun",
+    "Populasi kutu loncat tinggi saat tunas muda muncul",
+    "Pertunasan tidak serempak sehingga tunas muda tersedia sepanjang tahun",
+    "Tanaman kemuning di dalam atau di sekitar kebun",
+    "Pengendalian yang tidak serempak antarkebun dalam satu hamparan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam hanya bibit jeruk berlabel bebas penyakit dari penangkar resmi yang memakai mata tempel bersertifikat; jangan membuat okulasi sendiri dari pohon yang tidak jelas kesehatannya.",
+      "Terapkan PTKJS (Pengelolaan Terpadu Kebun Jeruk Sehat) dengan lima komponen: bibit berlabel bebas penyakit, pengendalian kutu loncat, sanitasi kebun, pemeliharaan optimal, dan pengelolaan serempak satu hamparan.",
+      "Jangan menanam kemuning di dalam atau di dekat kebun jeruk.",
+      "Periksa kebun setiap kali tanaman bertunas, dan atur pemangkasan serta pemupukan agar pertunasan serempak sehingga masa rawan penularan lebih singkat.",
+      "Untuk pengembangan kebun baru, perhatikan kesesuaian agroekologi dan status endemis CVPD di wilayah tersebut."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu loncat, seperti parasitoid _Tamarixia radiata_, kumbang koksi, larva Chrysopidae, dan laba-laba; hindari insektisida berspektrum luas di luar masa tunas."
+    ],
+    "mekanis_fisik": [
+      "Bongkar dan musnahkan pohon bergejala CVPD beserta akarnya secepat mungkin; tanpa pemusnahan sumber penyakit, tanaman sulaman akan tertular lagi.",
+      "Bila ragu, pastikan diagnosis dengan mengirim contoh daun bergejala ke laboratorium perlindungan tanaman atau balai penelitian jeruk untuk diuji PCR.",
+      "Pasang perangkap kuning berperekat untuk memantau kutu loncat."
+    ],
+    "kimia": {
+      "catatan": "Belum ada bahan kimia yang dapat menyembuhkan pohon yang tertular; penyuntikan antibiotik pernah dicoba di Indonesia tetapi tidak berhasil. Pengendalian kimia ditujukan pada vektornya: semprot insektisida yang terdaftar untuk kutu loncat jeruk secara serempak satu hamparan saat tunas baru muncul dan bila kutu loncat ditemukan. Ikuti dosis label dan gilir kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu loncat jeruk (_Diaphorina citri_), persisten: kutu loncat yang sudah membawa bakteri dapat menularkannya seumur hidup. Juga menular melalui bibit, mata tempel, dan sambungan dari pohon sakit; tidak terbukti menular lewat biji.",
+  "musuh_alami": ["_Tamarixia radiata_ (parasitoid nimfa kutu loncat)", "Kumbang koksi (Coccinellidae)", "Larva Chrysopidae", "Laba-laba"],
+  "status": ["OPT utama jeruk"],
+  "sebaran": "Penyakit jeruk terpenting di Indonesia sejak awal 1960-an dan dijumpai di hampir semua sentra jeruk, termasuk kebun jeruk siam di Singkawang (Kalimantan Barat). Serangan HLB menjadi penyebab utama turunnya luas panen jeruk dari sekitar 65.000 ha menjadi 45.000 ha (Nurhadi, 2015).",
+  "terkait": ["kutu-loncat-jeruk", "tristeza", "pengorok-daun-jeruk", "tungau-karat-jeruk"],
+  "halaman_terkait": ["/hortikultura/jeruk/", "/budidaya/penyakit-tanaman/", "/opt/gejala-dan-diagnosis-opt/"],
+  "catatan": "Nama CVPD (citrus vein phloem degeneration) dipakai di Indonesia; secara internasional penyakit ini dikenal sebagai huanglongbing (HLB) atau greening. Gejala daun belang perlu dibedakan dari kekurangan hara seperti seng, mangan, atau nitrogen yang polanya simetris; diagnosis pasti dengan PCR. EPPO menempatkan genus _Liberibacter_ dalam famili Phyllobacteriaceae, sedangkan basis data taksonomi lain memasukkannya ke Rhizobiaceae.",
+  "sumber": [
+    { "judul": "Penyakit Huanglongbing Tanaman Jeruk (Candidatus Liberibacter asiaticus): Ancaman dan Strategi Pengendalian", "penerbit": "Nurhadi — Pengembangan Inovasi Pertanian 8(1), Badan Litbang Pertanian", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/339125" },
+    { "judul": "Deteksi Menggunakan PCR (Polymerase Chain Reaction) Candidatus Liberibacter asiaticus, Penyebab Huanglongbing pada Jeruk Siem dengan Beberapa Tipe Gejala pada Daun", "penerbit": "A. Himawan, Y.B. Umardiyono, S. Somowiyarjo, Y.A. Trisyono dkk. — Jurnal Hama dan Penyakit Tumbuhan Tropika 10(2)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482181" },
+    { "judul": "Detection of Liberibacter asiaticus causing Citrus Vein Phloem Degeneration from Siam Citrus leaves (Citrus nobilis var. microcarpa) in Singkawang City plantation, Pontianak, West Kalimantan", "penerbit": "Rahmawati, Iliana, A. Rachmat, L. Zakaria & Mukarlina — Microbiology Indonesia 14(3)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1984933" },
+    { "judul": "Candidatus Liberibacter asiaticus (LIBEAS), datasheet", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/LIBEAS/datasheet", "catatan": "Gejala, penularan oleh kutu loncat, masa laten 1–3 tahun, suhu, deteksi, dan pengendalian. Diakses 19 November 2026" }
+  ],
+  "diperbarui": "2026-11-19"
+}

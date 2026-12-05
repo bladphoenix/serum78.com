@@ -1,0 +1,67 @@
+{
+  "slug": "padi-nasional-tahunan",
+  "judul": "Luas panen, produksi, dan produktivitas padi nasional 2018–2025",
+  "deskripsi": "Luas panen, produksi padi dalam gabah kering giling (GKG), produksi beras untuk konsumsi pangan, dan produktivitas rata-rata padi Indonesia per tahun sejak BPS memakai metode Kerangka Sampel Area (KSA).",
+  "kategori": "pangan",
+  "sumber": {
+    "nama": "Badan Pusat Statistik",
+    "judul": "BRS No. 16/02/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia 2025 (Angka Tetap), 2 Februari 2026",
+    "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-padi-pada-tahun-2025-mencapai-sekitar-11-32-juta-hektare-dengan-produksi-padi-sebanyak-60-21-juta-ton-gabah-kering-giling--gkg-.html",
+    "diakses": "2026-11-19"
+  },
+  "rujukan": [
+    {
+      "judul": "BRS No. 16/02/Th. XXIII: Luas Panen dan Produksi Padi di Indonesia 2019 (Hasil Survei Kerangka Sampel Area), 4 Februari 2020",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2020,
+      "url": "https://www.bps.go.id/id/pressrelease/2020/02/04/1752/luas-panen-dan-produksi-padi-pada-tahun-2019-mengalami-penurunan-dibandingkan-tahun-2018-masing-masing-sebesar-6-15-dan-7-76-persen.html"
+    },
+    {
+      "judul": "BRS No. 21/03/Th. XXV: Luas Panen dan Produksi Padi di Indonesia 2021 (Angka Tetap), 1 Maret 2022",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2022,
+      "url": "https://www.bps.go.id/id/pressrelease/2022/03/01/1909/luas-panen-dan-produksi-padi-pada-2021-mengalami-penurunan-dibandingkan-2020-masing-masing-sebesar-2-30-dan-0-43-persen.html"
+    },
+    {
+      "judul": "BRS No. 20/03/Th. XXVII: Luas Panen dan Produksi Padi di Indonesia 2023 (Angka Tetap), 1 Maret 2024",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2024,
+      "url": "https://www.bps.go.id/id/pressrelease/2024/03/01/69140/pada-2023--luas-panen-padi-mencapai-sekitar-10-21-juta-hektare-dengan-produksi-padi-sebesar-53-98-juta-ton-gabah-kering-giling--gkg--.html"
+    },
+    {
+      "judul": "BRS No. 16/02/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia 2025 (Angka Tetap), 2 Februari 2026",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2026,
+      "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-padi-pada-tahun-2025-mencapai-sekitar-11-32-juta-hektare-dengan-produksi-padi-sebanyak-60-21-juta-ton-gabah-kering-giling--gkg-.html"
+    }
+  ],
+  "tahun": [
+    2018,
+    2025
+  ],
+  "kolom": [
+    {"id": "tahun", "label": "Tahun", "tipe": "teks"},
+    {"id": "luas_panen", "label": "Luas panen", "satuan": "ha", "tipe": "angka", "desimal": 0},
+    {"id": "produksi_gkg", "label": "Produksi padi", "satuan": "ton GKG", "tipe": "angka", "desimal": 0},
+    {"id": "produksi_beras", "label": "Produksi beras", "satuan": "ton", "tipe": "angka", "desimal": 0},
+    {"id": "produktivitas", "label": "Produktivitas rata-rata*", "satuan": "ku/ha GKG", "tipe": "angka", "desimal": 2},
+    {"id": "status", "label": "Status angka", "tipe": "teks"}
+  ],
+  "baris": [
+    {"tahun": "2018", "luas_panen": 11377934, "produksi_gkg": 59200534, "produksi_beras": 33942865, "produktivitas": 52.03, "status": "Hasil KSA (BRS 4 Feb 2020)"},
+    {"tahun": "2019", "luas_panen": 10677887, "produksi_gkg": 54604033, "produksi_beras": 31313034, "produktivitas": 51.14, "status": "Hasil KSA (BRS 4 Feb 2020)"},
+    {"tahun": "2020", "luas_panen": 10657275, "produksi_gkg": 54649202, "produksi_beras": 31496747, "produktivitas": 51.28, "status": "Angka tetap"},
+    {"tahun": "2021", "luas_panen": 10411801, "produksi_gkg": 54415294, "produksi_beras": 31356017, "produktivitas": 52.26, "status": "Angka tetap"},
+    {"tahun": "2022", "luas_panen": 10452672, "produksi_gkg": 54748977, "produksi_beras": 31540522, "produktivitas": 52.38, "status": "Angka tetap"},
+    {"tahun": "2023", "luas_panen": 10213705, "produksi_gkg": 53980993, "produksi_beras": 31101285, "produktivitas": 52.85, "status": "Angka tetap"},
+    {"tahun": "2024", "luas_panen": 10046135, "produksi_gkg": 53142727, "produksi_beras": 30621249, "produktivitas": 52.9, "status": "Angka tetap"},
+    {"tahun": "2025", "luas_panen": 11320986, "produksi_gkg": 60207101, "produksi_beras": 34690959, "produktivitas": 53.18, "status": "Angka tetap"}
+  ],
+  "grafik": {
+    "x": "tahun",
+    "y": "produksi_gkg",
+    "judul": "Produksi padi nasional per tahun"
+  },
+  "halaman": "/riset/statistik-pertanian-indonesia/",
+  "catatan": "Angka 2018–2019 dari BRS No. 16/02/Th. XXIII (4 Februari 2020), 2020–2021 dari BRS No. 21/03/Th. XXV (1 Maret 2022), 2022–2023 dari BRS No. 20/03/Th. XXVII (1 Maret 2024), 2024–2025 dari BRS No. 16/02/Th. XXIX (2 Februari 2026); sejak 2020 berstatus angka tetap. Luas panen dihitung dengan Survei KSA dan produktivitas dengan Survei Ubinan sejak 2018, sehingga tidak sebanding dengan angka sebelum 2018. *Produktivitas dihitung Serum78 = produksi GKG ÷ luas panen × 10. Produksi beras 2018–2019 memakai konversi Neraca Bahan Makanan (NBM) 2016–2018; mulai 2020 memakai NBM 2018–2020."
+}

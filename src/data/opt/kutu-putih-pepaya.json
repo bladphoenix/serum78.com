@@ -1,0 +1,71 @@
+{
+  "slug": "kutu-putih-pepaya",
+  "nama": "Kutu putih pepaya",
+  "nama_lain": ["kutu tepung pepaya", "papaya mealybug"],
+  "nama_ilmiah": "Paracoccus marginatus",
+  "penulis_takson": "Williams & Granara de Willink, 1992",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Pseudococcidae",
+  "tanaman_inang": ["pepaya", "ubi-kayu"],
+  "inang_lain": "Sangat polifag: kembang sepatu, jarak pagar, kamboja, alpukat, jeruk, terung, tomat, dan banyak tanaman hias serta gulma.",
+  "bagian_diserang": ["daun", "batang", "pucuk", "buah"],
+  "fase_rentan": "Semua fase; tanaman muda paling cepat rusak berat.",
+  "ringkas": "Kutu putih invasif yang dilaporkan masuk Indonesia pada 2008; koloninya seperti kapas di daun, batang, dan buah pepaya sehingga daun keriting, rontok, dan buah tak layak jual.",
+  "gejala": [
+    "Koloni kutu kuning yang tertutup lilin putih seperti kapas pada permukaan bawah daun, tangkai, batang, dan buah.",
+    "Daun menguning (klorosis), keriting, mengerut, lalu gugur; pucuk kerdil.",
+    "Buah tertutup lilin dan jamur jelaga, bentuknya tidak normal, dan rontok sebelum matang.",
+    "Pada singkong, pucuk dan daun muda dipenuhi koloni kapas putih dan tumbuhnya terhambat.",
+    "Serangan berat dapat mematikan tanaman pepaya muda."
+  ],
+  "tanda": "Betina kuning, lonjong, tertutup lilin putih dengan filamen pendek di tepi tubuh; kantung telur (ovisak) putih seperti kapas di bawah tubuhnya.",
+  "bioekologi": "Betina meletakkan ratusan telur di dalam kantung lilin (ovisak). Nimfa instar pertama (crawler) berjalan ke bagian tanaman lain atau terbawa angin, semut, manusia, dan bahan tanam. Kutu ini berasal dari Meksiko dan Amerika Tengah, sangat polifag, dan menyebar cepat melalui bibit, stek, dan buah. _P. marginatus_ pertama kali dilaporkan di Indonesia pada 2008. Kini kutu ini juga menjadi kutu putih paling dominan pada singkong di Bogor (kelimpahan relatif 62–98%), jauh lebih banyak daripada kutu putih singkong _Phenacoccus manihoti_. Parasitoid khususnya, _Acerophagus papayae_, sudah ditemukan memarasit kutu ini di Indonesia.",
+  "faktor_pemicu": [
+    "Musim kemarau",
+    "Bibit, stek singkong, atau buah dari daerah terserang",
+    "Semut yang memelihara kutu",
+    "Penyemprotan insektisida berspektrum luas yang membunuh parasitoid _Acerophagus papayae_ dan predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit pepaya dan stek singkong yang bersih; periksa sebelum ditanam.",
+      "Jangan membawa bibit, stek, atau buah dari kebun terserang ke kebun lain.",
+      "Bersihkan tanaman inang yang dipenuhi kutu (mis. kembang sepatu, jarak pagar) dan gulma di sekitar kebun.",
+      "Kendalikan semut di sekitar tanaman."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid khusus _Acerophagus papayae_ dengan tidak menyemprot insektisida berspektrum luas.",
+      "Lestarikan kumbang koksi _Cryptolaemus montrouzieri_; larva dan imagonya paling suka memangsa telur dan nimfa instar pertama kutu putih pepaya.",
+      "Jamur _Beauveria bassiana_ (formulasi pada kompos yang diperkaya _Trichoderma virens_ paling efektif) mematikan sampai sekitar 83% nimfa dalam uji laboratorium dengan isolat asal Sumatera Selatan."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan (benam atau bakar sesuai aturan setempat) daun, pucuk, dan buah yang dipenuhi koloni.",
+      "Pada tanaman pekarangan, semprot koloni dengan air bertekanan atau air sabun."
+    ],
+    "kimia": {
+      "catatan": "Lapisan lilin membuat insektisida kontak kurang mempan. Bila serangan berat dan parasitoid tidak ditemukan, gunakan insektisida yang terdaftar untuk kutu putih pada tanaman tersebut, ikuti dosis label, dan semprot hanya bagian yang terserang agar parasitoid dan predator tetap hidup.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Acerophagus papayae_ (parasitoid, Encyrtidae)",
+    "_Cryptolaemus montrouzieri_ (kumbang koksi)",
+    "Laba-laba _Theridion_ sp.",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT utama pepaya", "Invasif"],
+  "sebaran": "Asal Meksiko dan Amerika Tengah; menyebar ke Karibia, Florida, kepulauan Pasifik, Afrika, dan Asia. Di Indonesia dilaporkan pertama kali pada 2008 dan kini ditemukan di banyak daerah pepaya dan singkong, antara lain Jawa Barat dan Sumatera Selatan.",
+  "terkait": ["kutu-putih-ubi-kayu", "kutu-putih-nanas"],
+  "halaman_terkait": ["/hortikultura/pepaya/", "/pangan/ubi-kayu/", "/budidaya/pestisida-nabati/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "First report of the papaya mealybug, Paracoccus marginatus (Hemiptera: Pseudococcidae), in Indonesia and India (Muniappan, Shepard, Watson, Carner, Sartiami, Rauf & Hammig)", "penerbit": "Journal of Agricultural and Urban Entomology 25(1): 37–40", "tahun": 2008, "url": "https://doi.org/10.3954/1523-5475-25.1.37" },
+    { "judul": "Struktur komunitas kutu putih (Hemiptera: Pseudococcidae) dan musuh alaminya pada tanaman singkong (Manihot esculenta Crantz) di Kecamatan Ciampea dan Sukaraja, Kabupaten Bogor (Wahyuni, Hindayana, Sartiami & Pendong)", "penerbit": "Jurnal Entomologi Indonesia 22(3): 152–164", "tahun": 2025, "url": "https://doi.org/10.5994/jei.22.3.152", "catatan": "P. marginatus dominan pada singkong; diparasit Acerophagus papayae" },
+    { "judul": "Biologi, neraca hayati, dan pemangsaan Cryptolaemus montrouzieri Mulsant pada Paracoccus marginatus Williams & Granara de Willink (Wahyuningsih, Rauf & Santoso)", "penerbit": "Jurnal Entomologi Indonesia 16(1): 18", "tahun": 2019, "url": "https://doi.org/10.5994/jei.16.1.18" },
+    { "judul": "Bioesai bioinsektisida Beauveria bassiana dari Sumatera Selatan terhadap kutu putih pepaya, Paracoccus marginatus (Herlinda, Darmawan, Firmansyah, Adam, Irsan & Thalib)", "penerbit": "Jurnal Entomologi Indonesia 9(2): 81", "tahun": 2012, "url": "https://doi.org/10.5994/jei.9.2.81" }
+  ],
+  "diperbarui": "2026-11-19"
+}

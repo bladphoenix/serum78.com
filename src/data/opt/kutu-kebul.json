@@ -1,0 +1,77 @@
+{
+  "slug": "kutu-kebul",
+  "nama": "Kutu kebul",
+  "nama_lain": ["lalat putih", "kutu kebul tembakau", "whitefly", "silverleaf whitefly", "sweetpotato whitefly"],
+  "nama_ilmiah": "Bemisia tabaci",
+  "penulis_takson": "(Gennadius, 1889)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Aleyrodidae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit", "tomat", "terung", "kedelai", "kacang-hijau", "melon", "semangka", "mentimun", "tembakau"],
+  "inang_lain": "Sangat polifag: juga kapas, ubi jalar, ubi kayu, kacang-kacangan lain, tanaman hias, dan gulma seperti babadotan (_Ageratum conyzoides_) yang menjadi tempat kutu dan virus bertahan.",
+  "bagian_diserang": ["daun (permukaan bawah)", "pucuk"],
+  "fase_rentan": "Persemaian dan tanaman muda; tanaman yang tertular begomovirus pada umur muda paling parah kehilangan hasil.",
+  "ringkas": "Serangga putih kecil di balik daun yang mengisap cairan tanaman dan menularkan begomovirus penyebab penyakit kuning keriting pada cabai, tomat, dan tanaman lain.",
+  "gejala": [
+    "Bercak kuning (klorosis) pada daun yang dapat menyatu; daun menguning lalu gugur bila serangan berat.",
+    "Daun dan buah lengket oleh embun madu yang ditumbuhi jamur jelaga hitam sehingga fotosintesis terganggu dan buah kotor.",
+    "Pada cabai dan tomat yang tertular begomovirus: daun muda menguning cerah, keriting, mengecil, dan menebal; tanaman kerdil dan hampir tidak berbuah.",
+    "Pada tomat, serangan berat dapat membuat buah matang tidak merata.",
+    "Bila tanaman digoyang, kawanan serangga putih kecil beterbangan seperti kepulan asap (kebul), asal nama kutu kebul."
+  ],
+  "tanda": "Imago kecil bersayap putih bertepung lilin; saat hinggap sayapnya menutup tubuh seperti atap. Telur dan nimfa pipih kekuningan menempel di permukaan bawah daun.",
+  "bioekologi": "_Bemisia tabaci_ sebenarnya kompleks dari sedikitnya 40 spesies samar yang bentuknya sama (mis. MEAM1 atau biotipe B, MED atau biotipe Q, Asia I, Asia II-1); masing-masing berbeda kisaran inang dan kekebalannya terhadap insektisida. Betina meletakkan hingga 300 telur di permukaan bawah daun. Telur menetas dalam 5–9 hari pada 30 °C; tiga instar nimfa awal masing-masing berlangsung 2–4 hari, disusul instar keempat (sering disebut pupa) sekitar 6 hari. Dalam setahun dapat terjadi 11–15 generasi. Kutu kebul menularkan lebih dari 400 jenis virus tanaman; yang paling merugikan adalah begomovirus, yang dapat menurunkan hasil 20–100%. Di Indonesia contohnya virus kuning keriting cabai (Pepper yellow leaf curl Indonesia virus). Begomovirus ditularkan secara persisten, jadi seekor kutu yang sudah membawa virus dapat menulari banyak tanaman. Di Lampung, makin tinggi populasi kutu kebul makin tinggi kejadian penyakit kuning pada cabai, dan populasinya dipengaruhi intensitas curah hujan.",
+  "faktor_pemicu": [
+    "Musim kemarau dan suhu hangat",
+    "Penanaman cabai atau tomat bersambung sepanjang tahun tanpa jeda tanaman inang",
+    "Gulma inang (mis. babadotan) dan pertanaman tua bervirus di sekitar lahan",
+    "Penyemprotan insektisida berulang dari kelompok cara kerja yang sama sehingga kutu kebal dan musuh alami mati",
+    "Bibit dari persemaian terbuka yang sudah tertular virus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Semai bibit di bawah kain kasa/net halus (persemaian berkasa) dan tanam hanya bibit tanpa gejala virus.",
+      "Tanam varietas yang toleran penyakit kuning bila tersedia untuk daerah setempat.",
+      "Gunakan mulsa plastik hitam perak; pantulan cahayanya mengurangi kutu yang hinggap.",
+      "Sanitasi: bersihkan gulma inang, bongkar sisa tanaman bervirus, dan beri jeda atau rotasi dengan tanaman bukan inang.",
+      "Tanam serempak dalam satu hamparan agar siklus kutu dan virus terputus."
+    ],
+    "hayati": [
+      "Lestarikan predator kumbang koksi (_Menochilus sexmaculatus_, _Micraspis lineata_) dan laba-laba; tanaman berbunga (refugia) di pematang membantu musuh alami bertahan.",
+      "Parasitoid _Encarsia_ spp. dan _Eretmocerus_ spp. menyerang nimfa; kurangi insektisida berspektrum luas agar parasitoid bertahan.",
+      "Semprotkan jamur entomopatogen terdaftar seperti _Lecanicillium lecanii_ atau _Beauveria bassiana_ ke permukaan bawah daun pada sore hari.",
+      "Pestisida nabati berbahan biji atau daun mimba membantu menekan populasi nimfa."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat sejak persemaian untuk memantau dan mengurangi imago.",
+      "Cabut tanaman bergejala virus sedini mungkin, masukkan ke kantong, lalu musnahkan agar tidak menjadi sumber penularan.",
+      "Gunakan rumah kasa atau kasa berlubang rapat untuk pembibitan dan produksi benih. Pada tembakau, kasa yang lebih rapat menahan kutu kebul lebih baik daripada kasa jarang, sedangkan pagar tanaman jagung tidak efektif menahannya dan hanya berguna sebagai penahan angin."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila populasi tinggi, terutama pada persemaian dan tanaman muda. Kutu kebul cepat kebal terhadap insektisida yang sering dipakai, termasuk golongan neonikotinoid, sehingga pakai produk terdaftar untuk kutu kebul pada tanaman tersebut, semprotkan ke permukaan bawah daun, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC). Insektisida saja tidak cukup menghentikan penularan virus.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Menochilus sexmaculatus_ (kumbang koksi)",
+    "_Micraspis lineata_ (kumbang koksi)",
+    "_Encarsia_ spp. (parasitoid nimfa)",
+    "_Eretmocerus_ spp. (parasitoid nimfa)",
+    "Jamur _Lecanicillium lecanii_",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT utama cabai dan tomat", "Vektor begomovirus"],
+  "sebaran": "Tersebar di daerah tropis dan subtropis seluruh dunia. Di Indonesia ditemukan di sentra cabai, tomat, tembakau, dan kacang-kacangan, dan penyakit kuning yang ditularkannya menjadi masalah besar pada cabai di banyak daerah, misalnya Lampung.",
+  "terkait": ["virus-kuning-keriting", "babadotan"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/hortikultura/tomat/", "/hortikultura/melon/", "/pangan/kedelai/", "/perkebunan/tembakau/", "/budidaya/pembibitan-dan-persemaian/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Bemisia tabaci (BEMITA), datasheet", "penerbit": "EPPO Global Database", "tahun": 2023, "url": "https://gd.eppo.int/taxon/BEMITA/datasheet", "catatan": "Direvisi 2023; biologi, kompleks spesies, virus yang ditularkan, resistensi insektisida, dan agens hayati. Diakses 19 November 2026" },
+    { "judul": "Hubungan antara populasi kutu kebul (Bemisia tabaci Genn.) dan penyakit kuning pada cabai di Lampung Barat (Sudiono & Purnomo)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 9(2): 115–120", "tahun": 2009, "url": "https://doi.org/10.23960/j.hptt.29115-120", "catatan": "Populasi kutu kebul berhubungan dengan kejadian penyakit kuning dan dipengaruhi curah hujan" },
+    { "judul": "Tanggap fungsional predator Menochilus sexmaculatus (Fabricius) dan Micraspis lineata (Thunberg) terhadap kutukebul Bemisia tabaci (Gennadius) dan kutudaun Myzus persicae (Sulzer) (Hidayat, Tambunan & Putirama)", "penerbit": "Jurnal Entomologi Indonesia 18(3): 199", "tahun": 2021, "url": "https://doi.org/10.5994/jei.18.3.199" },
+    { "judul": "Pengelolaan kutu kebul (Bemisia tabaci Gen.) dengan sistem barier pada tanaman tembakau (Aji, Hartono & Sulandari)", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 19(1)", "tahun": 2015, "url": "https://doi.org/10.22146/jpti.16014", "catatan": "Kasa berlubang rapat lebih efektif menahan kutu kebul pada tembakau; pagar jagung tidak efektif, hanya sebagai penahan angin" }
+  ],
+  "diperbarui": "2026-11-19"
+}

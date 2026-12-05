@@ -1,0 +1,965 @@
+{
+ "judul": "FIXTURE UJI — data rekaan untuk build/test/peta.test.mjs, bukan data sebenarnya",
+ "metode": "Kelas rekaan berselang-seling tinggi/sedang/rendah menurut urutan provinsi (hanya untuk uji).",
+ "diperbarui": "2026-11-19",
+ "sumber": [
+  {
+   "id": "uji-1",
+   "judul": "Sumber uji",
+   "penerbit": "Penerbit uji",
+   "tahun": 2026
+  }
+ ],
+ "provinsi": [
+  {
+   "provinsi": "aceh",
+   "kesuburan": "tinggi",
+   "alasan": "Uji escape <b>tebal</b> & \"kutip\" 'apostrof'.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Aceh"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Aceh"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sumatera-utara",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Sumatera Utara.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Sumatera Utara"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sumatera Utara"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 2000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sumatera-barat",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Sumatera Barat.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Sumatera Barat"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sumatera Barat"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 3000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "riau",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Riau.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Riau"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Riau"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 4000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "jambi",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Jambi.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Jambi"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Jambi"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sumatera-selatan",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Sumatera Selatan.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Sumatera Selatan"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sumatera Selatan"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 6000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "bengkulu",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Bengkulu.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Bengkulu"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Bengkulu"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 7000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "lampung",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Lampung.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Lampung"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Lampung"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 8000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kepulauan-bangka-belitung",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Kepulauan Bangka Belitung.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Kepulauan Bangka Belitung"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kepulauan Bangka Belitung"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kepulauan-riau",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Kepulauan Riau.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Kepulauan Riau"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kepulauan Riau"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 10000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "dki-jakarta",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk DKI Jakarta.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji DKI Jakarta"
+   ],
+   "keunggulan": [
+    "Keunggulan uji DKI Jakarta"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 11000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "jawa-barat",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Jawa Barat.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Jawa Barat"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Jawa Barat"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 12000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "jawa-tengah",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Jawa Tengah.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Jawa Tengah"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Jawa Tengah"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "di-yogyakarta",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk DI Yogyakarta.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji DI Yogyakarta"
+   ],
+   "keunggulan": [
+    "Keunggulan uji DI Yogyakarta"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 14000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "jawa-timur",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Jawa Timur.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Jawa Timur"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Jawa Timur"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 15000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "banten",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Banten.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Banten"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Banten"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 16000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "bali",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Bali.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Bali"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Bali"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "nusa-tenggara-barat",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Nusa Tenggara Barat.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Nusa Tenggara Barat"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Nusa Tenggara Barat"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 18000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "nusa-tenggara-timur",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Nusa Tenggara Timur.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Nusa Tenggara Timur"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Nusa Tenggara Timur"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 19000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kalimantan-barat",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Kalimantan Barat.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Kalimantan Barat"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kalimantan Barat"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 20000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kalimantan-tengah",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Kalimantan Tengah.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Kalimantan Tengah"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kalimantan Tengah"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kalimantan-selatan",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Kalimantan Selatan.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Kalimantan Selatan"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kalimantan Selatan"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 22000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kalimantan-timur",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Kalimantan Timur.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Kalimantan Timur"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kalimantan Timur"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 23000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "kalimantan-utara",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Kalimantan Utara.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Kalimantan Utara"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Kalimantan Utara"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 24000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sulawesi-utara",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Sulawesi Utara.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Sulawesi Utara"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sulawesi Utara"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sulawesi-tengah",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Sulawesi Tengah.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Sulawesi Tengah"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sulawesi Tengah"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 26000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sulawesi-selatan",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Sulawesi Selatan.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Sulawesi Selatan"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sulawesi Selatan"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 27000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sulawesi-tenggara",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Sulawesi Tenggara.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Sulawesi Tenggara"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sulawesi Tenggara"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 28000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "gorontalo",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Gorontalo.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Gorontalo"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Gorontalo"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "sulawesi-barat",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Sulawesi Barat.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Sulawesi Barat"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Sulawesi Barat"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 30000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "maluku",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Maluku.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Maluku"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Maluku"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 31000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "maluku-utara",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Maluku Utara.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Maluku Utara"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Maluku Utara"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 32000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "papua-barat",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Papua Barat.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Papua Barat"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Papua Barat"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "papua-barat-daya",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Papua Barat Daya.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Papua Barat Daya"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Papua Barat Daya"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 34000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "papua",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Papua.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Papua"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Papua"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 35000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "papua-selatan",
+   "kesuburan": "rendah",
+   "alasan": "Alasan uji untuk Papua Selatan.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "podsolik-merah-kuning",
+    "organosol"
+   ],
+   "kendala": [
+    "Kendala uji Papua Selatan"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Papua Selatan"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 36000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "papua-tengah",
+   "kesuburan": "tinggi",
+   "alasan": "Alasan uji untuk Papua Tengah.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "aluvial",
+    "andosol"
+   ],
+   "kendala": [
+    "Kendala uji Papua Tengah"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Papua Tengah"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": null,
+   "luas_baku_sawah_tahun": null,
+   "sumber_id": [
+    "uji-1"
+   ]
+  },
+  {
+   "provinsi": "papua-pegunungan",
+   "kesuburan": "sedang",
+   "alasan": "Alasan uji untuk Papua Pegunungan.",
+   "tanah_dominan": [
+    "Inceptisol",
+    "Ultisol"
+   ],
+   "tanah_situs": [
+    "latosol",
+    "regosol"
+   ],
+   "kendala": [
+    "Kendala uji Papua Pegunungan"
+   ],
+   "keunggulan": [
+    "Keunggulan uji Papua Pegunungan"
+   ],
+   "iklim": "Iklim uji",
+   "luas_baku_sawah_ha": 38000,
+   "luas_baku_sawah_tahun": 2019,
+   "sumber_id": [
+    "uji-1"
+   ]
+  }
+ ]
+}

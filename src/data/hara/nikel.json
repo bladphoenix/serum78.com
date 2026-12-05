@@ -1,0 +1,30 @@
+{
+  "slug": "nikel",
+  "nama": "Nikel",
+  "simbol": "Ni",
+  "kelompok": "mikro",
+  "ringkas": "Unsur hara ke-17 yang ditetapkan esensial pada 1987: komponen enzim urease yang memecah urea. Kebutuhannya sangat kecil sehingga kekurangan hampir tidak pernah dijumpai di lapangan; yang lebih sering menjadi masalah justru kelebihan Ni di tanah ultrabasa.",
+  "bentuk_diserap": ["Ni²⁺"],
+  "lokasi_gejala": "Jarang terlihat di lapangan",
+  "fungsi": [
+    "Komponen enzim urease yang memecah urea menjadi amonia dan CO₂",
+    "Berperan dalam ketahanan terhadap penyakit",
+    "Dianggap esensial untuk perkembangan biji"
+  ],
+  "gejala_kekurangan": [
+    "Sangat jarang dan belum banyak didokumentasikan pada tanaman pangan di lapangan, karena kebutuhan Ni amat kecil"
+  ],
+  "gejala_kelebihan": [
+    "Logam berat yang beracun bila berlebih; risiko terutama pada tanah dari batuan ultrabasa dan lahan bekas tambang nikel"
+  ],
+  "penyebab_kekurangan": [
+    "Belum ada kondisi lapangan yang umum di Indonesia; pupuk Ni tidak termasuk anjuran rutin"
+  ],
+  "halaman": "/hara/nikel/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: esensialitas Ni oleh Brown dkk. (1987) dan peran Ni dalam urease", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Nickel: a micronutrient essential for higher plants (Plant Physiology 85(3): 801–803)", "penerbit": "Brown, P.H., Welch, R.M. & Cary, E.E.", "tahun": 1987, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1054342/" },
+    { "judul": "Urease and nickel in plant physiology (Revista Chapingo Serie Horticultura 22(2)) — serapan Ni bergantung pada kadar Ni²⁺ di larutan", "penerbit": "Rodríguez-Jiménez, T.J., Ojeda-Barrios, D.L., Blanco-Macías, F., Valdez-Cepeda, R.D. & Parra-Quezada, R.", "tahun": 2016, "url": "https://www.redalyc.org/articulo.oa?id=60947631001" },
+    { "judul": "Plant Nutrition for Food Security, Glosarium: unsur mikro B, Cl, Cu, Fe, Mn, Mo, Ni, dan Zn", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

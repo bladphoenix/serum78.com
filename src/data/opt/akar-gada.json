@@ -1,0 +1,70 @@
+{
+  "slug": "akar-gada",
+  "nama": "Akar gada",
+  "nama_lain": ["akar bengkak", "clubroot", "club root"],
+  "nama_ilmiah": "Plasmodiophora brassicae",
+  "penulis_takson": "Woronin",
+  "kategori": "penyakit",
+  "golongan": "lainnya",
+  "taksonomi": "Cercozoa (Rhizaria): Plasmodiophoraceae",
+  "tanaman_inang": ["kubis", "sawi"],
+  "inang_lain": "Semua kubis-kubisan (Brassicaceae): brokoli, kembang kol, petsai, pakcoy, caisin, lobak, dan gulma kubis-kubisan di sekitar lahan.",
+  "bagian_diserang": ["akar"],
+  "fase_rentan": "Sejak persemaian; infeksi pada bibit muda paling merugikan karena tanaman kerdil dan krop tidak terbentuk.",
+  "ringkas": "Penyakit tular tanah kubis-kubisan: akar membengkak seperti gada, tanaman layu pada siang hari, kerdil, dan krop kecil. Spora rehatnya bertahan bertahun-tahun di tanah masam yang lembap.",
+  "gejala": [
+    "Tanaman layu pada siang hari yang panas lalu segar kembali pada sore atau pagi hari; lama-kelamaan layu permanen.",
+    "Daun menguning pucat, pertumbuhan terhambat, tanaman kerdil, dan krop kecil atau tidak terbentuk.",
+    "Bila dicabut, akar tunggang dan akar samping membengkak membentuk benjolan seperti gada atau jari, ukurannya dari kecil sampai sebesar kepalan; akar rambut sangat sedikit.",
+    "Benjolan yang tua membusuk, berwarna cokelat kehitaman, dan berbau karena diserang jasad renik lain; spora rehat terlepas ke tanah.",
+    "Tanaman sakit biasanya mengumpul di bagian petak yang lembap atau tergenang, atau di bekas pertanaman kubis-kubisan yang pernah sakit."
+  ],
+  "tanda": "Patogen tidak tampak dengan mata telanjang. Di bawah mikroskop, sel akar yang membengkak penuh berisi spora rehat bulat yang sangat kecil.",
+  "bioekologi": "_Plasmodiophora brassicae_ adalah protista parasit obligat, artinya hanya dapat hidup dan berkembang biak di dalam akar inang yang hidup. Spora rehat berdinding tebal bertahan di tanah selama bertahun-tahun meskipun tidak ada tanaman inang. Bila tanah lembap dan ada akar kubis-kubisan, spora berkecambah menghasilkan zoospora (spora kembara berflagela) yang berenang dalam air tanah lalu menginfeksi rambut akar. Infeksi lanjutan di jaringan korteks akar memicu pembelahan dan pembesaran sel sehingga terbentuk benjolan (gada) yang menghambat penyerapan air dan hara. Benjolan yang membusuk melepaskan spora baru dalam jumlah sangat besar ke tanah. Penyebaran antarlahan terjadi melalui tanah yang menempel pada alat, sepatu, dan roda, air irigasi atau limpasan, bibit dari persemaian yang tanahnya tertular, serta pupuk kandang yang tercampur sisa tanaman sakit. Penyakit berkembang paling cepat di tanah masam yang lembap atau tergenang, seperti banyak dijumpai di sentra kubis dataran tinggi.",
+  "faktor_pemicu": [
+    "Tanah masam (pH rendah)",
+    "Tanah lembap, drainase buruk, atau tergenang",
+    "Penanaman kubis-kubisan terus-menerus di lahan yang sama",
+    "Bibit dari persemaian bertanah tertular",
+    "Tanah dan air limpasan dari lahan sakit yang terbawa alat, sepatu, atau saluran air"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat dari persemaian yang media tanahnya bebas akar gada; jangan mengambil tanah persemaian dari lahan bekas kubis-kubisan.",
+      "Perlakukan media persemaian dengan pupuk kandang ayam, sendiri atau bersama solarisasi (menutup tanah lembap dengan plastik bening di bawah terik matahari); di Cipanas perlakuan ini menekan keparahan akar gada di lapangan sekitar 12,4–20,5% dan menaikkan produksi kubis 58,6–85,8% (Cicu, 2005).",
+      "Naikkan pH tanah dengan pengapuran (kapur pertanian atau dolomit) sampai mendekati netral; akar gada berkembang lambat pada tanah netral sampai sedikit basa.",
+      "Perbaiki drainase dan buat bedengan atau guludan agar tanah tidak tergenang.",
+      "Lakukan rotasi panjang dengan tanaman bukan kubis-kubisan, misalnya bawang daun, wortel, kentang, jagung, atau kacang-kacangan, dan bersihkan gulma kubis-kubisan.",
+      "Tanam caisin sebagai tanaman perangkap: caisin ditanam lebih dulu agar spora berkecambah dan menginfeksi akarnya, lalu tanaman yang terinfeksi dicabut dan dimusnahkan sebelum kubis ditanam; cara ini menurunkan keparahan akar gada dan memulihkan sebagian hasil kubis (Hadiwiyono dkk., 2011).",
+      "Bersihkan tanah yang menempel pada alat, sepatu, dan roda sebelum pindah dari lahan sakit, dan jangan mengalirkan air dari petak sakit ke petak sehat."
+    ],
+    "hayati": [
+      "Berikan agens antagonis _Trichoderma_ spp. ke media persemaian dan lubang tanam bersama pupuk organik matang.",
+      "Pupuk organik matang dan pupuk hayati memperkaya mikroba tanah yang menekan patogen."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman sakit beserta seluruh akarnya sebelum benjolan membusuk, masukkan ke karung, dan musnahkan di luar lahan; jangan dijadikan kompos atau pakan ternak.",
+      "Solarisasi bedengan persemaian dengan plastik bening pada musim kemarau sebelum semai, sebaiknya bersama pupuk kandang ayam seperti pada uji di Cipanas (Cicu, 2005)."
+    ],
+    "kimia": {
+      "catatan": "Tanaman yang sudah bergejala tidak dapat disembuhkan. Fungisida tanah hanya bersifat mencegah, diberikan pada media persemaian atau lubang tanam di lahan yang diketahui tertular, dan harus terdaftar untuk akar gada pada kubis-kubisan; ikuti dosis dan cara pakai di label. Pengapuran, drainase, bibit sehat, dan rotasi tetap menjadi dasar pengendalian.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "Jamur endofit dan mikroba tanah antagonis"],
+  "status": ["OPT utama kubis-kubisan, terutama di dataran tinggi"],
+  "sebaran": "Tersebar di sentra kubis-kubisan Indonesia, terutama di dataran tinggi; antara lain tercatat di Jawa Barat (Cipanas), Jawa Tengah, Bali, dan Sulawesi Utara.",
+  "terkait": ["busuk-hitam-kubis", "busuk-lunak", "bercak-daun-kubis", "nematoda-puru-akar"],
+  "halaman_terkait": ["/hortikultura/kubis/", "/hortikultura/sawi-dan-pakcoy/", "/tanah/ph-tanah-dan-pengapuran/", "/budidaya/pola-tanam-dan-rotasi/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Bedakan dengan puru akar akibat nematoda _Meloidogyne_ spp.: puru nematoda berupa bintil-bintil kecil yang tersebar di sepanjang akar halus, sedangkan akar gada berupa benjolan besar tidak beraturan pada akar utama dan akar samping. Patogen ini dulu digolongkan sebagai jamur lendir; kini dimasukkan ke protista kelompok Rhizaria.",
+  "sumber": [
+    { "judul": "Penekanan Penyakit Akar Gada pada Tanaman Kubis melalui Perlakuan Tanah Pembibitan", "penerbit": "Cicu — Jurnal Hortikultura 15(1)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/184917" },
+    { "judul": "Efektivitas Caisin sebagai Tanaman Perangkap Patogen untuk Pengendalian Penyakit Akar Gada pada Kubis", "penerbit": "Hadiwiyono, Sholahuddin & E. Sulastri — Jurnal Hama dan Penyakit Tumbuhan Tropika 11(1)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482070" },
+    { "judul": "The Occurrence and Economic Impact of Plasmodiophora brassicae and Clubroot Disease", "penerbit": "G.R. Dixon — Journal of Plant Growth Regulation 28(3): 194–202", "tahun": 2009, "url": "https://doi.org/10.1007/s00344-009-9090-y" },
+    { "judul": "Plasmodiophora brassicae (club root)", "penerbit": "CABI Compendium", "tahun": 2016, "url": "https://doi.org/10.1079/cabicompendium.41865" },
+    { "judul": "Plasmodiophora brassicae (PLADBR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PLADBR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

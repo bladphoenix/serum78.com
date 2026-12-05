@@ -1,0 +1,25 @@
+{
+  "slug": "gipsum",
+  "nama": "Gipsum",
+  "nama_lain": ["Gypsum", "Kalsium sulfat dihidrat", "Batu tahu", "Fosfogipsum (hasil samping pabrik asam fosfat)"],
+  "jenis": "pembenah",
+  "rumus": "CaSO₄·2H₂O",
+  "ringkas": "Sumber kalsium dan belerang yang tidak menaikkan pH; dipakai untuk kacang tanah, tanah sodik/salin, dan tanah yang butuh Ca tanpa pengapuran.",
+  "kandungan": { "CaO": 32.6, "S": 18.6 },
+  "bentuk": "Tepung atau butiran",
+  "reaksi_tanah": "Netral (garam netral, tidak menetralkan kemasaman)",
+  "kelarutan": "Agak larut dalam air (sekitar 2 g per liter), jauh lebih mudah larut daripada kapur karbonat",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Memasok Ca ke zona pembentukan polong kacang tanah, memperbaiki tanah sodik dengan menggantikan natrium pada kompleks jerapan, serta menambah belerang tanpa mengubah pH.",
+  "cara_aplikasi": "Ditabur di sekitar barisan tanaman lalu diaduk dangkal; pada kacang tanah diberikan menjelang atau saat berbunga agar Ca tersedia di lapisan atas tempat ginofor masuk ke tanah. Untuk tanah sodik, sebar lalu cuci dengan air irigasi agar natrium terbuang.",
+  "perhatian": "Angka kandungan di atas adalah kadar teoretis gipsum murni; produk di pasar biasanya lebih rendah, jadi baca label. Fosfogipsum perlu dipastikan bebas cemaran logam berat dan radioaktif sesuai ketentuan.",
+  "halaman": "/pupuk/gipsum/",
+  "sumber": [
+    { "judul": "Makalah modifikasi pabrik TSP untuk memproduksi SP-36 di PT Petrokimia Gresik (reaksi asam sulfat–batuan fosfat membentuk gipsum)", "penerbit": "Husein — International Fertilizer Association", "tahun": 1998, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/1998_ifa_marrakech_husein.pdf" },
+    { "judul": "Peningkatan Daya Hasil Galur Mutan Kacang Tanah melalui Penggunaan Teknologi Rhizobium dan Pemupukan Kalsium di Lahan Kering (gipsum 300 kg/ha, Lombok Utara)", "penerbit": "Abdurrachman, H., Sumarjan, dan Hemon, A.F. — Universitas Mataram (Jurnal Agroteksos)", "url": "https://agroteksos.unram.ac.id/index.php/Agroteksos/article/download/80/51" },
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (bahan penyubur yang dibatasi dalam SNI 6729:2016)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" }
+  ]
+}

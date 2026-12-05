@@ -1,0 +1,65 @@
+{
+  "slug": "bercak-daun-wortel",
+  "nama": "Bercak daun wortel",
+  "nama_lain": ["hawar daun Alternaria", "bercak daun Alternaria", "Alternaria leaf blight"],
+  "nama_ilmiah": "Alternaria dauci",
+  "penulis_takson": "(J.G. Kühn) Groves & Skolko",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pleosporaceae",
+  "tanaman_inang": ["wortel"],
+  "inang_lain": "Terutama wortel (_Daucus carota_); kadang dilaporkan pada kerabat wortel (Apiaceae) lain.",
+  "bagian_diserang": ["daun", "tangkai daun", "bibit", "bunga dan biji (pertanaman benih)"],
+  "fase_rentan": "Tanaman tua menjelang panen; daun tua terserang lebih dulu. Bibit dari benih tertular dapat rebah.",
+  "ringkas": "Penyakit jamur wortel: bercak cokelat kehitaman berlingkaran kuning pada anak daun yang menyatu hingga daun hangus; tangkai daun rapuh sehingga wortel sulit dicabut saat panen.",
+  "gejala": [
+    "Bercak kecil cokelat tua sampai hitam, tidak beraturan, sering di tepi anak daun, dan dikelilingi lingkaran kuning.",
+    "Bercak menyatu sehingga anak daun menguning, mengeriting, lalu mengering cokelat kehitaman seperti hangus terbakar; serangan dimulai dari daun tua.",
+    "Tangkai daun berbercak memanjang gelap dan menjadi rapuh sehingga daun patah ketika wortel dicabut.",
+    "Umbi menjadi kecil karena daun cepat mati.",
+    "Bibit dari benih tertular menunjukkan bercak gelap di pangkal batang lalu rebah."
+  ],
+  "tanda": "Konidia gelap bersekat dengan paruh panjang terbentuk di permukaan bercak saat lembap dan tampak sebagai lapisan seperti beludru gelap.",
+  "bioekologi": "Jamur terbawa benih dan bertahan pada sisa tanaman wortel serta wortel yang tumbuh liar. Konidia disebarkan angin, percikan air, dan alat. Infeksi terjadi bila daun basah dalam waktu cukup lama pada suhu hangat. Penyakit meningkat ketika tanaman menua, kekurangan hara, atau tajuknya rapat dan lembap; karena itu kerusakan terberat biasanya terlihat menjelang panen.",
+  "faktor_pemicu": [
+    "Benih tertular",
+    "Embun, hujan, atau siraman yang membuat daun basah lama",
+    "Tanaman tua dan kekurangan hara",
+    "Penanaman wortel terus-menerus dan sisa tanaman sakit di lahan",
+    "Jarak tanam terlalu rapat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat bersertifikat; benih dapat diberi perlakuan air panas sesuai anjuran.",
+      "Gilir dengan tanaman bukan kerabat wortel selama beberapa musim, dan benamkan atau musnahkan sisa tanaman setelah panen.",
+      "Pupuk berimbang agar tanaman tetap kuat dan tidak cepat menua.",
+      "Atur kerapatan tanam dengan penjarangan, dan siram pada pagi hari agar daun cepat kering.",
+      "Pilih varietas yang lebih tahan bila tersedia."
+    ],
+    "hayati": [
+      "Agens antagonis seperti _Trichoderma_ spp. atau _Bacillus_ spp. dapat dipakai sebagai perlakuan benih dan pelengkap pada pertanaman."
+    ],
+    "mekanis_fisik": [
+      "Pangkas dan musnahkan daun tua yang hangus pada awal serangan.",
+      "Bila tangkai daun sudah rapuh, panen dengan bantuan garpu tanah agar umbi tidak tertinggal di dalam tanah."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipertimbangkan bila bercak mulai meluas pada daun tua saat cuaca lembap. Gunakan fungisida yang terdaftar untuk hawar daun Alternaria pada wortel, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting wortel"],
+  "sebaran": "Tersebar di daerah penanaman wortel di seluruh dunia, termasuk sentra wortel dataran tinggi Indonesia.",
+  "terkait": ["bercak-kering", "bercak-daun-kubis", "busuk-lunak", "nematoda-puru-akar"],
+  "halaman_terkait": ["/hortikultura/wortel/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Hawar daun Cercospora (_Cercospora carotae_) pada wortel mirip, tetapi bercaknya lebih bulat dengan pusat pucat dan cenderung menyerang daun yang lebih muda. Jamur _Alternaria radicina_ menyebabkan busuk hitam pada umbi wortel; bedakan dengan busuk lunak bakteri yang berlendir dan berbau.",
+  "sumber": [
+    { "judul": "Alternaria Diseases of Carrot", "penerbit": "J.J. Farrar, B.M. Pryor & R.M. Davis — Plant Disease 88(8): 776–784", "tahun": 2004, "url": "https://doi.org/10.1094/PDIS.2004.88.8.776" },
+    { "judul": "Alternaria dauci (leaf blight of carrot)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.4498" },
+    { "judul": "Alternaria dauci (ALTEDA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ALTEDA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

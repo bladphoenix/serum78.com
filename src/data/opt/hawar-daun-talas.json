@@ -1,0 +1,64 @@
+{
+  "slug": "hawar-daun-talas",
+  "nama": "Hawar daun talas",
+  "nama_lain": ["busuk daun talas", "taro leaf blight", "TLB"],
+  "nama_ilmiah": "Phytophthora colocasiae",
+  "penulis_takson": "Racib.",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["talas"],
+  "inang_lain": "Beberapa kultivar sente atau birah (_Alocasia macrorrhizos_).",
+  "bagian_diserang": ["daun", "tangkai daun", "umbi"],
+  "fase_rentan": "Sepanjang masa tanam pada musim hujan; tanaman yang sedang membentuk umbi paling dirugikan bila daunnya habis.",
+  "ringkas": "Penyakit paling merusak pada talas: bercak cokelat keunguan yang mengeluarkan cairan pada daun, meluas cepat saat hujan hingga daun hancur dan umbi mengecil.",
+  "gejala": [
+    "Bercak kecil cokelat sampai hijau zaitun yang tampak kebasahan, biasanya di tepi atau ujung daun tempat air hujan dan embun berkumpul.",
+    "Bercak membesar cepat menjadi bercak bulat bergelang (berzona) cokelat sampai cokelat keunguan; pada cuaca basah daun dapat hancur dalam tujuh hari atau kurang.",
+    "Dari bercak keluar tetesan cairan kuning, jingga, atau cokelat kemerahan, dan tepi bercak yang aktif dikelilingi cincin putih seperti tepung.",
+    "Pada cuaca kering bercak berhenti meluas, bagian tengahnya mengering seperti kertas lalu berlubang.",
+    "Tangkai daun dapat berbercak kelabu sampai cokelat kehitaman lalu patah; umbi dapat busuk cokelat, terutama setelah dipanen dan disimpan lembap."
+  ],
+  "tanda": "Cincin putih seperti tepung di tepi bercak berupa kumpulan sporangium, terlihat jelas pada cuaca basah atau pagi hari yang lembap.",
+  "bioekologi": "Sporangium terbentuk pada daun dan tangkai yang sakit, lalu disebarkan oleh percikan air dan hujan yang tertiup angin. Pada suhu malam yang sejuk (sekitar 17–20 °C) sporangium melepaskan zoospora yang berenang di lapisan air pada daun, sehingga satu sporangium dapat menimbulkan banyak infeksi. Patogen tumbuh baik pada 20–25 °C dan paling cepat pada 27–30 °C. Patogen bertahan pada sisa tanaman dan umbi sakit, serta selama beberapa bulan di tanah sebagai zoospora berkista. Penyebaran jarak jauh terjadi melalui bibit (anakan dan bonggol) yang terinfeksi. Pada kultivar sangat rentan, hasil umbi dapat turun 50% atau lebih dan kehilangan daun mencapai 95% (Nelson dkk., 2011).",
+  "faktor_pemicu": [
+    "Hujan terus-menerus dan daun basah dalam waktu lama",
+    "Suhu malam sejuk dengan kelembapan tinggi",
+    "Satu kultivar rentan ditanam seragam di hamparan luas",
+    "Jarak tanam rapat dan pemupukan N berlebihan",
+    "Penyiraman dari atas tajuk",
+    "Bibit dari tanaman sakit"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit (anakan atau bonggol) dari tanaman sehat; jangan mengambil bibit dari kebun yang daunnya sudah bergejala.",
+      "Tanam di lahan berdrainase baik, atur jarak tanam agar tidak terlalu rapat, hindari pupuk N berlebihan, dan cukupi kalsium.",
+      "Tanam beberapa kultivar sekaligus atau tumpang sari talas dengan tanaman lain (mis. ubi jalar, ubi kayu, atau pepaya) untuk mengurangi risiko wabah.",
+      "Gunakan irigasi alur atau tetes; hindari penyiraman dari atas daun.",
+      "Pilih kultivar yang lebih tahan bila tersedia."
+    ],
+    "hayati": [
+      "Penyemprotan jamur antagonis _Trichoderma_ dilaporkan mengurangi jumlah daun terinfeksi dan keparahan penyakit, tetapi produknya masih perlu dikembangkan lebih lanjut."
+    ],
+    "mekanis_fisik": [
+      "Buang dan musnahkan bagian daun yang bergejala atau daun yang lebih dari separuhnya terserang secara rutin; cara ini tidak cukup bila dipakai sendiri saat hujan berkepanjangan.",
+      "Olah atau konsumsi umbi segera setelah panen; bila harus disimpan, simpan di tempat sejuk agar busuk umbi tidak berkembang."
+    ],
+    "kimia": {
+      "catatan": "Fungisida perlu diaplikasikan berulang pada musim hujan dan tidak selalu mencegah wabah, sehingga harus dipadukan dengan cara lain. Fungisida pelindung berbahan tembaga atau mankozeb, metalaksil, dan asam fosfit dilaporkan efektif; dimetomorf juga termasuk fungisida khusus oomisetes yang dipakai untuk penyakit ini. Gunakan hanya fungisida yang terdaftar untuk hawar daun pada talas sesuai label, dan konsultasikan dengan petugas POPT bila belum ada produk yang terdaftar untuk talas.",
+      "bahan_aktif": ["mankozeb", "metalaksil", "dimetomorf"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama talas"],
+  "sebaran": "Daerah penanaman talas yang lembap dan bercurah hujan tinggi di Indonesia. Patogen ini pertama kali dideskripsikan dari Jawa oleh Raciborski pada 1900 dan kini tersebar di Asia, Pasifik, Afrika, Karibia, dan Amerika.",
+  "terkait": ["busuk-daun-kentang", "busuk-phytophthora-cabai"],
+  "halaman_terkait": ["/pangan/talas/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Wabah hawar daun talas di Samoa pada 1993–1994 meruntuhkan ekspor talas negara itu, antara lain karena hampir seluruh pertanaman memakai satu kultivar rentan; keragaman kultivar adalah pelajaran pentingnya.",
+  "sumber": [
+    { "judul": "Taro Leaf Blight in Hawai'i (Plant Disease PD-71)", "penerbit": "College of Tropical Agriculture and Human Resources, University of Hawai'i at Mānoa (Nelson, Brooks, Teves)", "tahun": 2011, "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-71.pdf" },
+    { "judul": "Phytophthora colocasiae (taro leaf blight)", "penerbit": "CABI Compendium", "tahun": 2023, "url": "https://doi.org/10.1079/cabicompendium.40955" }
+  ],
+  "diperbarui": "2026-11-19"
+}

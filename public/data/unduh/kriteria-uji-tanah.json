@@ -1,0 +1,778 @@
+{
+ "slug": "kriteria-uji-tanah",
+ "judul": "Kriteria penilaian hasil uji tanah",
+ "deskripsi": "Batas kelas (sangat rendah sampai sangat tinggi) untuk menafsirkan hasil analisis kimia tanah.",
+ "sumber": {
+  "nama": "Balai Penelitian Tanah — Petunjuk Teknis Analisis Kimia Tanah, Tanaman, Air, dan Pupuk (2005; Edisi 2, 2009; Edisi 3, BPSI Tanah dan Pupuk 2023, Lampiran 3); P tersedia Bray-1 dan Olsen dalam ppm P₂O₅: Staf Pusat Penelitian Tanah (1983)"
+ },
+ "kolom": [
+  {
+   "id": "parameter",
+   "label": "Parameter",
+   "tipe": "teks"
+  },
+  {
+   "id": "satuan",
+   "label": "Satuan",
+   "tipe": "teks"
+  },
+  {
+   "id": "metode",
+   "label": "Metode",
+   "tipe": "teks"
+  },
+  {
+   "id": "kelas",
+   "label": "Kelas",
+   "tipe": "teks"
+  },
+  {
+   "id": "rentang",
+   "label": "Rentang",
+   "tipe": "teks"
+  },
+  {
+   "id": "min",
+   "label": "Batas bawah",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "max",
+   "label": "Batas atas",
+   "tipe": "angka",
+   "desimal": 2
+  }
+ ],
+ "baris": [
+  {
+   "parameter": "pH (H₂O)",
+   "satuan": "",
+   "metode": "pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab",
+   "kelas": "Sangat masam",
+   "rentang": "< 4,5",
+   "min": null,
+   "max": 4.49
+  },
+  {
+   "parameter": "pH (H₂O)",
+   "satuan": "",
+   "metode": "pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab",
+   "kelas": "Masam",
+   "rentang": "4,5–5,5",
+   "min": 4.5,
+   "max": 5.54
+  },
+  {
+   "parameter": "pH (H₂O)",
+   "satuan": "",
+   "metode": "pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab",
+   "kelas": "Agak masam",
+   "rentang": "5,6–6,5",
+   "min": 5.55,
+   "max": 6.54
+  },
+  {
+   "parameter": "pH (H₂O)",
+   "satuan": "",
+   "metode": "pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab",
+   "kelas": "Netral",
+   "rentang": "6,6–7,5",
+   "min": 6.55,
+   "max": 7.54
+  },
+  {
+   "parameter": "pH (H₂O)",
+   "satuan": "",
+   "metode": "pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab",
+   "kelas": "Agak alkalis",
+   "rentang": "7,6–8,5",
+   "min": 7.55,
+   "max": 8.54
+  },
+  {
+   "parameter": "pH (H₂O)",
+   "satuan": "",
+   "metode": "pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab",
+   "kelas": "Alkalis",
+   "rentang": "> 8,5",
+   "min": 8.55,
+   "max": null
+  },
+  {
+   "parameter": "C-organik",
+   "satuan": "%",
+   "metode": "Walkley & Black (oksidasi dikromat)",
+   "kelas": "Sangat rendah",
+   "rentang": "< 1,00",
+   "min": null,
+   "max": 0.999
+  },
+  {
+   "parameter": "C-organik",
+   "satuan": "%",
+   "metode": "Walkley & Black (oksidasi dikromat)",
+   "kelas": "Rendah",
+   "rentang": "1,00–2,00",
+   "min": 1,
+   "max": 2
+  },
+  {
+   "parameter": "C-organik",
+   "satuan": "%",
+   "metode": "Walkley & Black (oksidasi dikromat)",
+   "kelas": "Sedang",
+   "rentang": "2,01–3,00",
+   "min": 2.001,
+   "max": 3
+  },
+  {
+   "parameter": "C-organik",
+   "satuan": "%",
+   "metode": "Walkley & Black (oksidasi dikromat)",
+   "kelas": "Tinggi",
+   "rentang": "3,01–5,00",
+   "min": 3.001,
+   "max": 5
+  },
+  {
+   "parameter": "C-organik",
+   "satuan": "%",
+   "metode": "Walkley & Black (oksidasi dikromat)",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 5,00",
+   "min": 5.001,
+   "max": null
+  },
+  {
+   "parameter": "N-total",
+   "satuan": "%",
+   "metode": "Kjeldahl",
+   "kelas": "Sangat rendah",
+   "rentang": "< 0,10",
+   "min": null,
+   "max": 0.099
+  },
+  {
+   "parameter": "N-total",
+   "satuan": "%",
+   "metode": "Kjeldahl",
+   "kelas": "Rendah",
+   "rentang": "0,10–0,20",
+   "min": 0.1,
+   "max": 0.204
+  },
+  {
+   "parameter": "N-total",
+   "satuan": "%",
+   "metode": "Kjeldahl",
+   "kelas": "Sedang",
+   "rentang": "0,21–0,50",
+   "min": 0.205,
+   "max": 0.504
+  },
+  {
+   "parameter": "N-total",
+   "satuan": "%",
+   "metode": "Kjeldahl",
+   "kelas": "Tinggi",
+   "rentang": "0,51–0,75",
+   "min": 0.505,
+   "max": 0.754
+  },
+  {
+   "parameter": "N-total",
+   "satuan": "%",
+   "metode": "Kjeldahl",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 0,75",
+   "min": 0.755,
+   "max": null
+  },
+  {
+   "parameter": "Rasio C/N",
+   "satuan": "",
+   "metode": "C-organik ÷ N-total",
+   "kelas": "Sangat rendah",
+   "rentang": "< 5",
+   "min": null,
+   "max": 4.99
+  },
+  {
+   "parameter": "Rasio C/N",
+   "satuan": "",
+   "metode": "C-organik ÷ N-total",
+   "kelas": "Rendah",
+   "rentang": "5–10",
+   "min": 5,
+   "max": 10.49
+  },
+  {
+   "parameter": "Rasio C/N",
+   "satuan": "",
+   "metode": "C-organik ÷ N-total",
+   "kelas": "Sedang",
+   "rentang": "11–15",
+   "min": 10.5,
+   "max": 15.49
+  },
+  {
+   "parameter": "Rasio C/N",
+   "satuan": "",
+   "metode": "C-organik ÷ N-total",
+   "kelas": "Tinggi",
+   "rentang": "16–25",
+   "min": 15.5,
+   "max": 25.49
+  },
+  {
+   "parameter": "Rasio C/N",
+   "satuan": "",
+   "metode": "C-organik ÷ N-total",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 25",
+   "min": 25.5,
+   "max": null
+  },
+  {
+   "parameter": "P₂O₅ potensial",
+   "satuan": "mg P₂O₅/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Sangat rendah",
+   "rentang": "< 15",
+   "min": null,
+   "max": 14.99
+  },
+  {
+   "parameter": "P₂O₅ potensial",
+   "satuan": "mg P₂O₅/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Rendah",
+   "rentang": "15–20",
+   "min": 15,
+   "max": 20.49
+  },
+  {
+   "parameter": "P₂O₅ potensial",
+   "satuan": "mg P₂O₅/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Sedang",
+   "rentang": "21–40",
+   "min": 20.5,
+   "max": 40.49
+  },
+  {
+   "parameter": "P₂O₅ potensial",
+   "satuan": "mg P₂O₅/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Tinggi",
+   "rentang": "41–60",
+   "min": 40.5,
+   "max": 60.49
+  },
+  {
+   "parameter": "P₂O₅ potensial",
+   "satuan": "mg P₂O₅/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 60",
+   "min": 60.5,
+   "max": null
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Bray-1)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15",
+   "kelas": "Sangat rendah",
+   "rentang": "< 10",
+   "min": null,
+   "max": 9.99
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Bray-1)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15",
+   "kelas": "Rendah",
+   "rentang": "10–15",
+   "min": 10,
+   "max": 15.49
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Bray-1)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15",
+   "kelas": "Sedang",
+   "rentang": "16–25",
+   "min": 15.5,
+   "max": 25.49
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Bray-1)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15",
+   "kelas": "Tinggi",
+   "rentang": "26–35",
+   "min": 25.5,
+   "max": 35.49
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Bray-1)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 35",
+   "min": 35.5,
+   "max": null
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Olsen)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20",
+   "kelas": "Sangat rendah",
+   "rentang": "< 10",
+   "min": null,
+   "max": 9.99
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Olsen)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20",
+   "kelas": "Rendah",
+   "rentang": "10–25",
+   "min": 10,
+   "max": 25.49
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Olsen)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20",
+   "kelas": "Sedang",
+   "rentang": "26–45",
+   "min": 25.5,
+   "max": 45.49
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Olsen)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20",
+   "kelas": "Tinggi",
+   "rentang": "46–60",
+   "min": 45.5,
+   "max": 60.49
+  },
+  {
+   "parameter": "P₂O₅ tersedia (Olsen)",
+   "satuan": "ppm P₂O₅",
+   "metode": "Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 60",
+   "min": 60.5,
+   "max": null
+  },
+  {
+   "parameter": "K₂O potensial",
+   "satuan": "mg K₂O/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Sangat rendah",
+   "rentang": "< 10",
+   "min": null,
+   "max": 9.99
+  },
+  {
+   "parameter": "K₂O potensial",
+   "satuan": "mg K₂O/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Rendah",
+   "rentang": "10–20",
+   "min": 10,
+   "max": 20.49
+  },
+  {
+   "parameter": "K₂O potensial",
+   "satuan": "mg K₂O/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Sedang",
+   "rentang": "21–40",
+   "min": 20.5,
+   "max": 40.49
+  },
+  {
+   "parameter": "K₂O potensial",
+   "satuan": "mg K₂O/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Tinggi",
+   "rentang": "41–60",
+   "min": 40.5,
+   "max": 60.49
+  },
+  {
+   "parameter": "K₂O potensial",
+   "satuan": "mg K₂O/100 g",
+   "metode": "Ekstrak HCl 25%",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 60",
+   "min": 60.5,
+   "max": null
+  },
+  {
+   "parameter": "KTK (kapasitas tukar kation)",
+   "satuan": "cmol(+)/kg",
+   "metode": "Perkolasi NH₄OAc 1 N pH 7",
+   "kelas": "Sangat rendah",
+   "rentang": "< 5",
+   "min": null,
+   "max": 4.99
+  },
+  {
+   "parameter": "KTK (kapasitas tukar kation)",
+   "satuan": "cmol(+)/kg",
+   "metode": "Perkolasi NH₄OAc 1 N pH 7",
+   "kelas": "Rendah",
+   "rentang": "5–16",
+   "min": 5,
+   "max": 16.49
+  },
+  {
+   "parameter": "KTK (kapasitas tukar kation)",
+   "satuan": "cmol(+)/kg",
+   "metode": "Perkolasi NH₄OAc 1 N pH 7",
+   "kelas": "Sedang",
+   "rentang": "17–24",
+   "min": 16.5,
+   "max": 24.49
+  },
+  {
+   "parameter": "KTK (kapasitas tukar kation)",
+   "satuan": "cmol(+)/kg",
+   "metode": "Perkolasi NH₄OAc 1 N pH 7",
+   "kelas": "Tinggi",
+   "rentang": "25–40",
+   "min": 24.5,
+   "max": 40.49
+  },
+  {
+   "parameter": "KTK (kapasitas tukar kation)",
+   "satuan": "cmol(+)/kg",
+   "metode": "Perkolasi NH₄OAc 1 N pH 7",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 40",
+   "min": 40.5,
+   "max": null
+  },
+  {
+   "parameter": "K dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat rendah",
+   "rentang": "< 0,1",
+   "min": null,
+   "max": 0.099
+  },
+  {
+   "parameter": "K dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Rendah",
+   "rentang": "0,1–0,3",
+   "min": 0.1,
+   "max": 0.349
+  },
+  {
+   "parameter": "K dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sedang",
+   "rentang": "0,4–0,5",
+   "min": 0.35,
+   "max": 0.549
+  },
+  {
+   "parameter": "K dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Tinggi",
+   "rentang": "0,6–1,0",
+   "min": 0.55,
+   "max": 1.049
+  },
+  {
+   "parameter": "K dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 1,0",
+   "min": 1.05,
+   "max": null
+  },
+  {
+   "parameter": "Ca dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat rendah",
+   "rentang": "< 2",
+   "min": null,
+   "max": 1.99
+  },
+  {
+   "parameter": "Ca dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Rendah",
+   "rentang": "2–5",
+   "min": 2,
+   "max": 5.49
+  },
+  {
+   "parameter": "Ca dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sedang",
+   "rentang": "6–10",
+   "min": 5.5,
+   "max": 10.49
+  },
+  {
+   "parameter": "Ca dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Tinggi",
+   "rentang": "11–20",
+   "min": 10.5,
+   "max": 20.49
+  },
+  {
+   "parameter": "Ca dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 20",
+   "min": 20.5,
+   "max": null
+  },
+  {
+   "parameter": "Mg dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat rendah",
+   "rentang": "< 0,3",
+   "min": null,
+   "max": 0.349
+  },
+  {
+   "parameter": "Mg dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Rendah",
+   "rentang": "0,4–1,0",
+   "min": 0.35,
+   "max": 1.049
+  },
+  {
+   "parameter": "Mg dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sedang",
+   "rentang": "1,1–2,0",
+   "min": 1.05,
+   "max": 2.049
+  },
+  {
+   "parameter": "Mg dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Tinggi",
+   "rentang": "2,1–8,0",
+   "min": 2.05,
+   "max": 8.049
+  },
+  {
+   "parameter": "Mg dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 8,0",
+   "min": 8.05,
+   "max": null
+  },
+  {
+   "parameter": "Na dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat rendah",
+   "rentang": "< 0,1",
+   "min": null,
+   "max": 0.099
+  },
+  {
+   "parameter": "Na dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Rendah",
+   "rentang": "0,1–0,3",
+   "min": 0.1,
+   "max": 0.349
+  },
+  {
+   "parameter": "Na dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sedang",
+   "rentang": "0,4–0,7",
+   "min": 0.35,
+   "max": 0.749
+  },
+  {
+   "parameter": "Na dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Tinggi",
+   "rentang": "0,8–1,0",
+   "min": 0.75,
+   "max": 1.049
+  },
+  {
+   "parameter": "Na dapat ditukar",
+   "satuan": "cmol(+)/kg",
+   "metode": "NH₄OAc 1 N pH 7",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 1,0",
+   "min": 1.05,
+   "max": null
+  },
+  {
+   "parameter": "Kejenuhan basa",
+   "satuan": "%",
+   "metode": "(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100",
+   "kelas": "Sangat rendah",
+   "rentang": "< 20",
+   "min": null,
+   "max": 19.99
+  },
+  {
+   "parameter": "Kejenuhan basa",
+   "satuan": "%",
+   "metode": "(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100",
+   "kelas": "Rendah",
+   "rentang": "20–40",
+   "min": 20,
+   "max": 40.49
+  },
+  {
+   "parameter": "Kejenuhan basa",
+   "satuan": "%",
+   "metode": "(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100",
+   "kelas": "Sedang",
+   "rentang": "41–60",
+   "min": 40.5,
+   "max": 60.49
+  },
+  {
+   "parameter": "Kejenuhan basa",
+   "satuan": "%",
+   "metode": "(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100",
+   "kelas": "Tinggi",
+   "rentang": "61–80",
+   "min": 60.5,
+   "max": 80.49
+  },
+  {
+   "parameter": "Kejenuhan basa",
+   "satuan": "%",
+   "metode": "(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 80",
+   "min": 80.5,
+   "max": null
+  },
+  {
+   "parameter": "Kejenuhan aluminium",
+   "satuan": "%",
+   "metode": "Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N",
+   "kelas": "Sangat rendah",
+   "rentang": "< 5",
+   "min": null,
+   "max": 4.99
+  },
+  {
+   "parameter": "Kejenuhan aluminium",
+   "satuan": "%",
+   "metode": "Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N",
+   "kelas": "Rendah",
+   "rentang": "5–10",
+   "min": 5,
+   "max": 10.49
+  },
+  {
+   "parameter": "Kejenuhan aluminium",
+   "satuan": "%",
+   "metode": "Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N",
+   "kelas": "Sedang",
+   "rentang": "11–20",
+   "min": 10.5,
+   "max": 20.49
+  },
+  {
+   "parameter": "Kejenuhan aluminium",
+   "satuan": "%",
+   "metode": "Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N",
+   "kelas": "Tinggi",
+   "rentang": "21–40",
+   "min": 20.5,
+   "max": 40.49
+  },
+  {
+   "parameter": "Kejenuhan aluminium",
+   "satuan": "%",
+   "metode": "Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 40",
+   "min": 40.5,
+   "max": null
+  },
+  {
+   "parameter": "Salinitas (DHL)",
+   "satuan": "dS/m",
+   "metode": "Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m",
+   "kelas": "Sangat rendah",
+   "rentang": "< 1",
+   "min": null,
+   "max": 0.99
+  },
+  {
+   "parameter": "Salinitas (DHL)",
+   "satuan": "dS/m",
+   "metode": "Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m",
+   "kelas": "Rendah",
+   "rentang": "1–2",
+   "min": 1,
+   "max": 2
+  },
+  {
+   "parameter": "Salinitas (DHL)",
+   "satuan": "dS/m",
+   "metode": "Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m",
+   "kelas": "Sedang",
+   "rentang": "2–3",
+   "min": 2.001,
+   "max": 3
+  },
+  {
+   "parameter": "Salinitas (DHL)",
+   "satuan": "dS/m",
+   "metode": "Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m",
+   "kelas": "Tinggi",
+   "rentang": "3–4",
+   "min": 3.001,
+   "max": 4
+  },
+  {
+   "parameter": "Salinitas (DHL)",
+   "satuan": "dS/m",
+   "metode": "Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m",
+   "kelas": "Sangat tinggi",
+   "rentang": "> 4",
+   "min": 4.001,
+   "max": null
+  }
+ ]
+}

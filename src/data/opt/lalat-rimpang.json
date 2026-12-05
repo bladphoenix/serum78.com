@@ -1,0 +1,59 @@
+{
+  "slug": "lalat-rimpang",
+  "nama": "Lalat rimpang",
+  "nama_lain": ["lalat rimpang jahe", "rhizome fly"],
+  "nama_ilmiah": "Mimegralla coeruleifrons",
+  "penulis_takson": "(Macquart, 1844)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Micropezidae",
+  "tanaman_inang": ["jahe", "kunyit", "temulawak"],
+  "inang_lain": "Tanaman jahe-jahean lain, misalnya kencur.",
+  "bagian_diserang": ["rimpang"],
+  "fase_rentan": "Menjelang panen, dan pada rimpang yang luka, tersembul ke permukaan tanah, atau sudah terinfeksi penyakit layu bakteri.",
+  "ringkas": "Lalat berkaki panjang yang belatungnya merusak rimpang jahe, kunyit, dan temulawak hingga busuk; terutama menyerang tanaman yang sudah terkena layu bakteri.",
+  "gejala": [
+    "Rimpang berlubang dan membusuk, berisi belatung putih kekuningan.",
+    "Rimpang yang terserang berbau busuk dan jaringan dalamnya hancur berair.",
+    "Tanaman di atasnya layu atau menguning, terutama bila bersamaan dengan penyakit layu bakteri.",
+    "Rimpang rusak tidak layak dijual atau dijadikan bibit."
+  ],
+  "tanda": "Lalat ramping berkaki panjang (kelompok lalat berkaki egrang) yang sering terlihat di sekitar pangkal tanaman; belatung putih di dalam rimpang.",
+  "bioekologi": "Lalat rimpang (famili Micropezidae) tertarik pada rimpang yang terbuka, luka, atau busuk; bau busuk rimpang yang sakit menarik lalat untuk datang dan belatungnya berkembang di dalam rimpang. Percobaan Balai Penelitian Tanaman Rempah dan Obat (Balittro) menunjukkan lalat ini terutama menyerang tanaman jahe yang sudah diinokulasi bakteri layu _Ralstonia solanacearum_, dan hampir separuh lalat yang dikumpulkan dari lapangan membawa bakteri tersebut, walaupun penularan langsung ke tanaman sehat tidak terbukti. Jadi lalat ini lebih tepat dipandang sebagai hama yang memperparah kerusakan dan pembawa bakteri, bukan penyebab awal layu. Di Jawa Tengah, selain _M. coeruleifrons_ juga ditemukan _M. albimana_ pada jahe, kunyit, temulawak, dan kencur.",
+  "faktor_pemicu": [
+    "Serangan layu bakteri atau busuk rimpang di kebun",
+    "Rimpang yang tersembul ke permukaan tanah atau luka akibat penyiangan",
+    "Drainase buruk dan tanah tergenang",
+    "Sisa rimpang busuk dari panen sebelumnya"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan rimpang bibit sehat dari kebun bebas layu bakteri.",
+      "Kendalikan layu bakteri dan busuk rimpang (bibit sehat, drainase baik, rotasi, cabut tanaman sakit) karena lalat terutama datang ke tanaman sakit.",
+      "Timbun (bumbun) rimpang yang tersembul dan hindari melukai rimpang saat penyiangan.",
+      "Sanitasi: kumpulkan dan musnahkan rimpang busuk serta sisa panen.",
+      "Rotasi dengan tanaman bukan jahe-jahean."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman layu beserta rimpangnya; jangan dibiarkan membusuk di kebun.",
+      "Pisahkan rimpang berlubang atau busuk saat panen dan saat sortasi bibit."
+    ],
+    "kimia": {
+      "catatan": "Belum ada rekomendasi insektisida khusus untuk lalat rimpang di Indonesia. Utamakan bibit sehat, sanitasi, dan pengendalian layu bakteri. Bila menggunakan insektisida, pilih yang terdaftar untuk tanaman tersebut, ikuti label, dan jangan memberi pestisida pada rimpang untuk konsumsi atau bahan jamu.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting jahe"],
+  "sebaran": "Asia tropis. Di Indonesia dilaporkan pada pertanaman jahe dan jahe-jahean lain, antara lain di Jawa Tengah.",
+  "terkait": ["layu-bakteri", "busuk-rimpang-jahe", "kutu-perisai-rimpang"],
+  "halaman_terkait": ["/hortikultura/jahe/", "/hortikultura/kunyit/", "/hortikultura/temulawak/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Serangan Mimegralla coeruleifrons Macquart pada tanaman jahe dan peranannya dalam membawa patogen penyakit layu (Balfas, Supriadi, Karyani & Sugandi)", "penerbit": "Jurnal Penelitian Tanaman Industri 5(4), Balittro", "tahun": 2000, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/612333", "catatan": "Lalat terutama menyerang jahe yang sudah terinfeksi; hampir 50% lalat lapangan membawa Ralstonia solanacearum" },
+    { "judul": "Morphological and molecular characters of Mimegralla spp. (Diptera: Micropezidae) on Zingiberaceae in Central Java (Widyastuti, Suputa & Putra)", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 20(1)", "tahun": 2016, "url": "https://doi.org/10.22146/jpti.17537", "catatan": "M. coeruleifrons dan M. albimana pada jahe, kunyit, temulawak, dan kencur" },
+    { "judul": "Status lalat rimpang pada tanaman jahe dan strategi pengendaliannya (Balfas)", "penerbit": "Jurnal Penelitian dan Pengembangan Pertanian 21: 32–37", "tahun": 2002 }
+  ],
+  "diperbarui": "2026-11-19"
+}

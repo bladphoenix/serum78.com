@@ -1,0 +1,67 @@
+{
+  "slug": "busuk-batang-berblendok",
+  "nama": "Busuk batang berblendok",
+  "nama_lain": ["blendok", "gummy stem blight", "busuk batang Didymella", "busuk hitam buah (black rot)"],
+  "nama_ilmiah": "Stagonosporopsis cucurbitacearum",
+  "penulis_takson": "(Fr.) Aveskamp, Gruyter & Verkley",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Didymellaceae",
+  "tanaman_inang": ["melon", "semangka"],
+  "inang_lain": "Mentimun, labu, labu siam, pare, dan labu-labuan lain.",
+  "bagian_diserang": ["pangkal batang", "batang dan ruas", "tangkai", "daun", "buah"],
+  "fase_rentan": "Sejak bibit sampai pembuahan; luka pangkasan dan pengikatan pada melon menjadi pintu masuk utama.",
+  "ringkas": "Penyakit jamur melon dan semangka: pangkal dan ruas batang retak mengeluarkan getah (blendok) cokelat kemerahan, daun mengering dari tepi, sulur layu, dan buah busuk hitam.",
+  "gejala": [
+    "Pangkal batang dan ruas batang berbercak kebasahan, lalu berubah cokelat kelabu, retak, dan mengeluarkan getah kental cokelat kemerahan (blendok) yang mengering kehitaman.",
+    "Pada bagian batang yang sakit tampak banyak titik hitam kecil, yaitu badan buah jamur.",
+    "Daun: bercak besar cokelat kehitaman, sering berawal dari tepi daun; daun mengering.",
+    "Sulur di atas bagian yang sakit layu dan mati; seluruh tanaman dapat mati sebelum panen.",
+    "Buah: bercak kebasahan yang menghitam lalu busuk (busuk hitam), dapat terjadi di lahan atau setelah panen."
+  ],
+  "tanda": "Piknidia dan peritesia berupa titik hitam pada batang dan bercak, serta getah kental cokelat kemerahan pada retakan batang.",
+  "bioekologi": "Jamur terbawa benih dan bertahan pada sisa tanaman labu-labuan selama sisa itu belum terurai. Askospora disebarkan angin, sedangkan konidia disebarkan percikan air, siraman, alat pangkas, dan tangan pekerja. Infeksi terjadi bila permukaan tanaman basah; luka pangkasan dan pengikatan, gigitan serangga seperti kumbang oteng-oteng, serta embun memperbesar peluang infeksi. Penyakit berkembang cepat pada cuaca hangat dan lembap. Penelitian menunjukkan penyakit ini disebabkan tiga spesies _Stagonosporopsis_, yaitu _S. cucurbitacearum_, _S. citrulli_, dan _S. caricae_, dengan sejarah evolusi dan kisaran inang yang berbeda (Stewart dkk., 2015).",
+  "faktor_pemicu": [
+    "Luka pangkasan dan pengikatan yang dibuat saat tanaman basah",
+    "Embun, hujan, dan kelembapan tinggi di dalam tajuk atau rumah kasa",
+    "Benih tertular dan sisa tanaman sakit",
+    "Penanaman labu-labuan berturut-turut",
+    "Penyiraman dari atas tajuk"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat bersertifikat dan bibit yang bebas bercak.",
+      "Gilir dengan tanaman bukan labu-labuan dan musnahkan sisa tanaman setelah panen.",
+      "Pangkas dan ikat tanaman hanya saat cuaca kering, dengan alat yang dibersihkan, dan buat potongan yang rapi agar luka cepat kering.",
+      "Gunakan mulsa plastik dan irigasi tetes atau alur; hindari membasahi daun dan batang.",
+      "Atur jarak tanam dan ventilasi rumah kasa agar tajuk cepat kering.",
+      "Pilih varietas melon yang lebih tahan; penelitian di Indonesia telah mendeteksi gen ketahanan _Gsb-4_ pada melon sebagai dasar perakitan varietas tahan (Aristya dkk., 2016)."
+    ],
+    "hayati": [
+      "Agens antagonis _Trichoderma_ spp. dan _Bacillus_ spp. dapat diberikan pada media semai dan pangkal batang sebagai pelengkap."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman yang pangkal batangnya sudah busuk; bawa bagian sakit keluar dari lahan atau rumah kasa.",
+      "Buang daun tua yang bercak, dan sortir buah yang bercak saat panen."
+    ],
+    "kimia": {
+      "catatan": "Fungisida pelindung dipakai sejak tanaman mulai dipangkas atau saat cuaca lembap, diarahkan ke batang dan pangkal batang. Gunakan fungisida yang terdaftar untuk busuk batang (gummy stem blight) pada melon atau semangka, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC), karena patogen ini diketahui cepat menjadi resisten terhadap beberapa golongan fungisida.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting melon dan semangka"],
+  "sebaran": "Tersebar di sentra melon dan semangka Indonesia, baik di lahan terbuka maupun di rumah kasa; penyakit ini terdapat di daerah penanaman labu-labuan di seluruh dunia.",
+  "terkait": ["layu-fusarium-melon", "layu-fusarium-semangka", "embun-bulu-labu", "antraknosa-labu", "oteng-oteng"],
+  "halaman_terkait": ["/hortikultura/melon/", "/hortikultura/semangka/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lama: _Didymella bryoniae_ dan _Mycosphaerella melonis_; fase aseksualnya dulu disebut _Phoma cucurbitacearum_. Bedakan dengan layu fusarium: pada layu fusarium jaringan pembuluh di dalam batang berubah cokelat dan tanaman layu dari satu sisi, sedangkan busuk batang berblendok menimbulkan bercak retak bergetah dengan titik-titik hitam di permukaan batang.",
+  "sumber": [
+    { "judul": "Didymella bryoniae (gummy stem blight of cucurbits)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.18900" },
+    { "judul": "Evolutionary history and variation in host range of three Stagonosporopsis species causing gummy stem blight of cucurbits", "penerbit": "J.E. Stewart, A.N. Turner & M.T. Brewer — Fungal Biology 119(5): 370–382", "tahun": 2015, "url": "https://doi.org/10.1016/j.funbio.2014.12.008" },
+    { "judul": "Deteksi Gen Ketahanan terhadap Gsb-4 (Gummy Stem Blight) pada Tanaman Melon (Cucumis melo L.)", "penerbit": "G.R. Aristya, A.R. Rahmawati & B.S. Daryono — Biota: Jurnal Ilmiah Ilmu-Ilmu Hayati 1(2): 68–74", "tahun": 2016, "url": "https://doi.org/10.24002/biota.v1i2.993" },
+    { "judul": "Stagonosporopsis cucurbitacearum (DIDYBR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/DIDYBR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

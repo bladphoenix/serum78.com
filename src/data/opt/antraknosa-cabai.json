@@ -1,0 +1,72 @@
+{
+  "slug": "antraknosa-cabai",
+  "nama": "Antraknosa cabai",
+  "nama_lain": ["patek", "pathek", "busuk buah cabai", "chilli anthracnose"],
+  "nama_ilmiah": "Colletotrichum spp. (C. scovillei, C. truncatum, kompleks C. gloeosporioides)",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit"],
+  "inang_lain": "Paprika, tomat, terung, dan berbagai buah tropis; _C. truncatum_ juga menyerang kacang-kacangan.",
+  "bagian_diserang": ["buah", "biji", "daun", "ranting", "pucuk"],
+  "fase_rentan": "Pembuahan, terutama buah menjelang dan saat matang pada musim hujan; bibit di persemaian dapat tertular dari benih.",
+  "ringkas": "Penyakit jamur terpenting pada buah cabai: bercak cekung kehitaman melingkar pada buah, buah busuk kering dan rontok. Paling merusak pada musim hujan dan terbawa benih.",
+  "gejala": [
+    "Bercak kecil kebasahan pada buah yang membesar menjadi bercak bulat cekung berwarna cokelat kehitaman.",
+    "Pada bercak tampak lingkaran-lingkaran konsentris titik hitam (aservulus) atau massa spora berwarna jingga sampai merah muda, terutama saat lembap.",
+    "Buah mengerut, mengering seperti terbakar (patek), lalu gugur; buah hijau maupun merah dapat diserang.",
+    "Biji di dalam buah sakit ikut terinfeksi dan berubah warna.",
+    "Pada ranting dan pucuk timbul bercak cokelat kehitaman dan mati ujung; pada daun kadang timbul bercak cokelat bertepi gelap.",
+    "Buah yang tampak sehat saat panen dapat membusuk selama pengangkutan dan penyimpanan."
+  ],
+  "tanda": "Aservulus berupa titik hitam yang tersusun melingkar, sebagian dengan rambut halus hitam (seta, banyak pada _C. truncatum_), dan massa konidia berlendir jingga yang umum pada _C. scovillei_.",
+  "bioekologi": "Jamur bertahan pada benih, sisa tanaman, buah busuk yang tertinggal di lahan, dan tanaman inang lain di sekitarnya. Konidia menyebar terutama melalui percikan air hujan dan siraman, serta terbawa tangan, alat panen, dan serangga. Spora berkecambah pada permukaan buah yang basah lalu menembus kulit, kadang melalui luka bekas tusukan lalat buah atau serangga lain. Hujan, embun, dan suhu hangat mempercepat siklus penyakit sehingga serangan berat terjadi pada musim hujan. Antraknosa merupakan kendala ekonomi utama produksi cabai di daerah tropis dan subtropis (Than dkk., 2008). Di Bali, enam spesies _Colletotrichum_ ditemukan pada cabai, yaitu _C. scovillei_, _C. acutatum_, _C. nymphaeae_, _C. gloeosporioides_, _C. truncatum_, dan _C. fructicola_; _C. scovillei_ paling dominan, terdapat pada 55% sampel (Suprapta dkk., 2020).",
+  "faktor_pemicu": [
+    "Musim hujan, embun, dan kelembapan tinggi",
+    "Benih dari buah sakit",
+    "Buah busuk dan sisa tanaman dibiarkan di lahan",
+    "Jarak tanam rapat dan tajuk lembap",
+    "Luka buah oleh lalat buah dan serangga lain",
+    "Penyiraman dari atas tajuk"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat dari buah yang bebas antraknosa; benih hasil sendiri dipilih dari buah sehat dan diberi perlakuan benih (air hangat atau agens hayati) sesuai anjuran sebelum disemai.",
+      "Pilih varietas yang lebih tahan antraknosa bila tersedia.",
+      "Tanam di bedengan dengan mulsa plastik hitam perak agar percikan tanah berkurang, dan atur jarak tanam agar tajuk tidak lembap.",
+      "Gilir dengan tanaman bukan terung-terungan; jangan menanam cabai berturut-turut di lahan yang sama.",
+      "Pupuk berimbang (N tidak berlebih, K dan Ca cukup) dan kendalikan lalat buah serta serangga yang melukai buah.",
+      "Bila memungkinkan, atur waktu tanam agar masa pembuahan tidak jatuh pada puncak musim hujan."
+    ],
+    "hayati": [
+      "Gunakan agens antagonis seperti _Trichoderma_ spp., _Bacillus_ spp., atau _Pseudomonas_ kelompok pendar-fluor pada benih, media semai, dan tanaman.",
+      "Rizobakteri asal Bali, _Paenibacillus polymyxa_ dan _Bacillus siamensis_, menghambat pertumbuhan _C. scovillei_ sekitar 94% dalam uji laboratorium (Suprapta dkk., 2020).",
+      "Dalam uji lapangan di Sleman, biopestisida dan penginduksi ketahanan dari ekstrak tumbuhan mengurangi antraknosa pada buah, dan biopestisida juga menaikkan hasil (Gunawan, 2014)."
+    ],
+    "mekanis_fisik": [
+      "Petik semua buah bergejala sejak awal, kumpulkan dalam kantong, dan musnahkan di luar lahan; jangan dibuang di parit atau pematang.",
+      "Panen teratur dan tepat waktu, lalu sortir: pisahkan buah bercak agar tidak menulari buah sehat selama pengangkutan.",
+      "Setelah panen terakhir, cabut dan musnahkan sisa tanaman."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipakai sebagai pelindung sejak awal pembuahan pada musim hujan atau begitu bercak pertama ditemukan. Pakai fungisida yang terdaftar untuk antraknosa pada cabai, ikuti dosis, interval, dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC) karena _Colletotrichum_ dapat menjadi resisten. Hindari mencampur banyak fungisida sekaligus.",
+      "bahan_aktif": ["mankozeb", "propineb", "klorotalonil", "azoksistrobin + difenokonazol"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. dan _Paenibacillus polymyxa_ (bakteri antagonis)", "_Pseudomonas_ kelompok pendar-fluor"],
+  "status": ["OPT utama cabai"],
+  "sebaran": "Tersebar di seluruh sentra cabai Indonesia dari dataran rendah sampai dataran tinggi, paling berat pada musim hujan.",
+  "terkait": ["lalat-buah", "bercak-daun-cabai", "busuk-phytophthora-cabai", "antraknosa-buah", "thrips-cabai"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "Nama _C. capsici_ yang sering ditulis pada pustaka lama kini menjadi sinonim _C. truncatum_, sedangkan isolat yang dulu disebut _C. acutatum_ pada cabai di Asia sebagian besar adalah _C. scovillei_. Bedakan dengan busuk buah Phytophthora: bercaknya kebasahan, tidak cekung, dan tertutup lapisan putih halus, bukan bercak cekung dengan titik hitam atau massa spora jingga.",
+  "sumber": [
+    { "judul": "Chilli anthracnose disease caused by Colletotrichum species", "penerbit": "P.P. Than, H. Prihastuti, S. Phoulivong, P.W.J. Taylor & K.D. Hyde — Journal of Zhejiang University Science B 9(10): 764–778", "tahun": 2008, "url": "https://doi.org/10.1631/jzus.B0860007" },
+    { "judul": "Potential antagonistic rhizobacteria to control Colletotrichum scovillei, the cause of anthracnose disease in chili pepper", "penerbit": "D.N. Suprapta, A.A.K. Darmadi & K. Khalimi — Biodiversitas 21(6): 2727–2734", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6532339" },
+    { "judul": "Efektivitas Penginduksi Resistensi dan Biopestisida terhadap Penyakit Bercak Daun Cercospora dan Antraknosa pada Cabai (Capsicum annuum L.)", "penerbit": "O.S. Gunawan, Balai Penelitian Tanaman Sayuran — Planta Tropika 2(1)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/483896" },
+    { "judul": "Penyakit Penting Tanaman Cabai dan Pengendaliannya", "penerbit": "Balai Penelitian Tanaman Sayuran, Lembang (Duriat, A.S., N. Gunaeni & A.W. Wulandari)", "tahun": 2007 },
+    { "judul": "Colletotrichum scovillei (COLLSC)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/COLLSC" }
+  ],
+  "diperbarui": "2026-11-19"
+}

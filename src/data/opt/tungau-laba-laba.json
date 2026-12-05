@@ -1,0 +1,71 @@
+{
+  "slug": "tungau-laba-laba",
+  "nama": "Tungau laba-laba",
+  "nama_lain": ["tungau merah", "tungau dua bercak", "two-spotted spider mite", "red spider mite"],
+  "nama_ilmiah": "Tetranychus urticae",
+  "penulis_takson": "Koch, 1836",
+  "kategori": "hama",
+  "golongan": "tungau",
+  "taksonomi": "Trombidiformes: Tetranychidae",
+  "tanaman_inang": ["ubi-kayu", "terung", "melon", "semangka", "mentimun"],
+  "inang_lain": "Sangat polifag: juga kacang-kacangan, tomat, cabai, pepaya, stroberi, dan tanaman hias; bertahan pada gulma berdaun lebar.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Semua umur tanaman, terutama pada musim kemarau yang panas dan kering.",
+  "ringkas": "Tungau sangat kecil yang mengisap cairan sel di bawah daun; daun berbintik kuning, berjaring halus, lalu kering dan rontok. Meledak saat kemarau panas dan setelah penyemprotan insektisida spektrum luas.",
+  "gejala": [
+    "Bintik-bintik kecil kuning pucat atau keputihan di permukaan atas daun, bekas isapan tungau.",
+    "Daun menguning, kecokelatan seperti terbakar, lalu mengering dan rontok; pada ubi kayu dimulai dari daun bawah dan tengah.",
+    "Jaring halus seperti sarang laba-laba di permukaan bawah daun dan pucuk pada serangan berat.",
+    "Tanaman kerdil, buah kecil dan sedikit; pada ubi kayu, daun yang rontok berat menurunkan hasil umbi."
+  ],
+  "tanda": "Tungau berukuran sekitar 0,5 mm, berkaki delapan, kehijauan atau kekuningan dengan dua bercak gelap di punggung, atau berwarna merah pada bentuk merah; bergerombol di permukaan bawah daun bersama telur bulat bening dan jaring. Gunakan kaca pembesar (lup) untuk melihatnya.",
+  "bioekologi": "Telur bulat diletakkan di permukaan bawah daun. Tungau berkembang dari larva berkaki enam, dua tahap nimfa, sampai dewasa; pada suhu tinggi satu generasi hanya memerlukan sekitar satu sampai dua minggu sehingga populasi meledak sangat cepat. Betina yang tidak kawin tetap bertelur dan menghasilkan keturunan jantan. Tungau menyebar dengan merayap, terbawa angin melalui benang jaring, serta terbawa bibit, alat, dan pakaian pekerja. Populasi tinggi pada cuaca panas, kering, dan berdebu, dan menurun oleh hujan lebat. Tungau ini cepat kebal terhadap akarisida, dan penyemprotan insektisida spektrum luas seperti piretroid sering memicu ledakan karena tungau predator ikut mati.",
+  "faktor_pemicu": [
+    "Kemarau panjang, suhu tinggi, dan udara kering berdebu",
+    "Tanaman kekurangan air",
+    "Penyemprotan insektisida spektrum luas yang mematikan tungau predator",
+    "Pemupukan nitrogen berlebihan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pada ubi kayu, tanam pada awal musim hujan dan gunakan kultivar yang lebih tahan; dalam uji rumah kaca dan laboratorium, kultivar Manggu paling tahan terhadap tungau merah dibanding Roti, Jimbul, dan Mentega (Santoso dan Astuti, 2019).",
+      "Siram atau airi tanaman secukupnya pada musim kemarau dan kurangi debu di sekitar pertanaman.",
+      "Bersihkan gulma inang dan sisa tanaman terserang.",
+      "Hindari insektisida spektrum luas yang tidak perlu agar tungau predator tetap hidup.",
+      "Berikan pupuk nitrogen secukupnya, tidak berlebihan."
+    ],
+    "hayati": [
+      "Lestarikan tungau predator famili Phytoseiidae yang memangsa telur dan tungau muda.",
+      "Lestarikan kumbang kecil pemakan tungau _Stethorus_ spp., kepik _Orius_, dan thrips predator."
+    ],
+    "mekanis_fisik": [
+      "Pada kebun kecil atau rumah lindung, semprot permukaan bawah daun dengan air bertekanan untuk merontokkan tungau dan jaringnya.",
+      "Petik dan musnahkan daun yang terserang berat pada awal serangan."
+    ],
+    "kimia": {
+      "catatan": "Gunakan akarisida (pembasmi tungau) terdaftar, bukan insektisida biasa, hanya bila populasi tinggi. Semprot merata ke permukaan bawah daun, ulangi sesuai label karena sebagian akarisida tidak mematikan telur, dan gilir kelompok cara kerja (IRAC) karena tungau ini sangat cepat kebal.",
+      "bahan_aktif": ["abamektin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Tungau predator famili Phytoseiidae", "Kumbang _Stethorus_ spp.", "Kepik _Orius_ spp."],
+  "status": ["OPT penting ubi kayu dan sayuran buah pada musim kemarau"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["tungau-kuning", "tungau-karat-jeruk", "tungau-jingga", "kutu-putih-ubi-kayu"],
+  "halaman_terkait": [
+    "/pangan/ubi-kayu/",
+    "/hortikultura/terung/",
+    "/hortikultura/melon/",
+    "/hortikultura/semangka/",
+    "/hortikultura/mentimun/"
+  ],
+  "catatan": "Pada ubi kayu, tungau merah di lapangan dapat pula berupa _Tetranychus kanzawai_ yang dilaporkan dapat menyebabkan kehilangan hasil hingga 95% (Santoso dan Astuti, 2019); gejala dan cara pengendaliannya sama. Bentuk merah _T. urticae_ dahulu sering disebut _T. cinnabarinus_.",
+  "sumber": [
+    { "judul": "Tetranychus urticae (TETRUR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/TETRUR" },
+    { "judul": "Ketahanan empat kultivar ubi kayu terhadap Tetranychus kanzawai Kishida (Acari: Tetranychidae) (S. Santoso, W. Astuti)", "penerbit": "Agrovigor: Jurnal Agroekoteknologi 12(2)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1592444" },
+    { "judul": "World Catalogue of the Spider Mite Family (Acari: Tetranychidae) (H.R. Bolland, J. Gutierrez, C.H.W. Flechtmann)", "penerbit": "Brill, Leiden", "tahun": 1998 },
+    { "judul": "The Pests of Crops in Indonesia (L.G.E. Kalshoven, direvisi P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

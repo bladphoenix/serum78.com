@@ -1,0 +1,42 @@
+{
+  "slug": "besi",
+  "nama": "Besi",
+  "simbol": "Fe",
+  "kelompok": "mikro",
+  "ringkas": "Unsur mikro yang paling banyak di jaringan tanaman; diperlukan untuk membentuk klorofil dan untuk respirasi. Di tanah kering basa Fe sukar diserap, sedangkan di sawah tergenang Fe justru bisa berlebihan dan meracuni padi.",
+  "bentuk_diserap": ["Fe²⁺", "Fe-khelat (lebih sedikit; Fe³⁺ direduksi dulu di permukaan akar)"],
+  "mobilitas": "Imobil",
+  "lokasi_gejala": "Daun muda",
+  "fungsi": [
+    "Diperlukan dalam sintesis klorofil",
+    "Berperan dalam respirasi sel dan pembentukan karbohidrat",
+    "Terlibat dalam reduksi nitrat dan sulfat serta asimilasi N"
+  ],
+  "gejala_kekurangan": [
+    "Daun muda menguning di antara tulang daun, sedangkan tulang daun tetap hijau (klorosis besi)",
+    "Pada kekurangan berat daun muda hampir putih",
+    "Pada serealia tampak garis kuning dan hijau berselang-seling sepanjang helai daun",
+    "Daun dapat gugur dan pucuk mati"
+  ],
+  "gejala_kelebihan": [
+    "Keracunan besi pada padi sawah (bronzing): bintik cokelat kecil pada daun yang menyatu menjadi cokelat merata",
+    "Terjadi di tanah sawah yang sangat tereduksi, tanah sawah masam yang sangat melapuk, dan tanah sulfat masam",
+    "Sebaliknya, tembaga berlebihan dapat memicu kekurangan Fe"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah kering yang basa atau berkapur: Fe²⁺ teroksidasi menjadi Fe³⁺ yang tidak tersedia",
+    "Pengapuran berlebihan",
+    "Padi gogo dan pembibitan di lahan kering ber-pH tinggi",
+    "Bahan organik rendah (penguraian bahan organik dan pupuk hijau menambah Fe tersedia)"
+  ],
+  "sumber_pupuk": ["pupuk-kandang", "kompos"],
+  "kadar_cukup_jaringan": "Kisaran umum 50–250 ppm bahan kering, rata-rata sekitar 100 ppm (FAO 2006); kisaran cukup daun tongkol jagung 30–200 ppm dan daun atas kedelai 50–300 ppm",
+  "halaman": "/hara/besi/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika besi; tanah sulfat masam)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (koreksi kekurangan Fe pada padi dan tebu)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" },
+    { "judul": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam", "penerbit": "Kasno, A. — Jurnal Sumberdaya Lahan 13(1): 27–40, Balai Penelitian Tanah", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "judul": "Plant Analysis Handbook for Georgia — kisaran cukup hara daun jagung lahan kering dan kedelai", "penerbit": "Plank, C.O. & Kissel, D.E. — University of Georgia, Agricultural and Environmental Services Laboratories", "url": "https://aesl.ces.uga.edu/publications/plant/" }
+  ]
+}

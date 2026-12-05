@@ -1,0 +1,24 @@
+{
+  "slug": "kno3",
+  "nama": "KNO₃ (kalium nitrat)",
+  "nama_lain": ["Kalium nitrat", "Potassium nitrate", "NOP", "Sendawa", "NK 13-0-46"],
+  "jenis": "anorganik-majemuk",
+  "rumus": "KNO₃",
+  "ringkas": "Pupuk kalium bebas klor yang sekaligus memberi nitrogen nitrat (sekitar 13% N dan 46% K₂O); sangat larut sehingga dipakai untuk kocor, fertigasi, dan tembakau.",
+  "kandungan": { "N": 13, "K2O": 46 },
+  "bentuk": "Kristal atau prill",
+  "warna": "Putih",
+  "kelarutan": "Sangat mudah larut, juga pada larutan pekat",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Sumber K dan N siap serap tanpa klorida untuk tembakau, sayuran buah, buah-buahan, tanaman hias, hidroponik, dan fertigasi. Seluruh N-nya berbentuk nitrat sehingga langsung tersedia tanpa perlu diubah mikroba tanah.",
+  "cara_aplikasi": "Ditabur di larikan, dikocorkan setelah dilarutkan, dialirkan lewat irigasi tetes, atau disemprotkan ke daun dengan larutan encer sesuai label. Untuk tembakau, rekomendasi Kementan memakai KNO₃ 160–240 kg/ha sebagai sumber kalium.",
+  "perhatian": "Nitrat mudah tercuci; atur pengairan agar tidak terbawa ke bawah daerah perakaran. KNO₃ adalah bahan pengoksidasi: simpan jauh dari bahan bakar, belerang, dan bahan organik kering.",
+  "halaman": "/pupuk/npk-majemuk/",
+  "sumber": [
+    { "judul": "Potassium nitrate (Nutrient Source Specifics No. 11)", "penerbit": "International Plant Nutrition Institute, via Mosaic Crop Nutrition", "url": "https://www.cropnutrition.com/resource-library/potassium-nitrate" },
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (Tabel 31: tembakau)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" }
+  ]
+}

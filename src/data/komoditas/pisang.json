@@ -1,0 +1,94 @@
+{
+  "slug": "pisang",
+  "nama": "Pisang",
+  "nama_latin": "Musa spp.",
+  "famili": "Musaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/pisang/",
+  "ringkas": "Herba menahun berumpun yang berbuah sepanjang tahun; setiap batang semu berbuah sekali lalu digantikan anakan, sehingga satu rumpun dipanen bergiliran selama beberapa tahun.",
+  "umur_panen": { "min": 10, "max": 15, "satuan": "bulan", "keterangan": "setelah tanam untuk panen pertama; tandan dipetik ±3–5 bulan (±100–150 hari) setelah jantung keluar" },
+  "umur_ekonomis_tahun": [3, 5],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [25, 30],
+    "curah_hujan_mm_th": [1500, 2500],
+    "ph": [4.5, 7.5],
+    "penyinaran": "Penuh; naungan berat memperpanjang umur dan memperkecil tandan",
+    "drainase": "Baik; akar mudah busuk bila tanah tergenang lebih dari beberapa hari",
+    "tanah_cocok": ["aluvial", "latosol", "andosol", "regosol"],
+    "catatan": "Suhu optimum sekitar 27 °C; di atas ±1.000 m dpl umur panen makin panjang. Hujan sebaiknya merata sepanjang tahun; pada kemarau panjang tanaman perlu diairi. Tanaman yang sedang berbuah mudah roboh oleh angin kencang. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "default": true, "keterangan": "Jarak umum pisang ambon, kepok, raja, dan barangan; 1.111 rumpun/ha" },
+    { "id": "persegi-2-5x2-5", "nama": "2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Kebun intensif dengan pemeliharaan satu induk dan satu anakan; 1.600 rumpun/ha" },
+    { "id": "persegi-2x2-5", "nama": "2 × 2,5 m (Cavendish intensif)", "tipe": "persegi", "jarak_m": [2, 2.5], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Kebun komersial Cavendish berpengairan; 2.000 rumpun/ha" },
+    { "id": "persegi-4x4", "nama": "4 × 4 m (tumpang sari atau pekarangan)", "tipe": "persegi", "jarak_m": [4, 4], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Untuk pisang bertajuk besar atau yang ditumpangsarikan; 625 rumpun/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Bibit bit (potongan bonggol bermata tunas) disemai di bedeng atau polibag 1–2 bulan sampai berdaun 3–4; bibit kultur jaringan diaklimatisasi lalu dibesarkan di polibag 1–2 bulan sebelum ditanam.",
+    "keterangan": "Tiga sumber bibit: anakan pedang (daun sempit seperti pedang) dari rumpun sehat, bit/bonggol yang dibelah, dan bibit kultur jaringan yang seragam dan bebas penyakit. Hindari anakan air (berdaun lebar sejak kecil) dan bibit dari kebun yang terserang layu."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum budidaya pisang; batas atasnya (184 g N, 72 g P₂O₅, 360 g K₂O per rumpun) sebanding dengan anjuran fertigasi TNAU 200 g N, 30 g P₂O₅, dan 300 g K₂O per tanaman — sesuaikan dengan uji tanah, jenis pisang, dan umur rumpun",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 400], "satuan": "g/rumpun/tahun", "waktu": "Dibagi 4 kali pada tahun pertama (1, 3, 5, 7 BST), selanjutnya tiap 3–4 bulan" },
+      { "pupuk": "sp-36", "dosis": [100, 200], "satuan": "g/rumpun/tahun", "waktu": "Separuh di lubang tanam, sisanya pada 3 BST" },
+      { "pupuk": "kcl", "dosis": [300, 600], "satuan": "g/rumpun/tahun", "waktu": "Dibagi 4 kali bersama urea; jangan dikurangi menjelang keluar jantung" }
+    ],
+    "alternatif": [
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk tunggal per hektare per tahun: SP-36 500, 400, atau 300 kg bila status P rendah, sedang, atau tinggi; KCl 500, 450, atau 375 kg bila status K rendah, sedang, atau tinggi", "anorganik": [
+        { "pupuk": "urea", "dosis": [525, 525], "satuan": "kg/ha/tahun" },
+        { "pupuk": "sp-36", "dosis": [300, 500], "satuan": "kg/ha/tahun" },
+        { "pupuk": "kcl", "dosis": [375, 500], "satuan": "kg/ha/tahun" }
+      ] },
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk majemuk per hektare per tahun: NPK 15-10-12 1.200, 975, atau 750 kg ditambah urea 100, 150, atau 200 kg bila status P rendah, sedang, atau tinggi (pisang bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [750, 1200], "satuan": "kg/ha/tahun" },
+        { "pupuk": "urea", "dosis": [100, 200], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "kg/rumpun/tahun", "waktu": "Di lubang tanam 2–4 minggu sebelum tanam, lalu setiap tahun di sekeliling rumpun" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [0.5, 1], "satuan": "kg/lubang", "syarat": "bila pH tanah < 5,5; dicampur tanah galian lubang 2–4 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 50 × 50 × 50 cm diisi campuran tanah atas, pupuk kandang 10–20 kg, dan dolomit bila tanah masam." },
+      { "waktu": "Saat tanam", "rincian": "Separuh SP-36 dicampur dengan tanah lubang." },
+      { "waktu": "1 BST", "rincian": "Pemupukan I: 1/4 urea + 1/4 KCl ditabur melingkar 30–50 cm dari batang, lalu ditutup tanah." },
+      { "waktu": "3 BST", "rincian": "Pemupukan II: 1/4 urea + 1/4 KCl + sisa SP-36." },
+      { "waktu": "5 BST", "rincian": "Pemupukan III: 1/4 urea + 1/4 KCl." },
+      { "waktu": "7 BST", "rincian": "Pemupukan IV menjelang keluar jantung: 1/4 urea + 1/4 KCl. Tahun berikutnya pupuk per rumpun diulang tiap 3–4 bulan." }
+    ],
+    "keterangan": "Dosis per rumpun per tahun (satu induk dan 1–2 anakan): tahun pertama memakai bagian bawah kisaran (urea 200–300 g, SP-36 100–150 g, KCl 300–400 g), rumpun produktif tahun kedua dan seterusnya bagian atasnya. Pisang sangat membutuhkan kalium; daun tua yang menguning dari tepi menandakan kekurangan K. Pada tanah berpasir, pupuk diberikan lebih sering dengan takaran lebih kecil."
+  },
+  "air": {
+    "kebutuhan": "Air cukup dan merata sepanjang tahun; pada kemarau diairi agar tanah tetap lembap, tetapi tidak boleh tergenang.",
+    "kritis": "Menjelang keluarnya jantung sampai pengisian buah; kekeringan saat itu memperkecil sisir dan buah."
+  },
+  "hasil": { "potensi": [15, 40], "satuan": "t/ha/tahun", "bentuk": "tandan segar (tergantung jenis dan pemeliharaan)" },
+  "opt_utama": {
+    "hama": ["Penggerek bonggol (Cosmopolites sordidus)", "Penggerek batang semu (Odoiporus longicollis)", "Ulat penggulung daun (Erionota thrax)", "Thrips bunga dan buah", "Nematoda (Radopholus similis)"],
+    "penyakit": ["Layu Fusarium/penyakit Panama (Fusarium oxysporum f.sp. cubense)", "Penyakit darah atau layu bakteri (Ralstonia syzygii subsp. celebesensis)", "Bercak daun Sigatoka", "Kerdil pisang (Banana bunchy top virus)"]
+  },
+  "varietas": [
+    { "nama": "Ambon Kuning dan Ambon Lumut", "keterangan": "Pisang meja (AAA) paling umum; rasa manis, kulit tipis" },
+    { "nama": "Cavendish (Grand Nain)", "keterangan": "Pisang meja ekspor dan pasar modern; butuh pengairan dan pemeliharaan intensif" },
+    { "nama": "Raja Bulu dan Raja Sere", "keterangan": "Pisang meja (AAB) bernilai tinggi; daging kuning-jingga, harum" },
+    { "nama": "Barangan", "keterangan": "Pisang meja khas Sumatera Utara dan Aceh" },
+    { "nama": "Mas Kirana", "keterangan": "Pisang mas khas Lumajang; buah kecil, manis, untuk pasar modern" },
+    { "nama": "Kepok (termasuk Kepok Tanjung)", "keterangan": "Pisang olahan (ABB) untuk goreng, keripik, dan sale; Kepok Tanjung tidak berjantung sehingga lebih aman dari penularan penyakit darah lewat serangga" },
+    { "nama": "Tanduk", "keterangan": "Pisang olahan (AAB) berbuah besar dan panjang" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Petunjuk Penggunaan Perangkat Uji Tanah Kering (Upland Soil Test Kit) Versi 3.0 — rekomendasi pupuk tanaman pisang menurut status hara P dan K (Widowati, L.R. dkk.)", "penerbit": "Balai Penelitian Tanah, Balitbangtan, Kementerian Pertanian", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/jica/Materials/Chapter%205/5-4%20Panduan%20Penggunaan%20PUTK.pdf" },
+    { "judul": "Banana — spacing, nutrient management, harvest (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_banana.html" },
+    { "judul": "Tropical Fruits, 2nd edition (Paull, R.E. & Duarte, O.)", "penerbit": "CAB International", "tahun": 2011 }
+  ]
+}

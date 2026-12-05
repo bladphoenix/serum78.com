@@ -1,0 +1,221 @@
+<!--meta
+{
+  "title": "Rancangan Percobaan Pertanian: RAL, RAK, Faktorial, dan Petak Terbagi",
+  "summary": "Cara memilih dan menata rancangan percobaan lapang: acak lengkap, acak kelompok, bujur sangkar latin, faktorial, dan petak terbagi, lengkap dengan denah, pengacakan, jumlah ulangan, tabel sidik ragam, serta takaran pupuk per petak.",
+  "group": "Metode Penelitian",
+  "order": 2,
+  "tags": ["rancangan percobaan", "RAL", "RAK", "rancangan acak kelompok", "faktorial", "split plot", "petak terbagi", "bujur sangkar latin", "ulangan", "denah percobaan", "sidik ragam", "rumus Federer"],
+  "updated": "2026-11-19",
+  "related": ["/riset/metode-penelitian-pertanian/", "/riset/analisis-data-pertanian/", "/riset/ubinan/", "/riset/pengamatan-pertumbuhan-tanaman/", "/pupuk/cara-menghitung-dosis-pupuk/", "/budidaya/jarak-tanam-dan-populasi/"],
+  "sources": [
+    { "title": "Statistical Procedures for Agricultural Research, 2nd edition", "publisher": "K.A. Gomez & A.A. Gomez, John Wiley & Sons (IRRI)", "year": 1984 },
+    { "title": "Principles and Procedures of Statistics: A Biometrical Approach, 2nd edition", "publisher": "R.G.D. Steel & J.H. Torrie, McGraw-Hill", "year": 1980 },
+    { "title": "Perancangan Percobaan dengan Aplikasi SAS dan Minitab", "publisher": "A.A. Mattjik & I M. Sumertajaya, IPB Press" },
+    { "title": "agricolae: Statistical Procedures for Agricultural Research (paket R)", "publisher": "F. de Mendiburu, CRAN", "year": 2026, "url": "https://cran.r-project.org/package=agricolae", "note": "Fungsi pembuat denah acak untuk berbagai rancangan" }
+  ]
+}
+-->
+<p>Rancangan percobaan adalah aturan menempatkan perlakuan ke petak-petak percobaan agar perbedaan hasil benar-benar disebabkan oleh perlakuan, bukan oleh perbedaan tanah, air, atau kebetulan. Rancangan yang tepat membuat percobaan kecil sekalipun—misalnya membandingkan dosis pupuk di lahan 500 m²—memberi kesimpulan yang dapat dipercaya. Halaman ini membahas rancangan yang paling sering dipakai di penelitian pertanian Indonesia, cara membuat denah, menentukan jumlah ulangan, dan menghitung takaran bahan per petak.</p>
+
+<h2 id="prinsip">Tiga prinsip dasar</h2>
+<ul>
+  <li><strong>Ulangan</strong> — setiap perlakuan diterapkan pada beberapa petak agar keragaman alami dapat diukur sebagai galat percobaan.</li>
+  <li><strong>Pengacakan</strong> — perlakuan ditempatkan secara acak supaya tidak ada perlakuan yang selalu mendapat tempat lebih baik.</li>
+  <li><strong>Pengendalian lokal</strong> — petak yang mirip dikelompokkan (blok) sehingga perbedaan antarbagian lahan tidak tercampur dengan pengaruh perlakuan.</li>
+</ul>
+<p>Tanpa ulangan, perbedaan dua petak tidak bisa dibedakan dari kebetulan. Tanpa pengacakan, uji statistik kehilangan dasarnya. Tanpa pengendalian lokal di lahan yang tidak seragam, galat menjadi besar dan perbedaan nyata tidak terdeteksi.</p>
+
+<h2 id="istilah">Istilah penting</h2>
+<table>
+  <caption>Istilah dalam rancangan percobaan</caption>
+  <thead><tr><th scope="col">Istilah</th><th scope="col">Arti</th><th scope="col">Contoh</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Faktor</th><td>Peubah yang sengaja diatur peneliti</td><td>Dosis nitrogen, varietas</td></tr>
+    <tr><th scope="row">Taraf</th><td>Tingkatan dalam satu faktor</td><td>0, 60, 120, 180 kg N/ha</td></tr>
+    <tr><th scope="row">Perlakuan</th><td>Taraf atau kombinasi taraf yang diterapkan</td><td>Varietas A + 120 kg N/ha</td></tr>
+    <tr><th scope="row">Kontrol</th><td>Perlakuan pembanding</td><td>Tanpa pupuk, atau cara petani</td></tr>
+    <tr><th scope="row">Satuan percobaan</th><td>Petak terkecil yang menerima satu perlakuan secara bebas</td><td>Petak sawah 4 × 5 m</td></tr>
+    <tr><th scope="row">Kelompok (blok)</th><td>Sekumpulan petak yang kondisinya relatif seragam</td><td>Satu baris petak sejajar saluran air</td></tr>
+    <tr><th scope="row">Peubah respons</th><td>Sifat yang diamati atau diukur</td><td>Tinggi tanaman, hasil GKG t/ha</td></tr>
+    <tr><th scope="row">Galat percobaan</th><td>Keragaman antarpetak yang diberi perlakuan sama</td><td>Selisih hasil ulangan 1, 2, 3</td></tr>
+  </tbody>
+</table>
+
+<h2 id="memilih">Memilih rancangan</h2>
+<table>
+  <caption>Ringkasan rancangan yang umum dipakai</caption>
+  <thead><tr><th scope="col">Rancangan</th><th scope="col">Dipakai bila</th><th scope="col">Catatan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Acak lengkap (RAL)</th><td>Satuan percobaan seragam: rumah kaca, laboratorium, pot</td><td>Paling sederhana; db galat terbesar</td></tr>
+    <tr><th scope="row">Acak kelompok (RAK)</th><td>Lahan punya satu arah keragaman: kesuburan, kemiringan, jarak dari saluran</td><td>Paling umum di lapang</td></tr>
+    <tr><th scope="row">Bujur sangkar latin (RBSL)</th><td>Ada dua arah keragaman sekaligus</td><td>Jumlah ulangan = jumlah perlakuan; umumnya praktis untuk 4–8 perlakuan</td></tr>
+    <tr><th scope="row">Faktorial</th><td>Ingin menguji dua faktor atau lebih beserta interaksinya</td><td>Ditata dalam RAL atau RAK</td></tr>
+    <tr><th scope="row">Petak terbagi (<em>split plot</em>)</th><td>Satu faktor butuh petak besar (pengairan, olah tanah, waktu tanam)</td><td>Faktor petak utama diuji kurang teliti</td></tr>
+  </tbody>
+</table>
+
+<figure class="diagram">
+  <svg viewBox="0 0 520 250" role="img" aria-labelledby="rp-judul rp-ket">
+    <title id="rp-judul">Contoh denah RAL, RAK, dan petak terbagi</title>
+    <desc id="rp-ket">Kiri: rancangan acak lengkap, empat perlakuan dengan tiga ulangan diacak di dua belas petak. Tengah: rancangan acak kelompok, tiga kelompok tegak lurus arah gradien kesuburan dan setiap kelompok berisi keempat perlakuan dalam urutan acak. Kanan: satu kelompok petak terbagi dengan tiga petak utama faktor A yang masing-masing dibagi menjadi empat anak petak faktor B.</desc>
+    <g class="d-fill-primary"><rect x="70" y="30" width="46" height="46" rx="3"/><rect x="122" y="82" width="46" height="46" rx="3"/><rect x="18" y="134" width="46" height="46" rx="3"/><rect x="268" y="30" width="32" height="46" rx="3"/><rect x="196" y="98" width="32" height="46" rx="3"/><rect x="232" y="166" width="32" height="46" rx="3"/><rect x="372" y="77" width="42" height="43" rx="2"/><rect x="420" y="124" width="42" height="43" rx="2"/><rect x="468" y="171" width="42" height="43" rx="2"/></g>
+    <g class="d-fill-soil"><rect x="18" y="82" width="46" height="46" rx="3"/><rect x="122" y="134" width="46" height="46" rx="3"/><rect x="70" y="186" width="46" height="46" rx="3"/><rect x="196" y="30" width="32" height="46" rx="3"/><rect x="304" y="98" width="32" height="46" rx="3"/><rect x="268" y="166" width="32" height="46" rx="3"/><rect x="372" y="171" width="42" height="43" rx="2"/><rect x="420" y="30" width="42" height="43" rx="2"/><rect x="468" y="77" width="42" height="43" rx="2"/></g>
+    <g class="d-fill-gold"><rect x="18" y="30" width="46" height="46" rx="3"/><rect x="70" y="134" width="46" height="46" rx="3"/><rect x="122" y="186" width="46" height="46" rx="3"/><rect x="304" y="30" width="32" height="46" rx="3"/><rect x="232" y="98" width="32" height="46" rx="3"/><rect x="304" y="166" width="32" height="46" rx="3"/><rect x="372" y="30" width="42" height="43" rx="2"/><rect x="420" y="171" width="42" height="43" rx="2"/><rect x="468" y="124" width="42" height="43" rx="2"/></g>
+    <g class="d-fill-info"><rect x="122" y="30" width="46" height="46" rx="3"/><rect x="70" y="82" width="46" height="46" rx="3"/><rect x="18" y="186" width="46" height="46" rx="3"/><rect x="232" y="30" width="32" height="46" rx="3"/><rect x="268" y="98" width="32" height="46" rx="3"/><rect x="196" y="166" width="32" height="46" rx="3"/><rect x="372" y="124" width="42" height="43" rx="2"/><rect x="420" y="77" width="42" height="43" rx="2"/><rect x="468" y="30" width="42" height="43" rx="2"/></g>
+    <g class="d-primary" fill="none" stroke="currentColor" stroke-width="2"><rect x="369" y="27" width="48" height="190" rx="3"/><rect x="417" y="27" width="48" height="190" rx="3"/><rect x="465" y="27" width="48" height="190" rx="3"/><line x1="184" y1="32" x2="184" y2="203"/></g>
+    <g class="d-primary" fill="currentColor"><polygon points="178,201 190,201 184,213"/></g>
+    <g class="d-muted" fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="93" y="18">RAL</text><text x="266" y="18">RAK</text><text x="441" y="18">Petak terbagi</text>
+      <text x="93" y="58">P1</text><text x="145" y="110">P1</text><text x="41" y="162">P1</text>
+      <text x="41" y="110">P2</text><text x="145" y="162">P2</text><text x="93" y="214">P2</text>
+      <text x="41" y="58">P3</text><text x="93" y="162">P3</text><text x="145" y="214">P3</text>
+      <text x="145" y="58">P4</text><text x="93" y="110">P4</text><text x="41" y="214">P4</text>
+      <text x="284" y="58">P1</text><text x="212" y="126">P1</text><text x="248" y="194">P1</text>
+      <text x="212" y="58">P2</text><text x="320" y="126">P2</text><text x="284" y="194">P2</text>
+      <text x="320" y="58">P3</text><text x="248" y="126">P3</text><text x="320" y="194">P3</text>
+      <text x="248" y="58">P4</text><text x="284" y="126">P4</text><text x="212" y="194">P4</text>
+      <text x="350" y="58">I</text><text x="350" y="126">II</text><text x="350" y="194">III</text>
+      <text x="393" y="103">B1</text><text x="441" y="150">B1</text><text x="489" y="197">B1</text>
+      <text x="393" y="197">B2</text><text x="441" y="56">B2</text><text x="489" y="103">B2</text>
+      <text x="393" y="56">B3</text><text x="441" y="197">B3</text><text x="489" y="150">B3</text>
+      <text x="393" y="150">B4</text><text x="441" y="103">B4</text><text x="489" y="56">B4</text>
+      <text x="393" y="234">A2</text><text x="441" y="234">A3</text><text x="489" y="234">A1</text>
+      <text x="266" y="234">kelompok tegak lurus gradien</text>
+    </g>
+  </svg>
+  <figcaption>Kiri: RAL, 4 perlakuan × 3 ulangan diacak bebas. Tengah: RAK, setiap kelompok (I–III) memuat semua perlakuan dan diletakkan tegak lurus arah gradien kesuburan (panah). Kanan: satu kelompok petak terbagi; faktor A di petak utama, faktor B diacak di anak petak.</figcaption>
+</figure>
+
+<h2 id="ral">Rancangan acak lengkap (RAL)</h2>
+<p>Semua perlakuan diacak ke seluruh satuan percobaan tanpa pengelompokan. RAL cocok untuk percobaan pot di rumah kaca, perkecambahan di laboratorium, atau media tanam yang homogen. Di lapang, RAL hanya layak bila lahannya benar-benar seragam.</p>
+<div class="formula">Model: Yij = μ + τi + εij
+  μ = rata-rata umum, τi = pengaruh perlakuan ke-i, εij = galat</div>
+<table>
+  <caption>Sidik ragam RAL (t perlakuan, r ulangan)</caption>
+  <thead><tr><th scope="col">Sumber keragaman</th><th scope="col">Derajat bebas (db)</th><th scope="col">Kuadrat tengah (KT)</th><th scope="col">F hitung</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Perlakuan</th><td>t − 1</td><td>JKP ÷ db perlakuan</td><td>KTP ÷ KTG</td></tr>
+    <tr><th scope="row">Galat</th><td>t(r − 1)</td><td>JKG ÷ db galat</td><td></td></tr>
+    <tr><th scope="row">Total</th><td>tr − 1</td><td></td><td></td></tr>
+  </tbody>
+</table>
+
+<h2 id="rak">Rancangan acak kelompok (RAK)</h2>
+<p>Lahan dibagi menjadi beberapa kelompok yang masing-masing relatif seragam, dan setiap kelompok memuat semua perlakuan dalam urutan acak. Kelompok diletakkan <strong>tegak lurus</strong> arah keragaman. Bila kesuburan menurun dari saluran pemasukan air ke ujung sawah, setiap kelompok membentang sejajar saluran, sehingga keempat perlakuan dalam satu kelompok mendapat air yang sama. Pengaruh kelompok dipisahkan dari galat, sehingga galat lebih kecil daripada RAL.</p>
+<div class="formula">Model: Yij = μ + τi + βj + εij
+  βj = pengaruh kelompok ke-j</div>
+<table>
+  <caption>Sidik ragam RAK (t perlakuan, r kelompok)</caption>
+  <thead><tr><th scope="col">Sumber keragaman</th><th scope="col">Derajat bebas (db)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kelompok</th><td>r − 1</td></tr>
+    <tr><th scope="row">Perlakuan</th><td>t − 1</td></tr>
+    <tr><th scope="row">Galat</th><td>(t − 1)(r − 1)</td></tr>
+    <tr><th scope="row">Total</th><td>tr − 1</td></tr>
+  </tbody>
+</table>
+<h3 id="rbsl">Bujur sangkar latin</h3>
+<p>Bila ada dua arah keragaman—misalnya kemiringan ke utara dan naungan pohon di sisi barat—petak disusun dalam baris dan kolom, dan setiap perlakuan muncul tepat sekali di setiap baris dan setiap kolom. Jumlah ulangan harus sama dengan jumlah perlakuan, sehingga rancangan ini umumnya hanya praktis untuk 4–8 perlakuan. Derajat bebasnya: baris t − 1, kolom t − 1, perlakuan t − 1, dan galat (t − 1)(t − 2).</p>
+
+<h2 id="faktorial">Percobaan faktorial</h2>
+<p>Percobaan faktorial menguji dua faktor atau lebih sekaligus, misalnya 3 varietas (A) × 4 dosis nitrogen (B) = 12 kombinasi perlakuan. Keunggulannya adalah dapat menguji <strong>interaksi</strong>: apakah dosis nitrogen terbaik berbeda antarvarietas. Faktorial bukan rancangan tersendiri; kombinasi perlakuannya ditata dalam RAL atau RAK.</p>
+<table>
+  <caption>Sidik ragam faktorial a × b dalam RAK (r kelompok)</caption>
+  <thead><tr><th scope="col">Sumber keragaman</th><th scope="col">Derajat bebas (db)</th><th scope="col" class="num">Contoh 3 × 4, r = 3</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kelompok</th><td>r − 1</td><td class="num">2</td></tr>
+    <tr><th scope="row">Faktor A</th><td>a − 1</td><td class="num">2</td></tr>
+    <tr><th scope="row">Faktor B</th><td>b − 1</td><td class="num">3</td></tr>
+    <tr><th scope="row">Interaksi A × B</th><td>(a − 1)(b − 1)</td><td class="num">6</td></tr>
+    <tr><th scope="row">Galat</th><td>(ab − 1)(r − 1)</td><td class="num">22</td></tr>
+    <tr><th scope="row">Total</th><td>abr − 1</td><td class="num">35</td></tr>
+  </tbody>
+</table>
+<p>Bila interaksi nyata, bahas pengaruh satu faktor pada setiap taraf faktor lain, bukan rata-rata utamanya saja.</p>
+
+<h2 id="petak-terbagi">Rancangan petak terbagi</h2>
+<p>Dipakai bila satu faktor sulit diterapkan pada petak kecil. Contoh: cara pengairan (tergenang vs berselang) membutuhkan petak besar berpematang, sedangkan dosis pupuk mudah diterapkan pada petak kecil. Faktor yang butuh petak besar ditempatkan di <strong>petak utama</strong> (diacak dalam kelompok), lalu setiap petak utama dibagi menjadi <strong>anak petak</strong> tempat faktor kedua diacak. Karena ada dua tahap pengacakan, ada dua galat.</p>
+<table>
+  <caption>Sidik ragam petak terbagi dalam RAK (A di petak utama, B di anak petak)</caption>
+  <thead><tr><th scope="col">Sumber keragaman</th><th scope="col">Derajat bebas (db)</th><th scope="col">Diuji dengan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kelompok</th><td>r − 1</td><td>Galat (a)</td></tr>
+    <tr><th scope="row">Faktor A</th><td>a − 1</td><td>Galat (a)</td></tr>
+    <tr><th scope="row">Galat (a)</th><td>(r − 1)(a − 1)</td><td></td></tr>
+    <tr><th scope="row">Faktor B</th><td>b − 1</td><td>Galat (b)</td></tr>
+    <tr><th scope="row">Interaksi A × B</th><td>(a − 1)(b − 1)</td><td>Galat (b)</td></tr>
+    <tr><th scope="row">Galat (b)</th><td>a(r − 1)(b − 1)</td><td></td></tr>
+    <tr><th scope="row">Total</th><td>rab − 1</td><td></td></tr>
+  </tbody>
+</table>
+<p>Faktor di anak petak dan interaksinya diuji lebih teliti daripada faktor petak utama. Karena itu, tempatkan faktor yang paling ingin diketahui pengaruhnya di anak petak. Pengembangannya adalah petak-petak terbagi (tiga faktor bertingkat) dan petak berjalur (<em>strip plot</em>), yaitu dua faktor yang masing-masing diterapkan dalam jalur memanjang dan melintang.</p>
+
+<h2 id="ulangan">Berapa ulangan?</h2>
+<p>Aturan praktis yang banyak dipakai di Indonesia adalah rumus Federer, yang meminta derajat bebas galat sekitar 15 atau lebih:</p>
+<div class="formula">(t − 1)(r − 1) ≥ 15
+  t = jumlah perlakuan, r = jumlah ulangan
+
+t = 4  →  3(r − 1) ≥ 15  →  r ≥ 6
+t = 6  →  5(r − 1) ≥ 15  →  r ≥ 4
+t = 12 → 11(r − 1) ≥ 15  →  r ≥ 3 (dibulatkan ke atas dari 2,4)</div>
+<p>Rumus ini hanya pedoman kasar. Banyak percobaan lapang memakai 3–4 ulangan karena keterbatasan lahan dan biaya; makin besar keragaman lahan atau makin kecil selisih yang ingin dideteksi, makin banyak ulangan yang diperlukan. Cara yang lebih tepat adalah analisis daya uji (<em>power analysis</em>) memakai keragaman dari percobaan sebelumnya.</p>
+
+<h2 id="langkah">Langkah menyusun percobaan lapang</h2>
+<ol class="steps">
+  <li><h3>Rumuskan tujuan dan hipotesis</h3><p>Contoh: "Dosis urea 300 kg/ha meningkatkan hasil padi dibandingkan 200 kg/ha pada sawah berstatus N rendah."</p></li>
+  <li><h3>Tetapkan faktor, taraf, dan kontrol</h3><p>Sertakan kontrol (tanpa perlakuan atau cara petani) agar besarnya pengaruh dapat dihitung.</p></li>
+  <li><h3>Amati lahan dan pilih rancangan</h3><p>Perhatikan arah kemiringan, saluran air, bekas tanaman, dan naungan. Satu arah keragaman: RAK. Satu faktor butuh petak besar: petak terbagi.</p></li>
+  <li><h3>Tentukan ukuran petak dan pinggiran</h3><p>Petak harus cukup besar untuk menyisakan petak panen bersih setelah baris pinggir dibuang. Beri jarak antarpetak dan pematang kecil bila pupuk atau air bisa merembes.</p></li>
+  <li><h3>Buat denah dan acak</h3><p>Beri nomor petak, lalu acak perlakuan dengan undian, tabel angka acak, atau perangkat lunak (misalnya paket R agricolae). Simpan denah asli dan pasang label tahan air di setiap petak.</p></li>
+  <li><h3>Siapkan bahan per petak</h3><p>Ubah dosis per hektare menjadi gram per petak, timbang, dan kemas per petak sebelum ke lapang.</p></li>
+  <li><h3>Laksanakan seragam dan catat</h3><p>Semua tindakan selain perlakuan harus sama. Bila satu pekerjaan tidak selesai sehari, selesaikan per kelompok agar perbedaan hari terserap pengaruh kelompok.</p></li>
+  <li><h3>Amati, panen, dan analisis</h3><p>Ikuti jadwal <a href="/riset/pengamatan-pertumbuhan-tanaman/">pengamatan</a>, ukur hasil dengan <a href="/riset/ubinan/">ubinan</a> petak panen bersih, lalu analisis sesuai rancangan (lihat <a href="/riset/analisis-data-pertanian/">analisis data</a>).</p></li>
+</ol>
+
+<h2 id="contoh">Contoh hitungan: percobaan dosis urea pada padi</h2>
+<p>Lima dosis urea (0, 100, 200, 300, dan 400 kg/ha) diuji dalam RAK dengan 4 kelompok, sehingga ada 20 petak. Setiap petak 4 × 5 m (20 m²). Dalam satu kelompok, kelima petak berjajar dengan jarak 0,5 m; antarkelompok 1 m.</p>
+<div class="formula">Lebar satu kelompok = 5 × 4 m + 4 × 0,5 m = 22 m
+Panjang lahan       = 4 × 5 m + 3 × 1 m = 23 m
+Luas lahan bersih   = 22 × 23 = 506 m²
+                      (±600 m² dengan pinggiran keliling 1 m)
+Urea per petak (g)  = dosis (kg/ha) × 20 m² ÷ 10.000 × 1.000 = dosis × 2</div>
+<table>
+  <caption>Takaran urea per petak 20 m² (diberikan 3 kali sama banyak)</caption>
+  <thead><tr><th scope="col">Perlakuan</th><th scope="col" class="num">Dosis (kg/ha)</th><th scope="col" class="num">Per m² (g)</th><th scope="col" class="num">Per petak (g)</th><th scope="col" class="num">Per aplikasi (g)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">U0 (kontrol)</th><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+    <tr><th scope="row">U1</th><td class="num">100</td><td class="num">10</td><td class="num">200</td><td class="num">66,7</td></tr>
+    <tr><th scope="row">U2</th><td class="num">200</td><td class="num">20</td><td class="num">400</td><td class="num">133,3</td></tr>
+    <tr><th scope="row">U3</th><td class="num">300</td><td class="num">30</td><td class="num">600</td><td class="num">200</td></tr>
+    <tr><th scope="row">U4</th><td class="num">400</td><td class="num">40</td><td class="num">800</td><td class="num">266,7</td></tr>
+  </tbody>
+</table>
+<p>Untuk seluruh percobaan dibutuhkan 4 × (0 + 200 + 400 + 600 + 800) g = 8 kg urea. Dengan jajar legowo 2:1 (21,33 rumpun/m²), satu petak berisi ±427 rumpun atau 853–1.280 bibit bila 2–3 bibit per lubang. Luas tanam 400 m² membutuhkan benih ±1 kg (2,5 g/m²). Bila baris pinggir 50 cm di setiap sisi dibuang, petak panen bersihnya 3 × 4 m = 12 m². Pupuk P dan K diberikan sama pada semua petak; cara menghitung pupuk lain ada di <a href="/pupuk/cara-menghitung-dosis-pupuk/">cara menghitung dosis pupuk</a>.</p>
+
+<h2 id="kesalahan">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Menata perlakuan berurutan (P1, P2, P3 …) tanpa pengacakan.</li>
+  <li>Meletakkan kelompok sejajar arah gradien, sehingga petak dalam satu kelompok justru paling berbeda.</li>
+  <li>Petak terlalu kecil tanpa baris pinggir, atau pupuk dan air merembes ke petak tetangga.</li>
+  <li>Menganggap beberapa tanaman contoh dalam satu petak sebagai ulangan (ulangan semu); ulangan adalah petak.</li>
+  <li>Menganalisis petak terbagi seolah-olah RAK faktorial biasa, sehingga faktor petak utama diuji dengan galat yang salah.</li>
+  <li>Tidak menyertakan kontrol, atau mengubah perlakuan di tengah percobaan tanpa dicatat.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Apa beda RAL dan RAK?</summary>
+  <p>Pada RAL semua perlakuan diacak bebas ke seluruh petak, cocok untuk kondisi seragam seperti rumah kaca. Pada RAK lahan dibagi menjadi kelompok yang seragam dan setiap kelompok memuat semua perlakuan, cocok untuk lahan yang punya arah keragaman.</p>
+</details>
+<details class="faq">
+  <summary>Kapan memakai rancangan petak terbagi?</summary>
+  <p>Saat salah satu faktor membutuhkan petak besar atau sulit diacak per petak kecil, misalnya cara pengairan, olah tanah, atau waktu tanam. Faktor itu ditempatkan di petak utama, faktor lain di anak petak.</p>
+</details>
+<details class="faq">
+  <summary>Berapa ulangan minimal dalam percobaan lapang?</summary>
+  <p>Rumus Federer (t − 1)(r − 1) ≥ 15 sering dipakai sebagai pedoman. Untuk 6 perlakuan berarti minimal 4 ulangan. Dalam praktik banyak percobaan memakai 3–4 ulangan, tetapi makin sedikit ulangan makin sulit mendeteksi perbedaan yang kecil.</p>
+</details>
+<details class="faq">
+  <summary>Berapa ukuran petak percobaan padi yang umum?</summary>
+  <p>Tidak ada ukuran baku. Banyak percobaan agronomi padi memakai petak belasan sampai puluhan meter persegi, misalnya 4 × 5 m. Yang penting, setelah baris pinggir dibuang masih tersisa petak panen bersih yang cukup untuk ubinan, misalnya 3 × 4 m.</p>
+</details>

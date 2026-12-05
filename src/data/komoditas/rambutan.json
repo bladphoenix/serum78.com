@@ -1,0 +1,76 @@
+{
+  "slug": "rambutan",
+  "nama": "Rambutan",
+  "nama_latin": "Nephelium lappaceum L.",
+  "famili": "Sapindaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/rambutan/",
+  "ringkas": "Pohon buah dataran rendah tropis basah yang diperbanyak dengan okulasi; berbunga setelah kemarau singkat dan di Jawa umumnya dipanen pada musim hujan.",
+  "umur_panen": { "min": 3, "max": 4, "satuan": "tahun", "keterangan": "setelah tanam bibit okulasi untuk mulai berbuah; buah matang ±3,5–4 bulan setelah bunga mekar" },
+  "umur_ekonomis_tahun": [20, 30],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "suhu_c": [22, 32],
+    "curah_hujan_mm_th": [1500, 3000],
+    "ph": [4.5, 6.5],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tidak tahan genangan",
+    "tanah_cocok": ["latosol", "podsolik-merah-kuning", "aluvial", "andosol"],
+    "catatan": "Pembungaan dipicu oleh periode kering 1–3 bulan. Di Jawa rambutan umumnya berbunga pada musim kemarau dan dipanen sekitar November–Februari. Tahan tanah masam asalkan cukup bahan organik dan pupuk. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-8x8", "nama": "8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum bibit okulasi dengan pemangkasan tajuk; 156 pohon/ha" },
+    { "id": "persegi-10x10", "nama": "10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Tanah subur dan pohon bertajuk lebar; 100 pohon/ha" },
+    { "id": "persegi-12x12", "nama": "12 × 12 m", "tipe": "persegi", "jarak_m": [12, 12], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Kebun tradisional tanpa pemangkasan; 69 pohon/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit okulasi",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Batang bawah dari biji rambutan disemai di polibag, lalu diokulasi atau disambung dengan mata tempel/entres varietas unggul. Bibit siap tanam setelah tunas sambungan tumbuh kuat dan daunnya menua.",
+    "keterangan": "Sebagian tanaman asal biji hanya berbunga jantan dan tidak berbuah, serta mutu buahnya tidak sama dengan induk. Gunakan bibit okulasi atau sambung berlabel dari penangkar resmi."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum dari pustaka budidaya rambutan — sesuaikan dengan uji tanah dan beban buah",
+    "anorganik": [
+      { "pupuk": "npk-phonska", "dosis": [2, 4], "satuan": "kg/pohon/tahun", "waktu": "Tiga kali: 1/2 setelah panen, 1/4 menjelang berbunga, 1/4 saat buah sebesar kelereng" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [30, 50], "satuan": "kg/pohon/tahun", "waktu": "Setelah panen, dibenamkan dalam alur di bawah tepi tajuk" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "kg/pohon", "syarat": "bila pH tanah < 5,0; ditabur di bawah tajuk pada awal musim hujan" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 60 × 60 × 60 cm sampai 1 × 1 × 1 m diisi tanah atas + 20 kg pupuk kandang (+ dolomit bila sangat masam)." },
+      { "waktu": "TBM, tiap 3–4 bulan", "rincian": "NPK menurut umur (lihat tabel di artikel) dibagi 3–4 kali pada musim hujan." },
+      { "waktu": "TM, setelah panen", "rincian": "Pupuk kandang + 1/2 NPK bersamaan dengan pemangkasan pemeliharaan." },
+      { "waktu": "TM, menjelang berbunga", "rincian": "1/4 NPK; jangan memberi urea tunggal agar tanaman tidak bertunas daun." },
+      { "waktu": "TM, buah sebesar kelereng", "rincian": "1/4 NPK; jaga tanah tetap lembap." }
+    ],
+    "keterangan": "Dosis per pohon per tahun untuk pohon menghasilkan umur 6 tahun ke atas; pohon muda memakai dosis menurut umur."
+  },
+  "air": {
+    "kebutuhan": "Air cukup sepanjang tahun kecuali periode kering singkat menjelang berbunga; pohon muda disiram rutin pada kemarau.",
+    "kritis": "Pembesaran buah; kekeringan membuat buah rontok, kecil, dan rambutnya cepat mengering."
+  },
+  "hasil": { "potensi": [50, 150], "satuan": "kg/pohon/tahun", "bentuk": "buah segar (pohon dewasa umur 8 tahun ke atas)", "rata_nasional": { "nilai": 88.8, "satuan": "kg/pohon/tahun", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 845.107 ton dari 9,52 juta pohon menghasilkan" } },
+  "opt_utama": {
+    "hama": ["Penggerek buah dan biji", "Kutu putih (Planococcus spp.)", "Ulat pemakan daun dan bunga", "Kelelawar, tupai, dan burung"],
+    "penyakit": ["Embun tepung pada bunga dan buah muda (Oidium sp.)", "Busuk buah", "Jamur upas dan kanker cabang", "Bercak daun"]
+  },
+  "varietas": [
+    { "nama": "Binjai", "keterangan": "Buah besar merah tua, daging tebal, manis, ngelotok" },
+    { "nama": "Rapiah", "keterangan": "Buah kecil berkulit hijau kemerahan, rambut pendek, sangat manis dan ngelotok" },
+    { "nama": "Lebak Bulus", "keterangan": "Buah besar, rasa manis segar; daging kurang ngelotok" },
+    { "nama": "Aceh Kuning", "keterangan": "Kulit kuning saat matang, manis" },
+    { "nama": "Sinyonya dan Simacan", "keterangan": "Varietas lokal lama yang populer di Jawa Barat" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.3 dan Tabel 3.69 (produktivitas rambutan per pohon, nasional dan provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Tropical Fruits, 2nd edition, Volume 2 (Paull, R.E. & Duarte, O.)", "penerbit": "CAB International", "tahun": 2012 }
+  ]
+}

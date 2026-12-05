@@ -1,0 +1,71 @@
+{
+  "slug": "kepik-pengisap-polong",
+  "nama": "Kepik pengisap polong",
+  "nama_lain": ["kepik cokelat", "kepik polong", "pod sucking bug"],
+  "nama_ilmiah": "Riptortus linearis",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Alydidae",
+  "tanaman_inang": ["kedelai", "kacang-hijau", "kacang-panjang"],
+  "inang_lain": "Kacang-kacangan liar dan tanaman pagar seperti _Tephrosia_, orok-orok (_Crotalaria_), _Desmodium_, dadap, dan _Acacia villosa_ (Marwoto, 2006).",
+  "bagian_diserang": ["polong", "biji"],
+  "fase_rentan": "Pembentukan dan pengisian polong (R5–R6); serangan pada fase ini menyebabkan kerusakan biji 15–20% dan kehilangan hasil tertinggi (Marwoto, 2006).",
+  "ringkas": "Kepik ramping cokelat yang mengisap polong dan biji kacang-kacangan; biji keriput, bernoda hitam, dan hampa. Serangan saat pengisian polong dapat menurunkan hasil kedelai hingga 80%.",
+  "gejala": [
+    "Polong muda yang diisap mengering, mengempis, lalu gugur.",
+    "Pada polong yang lebih tua, biji keriput, kempis, dan berbintik atau bernoda hitam kecokelatan bekas tusukan.",
+    "Polong sering tampak normal dari luar; kerusakan baru terlihat bila polong dibuka.",
+    "Biji rusak bermutu rendah dan daya kecambahnya turun sehingga tidak layak dijadikan benih.",
+    "Pada serangan berat hasil anjlok sampai puso."
+  ],
+  "tanda": "Kepik dewasa bertubuh ramping memanjang dan berwarna cokelat, dengan paha kaki belakang membesar dan berduri; terbang cepat bila didekati. Nimfa muda bentuknya menyerupai semut. Kepik berada di polong dan batang, terutama pagi hari.",
+  "bioekologi": "Kepik cokelat berkembang dari telur, lima instar nimfa, sampai dewasa. Telur diletakkan pada daun dan polong. Nimfa dan imago mengisap cairan polong dan biji dengan alat mulut penusuk-pengisap. Imago datang ke pertanaman sejak berbunga dan populasi memuncak saat pembentukan dan pengisian polong. Di luar musim kedelai, kepik bertahan pada kacang-kacangan liar dan tanaman pagar, lalu berpindah ke pertanaman yang sedang berpolong; karena itu tanam tidak serempak memperpanjang masa serangan.",
+  "faktor_pemicu": [
+    "Tanam tidak serempak sehingga selalu ada polong muda di hamparan",
+    "Kacang-kacangan ditanam beruntun sepanjang tahun",
+    "Banyak kacang-kacangan liar dan tanaman pagar inang di sekitar lahan",
+    "Insektisida spektrum luas yang mematikan predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dengan selisih waktu tanam sesempit mungkin.",
+      "Gilir dengan tanaman bukan kacang-kacangan, misalnya padi atau jagung.",
+      "Bersihkan kacang-kacangan liar dan inang lain di sekitar lahan.",
+      "Gunakan varietas kedelai yang lebih tahan bila tersedia di daerah setempat."
+    ],
+    "hayati": [
+      "Jamur entomopatogen _Lecanicillium lecanii_ (dahulu _Verticillium lecanii_) menginfeksi semua stadia kepik cokelat, termasuk telur sehingga telur gagal menetas; isolat virulen yang diseleksi Balitkabi berpotensi dipakai sebagai bioinsektisida (Prayogo, 2011).",
+      "Paduan serbuk biji srikaya (_Annona squamosa_) atau biji jarak pagar (_Jatropha curcas_) dengan _L. lecanii_ menekan penetasan telur kepik 82–84%, dibanding 56–61% bila serbuk nabati dipakai sendiri, dan tidak mengganggu predator generalis di pertanaman, berbeda dengan insektisida kimia (Suharsono dan Prayogo, 2014).",
+      "Lestarikan predator generalis seperti kumbang _Paederus_, laba-laba _Oxyopes_, dan kumbang kubah _Coccinella_ dengan tidak menyemprot insektisida spektrum luas tanpa dasar pengamatan."
+    ],
+    "mekanis_fisik": [
+      "Tangkap kepik dewasa dengan jaring serangga pada pagi hari, terutama pada lahan sempit.",
+      "Kumpulkan dan musnahkan polong yang rusak."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida terdaftar untuk kepik pengisap polong hanya bila pengamatan mingguan sejak berbunga menunjukkan populasi tinggi, terutama pada fase pembentukan sampai pengisian polong. Semprot pagi atau sore hari, gilir kelompok cara kerja (IRAC), ikuti dosis label, dan patuhi batas waktu sebelum panen. Ingat bahwa insektisida kimia ikut mematikan predator, sedangkan perlakuan hayati relatif aman bagi predator.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Jamur _Lecanicillium lecanii_",
+    "Kumbang _Paederus_ (predator generalis)",
+    "Laba-laba _Oxyopes_ (predator generalis)",
+    "Kumbang kubah _Coccinella_ (predator generalis)"
+  ],
+  "status": ["OPT utama kedelai"],
+  "sebaran": "Sentra kedelai dan kacang-kacangan di seluruh Indonesia, antara lain Sulawesi Selatan, Sulawesi Utara, Jawa Timur, Jawa Barat, dan Sumatra Selatan (Marwoto, 2006).",
+  "terkait": ["walang-sangit", "penggerek-polong-kedelai", "penggerek-polong-kacang"],
+  "halaman_terkait": ["/pangan/kedelai/", "/pangan/kacang-hijau/", "/hortikultura/kacang-panjang/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Di lapangan, kepik cokelat sering datang bersama kepik hijau (_Nezara viridula_) dan kepik hijau pucat (_Piezodorus hybneri_); gejala dan cara pengendaliannya serupa. Penulis takson _Riptortus linearis_ berbeda antarpustaka (Fabricius atau Linnaeus).",
+  "sumber": [
+    { "judul": "Status hama pengisap polong kedelai Riptortus linearis dan cara pengendaliannya (Marwoto)", "penerbit": "Buletin Palawija No. 12, Balitkabi", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/621259" },
+    { "judul": "Hama, Penyakit, dan Masalah Hara pada Tanaman Kedelai: Identifikasi dan Pengendaliannya (Marwoto, S. Hardaningsih, A. Taufiq)", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Bogor", "tahun": 2006 },
+    { "judul": "Isolat virulen cendawan entomopatogen Lecanicillium lecanii sebagai bioinsektisida untuk pengendalian telur kepik coklat Riptortus linearis (F.) pada kedelai (Y. Prayogo)", "penerbit": "Buletin Palawija No. 21", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/275814" },
+    { "judul": "Integration of botanical pesticide and entomopathogenic fungi to control the brown stink bug Riptortus linearis F. (Hemiptera: Alydidae) in soybean (Suharsono, Y. Prayogo)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 14(1)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/481943" },
+    { "judul": "Riptortus linearis (RIPTLI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RIPTLI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

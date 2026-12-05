@@ -1,0 +1,75 @@
+{
+  "slug": "ulat-grayak",
+  "nama": "Ulat grayak",
+  "nama_lain": ["ulat grayak tembakau", "tobacco cutworm", "cluster caterpillar", "tropical armyworm"],
+  "nama_ilmiah": "Spodoptera litura",
+  "penulis_takson": "(Fabricius, 1775)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Noctuidae",
+  "tanaman_inang": ["kedelai", "kacang-tanah", "kacang-hijau", "kacang-panjang", "buncis", "cabai-merah", "cabai-rawit", "tomat", "kubis", "sawi", "selada", "bayam", "kangkung", "bawang-merah", "talas", "porang", "ubi-jalar", "tembakau"],
+  "inang_lain": "Sangat polifag: kapas, okra, singkong, berbagai sayuran daun, tanaman hias, dan gulma berdaun lebar.",
+  "bagian_diserang": ["daun", "pucuk", "polong", "buah"],
+  "fase_rentan": "Fase vegetatif sampai pembentukan polong atau buah; pada kedelai dan sayuran, tanaman muda dapat gundul dalam beberapa hari.",
+  "ringkas": "Ulat sangat polifag: ulat muda bergerombol mengerok daun, ulat besar makan pada malam hari sampai daun tinggal tulang dan tanaman gundul. Hama utama kedelai, sayuran, kacang-kacangan, dan tembakau.",
+  "gejala": [
+    "Ulat muda hidup berkelompok dan mengerok permukaan daun di antara tulang daun sehingga daun tampak putih menerawang seperti jendela.",
+    "Ulat yang lebih besar menyebar dan memakan seluruh helai daun termasuk tangkainya, terutama pada malam hari, hingga tinggal tulang daun.",
+    "Pada populasi tinggi pertanaman gundul dalam waktu singkat; ulat dapat berpindah beramai-ramai ke petak sebelah.",
+    "Pada kacang-kacangan, cabai, dan tomat ulat juga melubangi polong dan buah.",
+    "Kotoran ulat berupa butiran hijau tua sampai hitam tampak di daun dan tanah di bawah tanaman."
+  ],
+  "tanda": "Kelompok telur bulat pipih berdiameter 4–7 mm, berwarna krem sampai cokelat keemasan, tertutup sisik halus dari tubuh ngengat, biasanya di permukaan bawah daun. Ulat hijau pucat ketika muda, lalu hijau tua sampai cokelat dengan garis kuning terang memanjang di punggung. Ngengat cokelat kelabu, panjang 15–20 mm dengan rentang sayap 30–40 mm, aktif malam hari dan tertarik cahaya.",
+  "bioekologi": "Telur menetas menjadi ulat yang hidup berkelompok di dekat bekas kelompok telur; bila telur diletakkan pada tanaman yang tidak disukai, ulat muda menjatuhkan diri dengan benang dan terbawa angin. Ulat berganti kulit lima kali dalam 15–30 hari bergantung suhu, lalu berkepompong di dalam tanah selama 7–10 hari. Ngengat dapat terbang sampai 1,5 km dalam semalam sehingga serangan cepat menyebar antarhamparan. Ledakan populasi sering terjadi setelah kekeringan atau bencana alam, pada pertanaman yang terisolasi, dan di rumah kasa.",
+  "faktor_pemicu": [
+    "Penanaman tidak serempak dan bertumpang tindih sehingga makanan selalu tersedia",
+    "Kelompok telur dan ulat muda tidak dipungut pada awal serangan",
+    "Kemarau panjang atau kekeringan",
+    "Gulma inang di sekitar lahan",
+    "Insektisida berspektrum luas yang membunuh musuh alami dan memicu resistensi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dan gilir dengan tanaman bukan inang (mis. padi) untuk memutus siklus hama.",
+      "Olah tanah dengan baik sebelum tanam agar kepompong di dalam tanah terangkat dan mati.",
+      "Bersihkan gulma berdaun lebar di dalam dan sekitar lahan.",
+      "Periksa pertanaman dua kali seminggu untuk menemukan kelompok telur dan ulat muda, terutama di permukaan bawah daun."
+    ],
+    "hayati": [
+      "Semprotkan virus patogen serangga SlNPV (nukleopolihedrovirus _Spodoptera litura_) pada ulat muda; virus ini menyebar sendiri dari ulat yang mati.",
+      "Insektisida hayati _Bacillus thuringiensis_ efektif terhadap ulat kecil; semprot merata segera setelah gejala tampak.",
+      "Lestarikan parasitoid telur _Telenomus_ spp. dan parasitoid larva seperti _Chelonus_ sp. dan _Apanteles_ spp., serta lalat parasitoid _Peribaea orbata_ dan _Palexorista_ sp.",
+      "Pestisida nabati seperti mimba dapat dipakai pada populasi rendah."
+    ],
+    "mekanis_fisik": [
+      "Pungut dan musnahkan kelompok telur dan ulat muda yang masih bergerombol, atau petik daun tempat mereka berkumpul.",
+      "Pasang perangkap feromon seks untuk memantau dan menangkap ngengat jantan, serta lampu perangkap bila tersedia listrik.",
+      "Pada kebun kecil, ayam dapat dilepas untuk memakan ulat besar."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida hanya bila pengamatan menunjukkan populasi ulat terus naik dan musuh alami tidak mampu menekannya. Pilih insektisida yang terdaftar untuk ulat grayak pada tanaman tersebut, semprot sore hari saat ulat mulai aktif, ikuti dosis dan batas waktu sebelum panen di label, dan rotasi kelompok cara kerja (IRAC). Piretroid sintetis memang efektif tetapi ikut membunuh musuh alami.",
+      "bahan_aktif": ["spinosad"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Nukleopolihedrovirus SlNPV",
+    "Bakteri _Bacillus thuringiensis_",
+    "_Telenomus_ spp. (parasitoid telur)",
+    "_Chelonus_ sp. dan _Apanteles_ spp. (parasitoid larva)",
+    "_Peribaea orbata_ dan _Palexorista_ sp. (lalat parasitoid)"
+  ],
+  "status": ["OPT utama kedelai", "OPT penting sayuran, kacang-kacangan, talas, dan tembakau"],
+  "sebaran": "Tersebar di seluruh Indonesia dan di kawasan tropis dan subtropis Asia serta Oseania.",
+  "terkait": ["ulat-bawang", "ulat-grayak-jagung", "ulat-tanah", "ulat-buah"],
+  "halaman_terkait": ["/pangan/kedelai/", "/hortikultura/kubis/", "/perkebunan/tembakau/", "/pangan/talas/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Jangan tertukar dengan ulat grayak jagung (_Spodoptera frugiperda_) yang terutama menyerang jagung, dan ulat bawang (_S. exigua_) yang menyerang bawang merah. Kelompok telur _S. litura_ yang tertutup sisik cokelat keemasan merupakan tanda paling mudah dikenali; memungutnya sebelum menetas jauh lebih murah daripada menyemprot ulat besar.",
+  "sumber": [
+    { "judul": "Taro cluster caterpillar (lembar fakta no. 031)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Tsatsia, H. dan Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/taro_cluster_caterpillar_031.htm" },
+    { "judul": "Spodoptera litura (PRODLI)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/PRODLI" },
+    { "judul": "Strategi dan komponen teknologi pengendalian ulat grayak (Spodoptera litura Fabricius) pada tanaman kedelai", "penerbit": "Jurnal Penelitian dan Pengembangan Pertanian 27(4): 131–136, Badan Litbang Pertanian (Marwoto dan Suharsono)", "tahun": 2008 },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

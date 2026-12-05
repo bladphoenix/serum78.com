@@ -1,0 +1,163 @@
+{
+  "judul": "Peta potensi lahan dan hasil pertanian",
+  "ringkas": "Pengelompokan provinsi ke Klaster A (potensi tinggi), B (sedang), dan C (rendah) untuk padi, bawang merah, cabai besar, dan cabai rawit berdasarkan produktivitas, skala produksi, dan kesuburan alami tanahnya.",
+  "bobot": {
+    "produktivitas": 0.45,
+    "kesuburan": 0.3,
+    "skala_produksi": 0.25
+  },
+  "ambang_pangsa_minimum_persen": 0.05,
+  "skor_kesuburan": {
+    "tinggi": 3,
+    "sedang": 2,
+    "rendah": 1
+  },
+  "transformasi_produktivitas": "log10",
+  "batas_nilai_baku": 2,
+  "kepekaan": {
+    "langkah_bobot": 0.1,
+    "langkah_batas": 0.25,
+    "ambang_sama": 0.8
+  },
+  "mutu_data": {
+    "rasio_tinggi": 2,
+    "rasio_rendah": 0.25
+  },
+  "catatan_metode": "transformasi_produktivitas \"log10\" dan batas_nilai_baku 2 (z dipotong pada ±2 SESUDAH rata-rata dan simpangan baku dihitung) membatasi sumbangan angka ekstrem pada skor provinsinya sendiri — mis. bawang merah Bali ±30 t/ha — agar tidak menjadi satu-satunya Klaster A; angka itu tetap ikut menentukan rata-rata dan simpangan baku. \"linear\"/null = nilai baku biasa. produktivitas_gabungan (hortikultura) = Σ produksi ÷ Σ luas panen 2023–2025 agar lonjakan satu tahun (mis. perubahan pencatatan luas panen Rejang Lebong 2025) tidak menentukan klaster. kepekaan: 21 variasi (bobot ±0,10 satu per satu × batas b−0,25/b/b+0,25); variasi yang menyusutkan Klaster A menjadi satu provinsi tidak dihitung (keadaan yang dicegah pemotongan); provinsi yang kelasnya sama di < 80% variasi yang dihitung = \"dekat batas\". Titik balik bawang merah 2023–2025: batas ≥ 2,3 (hanya 0,05 di atas variasi terlonggar 2,25) membuat Bali satu-satunya Klaster A; angka itu dihitung dan ditulis di halaman metode. mutu_data: produktivitas > 2× atau < 0,25× nasional diberi keterangan di tabel (hanya tampilan; angka resmi tetap dipakai). Rujukan: OECD & JRC (2008), Handbook on Constructing Composite Indicators.",
+  "label_klaster": {
+    "A": "Klaster A — potensi tinggi",
+    "B": "Klaster B — potensi sedang",
+    "C": "Klaster C — potensi rendah"
+  },
+  "penjelasan_klaster": {
+    "A": "Produktivitas dan/atau skala produksi di atas rata-rata provinsi lain, umumnya didukung tanah yang relatif subur — wilayah sentra yang paling siap dikembangkan.",
+    "B": "Di sekitar rata-rata nasional; potensi dapat naik dengan perbaikan budidaya, pemupukan berimbang, dan pengairan.",
+    "C": "Produktivitas atau skala produksi rendah, tanah kurang subur, atau produksinya sangat kecil — perlu pembenahan lahan dan teknologi sebelum diperluas."
+  },
+  "komoditas": [
+    {
+      "slug": "padi",
+      "nama": "Padi",
+      "komoditas_situs": [
+        "padi-sawah",
+        "padi-gogo"
+      ],
+      "dataset": "padi-provinsi-2025",
+      "kolom": {
+        "provinsi": "provinsi",
+        "luas_panen": "luas_panen_2025",
+        "produksi": "produksi_gkg_2025",
+        "produktivitas": "produktivitas_2025"
+      },
+      "satuan": {
+        "produksi": "ton GKG",
+        "produktivitas": "ku/ha GKG"
+      },
+      "faktor_produktivitas_t_ha": 0.1,
+      "halaman_budidaya": "/pangan/padi/",
+      "halaman_opt": "/opt/tanaman/padi-sawah/"
+    },
+    {
+      "slug": "bawang-merah",
+      "nama": "Bawang merah",
+      "komoditas_situs": [
+        "bawang-merah"
+      ],
+      "dataset": "bawang-merah-provinsi",
+      "kolom": {
+        "provinsi": "provinsi",
+        "luas_panen": "luas_panen",
+        "produksi": "produksi",
+        "produktivitas": "produktivitas"
+      },
+      "satuan": {
+        "produksi": "ton",
+        "produktivitas": "t/ha"
+      },
+      "faktor_produktivitas_t_ha": 1,
+      "produktivitas_gabungan": {
+        "periode": "2023–2025",
+        "luas_panen": [
+          "luas_panen_2023",
+          "luas_panen_sebelumnya",
+          "luas_panen"
+        ],
+        "produksi": [
+          "produksi_2023",
+          "produksi_sebelumnya",
+          "produksi"
+        ]
+      },
+      "halaman_budidaya": "/hortikultura/bawang-merah/",
+      "halaman_opt": "/opt/tanaman/bawang-merah/"
+    },
+    {
+      "slug": "cabai-merah",
+      "nama": "Cabai besar (cabai merah)",
+      "komoditas_situs": [
+        "cabai-merah"
+      ],
+      "dataset": "cabai-besar-provinsi",
+      "kolom": {
+        "provinsi": "provinsi",
+        "luas_panen": "luas_panen",
+        "produksi": "produksi",
+        "produktivitas": "produktivitas"
+      },
+      "satuan": {
+        "produksi": "ton",
+        "produktivitas": "t/ha"
+      },
+      "faktor_produktivitas_t_ha": 1,
+      "produktivitas_gabungan": {
+        "periode": "2023–2025",
+        "luas_panen": [
+          "luas_panen_2023",
+          "luas_panen_sebelumnya",
+          "luas_panen"
+        ],
+        "produksi": [
+          "produksi_2023",
+          "produksi_sebelumnya",
+          "produksi"
+        ]
+      },
+      "halaman_budidaya": "/hortikultura/cabai-merah/",
+      "halaman_opt": "/opt/tanaman/cabai-merah/"
+    },
+    {
+      "slug": "cabai-rawit",
+      "nama": "Cabai rawit",
+      "komoditas_situs": [
+        "cabai-rawit"
+      ],
+      "dataset": "cabai-rawit-provinsi",
+      "kolom": {
+        "provinsi": "provinsi",
+        "luas_panen": "luas_panen",
+        "produksi": "produksi",
+        "produktivitas": "produktivitas"
+      },
+      "satuan": {
+        "produksi": "ton",
+        "produktivitas": "t/ha"
+      },
+      "faktor_produktivitas_t_ha": 1,
+      "produktivitas_gabungan": {
+        "periode": "2023–2025",
+        "luas_panen": [
+          "luas_panen_2023",
+          "luas_panen_sebelumnya",
+          "luas_panen"
+        ],
+        "produksi": [
+          "produksi_2023",
+          "produksi_sebelumnya",
+          "produksi"
+        ]
+      },
+      "halaman_budidaya": "/hortikultura/cabai-rawit/",
+      "halaman_opt": "/opt/tanaman/cabai-rawit/"
+    }
+  ]
+}

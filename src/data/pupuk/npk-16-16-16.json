@@ -1,0 +1,28 @@
+{
+  "slug": "npk-16-16-16",
+  "nama": "NPK 16-16-16",
+  "nama_lain": ["Petro Nitrat", "NPK Phonska Plus 16-16-16"],
+  "jenis": "anorganik-majemuk",
+  "ringkas": "Pupuk majemuk nonsubsidi berkadar N, P₂O₅, dan K₂O masing-masing 16% (total 48%), umum dipakai pada hortikultura dan pembibitan.",
+  "kandungan": { "N": 16, "P2O5": 16, "K2O": 16 },
+  "bentuk": "Granul",
+  "higroskopis": true,
+  "kelarutan": "Larut dalam air; sebagian produk memuat N dalam bentuk nitrat yang langsung tersedia",
+  "standar": "SNI 2803:2024 Pupuk NPK padat (wajib; total N+P₂O₅+K₂O min. 30%, kadar air maks. 3%)",
+  "subsidi": {
+    "status": false,
+    "catatan": "Pupuk nonsubsidi; diproduksi BUMN (mis. Petro Nitrat dari Petrokimia Gresik) maupun produsen lain."
+  },
+  "kegunaan": "Pupuk dasar dan susulan yang praktis untuk sayuran, buah-buahan, dan bibit; kadar total haranya lebih tinggi sehingga takarannya sedikit lebih ringan daripada 15-15-15 untuk jumlah hara yang sama.",
+  "cara_aplikasi": "Benamkan di larikan atau di sekeliling tanaman lalu tutup tanah, atau larutkan dan kocorkan sesuai petunjuk label. Untuk memberi 1 kg N (atau P₂O₅, atau K₂O) dibutuhkan ±6,25 kg pupuk.",
+  "perhatian": "Mutu NPK di pasaran beragam; uji laboratorium atas dua merek NPK 16-16-16 dari toko pertanian di Sekadau, Kalimantan Barat (2024) menemukan satu merek berkadar jauh di bawah label (N hanya 2,4%) meski memiliki izin edar. Beli di kios resmi, periksa nomor izin edar dan tanda SNI, dan simpan nota pembelian.",
+  "halaman": "/pupuk/npk-majemuk/",
+  "sumber": [
+    { "judul": "Petro Nitrat (NPK 16-16-16) — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/petro-nitrat?hl=en" },
+    { "judul": "BUMN Samakan Nama Produk Pupuk, Jadi Apa?", "penerbit": "detikFinance", "tahun": 2021, "url": "https://finance.detik.com/industri/d-5872651/bumn-samakan-nama-produk-pupuk-jadi-apa" },
+    { "judul": "Pupuk Indonesia Products (NPK Phonska Plus 16-16-16)", "penerbit": "PT Pupuk Indonesia (Persero)", "url": "https://pupuk-indonesia.com/product" },
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Tabel 2: SNI 2803:2024)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "Peraturan Menteri Perindustrian Nomor 11 Tahun 2025 tentang Pemberlakuan SNI Pupuk NPK Padat secara Wajib", "penerbit": "Kementerian Perindustrian", "tahun": 2025, "url": "https://peraturan.bpk.go.id/Details/321119/permenperin-no-11-tahun-2025" },
+    { "judul": "Studi Kualitas Pupuk Nitrogen (N), Fosfor (P) dan Kalium (K) yang Dijual di Beberapa Toko Pertanian di Kecamatan Sekadau Hilir Kabupaten Sekadau (Jurnal Agroqua 22(2))", "penerbit": "Tobing, L. dan Lucky, M. — Institut Teknologi Keling Kumang; Jurnal Agroqua, Universitas Prof. Dr. Hazairin", "tahun": 2024, "url": "https://journals.unihaz.ac.id/index.php/agroqua/article/download/4670/1964/16216" }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "jabon",
+  "nama": "Jabon",
+  "nama_latin": "Neolamarckia cadamba (Roxb.) Bosser",
+  "famili": "Rubiaceae",
+  "nama_lain": ["jabon putih", "Anthocephalus cadamba (sinonim)", "Anthocephalus chinensis (sinonim)", "kelempayan (Malaysia)", "kadam (India)"],
+  "ringkas": "Pohon pionir sangat cepat tumbuh berbatang lurus silindris; kayunya ringan untuk kayu lapis, peti, dan pulp, paling cocok di tanah subur dekat sungai.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "curah_hujan_mm_th": [1500, 5000],
+    "tanah_cocok": ["aluvial", "latosol", "andosol"],
+    "catatan": "Tumbuh alami di vegetasi sekunder dan tepi sungai pada tanah subur yang kadang tergenang sementara. Tumbuh terbaik di tanah subur beraerasi baik, buruk di tanah yang hara basanya tercuci. Curah hujan rata-rata 1.500–5.000 mm/tahun atau lebih; peka embun beku."
+  },
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true },
+    { "id": "4x3", "nama": "4 × 3 m", "tipe": "persegi", "jarak_m": [4, 3] },
+    { "id": "4x4", "nama": "4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4] }
+  ],
+  "daur_tahun": [5, 15],
+  "riap": {
+    "nilai": [10, 20],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Riap volume 10–20(–26) m³/ha/tahun. Tinggi bertambah sampai 3 m/tahun dan diameter sampai 7 cm/tahun pada 6–8 tahun pertama, lalu ±2 m dan ±3 cm/tahun sampai umur 20 tahun. Daur menurut tujuan: ±4 tahun untuk bahan korek api (Sumatra), 5 tahun untuk pulp, 7 tahun untuk pulp dan kayu gergajian, 10–15 tahun untuk kayu gergajian berdiameter ±50 cm. Contoh daur 30 tahun di Indonesia: 350 m³/ha saat tebang akhir, produksi total termasuk penjarangan 23 m³/ha/tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.29, 0.56],
+    "kelas_awet": "V",
+    "kelas_kuat": "III–IV",
+    "keterangan": "Kerapatan 290–465(–560) kg/m³ pada kadar air 15%. Tidak awet: umur pakai uji kubur di Indonesia kurang dari 1,5 tahun; agak awet bila terlindung dari cuaca. Rentan jamur pelapuk, jamur biru, rayap, dan bubuk kayu.",
+    "kegunaan": ["kayu lapis (vinir muka dan inti)", "peti, kotak, dan pengemas", "pulp dan kertas", "korek api, pensil, dan sumpit", "konstruksi ringan dan plafon", "mainan dan ukiran"]
+  },
+  "benih": {
+    "butir_per_kg": [18000000, 26000000],
+    "perlakuan": "Tidak perlu perlakuan khusus; campur benih dengan pasir halus 1:10 agar taburan merata",
+    "keterangan": "Satu juta benih beratnya 38–56 g (±18.000–26.000 butir per gram). Daya berkecambah benih segar ±25% dan bervariasi, sampai 95% setelah disimpan 2,5 bulan dalam wadah kedap udara bersuhu sejuk; daya simpan ±2 tahun. Kecambah muncul 12–21 hari setelah tabur."
+  },
+  "kegunaan": [
+    "Kayu rakyat cepat panen",
+    "Bahan baku kayu lapis dan pulp",
+    "Pohon peneduh dan pohon hias",
+    "Rehabilitasi lahan dan agroforestri",
+    "Daun segar untuk pakan ternak"
+  ],
+  "perbanyakan": "Benih yang sangat halus dicampur pasir halus 1:10 lalu ditabur di bedeng; semai disapih pada umur 8–12 minggu dan ditanam di lapangan pada umur 6–7 bulan setinggi ±30 cm.",
+  "hama_penyakit": [
+    "Ulat daun Arthroschista hilaralis",
+    "Jamur Gloeosporium anthocephali penyebab gugur daun dan mati pucuk",
+    "Serangga pemakan daun lain; pohon umumnya pulih",
+    "Semut pemakan benih di bedeng tabur",
+    "Kayu rentan jamur pelapuk, jamur biru, rayap, dan Anobium"
+  ],
+  "halaman": "/kehutanan/jabon/",
+  "sumber": [
+    { "judul": "Anthocephalus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Anthocephalus_(PROSEA)" },
+    { "judul": "Anthocephalus chinensis (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Anthocephalus_chinensis_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan" },
+    { "judul": "Daftar Kayu di Indonesia (lampiran skripsi Y. Indrafandi, mengutip PKKI 1961)", "penerbit": "Repositori Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://repository.ummat.ac.id/3652/3/BAB%20V-LAMPIRAN.pdf" }
+  ]
+}

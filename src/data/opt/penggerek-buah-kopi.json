@@ -1,0 +1,74 @@
+{
+  "slug": "penggerek-buah-kopi",
+  "nama": "Penggerek buah kopi",
+  "nama_lain": ["PBKo", "bubuk buah kopi", "coffee berry borer", "CBB"],
+  "nama_ilmiah": "Hypothenemus hampei",
+  "penulis_takson": "(Ferrari, 1867)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae (Scolytinae)",
+  "tanaman_inang": ["kopi-robusta", "kopi-arabika"],
+  "inang_lain": "Berkembang biak hampir hanya di dalam buah kopi (_Coffea_ spp.), termasuk kopi liberika dan ekselsa.",
+  "bagian_diserang": ["buah", "biji"],
+  "fase_rentan": "Buah muda yang mulai mengeras sampai buah masak; buah yang tertinggal di pohon atau jatuh ke tanah setelah panen menjadi tempat PBKo bertahan sampai musim buah berikutnya.",
+  "ringkas": "Kumbang kecil hitam yang menggerek ujung buah kopi dan berkembang biak di dalam biji, sehingga buah muda gugur, biji berlubang, dan mutu serta harga kopi turun.",
+  "gejala": [
+    "Terdapat lubang kecil pada ujung buah (bekas tempat bunga), kadang disertai serbuk gerekan.",
+    "Buah muda yang diserang tidak berkembang, berubah kuning kemerahan, lalu gugur.",
+    "Buah tua yang diserang bijinya rusak; bila dibelah tampak telur, larva, pupa, dan kumbang di dalam biji.",
+    "Biji kopi beras berlubang dan cacat sehingga mutu turun.",
+    "Buah terserang berat menjadi ringan dan mengapung bila direndam air."
+  ],
+  "tanda": "Kumbang betina berwarna hitam mengilap atau hitam kecokelatan, panjang 1,2–1,7 mm dan lebar 0,6–0,7 mm. Kumbang jantan lebih kecil, tidak dapat terbang, dan tetap di dalam buah. Larva putih tanpa kaki dengan tubuh melengkung.",
+  "bioekologi": "Betina yang sudah kawin menggerek masuk melalui ujung buah, membuat lorong di dalam biji, lalu meletakkan sekitar 31–50 butir telur. Larva hidup sekitar 15 hari di dalam biji, kemudian masa prapupa dan pupa berlangsung sekitar 7 hari. Perkawinan terjadi di dalam buah sehingga kumbang yang keluar sebagian besar betina yang sudah kawin dan siap menyerang buah lain. Betina dapat hidup sekitar 157 hari, sedangkan jantan 20–87 hari. PBKo bertahan di buah yang tertinggal di pohon dan di buah yang jatuh ke tanah, lalu menyerang buah baru pada musim berikutnya; suhu hangat mempercepat perkembangannya.",
+  "faktor_pemicu": [
+    "Buah masak atau kering tertinggal di pohon setelah panen",
+    "Buah jatuh tidak dipungut",
+    "Panen tidak teratur sehingga buah terlalu masak di pohon",
+    "Pembungaan dan pembuahan yang berlangsung hampir sepanjang tahun",
+    "Kebun tetangga yang tidak dikendalikan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Petik bubuk: petik buah yang terserang (berlubang) sedini mungkin, sebelum panen raya.",
+      "Lelesan: pungut semua buah yang jatuh ke tanah lalu musnahkan.",
+      "Rampasan (racutan): petik habis semua buah yang tersisa di pohon pada akhir panen agar PBKo kehilangan tempat bertahan.",
+      "Panen buah masak secara teratur, serta atur naungan dan pemangkasan agar kebun mudah diawasi.",
+      "Pantau serangan secara berkala, terutama saat buah mulai mengeras."
+    ],
+    "hayati": [
+      "Semprotkan jamur _Beauveria bassiana_ saat buah masih muda, pada sore hari, sampai mengenai buah dan ranting; ulangi beberapa kali per musim panen sesuai anjuran petugas.",
+      "Manfaatkan parasitoid _Cephalonomia stephanoderis_, yang meletakkan telur pada larva PBKo, serta parasitoid _Phymastichus_ sp.",
+      "Pestisida nabati seperti asap cair (dari kulit buah kakao, serbuk gergaji, tempurung kelapa, atau sekam padi) dan ekstrak mimba atau kemiri sunan dapat dipakai sebagai pelengkap."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap dari botol plastik bekas yang di dalamnya digantungi kapas berisi alkohol sebagai atraktan, minimal 20 perangkap per hektare, mulai buah berumur sekitar 3 bulan atau setelah panen raya. Isi bagian bawah wadah dengan air detergen dan buang kumbang yang tertangkap setiap 2 minggu.",
+      "Pada uji warna perangkap di Jawa Timur, perangkap merah dan biru menangkap kumbang lebih banyak daripada warna lain yang diuji.",
+      "Rendam buah hasil rampasan dalam air selama beberapa menit: buah yang tenggelam masih dapat dimanfaatkan, sedangkan yang mengapung segera dimusnahkan."
+    ],
+    "kimia": {
+      "catatan": "Insektisida kurang efektif karena kumbang terlindung di dalam buah. Pakai hanya bila serangan tinggi, saat betina mulai menggerek buah muda, dengan insektisida yang terdaftar untuk PBKo; ikuti dosis pada label dan patuhi batas waktu sebelum panen. Utamakan petik bubuk, lelesan, rampasan, perangkap, dan _Beauveria bassiana_.",
+      "bahan_aktif": ["deltametrin", "beta-siflutrin", "bifentrin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Parasitoid _Cephalonomia stephanoderis_ (Bethylidae)",
+    "Parasitoid _Phymastichus_ sp. (Eulophidae)",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT utama kopi"],
+  "sebaran": "Sentra kopi robusta dan arabika di seluruh Indonesia; penelitian lapangan tercatat antara lain di Jawa Timur (termasuk Banyuwangi), Jambi, dan Dairi (Sumatra Utara).",
+  "terkait": ["penggerek-cabang-kopi", "karat-daun-kopi", "bercak-daun-kopi", "nematoda-luka-akar-kopi", "kutu-hijau"],
+  "halaman_terkait": ["/perkebunan/kopi-robusta/", "/perkebunan/kopi-arabika/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Kunci pengendalian PBKo adalah memutus tempat bertahannya di antara dua musim buah, yaitu buah sisa panen di pohon dan di tanah. Pengendalian akan jauh lebih berhasil bila dilakukan serentak oleh kebun-kebun yang berdekatan.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Tanaman Penyegar dan Tahunan (Kakao, Kopi, dan Jambu Mete)", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/196" },
+    { "judul": "Use of Trapping for Controlling of Coffee Berry Borer (Hypothenemus hampei)", "penerbit": "Pelita Perkebunan 22(2), Pusat Penelitian Kopi dan Kakao Indonesia (S. Wiryadiputra)", "tahun": 2006, "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v22i2.37" },
+    { "judul": "Effectiveness of Cyantraniliprole Against Coffee Berry Borer (Hypothenemus hampei) on Arabica Coffee", "penerbit": "Pelita Perkebunan 28(2): 100–110 (H. Firmanto)", "tahun": 2012, "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v28i2.203" },
+    { "judul": "Hypothenemus hampei (coffee berry borer)", "penerbit": "CABI Compendium", "tahun": 2016, "url": "https://doi.org/10.1079/cabicompendium.51521" },
+    { "judul": "Hypothenemus hampei (STEHHA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/STEHHA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

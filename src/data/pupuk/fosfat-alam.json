@@ -1,0 +1,25 @@
+{
+  "slug": "fosfat-alam",
+  "nama": "Fosfat alam",
+  "nama_lain": ["Batuan fosfat", "Rock phosphate", "P-alam", "Fosfat alam reaktif (FAR)"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "Apatit karbonat, mis. CaCO₃·3Ca₃(PO₄)₂",
+  "ringkas": "Batuan kalsium fosfat yang digiling halus; melepas fosfor perlahan dan paling efektif di tanah masam, dengan efek sisa beberapa musim tanam.",
+  "kandungan": { "P2O5": [10, 28] },
+  "bentuk": "Tepung (serbuk) halus; boleh diperdagangkan dalam bentuk granul",
+  "reaksi_tanah": "Mengikat ion H⁺ saat melarut (sedikit menaikkan pH); kelarutan terbaik pada pH tanah 4,5–6,0",
+  "kelarutan": "Tidak larut air; sebagian kecil larut dalam asam sitrat 2% (indikator ketersediaan bagi tanaman)",
+  "standar": "SNI 02-3776-2005 (wajib), mutu A–D: P₂O₅ total min. 28/24/14/10%, larut asam sitrat 2% min. 7/6/3,5/2,5%, kadar air maks. 5%, lolos 80 mesh min. 50% dan 25 mesh min. 80%",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Sumber P lepas lambat untuk tanah masam, terutama lahan kering masam. Fosfat alam reaktif efektivitasnya mendekati TSP, harganya lebih murah, dan meninggalkan efek sisa sehingga tidak perlu diberikan setiap musim.",
+  "cara_aplikasi": "Sebar merata lalu aduk dengan tanah saat pengolahan tanah, beberapa waktu sebelum tanam. Fosfat alam reaktif umumnya diberikan sekaligus dalam jumlah besar (sekitar 1 t/ha) dan efek sisanya dapat bertahan 4–5 musim tanam.",
+  "perhatian": "Melarut lambat, sehingga kurang efektif di tanah netral sampai basa. Mutu di pasaran sangat beragam (kajian Jurnal Standardisasi BSN 2009: dari 20 contoh produk industri kecil-menengah hanya 15% memenuhi SNI 1995 dan 40% memenuhi SNI 2005, terutama gagal pada kadar air dan kehalusan): periksa kelas mutu SNI, kadar P₂O₅ larut asam sitrat, dan kehalusan pada label.",
+  "halaman": "/pupuk/fosfat-alam/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Bab fosfat alam, Tabel 7: SNI 02-3776-2005)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "Penerapan SNI Produk Pupuk Fosfat Alam untuk Pertanian oleh Industri", "penerbit": "Hartanto, E.S. — Jurnal Standardisasi 11(1): 57–62, Badan Standardisasi Nasional", "tahun": 2009, "url": "https://js.bsn.go.id/index.php/standardisasi/article/view/638" }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "penggerek-batang-cengkeh",
+  "nama": "Penggerek batang cengkeh",
+  "nama_lain": ["kumbang penggerek batang cengkeh", "penggerek batang cengkih", "clove stem borer"],
+  "nama_ilmiah": "Hexamitodera semivelutina",
+  "penulis_takson": "Heller, 1896",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Cerambycidae",
+  "tanaman_inang": ["cengkeh"],
+  "inang_lain": "Terutama cengkeh (_Syzygium aromaticum_).",
+  "bagian_diserang": ["batang", "cabang"],
+  "fase_rentan": "Pohon yang sudah berbatang besar; di Minahasa serangan makin berat pada kebun di tempat yang lebih tinggi.",
+  "ringkas": "Kumbang sungut panjang yang larvanya menggerek batang dan cabang cengkeh: lubang gerek mengeluarkan cairan bercampur kotoran, cabang mengering, dan pohon dapat mati.",
+  "gejala": [
+    "Lubang gerekan pada batang dan cabang yang mengeluarkan cairan bercampur kotoran dan serbuk kayu.",
+    "Serbuk gerek menumpuk di sekitar lubang atau di tanah di bawah pohon.",
+    "Daun pada cabang yang terserang menguning dan mengering, lalu cabang mati dan mudah patah.",
+    "Pada serangan berat, pohon merana dan dapat mati."
+  ],
+  "tanda": "Larva putih kekuningan tidak berkaki dengan kepala gelap di dalam lorong gerekan; imago berupa kumbang bersungut panjang (famili Cerambycidae).",
+  "bioekologi": "Larva hidup dan makan di dalam batang serta cabang sambil membuat lorong; lubang yang masih aktif ditandai keluarnya cairan bercampur kotoran. Di Sulawesi Utara hama ini sudah tercatat menyerang cengkeh sejak 1966, dengan tingkat serangan sampai 43,3% dan kematian pohon sampai 14,2%, dan masih menjadi hama yang paling banyak dikeluhkan petani. Survei di Desa Rerer, Minahasa, menunjukkan kejadian dan keparahan serangan meningkat dengan ketinggian tempat: 24,7% dan 12,6% di bawah 300 m dpl, 42,3% dan 22,9% pada 300–600 m dpl, serta 61,7% dan 33,7% di atas 600 m dpl. Di Desa Leppangeng, Kabupaten Sidenreng Rappang, intensitas serangan 25,75% dan tergolong rendah.",
+  "faktor_pemicu": [
+    "Kebun di tempat yang lebih tinggi (serangan meningkat dengan ketinggian tempat di Minahasa)",
+    "Pohon yang lemah atau kurang terawat",
+    "Cabang dan pohon mati yang dibiarkan di kebun menjadi sumber kumbang",
+    "Pemeriksaan batang yang jarang sehingga serangan awal tidak ketahuan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa batang dan cabang secara rutin untuk menemukan lubang gerek aktif yang mengeluarkan cairan dan serbuk.",
+      "Rawat kebun dengan pemupukan berimbang, piringan yang bersih, dan mulsa serasah agar pohon kuat.",
+      "Potong dan musnahkan cabang mati serta tebang pohon mati yang menjadi sumber kumbang."
+    ],
+    "hayati": [
+      "Metabolit sekunder jamur _Metarhizium_ dan _Beauveria_ yang dimasukkan melalui infus akar memberi keefektifan rata-rata sekitar 79% (masing-masing sekitar 81% dan 76%) dalam uji di Minahasa Tenggara.",
+      "Ekstrak tumbuhan seperti daun gamal (_Gliricidia sepium_) dan buah lanta (_Excoecaria agallocha_) sedang diteliti sebagai pestisida nabati untuk hama ini."
+    ],
+    "mekanis_fisik": [
+      "Tusuk dan matikan larva di dalam lubang gerek aktif dengan kawat, lalu tutup lubang dengan tanah liat.",
+      "Potong cabang yang terserang berat di bawah lubang gerek terendah dan musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Bila serangan tinggi, insektisida terdaftar dapat diinjeksikan ke dalam lubang gerek aktif lalu lubangnya ditutup; dalam uji di Minahasa Selatan cara ini memberi keefektifan 40–56%, sehingga perlu dipadukan dengan cara lain. Ikuti dosis label dan hindari penyemprotan luas yang mencemari lingkungan.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT utama cengkeh"],
+  "sebaran": "Sentra cengkeh di Sulawesi, antara lain Minahasa, Minahasa Selatan, dan Minahasa Tenggara (Sulawesi Utara) serta Sidenreng Rappang (Sulawesi Selatan).",
+  "terkait": ["bakteri-pembuluh-kayu-cengkeh", "cacar-daun-cengkeh", "penggerek-batang-pala", "penggerek-batang-merah"],
+  "halaman_terkait": ["/perkebunan/cengkeh/"],
+  "catatan": "Di kebun cengkeh juga dijumpai penggerek batang dan cabang dari jenis kumbang sungut panjang lain; cara pengendaliannya serupa.",
+  "sumber": [
+    { "judul": "Serangan dan Kerusakan Tanaman Cengkeh yang Disebabkan oleh Hexamitodera semivelutina Hell. di Desa Rerer Kabupaten Minahasa", "penerbit": "C. Runaweri, J. Pelealu & J. Manueke — Eugenia 23(2), Universitas Sam Ratulangi", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1397201" },
+    { "judul": "Pengendalian Hama Penggerek Batang Cengkih (Hexamitodera semivelutina Hell.) Menggunakan Insektisida Fipronil dan Emamektin Benzoat dengan Metode Injeksi Lubang pada Batang", "penerbit": "T.M.C. Manengkey, E.R.M. Meray & C.S. Rante — Cocos 14(2), Universitas Sam Ratulangi", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3654574" },
+    { "judul": "Kajian Pengendalian Hama Penggerek Batang Cengkeh (Hexamitodera semivelutina Hell.) Menggunakan Metabolit Sekunder Jamur Metarhizium dan Beauveria dengan Metode Infus Akar", "penerbit": "F.N. Tumewan, J. Watung, M. Lengkong & Dewi R. — Cocos 12(1), Universitas Sam Ratulangi", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3654474" },
+    { "judul": "Serangan Hama Penggerek Batang Cengkeh (Hexamitodera semivelutina) di Desa Leppangeng, Kabupaten Sidrap", "penerbit": "Anjas, R.N. Syarifuddin & F. Hasanuddin — Media Agribisnis 8(2)", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5654168" },
+    { "judul": "Pest Control of Clove Stem Borns (Hexamitodera semivelutina L.) Using Pesticides Vegetable Leaves of Gamal (Gliricidia sepium)", "penerbit": "M. Ponomban & J.B. Kaligis — Jurnal Agroekoteknologi Terapan 1(1)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2102142" },
+    { "judul": "Penggunaan Ekstrak Tanaman Buah Lanta (Excoecaria agallocha L.) dalam Pengendalian Hama Penggerek Batang (Hexamitodera semivelutina Hell.) pada Tanaman Cengkeh (Syzygium aromaticum L.) di Desa Rerer Kecamatan Kombi Kabupaten Minahasa", "penerbit": "T.E. Rambi, J. Manueke, J.F. Watung & S.E. Pakasi — Cocos 11(3), Universitas Sam Ratulangi", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3654455" }
+  ],
+  "diperbarui": "2026-11-19"
+}

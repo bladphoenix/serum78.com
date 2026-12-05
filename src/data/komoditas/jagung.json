@@ -1,0 +1,85 @@
+{
+  "slug": "jagung",
+  "nama": "Jagung hibrida",
+  "nama_latin": "Zea mays L.",
+  "famili": "Poaceae",
+  "kelompok": "pangan",
+  "kategori": "Serealia",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/jagung/",
+  "ringkas": "Serealia terpenting kedua di Indonesia, dipanen sebagai jagung pipilan kering untuk pakan ternak dan pangan.",
+  "umur_panen": { "min": 95, "max": 110, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai masak fisiologis, varietas hibrida dan komposit" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1800],
+    "suhu_c": [21, 30],
+    "ph": [5.6, 7.5],
+    "penyinaran": "Penuh; tanaman C4 yang tidak tahan naungan",
+    "drainase": "Baik; tidak tahan genangan, terutama pada umur muda",
+    "tanah_cocok": ["latosol", "aluvial", "andosol", "regosol", "mediteran", "grumusol"],
+    "catatan": "Suhu optimum 23–27 °C; ketinggian optimum 50–600 m dpl (di dataran tinggi umur lebih panjang). Curah hujan ideal 85–200 mm/bulan merata selama masa tumbuh. Pada tanah masam (pH < 5,5) perlu kapur."
+  },
+  "pola_tanam": [
+    { "id": "baris-75x20", "nama": "Baris 75 × 20 cm (1 benih/lubang)", "tipe": "persegi", "jarak_cm": [75, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Anjuran Balitsereal untuk jagung hibrida; 66.667 tanaman/ha" },
+    { "id": "baris-75x40", "nama": "Baris 75 × 40 cm (2 benih/lubang)", "tipe": "persegi", "jarak_cm": [75, 40], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "keterangan": "Populasi tanaman sama (66.667/ha), lubang tugal separuhnya" },
+    { "id": "legowo-2-1", "nama": "Jajar legowo 2:1 (50 × 20 × 100 cm)", "tipe": "legowo", "jarak_cm": [50, 20], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Dua baris berjarak 50 cm, lorong 100 cm; memudahkan perawatan dan tumpang sari" },
+    { "id": "baris-70x20", "nama": "Baris 70 × 20 cm (1 benih/lubang)", "tipe": "persegi", "jarak_cm": [70, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Batas atas kisaran populasi anjuran (66.000–75.000 tanaman/ha)" }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [15, 20],
+    "bobot_1000_butir_g": [250, 350],
+    "daya_tumbuh_min_persen": 90,
+    "sulam_persen": 5,
+    "keterangan": "Gunakan benih F1 bersertifikat untuk hibrida (benih hasil panen hibrida tidak boleh ditanam ulang). Benih biasanya sudah diberi perlakuan fungisida pencegah bulai; makin kecil bobot 1.000 biji, makin sedikit kebutuhan benih. Hibrida berbiji besar (mis. Bima 20 URI, bobot 1.000 biji ±380 g pada kajian di Aceh) memerlukan ±25 kg/ha untuk 66.667 tanaman."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Anjuran Balitsereal untuk jagung hibrida (NPK Phonska 300 kg + urea 250 kg per ha); dosis per kecamatan untuk lahan sawah ada di Permentan No. 13 Tahun 2022",
+    "anorganik": [
+      { "pupuk": "npk-phonska", "dosis": [300, 300], "satuan": "kg/ha", "waktu": "7–10 HST, ditugal 5–7 cm di samping tanaman lalu ditutup" },
+      { "pupuk": "urea", "dosis": [250, 250], "satuan": "kg/ha", "waktu": "30–35 HST, dibenamkan di samping barisan sebelum pembumbunan" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [2, 3], "satuan": "t/ha", "waktu": "Saat tanam sebagai penutup lubang tugal" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; sebar dan aduk 2–4 minggu sebelum tanam, takaran pasti dari Al-dd" },
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang atau kompos 30–45 g per lubang sebagai penutup benih." },
+      { "waktu": "7–10 HST", "rincian": "Seluruh NPK Phonska (±4,5 g per tanaman), ditugal 5–7 cm dari tanaman lalu ditutup tanah." },
+      { "waktu": "30–35 HST", "rincian": "Seluruh urea (±3,75 g per tanaman) bersamaan dengan penyiangan kedua dan pembumbunan." }
+    ],
+    "keterangan": "Pupuk harus dibenamkan atau ditutup tanah dan diberikan saat tanah lembap. Pada tanah berstatus hara rendah atau target hasil tinggi, urea dapat dibagi dua (30–35 dan 40–45 HST) menurut anjuran penyuluh."
+  },
+  "air": {
+    "kebutuhan": "Air cukup dan merata (setara 85–200 mm/bulan); di lahan beririgasi, airi bila tanah mulai kering, terutama musim kemarau.",
+    "kritis": "Fase berbunga (keluar rambut tongkol) sampai pengisian biji paling peka kekeringan; tanaman muda peka genangan."
+  },
+  "hasil": {
+    "potensi": [8, 12],
+    "satuan": "t/ha",
+    "bentuk": "pipilan kering",
+    "rata_nasional": { "nilai": 5.96, "satuan": "t/ha", "bentuk": "pipilan kering KA 14%", "tahun": 2025, "sumber": "Dihitung dari rilis BPS 2 Februari 2026 (angka tetap 2025): produksi 16,16 juta ton pipilan kering KA 14% dari luas panen 2,71 juta ha" }
+  },
+  "opt_utama": {
+    "hama": ["Ulat grayak jagung (Spodoptera frugiperda)", "Penggerek batang (Ostrinia furnacalis)", "Penggerek tongkol (Helicoverpa armigera)", "Lalat bibit", "Tikus"],
+    "penyakit": ["Bulai (Peronosclerospora spp.)", "Hawar daun", "Karat daun", "Busuk batang dan tongkol"]
+  },
+  "varietas": [
+    { "nama": "JH 45", "keterangan": "Hibrida silang tunggal Balitbangtan (B11209 × AMB-CLYN-231); rata-rata 11,6 t/ha, potensi 12,6 t/ha; bobot 1.000 biji ±311 g" },
+    { "nama": "Bima 20 URI", "keterangan": "Hibrida Balitbangtan; umur ±102 hari; potensi 12,8 t/ha; menurut deskripsinya tahan bulai, karat, dan hawar daun; kajian lapang 8,5 t/ha (Lombok Timur 2020) dan 9,5 t/ha (Bireuen 2020)" },
+    { "nama": "JH 37", "keterangan": "Hibrida Balitbangtan; umur ±99 hari; potensi 12,5 t/ha; kajian lahan kering Lombok Timur 2020: 9,3 t/ha dan paling disukai petani" },
+    { "nama": "Lamuru", "keterangan": "Komposit (2000); ±95 hari; rata-rata 5,6 t/ha, potensi 7,6 t/ha; tahan kekeringan" },
+    { "nama": "Sukmaraga", "keterangan": "Komposit (2003); ±105 hari; rata-rata 6,0 t/ha, potensi 8,5 t/ha" }
+  ],
+  "sumber": [
+    { "judul": "Luas panen jagung pipilan pada 2025 sebesar 2,71 juta hektare, produksi 16,16 juta ton pipilan kering KA 14%", "penerbit": "Badan Pusat Statistik", "tahun": 2026, "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2538/luas-panen-jagung-pipilan-pada-2025-sebesar-2-71-juta-hektare--mengalami-kenaikan-sebesar-0-16-juta-hektare-atau-6-35-persen.html" },
+    { "judul": "Teknologi Budidaya Jagung", "penerbit": "Kementerian Pertanian" },
+    { "judul": "Petunjuk teknis budidaya jagung hibrida (jarak tanam 75 × 20 cm, benih 20 kg/ha, NPK Phonska 300 kg + urea 250 kg/ha)", "penerbit": "Balai Penelitian Tanaman Serealia (Balitsereal)" },
+    { "judul": "Deskripsi Varietas Tanaman Serealia: Jagung, Sorgum, Gandum (berkas unduhan BRMP hanya memuat sampul)", "penerbit": "Balai Penelitian Tanaman Serealia, Balitbangtan", "tahun": 2020, "url": "https://brmp.pertanian.go.id/informasi-publik/download/varietas/varietas-unggul-jagung-sorgum-dan-gandum" },
+    { "judul": "Deskripsi jagung hibrida silang tunggal JH 45 (rata-rata 11,6 t/ha, potensi 12,6 t/ha, bobot 1.000 biji ±311 g)", "penerbit": "Balai Penelitian Tanaman Serealia" },
+    { "judul": "Adaptasi Beberapa Varietas Jagung Hibrida di Lahan Kering Tegalan Kabupaten Lombok Timur (Triguna dkk., BPTP NTB)", "penerbit": "Prosiding Seminar Nasional APTISI III, Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://journal.ummat.ac.id/index.php/SEMNASPUMMAT/article/download/6864/3795" },
+    { "judul": "Pertumbuhan dan Hasil Tiga Varietas Unggul Jagung Hibrida terhadap Paket Pemupukan di Lahan Kering (Ferayanti dan Idawanni, BPTP Aceh)", "penerbit": "AGROSAMUDRA, Jurnal Penelitian 8(1), Universitas Samudra", "tahun": 2021, "url": "https://ejurnalunsam.id/index.php/jagrs/article/download/3489/2514/" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 13 Tahun 2022 tentang Penggunaan Dosis Pupuk N, P, K untuk Padi, Jagung, dan Kedelai pada Lahan Sawah", "penerbit": "Kementerian Pertanian", "tahun": 2022, "url": "https://peraturan.go.id/files/bn745-2022.pdf" }
+  ]
+}

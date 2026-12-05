@@ -1,0 +1,80 @@
+{
+  "slug": "jambu-mete",
+  "nama": "Jambu mete",
+  "nama_latin": "Anacardium occidentale L.",
+  "famili": "Anacardiaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Penghasil kacang",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/jambu-mete/",
+  "ringkas": "Pohon lahan kering beriklim kering yang menghasilkan gelondong (biji bercangkang) untuk kacang mete dan buah semu (apel mete); sentra utamanya NTT dan Sulawesi Tenggara.",
+  "umur_panen": { "min": 3, "max": 4, "satuan": "tahun", "keterangan": "setelah tanam sampai mulai berbuah; panen gelondong pada musim kemarau" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 700],
+    "suhu_c": [15, 35],
+    "curah_hujan_mm_th": [1000, 2000],
+    "ph": [5.5, 7.3],
+    "kelembapan_persen": [70, 80],
+    "penyinaran": "Penuh; produktivitas turun atau tidak berbuah bila dinaungi tanaman lain",
+    "drainase": "Baik; tanah berpasir, lempung berpasir, atau tanah ringan berpasir",
+    "tanah_cocok": ["regosol", "mediteran", "latosol"],
+    "catatan": "Paling sesuai di daerah bercurah hujan 1.000–2.000 mm/tahun dengan 4–6 bulan kering (< 60 mm). Suhu harian rata-rata ideal 27 °C (minimum 15–25 °C, maksimum 25–35 °C). pH optimum 6,3–7,3, masih sesuai pada 5,5–6,3. Dapat tumbuh pada 1–1.200 m dpl, optimum sampai 700 m dpl (kecuali untuk rehabilitasi lahan kritis). Kelembapan 60–70% masih ditoleransi."
+  },
+  "pola_tanam": [
+    { "id": "10x10", "nama": "Persegi 10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "satuan_tanam": "pohon", "default": true, "keterangan": "Tajuk dewasa lebar dan butuh cahaya penuh" },
+    { "id": "8x8", "nama": "Persegi 8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "satuan_tanam": "pohon", "keterangan": "Tanah kurang subur atau tumpang sari pada tahun-tahun awal" },
+    { "id": "12x12", "nama": "Persegi 12 × 12 m", "tipe": "persegi", "jarak_m": [12, 12], "satuan_tanam": "pohon", "keterangan": "Tanah subur dengan tajuk sangat lebar" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Gelondong pilihan dari pohon induk produktif disemai di polybag atau langsung di lubang tanam; bibit sambung atau okulasi dari pohon induk unggul menghasilkan tanaman lebih seragam.",
+    "keterangan": "Pilih gelondong besar, bernas, dan tenggelam bila direndam air. Persemaian harus berdrainase baik, terkena matahari, dan dekat sumber air."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kementan (2024), Tabel 26 (jambu mete): urea 150, SP-36 80–120, KCl 40–60 kg/ha/tahun; dikonversi ke per pohon pada populasi 100 pohon/ha (10 × 10 m)",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [1.5, 1.5], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun: awal musim hujan dan menjelang kemarau" },
+      { "pupuk": "sp-36", "dosis": [0.8, 1.2], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; dosis tinggi untuk status P rendah" },
+      { "pupuk": "kcl", "dosis": [0.4, 0.6], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; dosis tinggi untuk status K rendah" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea (Kementan 2024, Tabel 26)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [3.5, 4.25], "satuan": "kg/pohon/tahun" },
+        { "pupuk": "urea", "dosis": [0.1, 0.35], "satuan": "kg/pohon/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [20, 30], "satuan": "kg/lubang", "waktu": "1–2 bulan sebelum tanam; diulang setiap 2–3 tahun sebanyak 30–40 kg/pohon" }
+    ],
+    "jadwal": [
+      { "waktu": "1–2 bulan sebelum tanam", "rincian": "Pupuk organik 20–30 kg per lubang dicampur tanah galian." },
+      { "waktu": "Awal musim hujan", "rincian": "Separuh dosis tahunan ditabur dalam alur melingkar di bawah tepi tajuk lalu ditutup tanah." },
+      { "waktu": "Menjelang kemarau", "rincian": "Separuh sisanya; tambahkan seng bila daun muda kecil dan menguning." }
+    ],
+    "keterangan": "Kementan (2024) menyajikan dosis per hektare; angka per pohon = dosis per ha ÷ 100 pohon. Perbandingan N:P:K yang dianjurkan 4:3:2 untuk tanaman umur 5 tahun ke bawah dan 4:3:4 untuk umur 6 tahun ke atas; jambu mete juga memerlukan seng."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.000–2.000 mm/tahun dengan musim kemarau tegas 4–6 bulan.",
+    "kritis": "Hujan saat berbunga merontokkan bunga dan memicu antraknosa; bibit muda perlu disiram pada kemarau pertama."
+  },
+  "hasil": {
+    "potensi": [0.62, 0.62],
+    "label": "Produktivitas",
+    "satuan": "t gelondong/ha/tahun",
+    "bentuk": "gelondong mete; rata-rata nasional 2022 (estimasi Ditjenbun)",
+    "keterangan": "Produktivitas nasional naik dari 359 kg/ha (2013) menjadi 621 kg/ha (2022, estimasi)."
+  },
+  "opt_utama": {
+    "hama": ["Kepik pengisap (Helopeltis spp.)", "Penggerek batang", "Ulat pemakan daun dan bunga", "Thrips"],
+    "penyakit": ["Antraknosa (Colletotrichum)", "Busuk akar", "Mati pucuk"]
+  },
+  "varietas": [
+    { "nama": "Pohon induk terpilih daerah sentra", "keterangan": "Gunakan gelondong atau entres dari pohon induk produktif yang berbuah besar di NTT, Sulawesi Tenggara, atau Jawa Timur" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (bagian tanaman jambu mete; Tabel 26)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" }
+  ]
+}

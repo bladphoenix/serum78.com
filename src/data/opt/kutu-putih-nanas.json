@@ -1,0 +1,70 @@
+{
+  "slug": "kutu-putih-nanas",
+  "nama": "Kutu putih nanas",
+  "nama_lain": ["kutu tepung nanas", "pink pineapple mealybug", "pineapple mealybug"],
+  "nama_ilmiah": "Dysmicoccus brevipes",
+  "penulis_takson": "(Cockerell, 1893)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Pseudococcidae",
+  "tanaman_inang": ["nanas", "jahe"],
+  "inang_lain": "Sangat polifag, terutama pada akar dan pangkal batang: juga pisang, tebu, kacang tanah, kopi, sirsak, rumput-rumputan, dan banyak tanaman lain.",
+  "bagian_diserang": ["pangkal daun", "akar", "buah", "rimpang"],
+  "fase_rentan": "Sejak bibit (mahkota, anakan, atau slip) ditanam sampai pembentukan buah; tanaman muda paling cepat menunjukkan gejala layu nanas. Pada jahe, serangan terlihat pada rimpang saat panen.",
+  "ringkas": "Kutu putih bertepung yang dijaga semut di pangkal daun, akar, dan buah nanas; menularkan virus penyebab penyakit layu nanas dan juga menyerang rimpang jahe.",
+  "gejala": [
+    "Koloni kutu merah muda yang tertutup lapisan lilin putih seperti tepung di pangkal daun, akar, dan sela-sela mata buah.",
+    "Daun berubah kemerahan atau kekuningan, ujungnya melengkung ke bawah, lalu mengering; ini gejala layu nanas bila tanaman juga terinfeksi virus.",
+    "Akar rusak sehingga tanaman mudah dicabut dan pertumbuhannya terhambat.",
+    "Buah kotor oleh lilin dan jamur jelaga sehingga mutunya turun.",
+    "Banyak semut naik-turun di pangkal tanaman; pada jahe, rimpang dipenuhi koloni kutu bertepung."
+  ],
+  "tanda": "Kutu betina bertubuh lunak, lonjong, merah muda, tertutup lilin putih dengan filamen lilin pendek di tepi tubuh; sering dijaga semut.",
+  "bioekologi": "Kutu putih nanas hidup bergerombol di bagian tanaman yang terlindung, terutama pangkal daun dan akar. Nimfa instar pertama (crawler) aktif berjalan dan tersebar oleh angin, semut, alat, dan bahan tanam. Semut, misalnya semut kepala besar (_Pheidole megacephala_), memelihara kutu untuk mengambil embun madunya, ikut memindahkan kutu, dan mengusir musuh alami, sehingga populasi kutu meledak bila semut tidak dikendalikan. Penyakit layu nanas hanya berkembang bila tanaman terinfeksi virus layu nanas (Pineapple mealybug wilt-associated virus 2, PMWaV-2) sekaligus diserang kutu putih. Kutu ini juga merusak rimpang jahe: di Kabupaten Ende, Flores, tingkat serangan pada rimpang saat panen mencapai 66–84% (berat sampai sangat berat).",
+  "faktor_pemicu": [
+    "Bibit (mahkota, anakan, slip) atau rimpang bibit yang membawa kutu atau virus",
+    "Populasi semut tinggi di kebun",
+    "Musim kemarau panjang",
+    "Lahan bekas nanas atau tanaman inang lain tanpa sanitasi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit dari kebun sehat; seleksi dan buang bibit yang membawa koloni kutu.",
+      "Kering-anginkan bibit nanas sebelum tanam dan periksa pangkal daunnya.",
+      "Kendalikan semut di dalam dan di sekitar kebun karena semut melindungi dan menyebarkan kutu.",
+      "Bersihkan sisa tanaman dan gulma inang setelah panen; beri jeda atau rotasi sebelum menanam nanas atau jahe lagi.",
+      "Cabut dan musnahkan tanaman nanas bergejala layu."
+    ],
+    "hayati": [
+      "Lestarikan kumbang koksi _Cryptolaemus montrouzieri_ yang memangsa kutu putih.",
+      "Parasitoid _Anagyrus ananatis_ menyerang kutu ini dan dipakai sebagai agens hayati di negara lain, misalnya Hawaii.",
+      "Jamur entomopatogen terdaftar (mis. _Beauveria bassiana_) dapat membantu bila kelembapan cukup."
+    ],
+    "mekanis_fisik": [
+      "Pisahkan dan musnahkan tanaman, buah, atau rimpang yang dipenuhi koloni.",
+      "Rusak sarang semut di sekitar petak bibit dan pertanaman muda."
+    ],
+    "kimia": {
+      "catatan": "Bila diperlukan, celup atau rendam bibit dengan insektisida yang terdaftar untuk kutu putih pada tanaman tersebut sesuai label, dan kendalikan semut dengan produk terdaftar. Semprotan pada tanaman kurang efektif karena kutu terlindung di pangkal daun, akar, dan rimpang.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Cryptolaemus montrouzieri_ (kumbang koksi pemangsa kutu putih)",
+    "_Anagyrus ananatis_ (parasitoid, Encyrtidae)"
+  ],
+  "status": ["OPT utama nanas", "Vektor layu nanas"],
+  "sebaran": "Tersebar di seluruh daerah tropis dan subtropis. Di Indonesia ditemukan pada pertanaman nanas dan dilaporkan menyerang berat rimpang jahe di Kabupaten Ende, Flores.",
+  "terkait": ["layu-nanas", "kutu-putih-pepaya", "kutu-putih-ubi-kayu", "kutu-perisai-rimpang"],
+  "halaman_terkait": ["/hortikultura/nanas/", "/hortikultura/jahe/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Closterovirus infection and mealybug exposure are necessary for the development of mealybug wilt of pineapple disease (Sether & Hu)", "penerbit": "Phytopathology 92(9): 928–935", "tahun": 2002, "url": "https://doi.org/10.1094/PHYTO.2002.92.9.928", "catatan": "Layu nanas membutuhkan infeksi virus dan serangan kutu putih" },
+    { "judul": "Populasi dan tingkat serangan hama kutu putih Dysmicoccus brevipes (Hemiptera: Pseudococcidae) pada tanaman jahe (Zingiber officinale Rosc) di Desa Nuamuri Kecamatan Kelimutu (Adus & Pu'u)", "penerbit": "Agrica: Journal of Sustainable Dryland Agriculture 14(1), Universitas Flores", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2235656", "catatan": "Tingkat serangan pada rimpang jahe 66–84%" },
+    { "judul": "Dysmicoccus brevipes (DYSMBR)", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/DYSMBR", "catatan": "Nama sah dan nama umum; diakses 19 November 2026" },
+    { "judul": "Dysmicoccus brevipes (pineapple mealybug)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.20248" }
+  ],
+  "diperbarui": "2026-11-19"
+}

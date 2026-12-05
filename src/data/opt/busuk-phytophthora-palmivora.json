@@ -1,0 +1,78 @@
+{
+  "slug": "busuk-phytophthora-palmivora",
+  "nama": "Busuk Phytophthora palmivora",
+  "nama_lain": ["busuk buah kakao", "kanker batang", "busuk pucuk kelapa", "gugur buah kelapa", "kanker garis karet", "black pod", "patch canker"],
+  "nama_ilmiah": "Phytophthora palmivora",
+  "penulis_takson": "(E.J. Butler) E.J. Butler",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["kakao", "durian", "kelapa", "pala", "pepaya", "karet"],
+  "inang_lain": "Sangat polifag: ratusan jenis tanaman tropis, antara lain sukun, nangka, anggrek, dan berbagai palem.",
+  "bagian_diserang": ["buah", "batang", "akar", "pucuk", "daun", "bidang sadap"],
+  "fase_rentan": "Semua umur. Buah kakao terserang pada semua tingkat umur; busuk akar pala terutama pada bibit dan tanaman di bawah 3 tahun; buah kelapa mulai umur lebih dari 2 bulan.",
+  "ringkas": "Patogen tular tanah dan air penyebab busuk buah dan kanker batang kakao, kanker batang durian dan pala, busuk pucuk serta gugur buah kelapa, busuk buah pepaya, dan kanker garis karet; meledak pada musim hujan.",
+  "gejala": [
+    "Kakao: bercak cokelat kehitaman pada buah yang meluas cepat sampai seluruh buah busuk; dalam cuaca lembap permukaannya tertutup lapisan putih, dan biji pada buah muda ikut rusak.",
+    "Kanker batang (kakao, durian, pala): kulit batang menghitam atau cokelat kemerahan dan busuk basah, warna gelap masuk sampai kambium, lalu keluar cairan merah kecokelatan yang mengendap dan menggumpal.",
+    "Busuk akar (durian, pala, pepaya): akar membusuk sehingga tanaman layu, menguning, dan merana; pada pala, bibit dan tanaman muda layu mendadak dengan daun yang tidak gugur dan tetap menggantung.",
+    "Busuk pucuk kelapa: janur patah dekat pangkalnya dan menggantung; bila dicabut, pangkal janur lembek, berair, dan busuk. Pohon yang titik tumbuhnya sudah busuk tidak dapat disembuhkan.",
+    "Gugur buah kelapa: pada buah berumur lebih dari 2 bulan timbul bercak cokelat muda berair selebar sekitar 1 cm; sabut di dalamnya menjadi cokelat merah jambu lalu cokelat tua, dan buah gugur.",
+    "Pepaya: buah berbercak basah yang cepat tertutup miselium putih. Karet: garis-garis cokelat kehitaman tegak lurus di atas alur sadap (kanker garis)."
+  ],
+  "tanda": "Lapisan putih seperti tepung (miselium dan sporangium) di permukaan buah busuk dalam cuaca lembap; pada buah kelapa yang gugur, miselium putih terbentuk dalam semalam di dekat kelopak atau bekas tangkai.",
+  "bioekologi": "Patogen ini termasuk oomisetes (jamur air). Ia bertahan di tanah, sisa tanaman, buah busuk, dan jaringan kanker dalam bentuk miselium dan spora berdinding tebal (klamidospora). Dalam cuaca lembap jaringan sakit membentuk sporangium yang melepaskan zoospora berenang, sehingga penyakit menyebar melalui percikan dan aliran air hujan, tanah, kompos, dan alat pertanian yang terkontaminasi; tanah menjadi salah satu sumber inokulum terpenting. Hari hujan yang diselingi hari panas mendukung perkembangannya, sehingga serangan meningkat pada musim hujan dan tahun La Nina. Busuk buah kakao dapat menurunkan hasil biji sampai 44% (Komalasari dkk., 2018). Pada kelapa, patogen bertahan di tanah dan berkembang pada kebun berdrainase buruk dan lembap.",
+  "faktor_pemicu": [
+    "Musim hujan panjang dan kelembapan kebun tinggi",
+    "Drainase buruk dan genangan di sekitar pangkal batang",
+    "Tajuk tanaman pokok dan naungan terlalu rapat",
+    "Buah busuk dan sisa tanaman sakit dibiarkan di kebun",
+    "Luka pada batang atau akar",
+    "Bibit dan media semai yang terkontaminasi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Perbaiki drainase: buat rorak di antara tanaman dan parit keliling kebun agar air hujan tidak menggenang.",
+      "Pangkas tajuk tanaman pokok dan penaung, serta daun kelapa yang saling menutup, agar kebun tidak lembap dan sinar matahari masuk.",
+      "Panen kakao sesering mungkin; bersihkan bunga dan buah gugur serta seludang bunga kering dari ketiak pelepah kelapa, terutama sebelum musim hujan.",
+      "Gunakan bibit sehat dan media semai yang bersih, dan hindari melukai batang atau akar saat merawat kebun.",
+      "Pupuk berimbang sesuai anjuran; pada kebun kelapa yang terserang dianjurkan NPK dengan perbandingan kalium tinggi."
+    ],
+    "hayati": [
+      "Campur media pembibitan dengan _Trichoderma_ sp., dan berikan kompos ber-_Trichoderma_ di lubang tanam pada lahan bekas tanaman sakit (anjuran untuk pala).",
+      "Taburkan _Trichoderma_ sp. di rorak dan di sekitar tanaman pada awal dan akhir musim hujan, terutama di sekitar pohon kelapa yang mati atau dibongkar.",
+      "Pada kakao, penyemprotan jamur endofit _Trichoderma asperellum_ menurunkan kejadian busuk buah mingguan menjadi 3,7–5,4%, dibanding 8,4% tanpa perlakuan (Hakkar dkk., 2014).",
+      "Gunakan mulsa organik untuk meningkatkan keanekaragaman mikroba tanah."
+    ],
+    "mekanis_fisik": [
+      "Petik buah kakao yang sakit lalu benamkan atau kubur; kumpulkan dan musnahkan buah kelapa sakit, baik yang gugur maupun yang tertahan di tajuk.",
+      "Kanker batang: kupas kulit yang busuk sampai bagian sehat, lalu olesi dengan fungisida atau agens hayati; pada pala dianjurkan olesan pasta arang tempurung kelapa berkarbon aktif.",
+      "Buat parit isolasi di sekitar tanaman sakit agar penyakit tidak menular melalui tanah dan aliran air.",
+      "Tebang dan musnahkan pohon kelapa yang pucuknya sudah busuk (bakar seluruh bagian mahkotanya) serta pohon pala yang kankernya sudah melingkari batang."
+    ],
+    "kimia": {
+      "catatan": "Fungisida berbahan aktif tembaga, misalnya tembaga oksiklorida, umum dipakai untuk melindungi buah kakao pada musim hujan (Semangun, 2000, dalam Khoiri dkk., 2023). Untuk busuk pucuk kelapa, pedoman Direktorat Perlindungan Perkebunan memakai fungisida sistemik fosetil-aluminium atau senyawa fosfit melalui infus atau injeksi akar. Gunakan produk yang terdaftar untuk tanaman sasaran, ikuti label, dan selingi kelompok cara kerja (FRAC) karena _Phytophthora_ dapat menjadi kebal terhadap fungisida sistemik tertentu.",
+      "bahan_aktif": ["tembaga oksiklorida", "fosetil-aluminium"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kakao, durian, kelapa, dan pala", "OPT penting pepaya"],
+  "sebaran": "Tersebar di seluruh sentra kakao, kelapa, dan durian di Indonesia. Kanker batang pala oleh _P. palmivora_ dilaporkan antara lain di Minahasa Utara, Sulawesi Utara (Ditjenbun, 2021); kanker batang oleh _Phytophthora_ sp. juga ditemukan pada pala di Jazirah Leihitu, Maluku Tengah (Patty dkk., 2026).",
+  "terkait": ["busuk-phytophthora-cabai", "busuk-phytophthora-cinnamomi", "lanas", "hawar-daun-talas", "vsd-kakao", "penggerek-buah-kakao", "busuk-buah-pala"],
+  "halaman_terkait": ["/perkebunan/kakao/", "/hortikultura/durian/", "/perkebunan/kelapa/", "/perkebunan/pala/", "/hortikultura/pepaya/", "/perkebunan/karet/", "/budidaya/penyakit-tanaman/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "catatan": "Satu spesies ini punya nama penyakit berbeda pada tiap tanaman. Busuk pangkal batang lada disebabkan _Phytophthora capsici_ dan busuk akar alpukat oleh _P. cinnamomi_; keduanya dibahas di halaman tersendiri.",
+  "sumber": [
+    { "judul": "Buku Saku Organisme Pengganggu Tumbuhan (OPT) Utama pada Pala", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2018, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-Saku-OPT-Utama-Pada-Pala.pdf" },
+    { "judul": "Buku Saku Pengenalan dan Pengendalian OPT pada Tanaman Kelapa", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-saku-kelapa-FIX.pdf" },
+    { "judul": "Tanaman Pala Juga Bisa Kena Kanker", "penerbit": "C. Daniati — Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://ditjenbun.pertanian.go.id/tanaman-pala-juga-bisa-kena-kanker/" },
+    { "judul": "Cegah OPT Kakao dalam Menyambut Kedatangan La Nina 2021", "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://ditjenbun.pertanian.go.id/cegah-opt-kakao-dalam-menyambut-kedatangan-la-nina-2021/" },
+    { "judul": "Identification of the Causal Agent of Cocoa Pod Rot Disease from Various Locations", "penerbit": "I. Komalasari, Suryanti & B. Hadisutrisno — Jurnal Perlindungan Tanaman Indonesia 22(1)", "tahun": 2018, "url": "https://journal.ugm.ac.id/jpti/article/view/24728" },
+    { "judul": "Pengendalian Penyakit Busuk Buah Phytophthora pada Kakao dengan Cendawan Endofit Trichoderma asperellum", "penerbit": "A.A. Hakkar, A. Rosmana & M.D. Rahim — Jurnal Fitopatologi Indonesia 10(5)", "tahun": 2014, "url": "https://journal.ipb.ac.id/jfiti/article/view/8579" },
+    { "judul": "Efektivitas Trichoderma harzianum OC12 dalam Menekan Phytophthora palmivora Penyebab Penyakit Busuk Buah Kakao", "penerbit": "S. Khoiri, R.S. Larasati & D. Megasari — Agropross, National Conference Proceedings of Agriculture, Politeknik Negeri Jember", "tahun": 2023, "url": "https://proceedings.polije.ac.id/index.php/agropross/article/download/477/440" },
+    { "judul": "Analisis Kerusakan Tanaman Pala (Myristica fragrans Houtt.) akibat Organisme Pengganggu Tanaman (OPT) dan Strategi Pengelolaan Terpadu di Jazirah Leihitu", "penerbit": "J. Patty, C. Uruilal & A. Talahaturuson — Prosiding Seminar Nasional Pembangunan dan Pendidikan Vokasi Pertanian 7(1), Polbangtan Manokwari", "tahun": 2026, "url": "https://jurnal.polbangtanmanokwari.ac.id/index.php/prosiding/article/view/2363" },
+    { "judul": "Durio zibethinus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Durio_zibethinus_(PROSEA)" },
+    { "judul": "Phytophthora palmivora (PHYTPL)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHYTPL" }
+  ],
+  "diperbarui": "2026-11-19"
+}

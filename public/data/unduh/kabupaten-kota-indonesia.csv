@@ -1,0 +1,515 @@
+﻿Kode,Nama,Jenis,Provinsi
+11.01,Kabupaten Aceh Selatan,kabupaten,Aceh
+11.02,Kabupaten Aceh Tenggara,kabupaten,Aceh
+11.03,Kabupaten Aceh Timur,kabupaten,Aceh
+11.04,Kabupaten Aceh Tengah,kabupaten,Aceh
+11.05,Kabupaten Aceh Barat,kabupaten,Aceh
+11.06,Kabupaten Aceh Besar,kabupaten,Aceh
+11.07,Kabupaten Pidie,kabupaten,Aceh
+11.08,Kabupaten Aceh Utara,kabupaten,Aceh
+11.09,Kabupaten Simeulue,kabupaten,Aceh
+11.10,Kabupaten Aceh Singkil,kabupaten,Aceh
+11.11,Kabupaten Bireuen,kabupaten,Aceh
+11.12,Kabupaten Aceh Barat Daya,kabupaten,Aceh
+11.13,Kabupaten Gayo Lues,kabupaten,Aceh
+11.14,Kabupaten Aceh Jaya,kabupaten,Aceh
+11.15,Kabupaten Nagan Raya,kabupaten,Aceh
+11.16,Kabupaten Aceh Tamiang,kabupaten,Aceh
+11.17,Kabupaten Bener Meriah,kabupaten,Aceh
+11.18,Kabupaten Pidie Jaya,kabupaten,Aceh
+11.71,Kota Banda Aceh,kota,Aceh
+11.72,Kota Sabang,kota,Aceh
+11.73,Kota Lhokseumawe,kota,Aceh
+11.74,Kota Langsa,kota,Aceh
+11.75,Kota Subulussalam,kota,Aceh
+12.01,Kabupaten Tapanuli Tengah,kabupaten,Sumatera Utara
+12.02,Kabupaten Tapanuli Utara,kabupaten,Sumatera Utara
+12.03,Kabupaten Tapanuli Selatan,kabupaten,Sumatera Utara
+12.04,Kabupaten Nias,kabupaten,Sumatera Utara
+12.05,Kabupaten Langkat,kabupaten,Sumatera Utara
+12.06,Kabupaten Karo,kabupaten,Sumatera Utara
+12.07,Kabupaten Deli Serdang,kabupaten,Sumatera Utara
+12.08,Kabupaten Simalungun,kabupaten,Sumatera Utara
+12.09,Kabupaten Asahan,kabupaten,Sumatera Utara
+12.10,Kabupaten Labuhanbatu,kabupaten,Sumatera Utara
+12.11,Kabupaten Dairi,kabupaten,Sumatera Utara
+12.12,Kabupaten Toba,kabupaten,Sumatera Utara
+12.13,Kabupaten Mandailing Natal,kabupaten,Sumatera Utara
+12.14,Kabupaten Nias Selatan,kabupaten,Sumatera Utara
+12.15,Kabupaten Pakpak Bharat,kabupaten,Sumatera Utara
+12.16,Kabupaten Humbang Hasundutan,kabupaten,Sumatera Utara
+12.17,Kabupaten Samosir,kabupaten,Sumatera Utara
+12.18,Kabupaten Serdang Bedagai,kabupaten,Sumatera Utara
+12.19,Kabupaten Batu Bara,kabupaten,Sumatera Utara
+12.20,Kabupaten Padang Lawas Utara,kabupaten,Sumatera Utara
+12.21,Kabupaten Padang Lawas,kabupaten,Sumatera Utara
+12.22,Kabupaten Labuhanbatu Selatan,kabupaten,Sumatera Utara
+12.23,Kabupaten Labuhanbatu Utara,kabupaten,Sumatera Utara
+12.24,Kabupaten Nias Utara,kabupaten,Sumatera Utara
+12.25,Kabupaten Nias Barat,kabupaten,Sumatera Utara
+12.71,Kota Medan,kota,Sumatera Utara
+12.72,Kota Pematangsiantar,kota,Sumatera Utara
+12.73,Kota Sibolga,kota,Sumatera Utara
+12.74,Kota Tanjungbalai,kota,Sumatera Utara
+12.75,Kota Binjai,kota,Sumatera Utara
+12.76,Kota Tebing Tinggi,kota,Sumatera Utara
+12.77,Kota Padangsidimpuan,kota,Sumatera Utara
+12.78,Kota Gunungsitoli,kota,Sumatera Utara
+13.01,Kabupaten Pesisir Selatan,kabupaten,Sumatera Barat
+13.02,Kabupaten Solok,kabupaten,Sumatera Barat
+13.03,Kabupaten Sijunjung,kabupaten,Sumatera Barat
+13.04,Kabupaten Tanah Datar,kabupaten,Sumatera Barat
+13.05,Kabupaten Padang Pariaman,kabupaten,Sumatera Barat
+13.06,Kabupaten Agam,kabupaten,Sumatera Barat
+13.07,Kabupaten Lima Puluh Kota,kabupaten,Sumatera Barat
+13.08,Kabupaten Pasaman,kabupaten,Sumatera Barat
+13.09,Kabupaten Kepulauan Mentawai,kabupaten,Sumatera Barat
+13.10,Kabupaten Dharmasraya,kabupaten,Sumatera Barat
+13.11,Kabupaten Solok Selatan,kabupaten,Sumatera Barat
+13.12,Kabupaten Pasaman Barat,kabupaten,Sumatera Barat
+13.71,Kota Padang,kota,Sumatera Barat
+13.72,Kota Solok,kota,Sumatera Barat
+13.73,Kota Sawahlunto,kota,Sumatera Barat
+13.74,Kota Padang Panjang,kota,Sumatera Barat
+13.75,Kota Bukittinggi,kota,Sumatera Barat
+13.76,Kota Payakumbuh,kota,Sumatera Barat
+13.77,Kota Pariaman,kota,Sumatera Barat
+14.01,Kabupaten Kampar,kabupaten,Riau
+14.02,Kabupaten Indragiri Hulu,kabupaten,Riau
+14.03,Kabupaten Bengkalis,kabupaten,Riau
+14.04,Kabupaten Indragiri Hilir,kabupaten,Riau
+14.05,Kabupaten Pelalawan,kabupaten,Riau
+14.06,Kabupaten Rokan Hulu,kabupaten,Riau
+14.07,Kabupaten Rokan Hilir,kabupaten,Riau
+14.08,Kabupaten Siak,kabupaten,Riau
+14.09,Kabupaten Kuantan Singingi,kabupaten,Riau
+14.10,Kabupaten Kepulauan Meranti,kabupaten,Riau
+14.71,Kota Pekanbaru,kota,Riau
+14.72,Kota Dumai,kota,Riau
+15.01,Kabupaten Kerinci,kabupaten,Jambi
+15.02,Kabupaten Merangin,kabupaten,Jambi
+15.03,Kabupaten Sarolangun,kabupaten,Jambi
+15.04,Kabupaten Batanghari,kabupaten,Jambi
+15.05,Kabupaten Muaro Jambi,kabupaten,Jambi
+15.06,Kabupaten Tanjung Jabung Barat,kabupaten,Jambi
+15.07,Kabupaten Tanjung Jabung Timur,kabupaten,Jambi
+15.08,Kabupaten Bungo,kabupaten,Jambi
+15.09,Kabupaten Tebo,kabupaten,Jambi
+15.71,Kota Jambi,kota,Jambi
+15.72,Kota Sungai Penuh,kota,Jambi
+16.01,Kabupaten Ogan Komering Ulu,kabupaten,Sumatera Selatan
+16.02,Kabupaten Ogan Komering Ilir,kabupaten,Sumatera Selatan
+16.03,Kabupaten Muara Enim,kabupaten,Sumatera Selatan
+16.04,Kabupaten Lahat,kabupaten,Sumatera Selatan
+16.05,Kabupaten Musi Rawas,kabupaten,Sumatera Selatan
+16.06,Kabupaten Musi Banyuasin,kabupaten,Sumatera Selatan
+16.07,Kabupaten Banyuasin,kabupaten,Sumatera Selatan
+16.08,Kabupaten Ogan Komering Ulu Timur,kabupaten,Sumatera Selatan
+16.09,Kabupaten Ogan Komering Ulu Selatan,kabupaten,Sumatera Selatan
+16.10,Kabupaten Ogan Ilir,kabupaten,Sumatera Selatan
+16.11,Kabupaten Empat Lawang,kabupaten,Sumatera Selatan
+16.12,Kabupaten Penukal Abab Lematang Ilir,kabupaten,Sumatera Selatan
+16.13,Kabupaten Musi Rawas Utara,kabupaten,Sumatera Selatan
+16.71,Kota Palembang,kota,Sumatera Selatan
+16.72,Kota Pagar Alam,kota,Sumatera Selatan
+16.73,Kota Lubuk Linggau,kota,Sumatera Selatan
+16.74,Kota Prabumulih,kota,Sumatera Selatan
+17.01,Kabupaten Bengkulu Selatan,kabupaten,Bengkulu
+17.02,Kabupaten Rejang Lebong,kabupaten,Bengkulu
+17.03,Kabupaten Bengkulu Utara,kabupaten,Bengkulu
+17.04,Kabupaten Kaur,kabupaten,Bengkulu
+17.05,Kabupaten Seluma,kabupaten,Bengkulu
+17.06,Kabupaten Mukomuko,kabupaten,Bengkulu
+17.07,Kabupaten Lebong,kabupaten,Bengkulu
+17.08,Kabupaten Kepahiang,kabupaten,Bengkulu
+17.09,Kabupaten Bengkulu Tengah,kabupaten,Bengkulu
+17.71,Kota Bengkulu,kota,Bengkulu
+18.01,Kabupaten Lampung Selatan,kabupaten,Lampung
+18.02,Kabupaten Lampung Tengah,kabupaten,Lampung
+18.03,Kabupaten Lampung Utara,kabupaten,Lampung
+18.04,Kabupaten Lampung Barat,kabupaten,Lampung
+18.05,Kabupaten Tulang Bawang,kabupaten,Lampung
+18.06,Kabupaten Tanggamus,kabupaten,Lampung
+18.07,Kabupaten Lampung Timur,kabupaten,Lampung
+18.08,Kabupaten Way Kanan,kabupaten,Lampung
+18.09,Kabupaten Pesawaran,kabupaten,Lampung
+18.10,Kabupaten Pringsewu,kabupaten,Lampung
+18.11,Kabupaten Mesuji,kabupaten,Lampung
+18.12,Kabupaten Tulang Bawang Barat,kabupaten,Lampung
+18.13,Kabupaten Pesisir Barat,kabupaten,Lampung
+18.71,Kota Bandar Lampung,kota,Lampung
+18.72,Kota Metro,kota,Lampung
+19.01,Kabupaten Bangka,kabupaten,Kepulauan Bangka Belitung
+19.02,Kabupaten Belitung,kabupaten,Kepulauan Bangka Belitung
+19.03,Kabupaten Bangka Selatan,kabupaten,Kepulauan Bangka Belitung
+19.04,Kabupaten Bangka Tengah,kabupaten,Kepulauan Bangka Belitung
+19.05,Kabupaten Bangka Barat,kabupaten,Kepulauan Bangka Belitung
+19.06,Kabupaten Belitung Timur,kabupaten,Kepulauan Bangka Belitung
+19.71,Kota Pangkal Pinang,kota,Kepulauan Bangka Belitung
+21.01,Kabupaten Bintan,kabupaten,Kepulauan Riau
+21.02,Kabupaten Karimun,kabupaten,Kepulauan Riau
+21.03,Kabupaten Natuna,kabupaten,Kepulauan Riau
+21.04,Kabupaten Lingga,kabupaten,Kepulauan Riau
+21.05,Kabupaten Kepulauan Anambas,kabupaten,Kepulauan Riau
+21.71,Kota Batam,kota,Kepulauan Riau
+21.72,Kota Tanjung Pinang,kota,Kepulauan Riau
+31.01,Kabupaten Administrasi Kepulauan Seribu,kabupaten,DKI Jakarta
+31.71,Kota Administrasi Jakarta Pusat,kota,DKI Jakarta
+31.72,Kota Administrasi Jakarta Utara ,kota,DKI Jakarta
+31.73,Kota Administrasi Jakarta Barat,kota,DKI Jakarta
+31.74,Kota Administrasi Jakarta Selatan,kota,DKI Jakarta
+31.75,Kota Administrasi Jakarta Timur,kota,DKI Jakarta
+32.01,Kabupaten Bogor,kabupaten,Jawa Barat
+32.02,Kabupaten Sukabumi,kabupaten,Jawa Barat
+32.03,Kabupaten Cianjur,kabupaten,Jawa Barat
+32.04,Kabupaten Bandung,kabupaten,Jawa Barat
+32.05,Kabupaten Garut,kabupaten,Jawa Barat
+32.06,Kabupaten Tasikmalaya,kabupaten,Jawa Barat
+32.07,Kabupaten Ciamis,kabupaten,Jawa Barat
+32.08,Kabupaten Kuningan,kabupaten,Jawa Barat
+32.09,Kabupaten Cirebon,kabupaten,Jawa Barat
+32.10,Kabupaten Majalengka,kabupaten,Jawa Barat
+32.11,Kabupaten Sumedang,kabupaten,Jawa Barat
+32.12,Kabupaten Indramayu,kabupaten,Jawa Barat
+32.13,Kabupaten Subang,kabupaten,Jawa Barat
+32.14,Kabupaten Purwakarta,kabupaten,Jawa Barat
+32.15,Kabupaten Karawang,kabupaten,Jawa Barat
+32.16,Kabupaten Bekasi,kabupaten,Jawa Barat
+32.17,Kabupaten Bandung Barat,kabupaten,Jawa Barat
+32.18,Kabupaten Pangandaran,kabupaten,Jawa Barat
+32.71,Kota Bogor,kota,Jawa Barat
+32.72,Kota Sukabumi,kota,Jawa Barat
+32.73,Kota Bandung,kota,Jawa Barat
+32.74,Kota Cirebon,kota,Jawa Barat
+32.75,Kota Bekasi,kota,Jawa Barat
+32.76,Kota Depok,kota,Jawa Barat
+32.77,Kota Cimahi,kota,Jawa Barat
+32.78,Kota Tasikmalaya,kota,Jawa Barat
+32.79,Kota Banjar,kota,Jawa Barat
+33.01,Kabupaten Cilacap,kabupaten,Jawa Tengah
+33.02,Kabupaten Banyumas,kabupaten,Jawa Tengah
+33.03,Kabupaten Purbalingga,kabupaten,Jawa Tengah
+33.04,Kabupaten Banjarnegara,kabupaten,Jawa Tengah
+33.05,Kabupaten Kebumen,kabupaten,Jawa Tengah
+33.06,Kabupaten Purworejo,kabupaten,Jawa Tengah
+33.07,Kabupaten Wonosobo,kabupaten,Jawa Tengah
+33.08,Kabupaten Magelang,kabupaten,Jawa Tengah
+33.09,Kabupaten Boyolali,kabupaten,Jawa Tengah
+33.10,Kabupaten Klaten,kabupaten,Jawa Tengah
+33.11,Kabupaten Sukoharjo,kabupaten,Jawa Tengah
+33.12,Kabupaten Wonogiri,kabupaten,Jawa Tengah
+33.13,Kabupaten Karanganyar,kabupaten,Jawa Tengah
+33.14,Kabupaten Sragen,kabupaten,Jawa Tengah
+33.15,Kabupaten Grobogan,kabupaten,Jawa Tengah
+33.16,Kabupaten Blora,kabupaten,Jawa Tengah
+33.17,Kabupaten Rembang,kabupaten,Jawa Tengah
+33.18,Kabupaten Pati,kabupaten,Jawa Tengah
+33.19,Kabupaten Kudus,kabupaten,Jawa Tengah
+33.20,Kabupaten Jepara,kabupaten,Jawa Tengah
+33.21,Kabupaten Demak,kabupaten,Jawa Tengah
+33.22,Kabupaten Semarang,kabupaten,Jawa Tengah
+33.23,Kabupaten Temanggung,kabupaten,Jawa Tengah
+33.24,Kabupaten Kendal,kabupaten,Jawa Tengah
+33.25,Kabupaten Batang,kabupaten,Jawa Tengah
+33.26,Kabupaten Pekalongan,kabupaten,Jawa Tengah
+33.27,Kabupaten Pemalang,kabupaten,Jawa Tengah
+33.28,Kabupaten Tegal,kabupaten,Jawa Tengah
+33.29,Kabupaten Brebes,kabupaten,Jawa Tengah
+33.71,Kota Magelang,kota,Jawa Tengah
+33.72,Kota Surakarta,kota,Jawa Tengah
+33.73,Kota Salatiga,kota,Jawa Tengah
+33.74,Kota Semarang,kota,Jawa Tengah
+33.75,Kota Pekalongan,kota,Jawa Tengah
+33.76,Kota Tegal,kota,Jawa Tengah
+34.01,Kabupaten Kulon Progo,kabupaten,DI Yogyakarta
+34.02,Kabupaten Bantul,kabupaten,DI Yogyakarta
+34.03,Kabupaten Gunungkidul,kabupaten,DI Yogyakarta
+34.04,Kabupaten Sleman,kabupaten,DI Yogyakarta
+34.71,Kota Yogyakarta,kota,DI Yogyakarta
+35.01,Kabupaten Pacitan,kabupaten,Jawa Timur
+35.02,Kabupaten Ponorogo,kabupaten,Jawa Timur
+35.03,Kabupaten Trenggalek,kabupaten,Jawa Timur
+35.04,Kabupaten Tulungagung,kabupaten,Jawa Timur
+35.05,Kabupaten Blitar,kabupaten,Jawa Timur
+35.06,Kabupaten Kediri,kabupaten,Jawa Timur
+35.07,Kabupaten Malang,kabupaten,Jawa Timur
+35.08,Kabupaten Lumajang,kabupaten,Jawa Timur
+35.09,Kabupaten Jember,kabupaten,Jawa Timur
+35.10,Kabupaten Banyuwangi,kabupaten,Jawa Timur
+35.11,Kabupaten Bondowoso,kabupaten,Jawa Timur
+35.12,Kabupaten Situbondo,kabupaten,Jawa Timur
+35.13,Kabupaten Probolinggo,kabupaten,Jawa Timur
+35.14,Kabupaten Pasuruan,kabupaten,Jawa Timur
+35.15,Kabupaten Sidoarjo,kabupaten,Jawa Timur
+35.16,Kabupaten Mojokerto,kabupaten,Jawa Timur
+35.17,Kabupaten Jombang,kabupaten,Jawa Timur
+35.18,Kabupaten Nganjuk,kabupaten,Jawa Timur
+35.19,Kabupaten Madiun,kabupaten,Jawa Timur
+35.20,Kabupaten Magetan,kabupaten,Jawa Timur
+35.21,Kabupaten Ngawi,kabupaten,Jawa Timur
+35.22,Kabupaten Bojonegoro,kabupaten,Jawa Timur
+35.23,Kabupaten Tuban,kabupaten,Jawa Timur
+35.24,Kabupaten Lamongan,kabupaten,Jawa Timur
+35.25,Kabupaten Gresik,kabupaten,Jawa Timur
+35.26,Kabupaten Bangkalan,kabupaten,Jawa Timur
+35.27,Kabupaten Sampang,kabupaten,Jawa Timur
+35.28,Kabupaten Pamekasan,kabupaten,Jawa Timur
+35.29,Kabupaten Sumenep,kabupaten,Jawa Timur
+35.71,Kota Kediri,kota,Jawa Timur
+35.72,Kota Blitar,kota,Jawa Timur
+35.73,Kota Malang,kota,Jawa Timur
+35.74,Kota Probolinggo,kota,Jawa Timur
+35.75,Kota Pasuruan,kota,Jawa Timur
+35.76,Kota Mojokerto,kota,Jawa Timur
+35.77,Kota Madiun,kota,Jawa Timur
+35.78,Kota Surabaya,kota,Jawa Timur
+35.79,Kota Batu,kota,Jawa Timur
+36.01,Kabupaten Pandeglang,kabupaten,Banten
+36.02,Kabupaten Lebak,kabupaten,Banten
+36.03,Kabupaten Tangerang,kabupaten,Banten
+36.04,Kabupaten Serang,kabupaten,Banten
+36.71,Kota Tangerang,kota,Banten
+36.72,Kota Cilegon,kota,Banten
+36.73,Kota Serang,kota,Banten
+36.74,Kota Tangerang Selatan,kota,Banten
+51.01,Kabupaten Jembrana,kabupaten,Bali
+51.02,Kabupaten Tabanan,kabupaten,Bali
+51.03,Kabupaten Badung,kabupaten,Bali
+51.04,Kabupaten Gianyar,kabupaten,Bali
+51.05,Kabupaten Klungkung,kabupaten,Bali
+51.06,Kabupaten Bangli,kabupaten,Bali
+51.07,Kabupaten Karangasem,kabupaten,Bali
+51.08,Kabupaten Buleleng,kabupaten,Bali
+51.71,Kota Denpasar,kota,Bali
+52.01,Kabupaten Lombok Barat,kabupaten,Nusa Tenggara Barat
+52.02,Kabupaten Lombok Tengah,kabupaten,Nusa Tenggara Barat
+52.03,Kabupaten Lombok Timur,kabupaten,Nusa Tenggara Barat
+52.04,Kabupaten Sumbawa,kabupaten,Nusa Tenggara Barat
+52.05,Kabupaten Dompu,kabupaten,Nusa Tenggara Barat
+52.06,Kabupaten Bima,kabupaten,Nusa Tenggara Barat
+52.07,Kabupaten Sumbawa Barat,kabupaten,Nusa Tenggara Barat
+52.08,Kabupaten Lombok Utara,kabupaten,Nusa Tenggara Barat
+52.71,Kota Mataram,kota,Nusa Tenggara Barat
+52.72,Kota Bima,kota,Nusa Tenggara Barat
+53.01,Kabupaten Kupang,kabupaten,Nusa Tenggara Timur
+53.02,Kabupaten Timor Tengah Selatan,kabupaten,Nusa Tenggara Timur
+53.03,Kabupaten Timor Tengah Utara,kabupaten,Nusa Tenggara Timur
+53.04,Kabupaten Belu,kabupaten,Nusa Tenggara Timur
+53.05,Kabupaten Alor,kabupaten,Nusa Tenggara Timur
+53.06,Kabupaten Flores Timur,kabupaten,Nusa Tenggara Timur
+53.07,Kabupaten Sikka,kabupaten,Nusa Tenggara Timur
+53.08,Kabupaten Ende,kabupaten,Nusa Tenggara Timur
+53.09,Kabupaten Ngada,kabupaten,Nusa Tenggara Timur
+53.10,Kabupaten Manggarai,kabupaten,Nusa Tenggara Timur
+53.11,Kabupaten Sumba Timur,kabupaten,Nusa Tenggara Timur
+53.12,Kabupaten Sumba Barat,kabupaten,Nusa Tenggara Timur
+53.13,Kabupaten Lembata,kabupaten,Nusa Tenggara Timur
+53.14,Kabupaten Rote Ndao,kabupaten,Nusa Tenggara Timur
+53.15,Kabupaten Manggarai Barat,kabupaten,Nusa Tenggara Timur
+53.16,Kabupaten Nagekeo,kabupaten,Nusa Tenggara Timur
+53.17,Kabupaten Sumba Tengah,kabupaten,Nusa Tenggara Timur
+53.18,Kabupaten Sumba Barat Daya,kabupaten,Nusa Tenggara Timur
+53.19,Kabupaten Manggarai Timur,kabupaten,Nusa Tenggara Timur
+53.20,Kabupaten Sabu Raijua,kabupaten,Nusa Tenggara Timur
+53.21,Kabupaten Malaka,kabupaten,Nusa Tenggara Timur
+53.71,Kota Kupang,kota,Nusa Tenggara Timur
+61.01,Kabupaten Sambas,kabupaten,Kalimantan Barat
+61.02,Kabupaten Mempawah,kabupaten,Kalimantan Barat
+61.03,Kabupaten Sanggau,kabupaten,Kalimantan Barat
+61.04,Kabupaten Ketapang,kabupaten,Kalimantan Barat
+61.05,Kabupaten Sintang,kabupaten,Kalimantan Barat
+61.06,Kabupaten Kapuas Hulu,kabupaten,Kalimantan Barat
+61.07,Kabupaten Bengkayang,kabupaten,Kalimantan Barat
+61.08,Kabupaten Landak,kabupaten,Kalimantan Barat
+61.09,Kabupaten Sekadau,kabupaten,Kalimantan Barat
+61.10,Kabupaten Melawi,kabupaten,Kalimantan Barat
+61.11,Kabupaten Kayong Utara,kabupaten,Kalimantan Barat
+61.12,Kabupaten Kubu Raya,kabupaten,Kalimantan Barat
+61.71,Kota Pontianak,kota,Kalimantan Barat
+61.72,Kota Singkawang,kota,Kalimantan Barat
+62.01,Kabupaten Kotawaringin Barat,kabupaten,Kalimantan Tengah
+62.02,Kabupaten Kotawaringin Timur,kabupaten,Kalimantan Tengah
+62.03,Kabupaten Kapuas,kabupaten,Kalimantan Tengah
+62.04,Kabupaten Barito Selatan,kabupaten,Kalimantan Tengah
+62.05,Kabupaten Barito Utara,kabupaten,Kalimantan Tengah
+62.06,Kabupaten Katingan,kabupaten,Kalimantan Tengah
+62.07,Kabupaten Seruyan,kabupaten,Kalimantan Tengah
+62.08,Kabupaten Sukamara,kabupaten,Kalimantan Tengah
+62.09,Kabupaten Lamandau,kabupaten,Kalimantan Tengah
+62.10,Kabupaten Gunung Mas,kabupaten,Kalimantan Tengah
+62.11,Kabupaten Pulang Pisau,kabupaten,Kalimantan Tengah
+62.12,Kabupaten Murung Raya,kabupaten,Kalimantan Tengah
+62.13,Kabupaten Barito Timur,kabupaten,Kalimantan Tengah
+62.71,Kota Palangkaraya,kota,Kalimantan Tengah
+63.01,Kabupaten Tanah Laut,kabupaten,Kalimantan Selatan
+63.02,Kabupaten Kotabaru,kabupaten,Kalimantan Selatan
+63.03,Kabupaten Banjar,kabupaten,Kalimantan Selatan
+63.04,Kabupaten Barito Kuala,kabupaten,Kalimantan Selatan
+63.05,Kabupaten Tapin,kabupaten,Kalimantan Selatan
+63.06,Kabupaten Hulu Sungai Selatan,kabupaten,Kalimantan Selatan
+63.07,Kabupaten Hulu Sungai Tengah,kabupaten,Kalimantan Selatan
+63.08,Kabupaten Hulu Sungai Utara,kabupaten,Kalimantan Selatan
+63.09,Kabupaten Tabalong,kabupaten,Kalimantan Selatan
+63.10,Kabupaten Tanah Bumbu,kabupaten,Kalimantan Selatan
+63.11,Kabupaten Balangan,kabupaten,Kalimantan Selatan
+63.71,Kota Banjarmasin,kota,Kalimantan Selatan
+63.72,Kota Banjarbaru,kota,Kalimantan Selatan
+64.01,Kabupaten Paser,kabupaten,Kalimantan Timur
+64.02,Kabupaten Kutai Kartanegara,kabupaten,Kalimantan Timur
+64.03,Kabupaten Berau,kabupaten,Kalimantan Timur
+64.07,Kabupaten Kutai Barat,kabupaten,Kalimantan Timur
+64.08,Kabupaten Kutai Timur,kabupaten,Kalimantan Timur
+64.09,Kabupaten Penajam Paser Utara,kabupaten,Kalimantan Timur
+64.11,Kabupaten Mahakam Ulu,kabupaten,Kalimantan Timur
+64.71,Kota Balikpapan,kota,Kalimantan Timur
+64.72,Kota Samarinda,kota,Kalimantan Timur
+64.74,Kota Bontang,kota,Kalimantan Timur
+65.01,Kabupaten Bulungan,kabupaten,Kalimantan Utara
+65.02,Kabupaten Malinau,kabupaten,Kalimantan Utara
+65.03,Kabupaten Nunukan,kabupaten,Kalimantan Utara
+65.04,Kabupaten Tana Tidung,kabupaten,Kalimantan Utara
+65.71,Kota Tarakan,kota,Kalimantan Utara
+71.01,Kabupaten Bolaang Mongondow,kabupaten,Sulawesi Utara
+71.02,Kabupaten Minahasa,kabupaten,Sulawesi Utara
+71.03,Kabupaten Kepulauan Sangihe,kabupaten,Sulawesi Utara
+71.04,Kabupaten Kepulauan Talaud,kabupaten,Sulawesi Utara
+71.05,Kabupaten Minahasa Selatan,kabupaten,Sulawesi Utara
+71.06,Kabupaten Minahasa Utara,kabupaten,Sulawesi Utara
+71.07,Kabupaten Minahasa Tenggara,kabupaten,Sulawesi Utara
+71.08,Kabupaten Bolaang Mongondow Utara,kabupaten,Sulawesi Utara
+71.09,Kabupaten Kep. Siau Tagulandang Biaro,kabupaten,Sulawesi Utara
+71.10,Kabupaten Bolaang Mongondow Timur,kabupaten,Sulawesi Utara
+71.11,Kabupaten Bolaang Mongondow Selatan,kabupaten,Sulawesi Utara
+71.71,Kota Manado,kota,Sulawesi Utara
+71.72,Kota Bitung,kota,Sulawesi Utara
+71.73,Kota Tomohon,kota,Sulawesi Utara
+71.74,Kota Kotamobagu,kota,Sulawesi Utara
+72.01,Kabupaten Banggai,kabupaten,Sulawesi Tengah
+72.02,Kabupaten Poso,kabupaten,Sulawesi Tengah
+72.03,Kabupaten Donggala,kabupaten,Sulawesi Tengah
+72.04,Kabupaten Toli-Toli,kabupaten,Sulawesi Tengah
+72.05,Kabupaten Buol,kabupaten,Sulawesi Tengah
+72.06,Kabupaten Morowali,kabupaten,Sulawesi Tengah
+72.07,Kabupaten Banggai Kepulauan,kabupaten,Sulawesi Tengah
+72.08,Kabupaten Parigi Moutong,kabupaten,Sulawesi Tengah
+72.09,Kabupaten Tojo Una Una,kabupaten,Sulawesi Tengah
+72.10,Kabupaten Sigi,kabupaten,Sulawesi Tengah
+72.11,Kabupaten Banggai Laut,kabupaten,Sulawesi Tengah
+72.12,Kabupaten Morowali Utara,kabupaten,Sulawesi Tengah
+72.71,Kota Palu,kota,Sulawesi Tengah
+73.01,Kabupaten Kepulauan Selayar,kabupaten,Sulawesi Selatan
+73.02,Kabupaten Bulukumba,kabupaten,Sulawesi Selatan
+73.03,Kabupaten Bantaeng,kabupaten,Sulawesi Selatan
+73.04,Kabupaten Jeneponto,kabupaten,Sulawesi Selatan
+73.05,Kabupaten Takalar,kabupaten,Sulawesi Selatan
+73.06,Kabupaten Gowa,kabupaten,Sulawesi Selatan
+73.07,Kabupaten Sinjai,kabupaten,Sulawesi Selatan
+73.08,Kabupaten Bone,kabupaten,Sulawesi Selatan
+73.09,Kabupaten Maros,kabupaten,Sulawesi Selatan
+73.10,Kabupaten Pangkajene dan Kepulauan,kabupaten,Sulawesi Selatan
+73.11,Kabupaten Barru,kabupaten,Sulawesi Selatan
+73.12,Kabupaten Soppeng,kabupaten,Sulawesi Selatan
+73.13,Kabupaten Wajo,kabupaten,Sulawesi Selatan
+73.14,Kabupaten Sidenreng Rappang,kabupaten,Sulawesi Selatan
+73.15,Kabupaten Pinrang,kabupaten,Sulawesi Selatan
+73.16,Kabupaten Enrekang,kabupaten,Sulawesi Selatan
+73.17,Kabupaten Luwu,kabupaten,Sulawesi Selatan
+73.18,Kabupaten Tana Toraja,kabupaten,Sulawesi Selatan
+73.22,Kabupaten Luwu Utara,kabupaten,Sulawesi Selatan
+73.24,Kabupaten Luwu Timur,kabupaten,Sulawesi Selatan
+73.26,Kabupaten Toraja Utara,kabupaten,Sulawesi Selatan
+73.71,Kota Makassar,kota,Sulawesi Selatan
+73.72,Kota Parepare,kota,Sulawesi Selatan
+73.73,Kota Palopo,kota,Sulawesi Selatan
+74.01,Kabupaten Kolaka,kabupaten,Sulawesi Tenggara
+74.02,Kabupaten Konawe,kabupaten,Sulawesi Tenggara
+74.03,Kabupaten Muna,kabupaten,Sulawesi Tenggara
+74.04,Kabupaten Buton,kabupaten,Sulawesi Tenggara
+74.05,Kabupaten Konawe Selatan,kabupaten,Sulawesi Tenggara
+74.06,Kabupaten Bombana,kabupaten,Sulawesi Tenggara
+74.07,Kabupaten Wakatobi,kabupaten,Sulawesi Tenggara
+74.08,Kabupaten Kolaka Utara,kabupaten,Sulawesi Tenggara
+74.09,Kabupaten Konawe Utara,kabupaten,Sulawesi Tenggara
+74.10,Kabupaten Buton Utara,kabupaten,Sulawesi Tenggara
+74.11,Kabupaten Kolaka Timur,kabupaten,Sulawesi Tenggara
+74.12,Kabupaten Konawe Kepulauan,kabupaten,Sulawesi Tenggara
+74.13,Kabupaten Muna Barat,kabupaten,Sulawesi Tenggara
+74.14,Kabupaten Buton Tengah,kabupaten,Sulawesi Tenggara
+74.15,Kabupaten Buton Selatan,kabupaten,Sulawesi Tenggara
+74.71,Kota Kendari,kota,Sulawesi Tenggara
+74.72,Kota Bau Bau,kota,Sulawesi Tenggara
+75.01,Kabupaten Gorontalo,kabupaten,Gorontalo
+75.02,Kabupaten Boalemo,kabupaten,Gorontalo
+75.03,Kabupaten Bone Bolango,kabupaten,Gorontalo
+75.04,Kabupaten Pohuwato,kabupaten,Gorontalo
+75.05,Kabupaten Gorontalo Utara,kabupaten,Gorontalo
+75.71,Kota Gorontalo,kota,Gorontalo
+76.01,Kabupaten Pasangkayu,kabupaten,Sulawesi Barat
+76.02,Kabupaten Mamuju,kabupaten,Sulawesi Barat
+76.03,Kabupaten Mamasa,kabupaten,Sulawesi Barat
+76.04,Kabupaten Polewali Mandar,kabupaten,Sulawesi Barat
+76.05,Kabupaten Majene,kabupaten,Sulawesi Barat
+76.06,Kabupaten Mamuju Tengah,kabupaten,Sulawesi Barat
+81.01,Kabupaten Maluku Tengah,kabupaten,Maluku
+81.02,Kabupaten Maluku Tenggara,kabupaten,Maluku
+81.03,Kabupaten Kepulauan Tanimbar,kabupaten,Maluku
+81.04,Kabupaten Buru,kabupaten,Maluku
+81.05,Kabupaten Seram Bagian Timur,kabupaten,Maluku
+81.06,Kabupaten Seram Bagian Barat,kabupaten,Maluku
+81.07,Kabupaten Kepulauan Aru,kabupaten,Maluku
+81.08,Kabupaten Maluku Barat Daya,kabupaten,Maluku
+81.09,Kabupaten Buru Selatan,kabupaten,Maluku
+81.71,Kota Ambon,kota,Maluku
+81.72,Kota Tual,kota,Maluku
+82.01,Kabupaten Halmahera Barat,kabupaten,Maluku Utara
+82.02,Kabupaten Halmahera Tengah,kabupaten,Maluku Utara
+82.03,Kabupaten Halmahera Utara,kabupaten,Maluku Utara
+82.04,Kabupaten Halmahera Selatan,kabupaten,Maluku Utara
+82.05,Kabupaten Kepulauan Sula,kabupaten,Maluku Utara
+82.06,Kabupaten Halmahera Timur,kabupaten,Maluku Utara
+82.07,Kabupaten Pulau Morotai,kabupaten,Maluku Utara
+82.08,Kabupaten Pulau Taliabu,kabupaten,Maluku Utara
+82.71,Kota Ternate,kota,Maluku Utara
+82.72,Kota Tidore Kepulauan,kota,Maluku Utara
+92.02,Kabupaten Manokwari,kabupaten,Papua Barat
+92.03,Kabupaten Fak Fak,kabupaten,Papua Barat
+92.06,Kabupaten Teluk Bintuni,kabupaten,Papua Barat
+92.07,Kabupaten Teluk Wondama,kabupaten,Papua Barat
+92.08,Kabupaten Kaimana,kabupaten,Papua Barat
+92.11,Kabupaten Manokwari Selatan,kabupaten,Papua Barat
+92.12,Kabupaten Pegunungan Arfak,kabupaten,Papua Barat
+96.01,Kabupaten Sorong,kabupaten,Papua Barat Daya
+96.02,Kabupaten Sorong Selatan,kabupaten,Papua Barat Daya
+96.03,Kabupaten Raja Ampat,kabupaten,Papua Barat Daya
+96.04,Kabupaten Tambrauw,kabupaten,Papua Barat Daya
+96.05,Kabupaten Maybrat,kabupaten,Papua Barat Daya
+96.71,Kota Sorong,kota,Papua Barat Daya
+91.03,Kabupaten Jayapura,kabupaten,Papua
+91.05,Kabupaten Kepulauan Yapen,kabupaten,Papua
+91.06,Kabupaten Biak Numfor,kabupaten,Papua
+91.10,Kabupaten Sarmi,kabupaten,Papua
+91.11,Kabupaten Keerom,kabupaten,Papua
+91.15,Kabupaten Waropen,kabupaten,Papua
+91.19,Kabupaten Supiori,kabupaten,Papua
+91.20,Kabupaten Mamberamo Raya,kabupaten,Papua
+91.71,Kota Jayapura,kota,Papua
+93.01,Kabupaten Merauke,kabupaten,Papua Selatan
+93.02,Kabupaten Boven Digoel,kabupaten,Papua Selatan
+93.03,Kabupaten Mappi,kabupaten,Papua Selatan
+93.04,Kabupaten Asmat,kabupaten,Papua Selatan
+94.01,Kabupaten Nabire,kabupaten,Papua Tengah
+94.02,Kabupaten Puncak Jaya,kabupaten,Papua Tengah
+94.03,Kabupaten Paniai,kabupaten,Papua Tengah
+94.04,Kabupaten Mimika,kabupaten,Papua Tengah
+94.05,Kabupaten Puncak,kabupaten,Papua Tengah
+94.06,Kabupaten Dogiyai,kabupaten,Papua Tengah
+94.07,Kabupaten Intan Jaya,kabupaten,Papua Tengah
+94.08,Kabupaten Deiyai,kabupaten,Papua Tengah
+95.01,Kabupaten Jayawijaya,kabupaten,Papua Pegunungan
+95.02,Kabupaten Pegunungan Bintang,kabupaten,Papua Pegunungan
+95.03,Kabupaten Yahukimo,kabupaten,Papua Pegunungan
+95.04,Kabupaten Tolikara,kabupaten,Papua Pegunungan
+95.05,Kabupaten Mamberamo Tengah,kabupaten,Papua Pegunungan
+95.06,Kabupaten Yalimo,kabupaten,Papua Pegunungan
+95.07,Kabupaten Lanny Jaya,kabupaten,Papua Pegunungan
+95.08,Kabupaten Nduga,kabupaten,Papua Pegunungan

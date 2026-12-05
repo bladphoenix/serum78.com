@@ -1,0 +1,56 @@
+{
+  "slug": "penggerek-biji-durian",
+  "nama": "Penggerek biji durian",
+  "nama_lain": ["ulat biji durian", "durian seed borer"],
+  "nama_ilmiah": "Mudaria spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Noctuidae",
+  "tanaman_inang": ["durian"],
+  "inang_lain": "Terutama durian (_Durio_ spp.). Larva genus _Mudaria_ menggerek buah atau polong tumbuhan kerabat durian (dulu suku Bombacaceae dan Sterculiaceae); _M. cornifrons_, misalnya, juga tercatat pada buah kapuk randu dan randu alas.",
+  "bagian_diserang": ["biji", "daging buah", "buah"],
+  "fase_rentan": "Buah muda sampai menjelang panen.",
+  "ringkas": "Ulat ngengat yang hidup di dalam buah dan memakan biji durian; buah tampak utuh dari luar, tetapi biji dan daging di sekitarnya rusak dan kotor.",
+  "gejala": [
+    "Dari luar buah sering tampak normal; kerusakan baru terlihat saat buah dibelah.",
+    "Biji berlubang atau habis dimakan dan berisi kotoran ulat; daging buah di sekitar biji rusak dan berubah warna.",
+    "Pada kulit buah dapat terlihat lubang kecil tempat ulat keluar.",
+    "Buah terserang turun mutunya dan ditolak pasar, terutama pasar ekspor yang memberlakukan karantina."
+  ],
+  "tanda": "Ulat di dalam biji atau daging buah; ngengat dewasa jarang terlihat karena aktif pada malam hari.",
+  "bioekologi": "Ngengat meletakkan telur pada buah durian; ulat yang menetas menggerek masuk menembus kulit dan daging buah menuju biji, lalu ulat tua keluar dari buah untuk berkepompong di tanah (pada _M. cornifrons_ di dalam kokon tanah berlapis sutra). Pada _Mudaria magniplaga_ di Mindanao, Filipina, satu siklus hidup berlangsung 43–56 hari (stadium larva 23–30 hari dan pupa 10–12 hari), sedangkan ngengat hidup 9–12 hari; di sana jenis ini adalah hama utama durian. Genus _Mudaria_ beranggotakan sekitar 20 spesies; beberapa di antaranya tercatat sebagai penggerek biji durian di Asia Tenggara, antara lain _M. magniplaga_ dan _M. luteileprosa_, sedangkan _M. cornifrons_ juga tercatat pada buah durian. Karena ulat tersembunyi di dalam buah, kerusakan sering baru diketahui saat buah dibuka.",
+  "faktor_pemicu": [
+    "Buah terserang dan buah rontok yang dibiarkan di kebun",
+    "Masa berbuah yang panjang dan tidak serempak sehingga buah tersedia lama",
+    "Buah tidak dibungkus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Kumpulkan dan musnahkan buah rontok dan buah terserang agar ulat di dalamnya tidak sempat menjadi ngengat.",
+      "Bungkus buah muda (kantong jaring, kain, atau plastik berlubang) setelah penjarangan buah.",
+      "Pantau sejak buah muda dengan membelah contoh buah rontok untuk mengetahui keberadaan ulat.",
+      "Bersihkan gulma dan serasah di bawah tajuk agar pengamatan dan sanitasi mudah."
+    ],
+    "mekanis_fisik": [
+      "Pasang lampu perangkap di kebun untuk memantau ngengat.",
+      "Sortir buah saat panen; pisahkan buah berlubang."
+    ],
+    "kimia": {
+      "catatan": "Ulat terlindung di dalam buah sehingga insektisida sulit menjangkaunya. Bila diperlukan, gunakan insektisida terdaftar untuk penggerek buah durian pada fase buah muda, ikuti dosis label, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting durian"],
+  "sebaran": "Asia Tenggara tempat durian dibudidayakan, termasuk Malaysia, Thailand, Filipina, dan Indonesia. Genus _Mudaria_ tersebar dari India sampai Fiji dan paling beragam di Paparan Sunda (Semenanjung Malaya, Sumatra, Kalimantan, Jawa).",
+  "terkait": ["penggerek-buah-durian"],
+  "halaman_terkait": ["/hortikultura/durian/"],
+  "catatan": "Penggerek biji sering tertukar dengan penggerek buah (_Conogethes punctiferalis_). Penggerek buah merusak kulit buah dan meninggalkan kotoran di sela duri, sedangkan penggerek biji merusak biji di bagian dalam sehingga buah sering tampak utuh dari luar.",
+  "sumber": [
+    { "judul": "Survey and life history of major insect pests attacking durian (Durio zibethinus Murr) in Lanao Del Sur (Sabado & Mamasalagat)", "penerbit": "The Philippine Entomologist 26(2): 189–190", "tahun": 2012, "url": "https://www.ukdr.uplb.edu.ph/journal-articles/5100", "catatan": "Siklus hidup Mudaria magniplaga 43–56 hari; hama utama durian di lokasi survei" },
+    { "judul": "Durio: A Bibliographic Review (Brown)", "penerbit": "IPGRI, New Delhi", "tahun": 1997, "catatan": "Mudaria luteileprosa dan M. magniplaga sebagai penggerek biji durian" },
+    { "judul": "New species of genus Mudaria Moore, 1893 and the first record of Mudaria cornifrons Moore, 1893 from Thailand (Lepidoptera, Noctuidae, Noctuinae) (Pellinen, Mutanen & Sihvonen)", "penerbit": "Zootaxa 4500(2)", "tahun": 2018, "url": "https://doi.org/10.11646/zootaxa.4500.2.10", "catatan": "Sekitar 20 spesies, paling beragam di Paparan Sunda; larva menggerek buah Bombacaceae dan Sterculiaceae; M. cornifrons pada durian, kapuk, dan randu alas" }
+  ],
+  "diperbarui": "2026-11-19"
+}

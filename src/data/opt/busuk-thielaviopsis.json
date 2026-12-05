@@ -1,0 +1,70 @@
+{
+  "slug": "busuk-thielaviopsis",
+  "nama": "Busuk _Thielaviopsis_",
+  "nama_lain": ["busuk hitam nanas", "busuk ujung lancip salak", "penyakit nanas pada tebu", "black rot", "pineapple disease"],
+  "nama_ilmiah": "Thielaviopsis paradoxa",
+  "penulis_takson": "(De Seynes) Höhn., 1904",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Ceratocystidaceae",
+  "tanaman_inang": ["nanas", "salak", "tebu"],
+  "inang_lain": "Palem lain seperti kurma dan berbagai tanaman monokotil; jamur ini juga hidup sebagai saprofit pada sisa tanaman.",
+  "bagian_diserang": ["buah", "tangkai buah", "pangkal bibit nanas", "bibit bagal tebu"],
+  "fase_rentan": "Saat panen, penyimpanan, dan pengangkutan buah nanas dan salak; pada bibit nanas dan bagal tebu, sejak dipotong sampai bertunas.",
+  "ringkas": "Jamur parasit luka penyebab busuk lunak menghitam pada buah nanas dan salak setelah panen, busuk pangkal bibit nanas, dan penyakit nanas pada bagal tebu. Kuncinya panen hati-hati dan sanitasi.",
+  "gejala": [
+    "Nanas: buah busuk lunak dan berair mulai dari bekas potongan tangkai atau luka; daging buah menjadi gelap lalu menghitam.",
+    "Bibit nanas (anakan atau mahkota) yang baru dipotong dapat busuk menghitam dari pangkalnya sehingga gagal tumbuh.",
+    "Salak: buah busuk mulai dari ujung yang lancip atau dari bekas luka; daging buah melunak dan berubah gelap, dan pada kulit tumbuh jamur yang lama-kelamaan menghitam (busuk ujung lancip).",
+    "Tebu: bagal (potongan bibit) busuk dari ujung potongannya; jaringan di dalamnya mula-mula kemerahan lalu menghitam dan berbau seperti buah nanas, sehingga mata tunas gagal tumbuh dan juring banyak yang kosong.",
+    "Kerusakan buah berlanjut selama penyimpanan dan pengangkutan. Pada rantai pasok salak di Sleman, busuk ujung lancip menjadi kerusakan terbesar, dengan total susut pascapanen 22,89% di jalur pasar tradisional (Jamaludin dkk., 2018)."
+  ],
+  "tanda": "Miselium mula-mula putih keabu-abuan, lalu menghitam karena terbentuk banyak spora berdinding tebal berwarna gelap (klamidospora) di permukaan luka atau bekas potongan.",
+  "bioekologi": "_Thielaviopsis paradoxa_ adalah jamur parasit luka. Jamur membentuk dua macam spora: endokonidia yang tidak berwarna dan klamidospora cokelat gelap berdinding tebal yang mampu bertahan lama di tanah dan sisa tanaman. Spora terbawa angin, percikan air, serangga, tangan, wadah, dan alat panen, lalu masuk melalui luka segar, misalnya bekas potongan tangkai buah, memar saat panen dan pengangkutan, atau ujung potongan bagal tebu. Buah yang dipanen saat hujan, memar, dan disimpan pada suhu ruang yang lembap paling cepat busuk; dalam penelitian, salak pondoh tanpa perlakuan sudah bergejala pada hari ke-2 penyimpanan (Mutirani dkk., 2023). Di antara jamur yang diisolasi dari busuk ujung lancip salak di Sleman, _T. paradoxa_ paling banyak ditemukan (58,4% isolat) (Jamaludin dkk., 2018). Pada tebu, bagal yang lambat bertunas karena tanah terlalu basah atau terlalu kering memberi waktu lebih lama bagi jamur untuk merusak jaringan.",
+  "faktor_pemicu": [
+    "Luka dan memar saat panen, sortasi, dan pengangkutan",
+    "Panen saat hujan atau saat buah basah",
+    "Wadah, alat panen, dan tempat penyimpanan yang tercemar buah busuk",
+    "Penyimpanan pada suhu ruang yang lembap dan pengangkutan yang lama",
+    "Bibit nanas dan bagal tebu yang langsung ditanam tanpa dikering-anginkan atau diberi perlakuan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Panen dengan hati-hati: potong tangkai dengan pisau tajam yang bersih, jangan membanting atau melempar buah, dan hindari panen saat hujan.",
+      "Sortasi buah: pisahkan buah yang memar atau luka, dan jangan mencampur buah busuk dengan buah sehat dalam satu wadah.",
+      "Bersihkan wadah, keranjang, dan gudang secara rutin; buang dan musnahkan buah busuk jauh dari kebun dan tempat pengemasan.",
+      "Percepat penanganan pascapanen dan simpan buah di tempat yang sejuk dengan ventilasi baik.",
+      "Salak: pangkas pelepah tua agar kebun tidak terlalu lembap, buang buah busuk di pohon, dan panen tepat waktu.",
+      "Nanas: kering-anginkan bibit (anakan dan mahkota) beberapa hari sebelum tanam agar bekas potongannya mengering.",
+      "Tebu: gunakan bagal dari kebun bibit yang sehat, tanam saat tanah cukup lembap tetapi tidak becek, dan tutup bagal dengan tanah tipis agar cepat bertunas."
+    ],
+    "hayati": [
+      "_Trichoderma harzianum_ dan _T. longibrachiatum_ yang diisolasi dari rizosfer nanas di Kampar, Riau, menghambat pertumbuhan _T. paradoxa_ dalam uji laboratorium (Elfina & Puspita, 2008); pemanfaatannya di lapang masih perlu dikembangkan."
+    ],
+    "mekanis_fisik": [
+      "Rendam salak dalam air panas 50 °C selama 5 menit. Dalam penelitian pada salak pondoh, perlakuan ini menunda munculnya busuk buah sampai hari ke-10 penyimpanan, sedangkan buah tanpa perlakuan sudah bergejala pada hari ke-2 (Mutirani dkk., 2023).",
+      "Lapisi buah salak dengan kitosan; dalam penelitian, pelapisan kitosan mempertahankan mutu dan menekan kerusakan daging buah salak pondoh sampai 12 hari penyimpanan pada suhu ruang (Dharmaputra dkk., 2021).",
+      "Musnahkan bibit nanas dan bagal tebu yang pangkal atau ujungnya busuk; jangan dipakai untuk menyulam."
+    ],
+    "kimia": {
+      "catatan": "Di banyak negara, bekas potongan tangkai buah nanas, bibit nanas, dan bagal tebu dicelup fungisida sesaat setelah dipotong untuk mencegah infeksi. Gunakan hanya produk yang terdaftar untuk sasaran dan penggunaan ini (termasuk penanganan pascapanen), ikuti dosis serta batas residu pada label, dan utamakan cara fisik seperti air panas untuk buah yang langsung dikonsumsi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma harzianum_ (jamur antagonis)", "_Trichoderma longibrachiatum_ (jamur antagonis)"],
+  "status": ["OPT penting nanas dan salak (pascapanen)", "OPT penting bibit tebu"],
+  "sebaran": "Jamur kosmopolitan di daerah tropis. Di Indonesia dilaporkan sebagai penyebab utama busuk ujung lancip salak pondoh di Sleman (Yogyakarta) dan diteliti pada nanas di Kampar (Riau); di pertanaman tebu dikenal sebagai penyebab penyakit nanas pada bibit bagal.",
+  "terkait": ["layu-ceratocystis", "penyakit-diplodia", "kutu-putih-nanas", "penggerek-buah-salak", "penggerek-batang-tebu"],
+  "halaman_terkait": ["/hortikultura/nanas/", "/hortikultura/salak/", "/perkebunan/tebu/", "/budidaya/panen-dan-pascapanen/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama fase seksualnya yang lama adalah _Ceratocystis paradoxa_. Kajian taksonomi molekuler membagi kompleks ini menjadi beberapa spesies _Thielaviopsis_, sehingga isolat dari tanaman yang berbeda bisa termasuk spesies yang berbeda. Menurut EPPO, jamur ini juga dikenal sebagai penyebab busuk pangkal kering pada kelapa dan kelapa sawit serta busuk mahkota tandan pisang di negara lain.",
+  "sumber": [
+    { "judul": "Investigasi Penyakit Busuk Ujung Lancip Buah Salak pada Rantai Pasok", "penerbit": "Jamaludin, L.P.E. Nugroho & E. Darmawati — Jurnal Keteknikan Pertanian 6(3)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1586870" },
+    { "judul": "Perlakuan Air Panas untuk Pengendalian Penyakit Busuk Buah Salak selama Penyimpanan", "penerbit": "A. Mutirani, Giyanto & E.T. Tondok — Jurnal Keteknikan Pertanian 11(2)", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3789864" },
+    { "judul": "Use of Calcium Chloride and Chitosan to Control Thielaviopsis paradoxa in Salak Pondoh Fruit during Storage", "penerbit": "O.S. Dharmaputra, R. Hasbullah & J. Fransiscus — Jurnal Fitopatologi Indonesia 17(4)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2537984" },
+    { "judul": "Identifikasi Jamur pada Rizofir Tanaman Nenas (Ananas comosus L.) dan Uji Indikasi Antagonisnya terhadap Patogen Thielaviopsis paradoxa di Desa Rimbo Panjang Kecamatan Tambang Kabupaten Kampar", "penerbit": "Y. Elfina S. & F. Puspita — Jurnal Sagu 7(1), Universitas Riau", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2632239" },
+    { "judul": "Thielaviopsis paradoxa (CERAPA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CERAPA", "catatan": "Sinonim dan nama umum: black rot of pineapple, pineapple disease of sugarcane, basal dry rot of coconut and oil palm, crown rot of banana" }
+  ],
+  "diperbarui": "2026-11-19"
+}

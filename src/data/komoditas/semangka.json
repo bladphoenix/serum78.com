@@ -1,0 +1,77 @@
+{
+  "slug": "semangka",
+  "nama": "Semangka",
+  "nama_latin": "Citrullus lanatus (Thunb.) Matsum. & Nakai",
+  "famili": "Cucurbitaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/semangka/",
+  "ringkas": "Buah semusim merambat yang ditanam di bedengan bermulsa plastik pada musim kemarau berpengairan; dipanen sekitar 2–3 bulan setelah tanam.",
+  "umur_panen": { "min": 60, "max": 85, "satuan": "hari", "keterangan": "setelah tanam (HST); buah matang ±35–45 hari setelah penyerbukan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 600],
+    "suhu_c": [25, 30],
+    "ph": [6.0, 7.0],
+    "penyinaran": "Penuh sepanjang hari",
+    "drainase": "Baik; bedengan tinggi dan parit agar tanah tidak tergenang",
+    "tanah_cocok": ["aluvial", "regosol", "latosol", "grumusol"],
+    "catatan": "Paling baik ditanam pada musim kemarau dengan pengairan teratur. Hujan saat berbunga dan berbuah menggagalkan penyerbukan, memicu penyakit daun, dan membuat buah pecah atau kurang manis. Tanah lempung berpasir yang gembur paling sesuai. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "bedeng-300x60", "nama": "Bedengan 1 baris: 300 × 60 cm", "tipe": "persegi", "jarak_cm": [300, 60], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Bedengan bermulsa selebar ±1 m ditambah jalur rambat ±2 m; jarak antarpusat bedengan 3 m" },
+    { "id": "bedeng-250x80", "nama": "Bedengan 1 baris: 250 × 80 cm", "tipe": "persegi", "jarak_cm": [250, 80], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Varietas berbuah besar atau cabang dibiarkan lebih banyak" },
+    { "id": "bedeng-200x60", "nama": "Semangka mini: 200 × 60 cm", "tipe": "persegi", "jarak_cm": [200, 60], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Varietas buah kecil dengan rambatan diarahkan" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "sulam_persen": 10,
+    "persemaian": "Benih direndam beberapa jam, diperam sampai berkecambah, lalu disemai satu per lubang di tray atau polibag kecil. Bibit dipindah ke bedengan pada umur ±10–14 hari setelah semai dengan 2–3 daun.",
+    "keterangan": "Satu bibit per lubang tanam. Semangka tanpa biji (triploid) wajib ditemani tanaman semangka berbiji sebagai penyerbuk, umumnya satu penyerbuk untuk 3–5 tanaman tanpa biji; benih triploid perlu suhu perkecambahan lebih hangat."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kisaran anjuran umum semangka bermulsa plastik dari pustaka budidaya semangka — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [200, 300], "satuan": "kg/ha", "waktu": "Pupuk dasar 7 hari sebelum tanam, di bawah mulsa" },
+      { "pupuk": "sp-36", "dosis": [200, 300], "satuan": "kg/ha", "waktu": "Pupuk dasar 7 hari sebelum tanam, di bawah mulsa" },
+      { "pupuk": "kcl", "dosis": [150, 250], "satuan": "kg/ha", "waktu": "Separuh pupuk dasar, separuh saat pembesaran buah (35–40 HST)" },
+      { "pupuk": "npk-16-16-16", "dosis": [250, 400], "satuan": "kg/ha", "waktu": "Susulan 3 kali (14, 28, 42 HST), ditugal 10–15 cm dari tanaman lewat lubang mulsa" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Saat pembuatan bedengan, 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; ditabur saat pengolahan tanah 2–4 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "14 hari sebelum tanam", "rincian": "Dolomit (bila perlu) dan pupuk kandang dicampur dengan tanah bedengan." },
+      { "waktu": "7 hari sebelum tanam", "rincian": "ZA, SP-36, dan separuh KCl dimasukkan ke alur di tengah bedengan, ditutup tanah, disiram, lalu bedengan ditutup mulsa plastik hitam perak." },
+      { "waktu": "14 HST", "rincian": "Susulan I: 1/3 NPK 16-16-16 ditugal 10–15 cm dari tanaman." },
+      { "waktu": "28 HST", "rincian": "Susulan II: 1/3 NPK 16-16-16." },
+      { "waktu": "35–42 HST", "rincian": "Susulan III saat pembesaran buah: sisa NPK + sisa KCl; jaga pengairan teratur." }
+    ],
+    "keterangan": "Pada tanah berpasir, susulan dibagi lebih sering dengan takaran lebih kecil atau diberikan lewat irigasi tetes. Pengairan dikurangi 7–10 hari menjelang panen agar buah lebih manis dan tidak pecah."
+  },
+  "air": {
+    "kebutuhan": "Pengairan teratur dengan leb di parit, kocor, atau irigasi tetes; tanah lembap tetapi tidak becek.",
+    "kritis": "Pembungaan sampai pembesaran buah; pengairan tidak teratur membuat buah pecah dan bentuknya cacat."
+  },
+  "hasil": { "potensi": [20, 35], "satuan": "t/ha", "bentuk": "buah segar", "rata_nasional": { "nilai": 12.97, "satuan": "t/ha", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 408.115 ton dari 31.458 ha luas panen" } },
+  "opt_utama": {
+    "hama": ["Lalat buah (Zeugodacus cucurbitae)", "Kutu daun (Aphis gossypii)", "Thrips (Thrips palmi)", "Kutu kebul (Bemisia tabaci)", "Oteng-oteng atau kumbang daun (Aulacophora spp.)"],
+    "penyakit": ["Layu Fusarium (Fusarium oxysporum f.sp. niveum)", "Antraknosa (Colletotrichum orbiculare)", "Busuk batang berblendok (Didymella bryoniae)", "Embun bulu (Pseudoperonospora cubensis)", "Virus mosaik"]
+  },
+  "varietas": [
+    { "nama": "Hibrida berbiji daging merah", "keterangan": "Tipe paling umum; buah bulat atau lonjong" },
+    { "nama": "Hibrida daging kuning", "keterangan": "Pasar khusus dengan harga lebih tinggi" },
+    { "nama": "Tanpa biji (triploid)", "keterangan": "Harga tinggi; perlu tanaman penyerbuk berbiji dan perkecambahan yang hati-hati" },
+    { "nama": "Semangka mini", "keterangan": "Buah 1–3 kg untuk pasar modern" },
+    { "nama": "Sugar Baby, Crimson Sweet", "keterangan": "Varietas bersari bebas lama yang masih dipakai sebagai pembanding" }
+  ],
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.1–3.3 (luas panen, produksi, dan produktivitas semangka)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Bertanam Semangka (Kalie, M.B.)", "penerbit": "Penebar Swadaya" },
+    { "judul": "Plant Resources of South-East Asia No. 8: Vegetables (Siemonsma, J.S. & Kasem Piluek, ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1993 }
+  ]
+}

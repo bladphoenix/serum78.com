@@ -1,0 +1,46 @@
+# Aplikasi pendataan serum78.com (Node, node:sqlite, tanpa dependensi npm).
+# Pasang: /etc/systemd/system/serum78-app.service → systemctl daemon-reload && systemctl enable --now serum78-app
+# Log: journalctl -u serum78-app -f
+[Unit]
+Description=Serum78 - aplikasi pendataan pertanian (Node)
+After=network.target
+
+[Service]
+Type=simple
+User=serum78
+Group=serum78
+WorkingDirectory=/var/www/serum78.com
+Environment=NODE_ENV=production
+Environment=PORT=3078
+Environment=BASE_URL=https://serum78.com
+Environment=DB_PATH=/var/www/serum78.com/storage/serum78.db
+ExecStart=/usr/bin/node --no-warnings=ExperimentalWarning /var/www/serum78.com/app/server.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+
+# Pengerasan: hanya boleh menulis ke storage/.
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/www/serum78.com/storage
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictNamespaces=true
+LockPersonality=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+UMask=0077
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

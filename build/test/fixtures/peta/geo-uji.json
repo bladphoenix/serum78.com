@@ -1,0 +1,12 @@
+{
+ "catatan": "FIXTURE UJI — geometri rekaan 3 provinsi untuk svgPeta (escape, ambang huruf, arsir, peta lokasi).",
+ "atribusi": "Atribusi <uji> & \"kutip\"",
+ "lebar": 400,
+ "tinggi": 200,
+ "provinsi": [
+  { "slug": "besar", "nama": "Besar <b>\"&'", "d": "M10 10h60v40h-60z", "bbox": [10, 10, 70, 50], "titik_label": [40, 30] },
+  { "slug": "kecil", "nama": "Kecil", "d": "M80 10h20v10h-20z", "bbox": [80, 10, 100, 20], "titik_label": [90, 15] },
+  { "slug": "kosong", "nama": "Kosong", "d": "M110 10h50v50h-50zM120 20h10v10h-10z", "bbox": [110, 10, 160, 60], "titik_label": [135, 35] },
+  { "slug": "jauh", "nama": "Jauh", "d": "M360 150h30v40h-30z", "bbox": [360, 150, 390, 190], "titik_label": [375, 170] }
+ ]
+}

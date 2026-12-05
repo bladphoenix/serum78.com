@@ -1,0 +1,63 @@
+{
+  "slug": "kanker-batang-buah-naga",
+  "nama": "Kanker batang buah naga",
+  "nama_lain": ["cacar batang buah naga", "stem canker pitaya"],
+  "nama_ilmiah": "Neoscytalidium dimidiatum",
+  "penulis_takson": "(Penz.) Crous & Slippers, 2006",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Botryosphaeriaceae",
+  "tanaman_inang": ["buah-naga"],
+  "bagian_diserang": ["batang (sulur)", "buah"],
+  "fase_rentan": "Sulur muda dan buah yang sedang berkembang, terutama pada musim hujan.",
+  "ringkas": "Penyakit jamur utama pada buah naga: bintik kecil pada sulur berkembang menjadi bercak cokelat-oranye bergabus yang menghitam; sulur berlubang dan buah ikut bercak. Menyebar lewat udara dan setek.",
+  "gejala": [
+    "Bintik kecil keputihan atau cokelat dengan lingkaran kuning (halo) muncul pada sulur, lalu melebar dan berubah cokelat sampai cokelat tua.",
+    "Bercak menjadi timbul, kasar, dan bergabus berwarna oranye kecokelatan; pada tahap lanjut menghitam dan dipenuhi bintik-bintik hitam kecil.",
+    "Bercak-bercak menyatu, jaringan di dalamnya mengering dan rontok sehingga sulur berlubang lalu membusuk.",
+    "Buah juga dapat terinfeksi dengan bercak serupa sehingga tidak laku dijual.",
+    "Di kebun, tanaman sakit mula-mula tersebar acak lalu membentuk kelompok-kelompok serangan."
+  ],
+  "tanda": "Bintik hitam kecil (piknidium) dan massa spora gelap pada bercak tua; di bawah mikroskop tampak spora berantai (artrokonidia).",
+  "bioekologi": "_Neoscytalidium dimidiatum_ adalah jamur yang sporanya tersebar terutama melalui udara dan percikan air hujan; penyebaran jarak jauh juga terjadi melalui setek atau bibit yang sudah terinfeksi (Sukmana dkk., 2025). Di Banyuwangi, epidemi kanker batang berkaitan dengan curah hujan di atas 98 mm per bulan, suhu sekitar 27 °C, dan kelembapan udara sekitar 78%. Mikroba di permukaan sulur dan di perakaran lebih beragam dan melimpah di kebun yang serangannya ringan daripada di kebun yang serangannya berat, dan kecukupan hara P, Mg, Fe, serta N total di tanah berkaitan dengan serangan yang lebih rendah. Praktik budi daya, seperti pemakaian zat pengatur tumbuh, cara pengendalian, dan pilihan varietas, juga ikut menentukan besarnya serangan.",
+  "faktor_pemicu": [
+    "Musim hujan dengan curah hujan dan kelembapan udara tinggi",
+    "Setek atau bibit dari kebun yang sudah terserang",
+    "Sulur sakit yang dibiarkan di kebun atau dibuang di dekat tanaman",
+    "Alat pangkas yang tidak dibersihkan",
+    "Tanah yang kekurangan hara dan miskin kehidupan mikroba"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek dari tanaman induk yang sehat; jangan mengambil setek dari kebun yang terserang kanker batang.",
+      "Pangkas sulur yang terlalu rapat agar tanaman cepat kering dan sirkulasi udara baik.",
+      "Perbaiki kesuburan tanah dengan pupuk organik dan pupuk berimbang yang mencukupi hara P, Mg, Fe, dan N.",
+      "Pilih varietas yang menurut pengalaman setempat lebih tahan, dan bijak memakai zat pengatur tumbuh."
+    ],
+    "hayati": [
+      "Dua isolat jamur endofit _Trichoderma_ dari buah naga (C6 dan C13; isolat C13 berkerabat dekat dengan _T. hamatum_) menghambat perkembangan kanker batang pada sulur yang dilukai dalam uji semi-in vivo; pemanfaatannya di lapang masih dikembangkan (Nugraha dkk., 2026)."
+    ],
+    "mekanis_fisik": [
+      "Potong bagian sulur yang bergejala sampai jaringan sehat, kumpulkan dalam karung, lalu musnahkan jauh dari kebun.",
+      "Bersihkan alat pangkas dengan alkohol atau larutan pemutih setiap selesai memotong bagian yang sakit.",
+      "Hindari penyiraman dari atas tajuk pada sore hari."
+    ],
+    "kimia": {
+      "catatan": "Bila serangan meluas, semprot fungisida yang terdaftar untuk kanker batang buah naga setelah bagian sakit dipangkas, terutama menjelang dan selama musim hujan. Ikuti dosis label, gilir kelompok cara kerja (FRAC), dan patuhi masa tunggu sebelum panen buah.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ sp. endofit (jamur antagonis)"],
+  "status": ["OPT utama buah naga"],
+  "sebaran": "Ditemukan di sentra buah naga Indonesia, antara lain di Kabupaten Banyuwangi (Jawa Timur), salah satu sentra terbesar.",
+  "terkait": ["penyakit-diplodia", "antraknosa-buah", "busuk-lunak"],
+  "halaman_terkait": ["/hortikultura/buah-naga/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Petani sering menyebutnya cacar batang. Jamur ini sekerabat dengan _Lasiodiplodia theobromae_ penyebab penyakit diplodia (famili Botryosphaeriaceae).",
+  "sumber": [
+    { "judul": "Pattern distribution and epidemic factors of stem canker disease caused by Neoscytalidium dimidiatum on pitahaya in Banyuwangi Regency, East Java, Indonesia", "penerbit": "A.S. Sukmana, E.T. Tondok & S. Wiyono — Jurnal Hama dan Penyakit Tumbuhan Tropika 26(1): 46–58", "tahun": 2025, "url": "https://jhpttropika.fp.unila.ac.id/index.php/jhpttropika/article/view/865" },
+    { "judul": "Endophytic Fungi of Dragon Fruits: Diversity and Its Potential as Biocontrol Agents of Stem Canker Disease Neoscytalidium dimidiatum", "penerbit": "A.V. Nugraha, Giyanto & E.T. Tondok — AGRIVITA Journal of Agricultural Science 48(2)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6339502" }
+  ],
+  "diperbarui": "2026-11-19"
+}

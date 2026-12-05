@@ -1,0 +1,11 @@
+{
+ "judul": "FIXTURE UJI — kombinasi sifat kimia tanah dan status kesuburan (dipotong)",
+ "sumber": [ { "id": "ppt-1995", "judul": "Petunjuk Teknis Evaluasi Kesuburan Tanah", "penerbit": "Pusat Penelitian Tanah", "tahun": 1995 } ],
+ "parameter": [ { "id": "ktk", "kriteria": "ktk", "label": "KTK" } ],
+ "kelas_ringkas": { "Sangat tinggi": "T", "Tinggi": "T", "Sedang": "S", "Rendah": "R", "Sangat rendah": "R" },
+ "ktk_sangat_rendah": "SR",
+ "aturan": [
+  { "no": 1, "ktk": "T", "kb": "T", "syarat": { "min_T": 2, "maks_R": 0 }, "status": "tinggi", "teks": "≥ 2 T tanpa R" },
+  { "no": 30, "ktk": "SR", "kb": "*", "syarat": {}, "status": "sangat-rendah", "teks": "Semua kombinasi" }
+ ]
+}

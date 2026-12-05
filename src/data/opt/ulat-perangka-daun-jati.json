@@ -1,0 +1,63 @@
+{
+  "slug": "ulat-perangka-daun-jati",
+  "nama": "Ulat perangka daun jati",
+  "nama_lain": ["perangka daun jati", "teak skeletonizer", "Eutectona machoeralis", "Eutectona machaeralis", "Pyrausta machaeralis", "Hapalia machaeralis"],
+  "nama_ilmiah": "Paliga machoeralis",
+  "penulis_takson": "(Walker, 1859)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["jati"],
+  "inang_lain": "Selain jati, ulat ini pernah dilaporkan menyerang _Vitex negundo_ (kerabat legundi) di India.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Daun yang baru membuka (umur 1–3 hari) paling disukai ulat maupun ngengat untuk bertelur; kerusakan berat terutama terjadi di persemaian dan tanaman muda.",
+  "ringkas": "Ulat kecil yang memakan jaringan daun jati di antara urat-uratnya sehingga daun tinggal kerangka seperti jala lalu mengering cokelat; paling merugikan di persemaian dan tanaman muda.",
+  "gejala": [
+    "Jaringan hijau daun dimakan dari permukaan bawah sehingga yang tersisa hanya jalinan urat daun seperti jala (gejala perangka).",
+    "Daun yang rusak berubah cokelat, kering seperti kertas, dan mudah sobek; pada serangan luas tajuk tampak cokelat dari kejauhan.",
+    "Di permukaan bawah daun terdapat jalinan benang sutra tipis tempat ulat makan dan berlindung, disertai butiran kotoran kecil.",
+    "Pada bibit dan tanaman muda, banyak daun rusak sekaligus sehingga pertumbuhan terhambat; pohon dewasa jarang mati."
+  ],
+  "tanda": "Ulat kecil berwarna kehijauan hidup di bawah jalinan benang sutra pada permukaan bawah daun. Kepompong dibentuk dalam kokon sutra tipis. Ngengatnya kecil, aktif pada malam hari, dan tertarik pada cahaya lampu.",
+  "bioekologi": "Ngengat betina meletakkan telur pada daun jati yang masih muda, dan ulat yang menetas memakan jaringan daun dari permukaan bawah di bawah jalinan sutra tipis sampai siap berkepompong. Siklus hidupnya singkat sehingga dalam satu musim tumbuh terjadi beberapa generasi yang tumpang-tindih. Ulat dan ngengat sama-sama memilih daun yang baru membuka (umur 1–3 hari), sehingga serangan mengikuti munculnya daun baru. Pengamatan dua tahun di Saharanpur, India utara, menunjukkan populasi mulai naik pada awal Juli (musim hujan), mencapai puncak pada akhir Juli sampai awal Agustus, lalu menurun sampai paling rendah pada akhir November dan tidak ditemukan pada bulan Desember.",
+  "faktor_pemicu": [
+    "Daun muda yang melimpah ketika jati bertunas pada musim hujan",
+    "Persemaian dan tanaman muda yang jarang dipantau",
+    "Insektisida berspektrum luas yang membunuh parasitoid dan predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau persemaian dan tanaman muda secara rutin, terutama saat daun baru tumbuh; periksa permukaan bawah daun untuk menemukan jalinan sutra dan ulat.",
+      "Gunakan bibit sehat dan pelihara tanaman dengan baik agar cepat membentuk daun baru setelah terserang.",
+      "Jaga kebersihan persemaian: kumpulkan daun gugur dan daun rusak yang mungkin berisi kepompong."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami seperti tawon parasitoid, laba-laba, semut, dan burung pemakan serangga; hindari penyemprotan insektisida berspektrum luas di tegakan.",
+      "Di persemaian, insektisida hayati _Bacillus thuringiensis_ dapat dipakai pada ulat yang masih kecil."
+    ],
+    "mekanis_fisik": [
+      "Di persemaian, petik dan musnahkan daun yang terserang beserta ulatnya.",
+      "Lampu perangkap dapat dipakai untuk memantau kedatangan ngengat."
+    ],
+    "kimia": {
+      "catatan": "Di tegakan jarang diperlukan. Bila serangan berat terjadi di persemaian atau tanaman muda, gunakan insektisida yang terdaftar untuk ulat pemakan daun, ikuti dosis dan cara pakai pada label, dan sasar daun muda yang sedang diserang karena ulat dan ngengat terpusat di sana.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Tawon parasitoid ulat dan kepompong", "Laba-laba dan semut predator", "Burung pemakan serangga"],
+  "status": ["OPT penting jati"],
+  "sebaran": "Tercatat di Asia Selatan dan Asia Timur, antara lain India, Sri Lanka, dan Taiwan, serta di Asia Tenggara; di Indonesia dikenal sebagai salah satu hama daun jati.",
+  "terkait": ["ulat-jati", "inger-inger", "penggerek-batang-jati", "oleng-oleng"],
+  "halaman_terkait": ["/kehutanan/jati/", "/kehutanan/pemeliharaan-tegakan/", "/kehutanan/persemaian-dan-pembibitan/", "/budidaya/pengendalian-hama-terpadu/"],
+  "catatan": "Pustaka kehutanan umumnya memakai nama _Eutectona machaeralis_ (ejaan aslinya _machoeralis_); basis data taksonomi GBIF kini menerima nama _Paliga machoeralis_. Gejalanya mudah dibedakan dari serangan ulat jati (_Hyblaea puera_): ulat jati memakan habis helai daun muda, sedangkan ulat perangka menyisakan kerangka urat daun.",
+  "sumber": [
+    { "judul": "Seasonal occurrence of teak skeletonizer Eutectona machaeralis (Walker) (Lepidoptera, Crambidae) on Tectona grandis L. (Lamiaceae) in Saharanpur, Uttar Pradesh, India", "penerbit": "ENTOMON 51(1): 71–76 (Datta, O.)", "tahun": 2026, "url": "https://doi.org/10.33307/entomon.v51i1.1615", "catatan": "Musim naik-turunnya populasi" },
+    { "judul": "Feeding and Ovipositional Preference of Teak Skeletonizer Eutectona machaeralis Walker (Pyralidae: Lepidoptera)", "penerbit": "Indian Journal of Forestry 35(2): 229–230 (Sangeetha, A., Arivudainambi, S.)", "tahun": 2012, "url": "https://doi.org/10.54207/bsmps1000-2012-7545y2", "catatan": "Ulat dan ngengat memilih daun umur 1–3 hari; kerusakan berat di persemaian dan tanaman muda" },
+    { "judul": "First Record of Teak Skeletonizer, Eutectona machaeralis Infesting Vitex negundo in Western Ghats, India", "penerbit": "Proceedings of the Zoological Society 73(2): 198–200 (Khan, S.)", "tahun": 2019, "url": "https://doi.org/10.1007/s12595-019-00315-4" },
+    { "judul": "Paliga machoeralis (Walker, 1859)", "penerbit": "GBIF Backbone Taxonomy", "url": "https://www.gbif.org/species/1881171", "catatan": "Nama yang diterima (juga di Catalogue of Life, Crambidae: Pyraustinae); Eutectona machoeralis berstatus meragukan" },
+    { "judul": "Tectona (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)", "catatan": "Pyrausta machaeralis dan Hyblaea puera sebagai ulat pemakan daun jati" }
+  ],
+  "diperbarui": "2026-11-19"
+}

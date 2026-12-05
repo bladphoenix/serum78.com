@@ -1,0 +1,72 @@
+{
+  "slug": "kutu-putih-ubi-kayu",
+  "nama": "Kutu putih ubi kayu",
+  "nama_lain": ["kutu putih singkong", "cassava mealybug"],
+  "nama_ilmiah": "Phenacoccus manihoti",
+  "penulis_takson": "Matile-Ferrero, 1977",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Pseudococcidae",
+  "tanaman_inang": ["ubi-kayu"],
+  "inang_lain": "Hampir khusus ubi kayu dan kerabatnya dari marga _Manihot_.",
+  "bagian_diserang": ["pucuk", "daun muda", "ruas batang bagian pucuk"],
+  "fase_rentan": "Sepanjang pertumbuhan, terutama pada musim kemarau; pertanaman yang masa pertumbuhan aktifnya jatuh pada puncak kemarau paling parah.",
+  "ringkas": "Kutu putih invasif yang mengisap pucuk ubi kayu sehingga pucuk keriting, ruas memendek (bunchy top), dan daun rontok; meledak pada musim kemarau. Ditemukan di Indonesia sejak 2010.",
+  "gejala": [
+    "Daun pucuk mengeriting dan menggulung, lalu berkumpul rapat seperti roset (bunchy top).",
+    "Ruas batang di bagian pucuk memendek dan bengkok sehingga pertumbuhan terhambat dan setek dari tanaman ini bermutu rendah.",
+    "Daun menguning, layu, dan rontok; pada serangan berat hanya sedikit daun yang tersisa.",
+    "Embun jelaga hitam pada daun di bawah koloni kutu.",
+    "Hasil umbi turun; di Afrika dilaporkan penurunan hasil hingga 84,4% pada pertanaman yang ditanam akhir dan 54,4% pada yang ditanam awal (Nwanze, 1982, dalam Fanani dkk., 2019)."
+  ],
+  "tanda": "Koloni kutu berbentuk lonjong, berwarna merah muda yang tertutup lapisan lilin putih seperti tepung, dengan rumbai lilin pendek di tepi tubuh; berkumpul di pucuk dan permukaan bawah daun muda bersama kantong telur berlilin putih. Semut sering berkerumun di sekitar koloni.",
+  "bioekologi": "Kutu putih ubi kayu berasal dari Amerika Selatan, masuk ke Afrika pada awal 1970-an dan ke Asia (Thailand) pada 2008, lalu pertama kali ditemukan di Indonesia di Bogor pada 2010. Seluruh individunya betina dan berbiak tanpa kawin (partenogenesis), sehingga satu ekor saja cukup untuk memulai ledakan populasi. Kutu mengisap cairan di dekat titik tumbuh sambil menyuntikkan racun yang membuat daun keriting dan pertumbuhan pucuk terhenti. Nimfa dan imago terbawa angin, sedangkan penyebaran jarak jauh terutama melalui setek yang membawa telur atau kutu. Populasi tinggi pada musim kemarau dan menurun tajam pada musim hujan; tanah miskin hara juga memicu peningkatan populasi. Semut yang memakan embun madu melindungi kutu dari musuh alami sehingga kerusakan lebih parah (Fanani dkk., 2019).",
+  "faktor_pemicu": [
+    "Musim kemarau panjang dan curah hujan rendah",
+    "Setek bibit dari pertanaman terserang",
+    "Tanah miskin hara karena kurang dipupuk",
+    "Banyak semut yang menjaga koloni kutu",
+    "Insektisida spektrum luas yang membunuh parasitoid dan predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek dari pertanaman sehat dan periksa setek sebelum ditanam; jangan membawa setek dari daerah terserang ke daerah yang belum terserang.",
+      "Tanam pada awal musim hujan agar tanaman sudah kuat ketika kemarau datang.",
+      "Pupuk berimbang dan beri bahan organik; kesuburan tanah dan air yang cukup juga membantu perkembangan parasitoid.",
+      "Kendalikan sarang semut di sekitar pertanaman yang menjaga koloni kutu.",
+      "Musnahkan sisa tanaman terserang setelah panen."
+    ],
+    "hayati": [
+      "Parasitoid _Anagyrus lopezi_, tawon kecil yang khusus menyerang kutu putih ubi kayu, dilepas di Bogor pada September 2014 dan telah mapan serta menyebar ke Lampung, Jawa, dan Lombok; rata-rata parasitisasi per provinsi berkisar dari 1,5% di Nusa Tenggara Barat sampai 59% di Jawa Timur (Fanani dkk., 2019).",
+      "Lestarikan predator seperti serangga sayap jala hijau (krisopid) _Plesiochrysa ramburi_ dan kumbang _Cryptolaemus montrouzieri_ yang sering ditemukan di pertanaman ubi kayu.",
+      "Di daerah yang belum ada _A. lopezi_, seperti Nusa Tenggara Timur pada survei 2017–2018, pelepasan parasitoid dianjurkan; hindari insektisida spektrum luas agar parasitoid dan predator tetap bekerja."
+    ],
+    "mekanis_fisik": [
+      "Potong pucuk yang terserang lalu musnahkan sedini mungkin, sebelum kutu menyebar.",
+      "Cabut dan musnahkan tanaman yang terserang berat pada awal serangan di daerah serangan baru."
+    ],
+    "kimia": {
+      "catatan": "Insektisida umumnya tidak diperlukan bila parasitoid sudah mapan, dan penyemprotan justru mematikan _A. lopezi_ serta predator. Bila serangan muncul di daerah tanpa parasitoid dan cara lain tidak cukup, gunakan insektisida terdaftar untuk kutu putih pada ubi kayu sesuai label, terbatas pada titik serangan atau untuk perlakuan setek.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Anagyrus lopezi_ (parasitoid)",
+    "_Plesiochrysa ramburi_ (sayap jala hijau, predator)",
+    "_Cryptolaemus montrouzieri_ (kumbang predator kutu putih)"
+  ],
+  "status": ["OPT utama ubi kayu", "invasif"],
+  "sebaran": "Pertama ditemukan di Bogor pada 2010; survei 2017–2018 menemukannya di Lampung, Banten, Jawa Barat, Jawa Tengah, Jawa Timur, Nusa Tenggara Barat, dan Nusa Tenggara Timur, dan dilaporkan juga di Bangka (Fanani dkk., 2019).",
+  "terkait": ["kutu-putih-pepaya", "kutu-putih-nanas", "kutu-putih-bergaris", "tungau-laba-laba"],
+  "halaman_terkait": ["/pangan/ubi-kayu/"],
+  "catatan": "Di pertanaman ubi kayu juga ditemukan kutu putih lain, terutama kutu putih pepaya (_Paracoccus marginatus_), _Ferrisia virgata_, dan _Pseudococcus jackbeardsleyi_. Kutu putih ubi kayu dikenali dari tubuhnya yang merah muda dan rumbai lilinnya yang pendek.",
+  "sumber": [
+    { "judul": "Geographic distribution of the invasive mealybug Phenacoccus manihoti and its introduced parasitoid Anagyrus lopezi in parts of Indonesia (M.Z. Fanani, A. Rauf, N. Maryana, A. Nurmansyah, D. Hindayana)", "penerbit": "Biodiversitas 20(12): 3751–3757", "tahun": 2019, "url": "https://doi.org/10.13057/biodiv/d201238" },
+    { "judul": "Continental-scale suppression of an invasive pest by a host-specific parasitoid underlines both environmental and economic benefits of arthropod biological control (K.A.G. Wyckhuys dkk.)", "penerbit": "PeerJ 6: e5796", "tahun": 2018, "url": "https://doi.org/10.7717/peerj.5796" },
+    { "judul": "Kutu putih singkong, Phenacoccus manihoti Matile-Ferrero (Hemiptera: Pseudococcidae): persebaran geografi di Pulau Jawa dan rintisan pengendalian hayati (B. Abdulchalek, A. Rauf, Pudjianto)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 17: 1–8", "tahun": 2017 },
+    { "judul": "Phenacoccus manihoti (PHENMA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHENMA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

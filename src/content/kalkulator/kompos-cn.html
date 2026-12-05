@@ -1,0 +1,97 @@
+<!--meta
+{
+  "title": "Kalkulator C/N Kompos: Takaran Campuran Jerami, Kotoran Ternak, dan Bahan Lain",
+  "summary": "Hitung rasio C/N dan kadar air campuran bahan kompos (basis kering) dari hingga enam bahan, lalu dapatkan saran tambahan bahan agar C/N mendekati 25–30 dan kadar air 50–60%.",
+  "group": "Pupuk & Tanah",
+  "order": 3,
+  "tags": ["rasio C/N", "membuat kompos", "campuran kompos", "jerami", "kotoran sapi", "kotoran ayam", "kadar air kompos"],
+  "updated": "2026-11-19",
+  "related": ["/pupuk/kompos/", "/pupuk/pupuk-kandang/", "/pupuk/bokashi/", "/tanah/bahan-organik-tanah/"],
+  "sources": [
+    { "title": "On-farm composting methods (Misra, Roy & Hiraoka)", "publisher": "FAO", "year": 2003, "url": "https://www.fao.org/4/y5104e/y5104e05.htm", "note": "C:N bahan 25:1–30:1 (20:1–40:1 masih dapat), kadar air 40–65%" },
+    { "title": "Composting Manure and Other Organic Materials, NebGuide G1315 (Wortmann & Shapiro)", "publisher": "University of Nebraska–Lincoln Extension", "year": 2012, "url": "https://extensionpubs.unl.edu/publication/g1315/html/view", "note": "Kondisi pengomposan cepat: C:N 25–30, kadar air 50–60%; sisa sayuran" },
+    { "title": "C/N Ratio (Richard & Trautmann)", "publisher": "Cornell Waste Management Institute", "year": 1996, "url": "https://www.css.cornell.edu/cwmi/compost/calc/cn_ratio.html", "note": "Rumput: N 2,4%, C 45%; daun: N 0,75%, C 50%" },
+    { "title": "Moisture Content (Richard & Trautmann)", "publisher": "Cornell Waste Management Institute", "year": 1996, "url": "https://www.css.cornell.edu/cwmi/compost/calc/moisture_content.html", "note": "Contoh hitungan: kadar air potongan rumput 77%, daun 35%" },
+    { "title": "Compostable Raw Materials, Table 6", "publisher": "Cornell Waste Management Institute", "url": "https://compost.css.cornell.edu/feas.study.tab6.html", "note": "Kotoran sapi perah tanpa alas: KA 88,1%, N 2,14%, C 42,26%" },
+    { "title": "Data on Material Composition, Appendix B (Regan)", "publisher": "Cornell Composting", "year": 1990, "url": "https://compost.css.cornell.edu/feas.study.app.b.html", "note": "Serbuk gergaji: KA 28%, N 0,1%, C:N 500; kotoran unggas dengan alas: KA 60%, N 3,5%; jerami gandum/oat KA 14–15%" },
+    { "title": "Physical, chemical, and rheological properties of rice husks treated by composting process (Wu dkk.)", "publisher": "BioResources 10(1): 227–239", "year": 2015, "url": "https://bioresources.cnr.ncsu.edu/resources/physical-chemical-and-rheological-properties-of-rice-husks-treated-by-composting-process" },
+    { "title": "Effect of Microbial Inoculation on Carbon Preservation during Goat Manure Aerobic Composting (Lu dkk.)", "publisher": "Molecules 26(15): 4441", "year": 2021, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8348721" },
+    { "title": "Aerated Static Pile Composting for Industrial Biowastes: From Engineering to Microbiology (Keng dkk.)", "publisher": "Bioengineering 10(8): 938", "year": 2023, "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10451741/", "note": "Ampas tahu: KA 89%, TOC 56%, TKN 4,1%" },
+    { "title": "Rice straw management (Dobermann & Fairhurst)", "publisher": "Better Crops International 16, Special Supplement, hlm. 7–9", "year": 2002, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-2002-3.pdf", "note": "Tabel 1: N jerami padi 0,5–0,8% bahan kering" },
+    { "title": "Pengaruh Variasi Komposisi Serbuk Gergaji, Kotoran Sapi dan Kotoran Kambing pada Pembuatan Kompos (Natalina, Sulastri & Aisah)", "publisher": "Jurnal Rekayasa, Teknologi, dan Sains 1(2): 94–101, Universitas Malahayati", "year": 2017, "url": "https://ejurnalmalahayati.ac.id/index.php/teknologi/article/download/94-101/854", "note": "Tabel 2 mengutip Isroi (2008): C/N kotoran ternak 10–20, jerami padi 50–70, serbuk gergaji 500, sisa sayuran 11–27" },
+    { "title": "The Humanure Handbook, Tabel 3.2 Carbon/Nitrogen Ratios (Jenkins)", "publisher": "Jenkins Publishing", "note": "Mengutip Rynk (1992) On-Farm Composting Handbook dan Gotaas (1956); C/N kotoran ayam petelur 6–15" }
+  ]
+}
+-->
+<p>Mikroba pengurai memerlukan karbon (C) sebagai sumber energi dan nitrogen (N) untuk tumbuh. Campuran bahan kompos paling cepat matang bila perbandingan C terhadap N sekitar 25–30 dan kadar airnya 50–60%. Kalkulator ini menghitung C/N dan kadar air campuran dari bahan yang Anda punya, lalu menyarankan bahan tambahan bila C/N terlalu tinggi atau terlalu rendah.</p>
+
+<div data-widget="kalkulator" data-kalkulator="kompos-cn">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan tabel bahan di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih bahan pertama, misalnya jerami padi. Kadar air, C-organik, dan N-total terisi dari pustaka; sunting bila punya hasil analisis laboratorium.</li>
+  <li>Isi berat segar setiap bahan dalam kilogram. Tambahkan bahan lain (sampai enam bahan) dengan tombol <em>Tambah bahan</em>.</li>
+  <li>Baca C/N dan kadar air campuran, lalu ikuti saran penyesuaiannya.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Bahan kering (kg) = berat segar × (100 − kadar air) ÷ 100
+C (kg) = bahan kering × C-organik (%) ÷ 100
+N (kg) = bahan kering × N-total (%) ÷ 100
+C/N campuran = Σ C ÷ Σ N
+Kadar air campuran (%) = Σ air ÷ Σ berat segar × 100
+
+Tambahan bahan x agar C/N = R:
+  x (kg segar) = (Σ C − R × Σ N) ÷ (R × Nₓ − Cₓ)
+  dengan Cₓ, Nₓ = kg C dan kg N per kg bahan x segar</div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: <strong>100 kg jerami padi</strong> kering udara + <strong>100 kg kotoran sapi</strong> segar.</p>
+<table>
+  <caption>Rincian campuran contoh</caption>
+  <thead><tr><th scope="col">Bahan</th><th scope="col" class="num">Berat segar</th><th scope="col" class="num">Bahan kering</th><th scope="col" class="num">C</th><th scope="col" class="num">N</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Jerami padi (KA 15%, C 39%, N 0,65%)</th><td class="num">100 kg</td><td class="num">85 kg</td><td class="num">33,15 kg</td><td class="num">0,553 kg</td></tr>
+    <tr><th scope="row">Kotoran sapi (KA 88,1%, C 42,26%, N 2,14%)</th><td class="num">100 kg</td><td class="num">11,9 kg</td><td class="num">5,03 kg</td><td class="num">0,255 kg</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Campuran</th><td class="num">200 kg</td><td class="num">96,9 kg</td><td class="num">38,18 kg</td><td class="num">0,807 kg</td></tr></tfoot>
+</table>
+<div class="formula">C/N campuran = 38,18 ÷ 0,807 = 47,3   → terlalu tinggi (di atas 30)
+Kadar air    = 103,1 kg air ÷ 200 kg × 100 = 51,6%   → sudah dalam 50–60%
+Agar C/N 30–25 perlu tambahan ±50–86 kg kotoran ayam bercampur alas,
+atau ±535–1.346 kg kotoran sapi segar (tanpa alas)</div>
+<p>Contoh ini menunjukkan bahwa kotoran sapi segar sangat basah dan N-nya per kilogram segar rendah, sehingga untuk menurunkan C/N jerami lebih efisien memakai kotoran ayam atau menambah sedikit urea sesuai anjuran pembuatan kompos.</p>
+<table>
+  <caption>Nilai preset bahan (angka khas pustaka, dapat berbeda di lapangan)</caption>
+  <thead><tr><th scope="col">Bahan</th><th scope="col" class="num">Kadar air (%)</th><th scope="col" class="num">C (% kering)</th><th scope="col" class="num">N (% kering)</th><th scope="col" class="num">C/N</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Jerami padi (kering udara)</th><td class="num">15</td><td class="num">39</td><td class="num">0,65</td><td class="num">60</td></tr>
+    <tr><th scope="row">Sekam padi</th><td class="num">9,5</td><td class="num">48,1</td><td class="num">0,78</td><td class="num">61,7</td></tr>
+    <tr><th scope="row">Daun kering</th><td class="num">35</td><td class="num">50</td><td class="num">0,75</td><td class="num">66,7</td></tr>
+    <tr><th scope="row">Rumput segar</th><td class="num">77</td><td class="num">45</td><td class="num">2,4</td><td class="num">18,8</td></tr>
+    <tr><th scope="row">Serbuk gergaji</th><td class="num">28</td><td class="num">50</td><td class="num">0,1</td><td class="num">500</td></tr>
+    <tr><th scope="row">Kotoran sapi segar</th><td class="num">88,1</td><td class="num">42,26</td><td class="num">2,14</td><td class="num">19,7</td></tr>
+    <tr><th scope="row">Kotoran kambing</th><td class="num">62,4</td><td class="num">27,6</td><td class="num">1,86</td><td class="num">14,8</td></tr>
+    <tr><th scope="row">Kotoran ayam bercampur alas</th><td class="num">60</td><td class="num">35</td><td class="num">3,5</td><td class="num">10</td></tr>
+    <tr><th scope="row">Sisa sayuran</th><td class="num">85</td><td class="num">39</td><td class="num">3,25</td><td class="num">12</td></tr>
+    <tr><th scope="row">Ampas tahu</th><td class="num">89</td><td class="num">56</td><td class="num">4,1</td><td class="num">13,7</td></tr>
+  </tbody>
+</table>
+<p class="small">C jerami padi dihitung dari N 0,65% (rentang 0,5–0,8%) dan C/N 60 (rentang 50–70); kadar airnya memakai padanan jerami gandum/oat kering udara (14–15%) karena angka khusus jerami padi belum ditemukan. C kotoran ayam dihitung dari C/N 10 (rentang 6–15). C sisa sayuran dihitung dari N 3,25% (rentang 2,5–4%) dan C/N 12 (rentang 11–13); kadar air 85% adalah batas atas rentang 30–85% untuk sisa sayuran segar. C/N kotoran kambing (14,8) dihitung dari TOC dan TN sumbernya, sebab angka C/N di tabel sumber (5,0) tidak cocok dengan kedua nilai itu. Sumber setiap angka tercantum di daftar rujukan.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Kandungan bahan sangat beragam menurut asal, umur, dan cara penyimpanan. Hasil analisis laboratorium selalu lebih tepat daripada angka pustaka.</li>
+  <li>Kadar air dapat diperiksa dengan uji genggam: bahan terasa lembap seperti spons yang diperas, tetapi air tidak menetes.</li>
+  <li>Kompos yang sudah matang umumnya ber-C/N 10–15 (FAO), berwarna cokelat kehitaman, dan berbau tanah.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/pupuk/kompos/">Cara membuat kompos</a></li>
+  <li><a class="chip" href="/pupuk/pupuk-kandang/">Pupuk kandang</a></li>
+  <li><a class="chip" href="/pupuk/bokashi/">Bokashi</a></li>
+  <li><a class="chip" href="/kalkulator/dosis-pupuk/">Dosis pupuk</a></li>
+</ul>

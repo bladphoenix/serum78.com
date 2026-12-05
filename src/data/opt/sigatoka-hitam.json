@@ -1,0 +1,64 @@
+{
+  "slug": "sigatoka-hitam",
+  "nama": "Sigatoka hitam",
+  "nama_lain": ["bercak daun Sigatoka hitam", "black Sigatoka", "black leaf streak"],
+  "nama_ilmiah": "Pseudocercospora fijiensis",
+  "penulis_takson": "(Morelet) Deighton",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["pisang"],
+  "inang_lain": "Pisang dan kerabatnya (_Musa_ spp.); _Heliconia psittacorum_ dilaporkan sebagai inang alternatif.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Seluruh umur, terutama pada musim hujan; kehilangan daun sebelum dan selama pengisian tandan paling menurunkan hasil.",
+  "ringkas": "Penyakit daun pisang: garis cokelat kemerahan sejajar tulang daun menghitam menjadi bercak, lalu daun mengering. Tandan kecil dan buah matang sebelum waktunya. Termasuk OPTK A2.",
+  "gejala": [
+    "Bintik atau garis kecil cokelat kemerahan sejajar tulang daun, mula-mula paling jelas di permukaan bawah daun.",
+    "Garis memanjang dan menghitam, lalu menjadi bercak lonjong hitam dengan pusat abu-abu dan tepi kuning.",
+    "Bercak-bercak menyatu sehingga sebagian besar helai daun mengering dan mati.",
+    "Daun sehat saat berbuah tinggal sedikit, tandan kecil, dan buah matang sebelum waktunya di kebun atau dalam pengangkutan."
+  ],
+  "tanda": "Pada bercak tua terbentuk titik-titik hitam sangat kecil (badan buah) tempat spora dihasilkan.",
+  "bioekologi": "Jamur menghasilkan dua jenis spora: askospora dari badan buah pada daun yang mati, yang diterbangkan angin jarak jauh, dan konidium yang tersebar oleh percikan air. Spora menginfeksi daun muda melalui stomata, terutama di permukaan bawah daun, bila daun basah dalam waktu lama. Penyakit ini tidak cepat mematikan tanaman, tetapi menurunkan fotosintesis sehingga jumlah dan mutu buah berkurang dan buah matang sebelum waktunya; sebagian besar kultivar pisang yang dimakan rentan dan steril sehingga sulit dimuliakan, dan di perkebunan besar pengendaliannya sangat bergantung pada fungisida (Churchill, 2011). Uji ketahanan kultivar lokal Kalimantan Selatan terhadap bercak Sigatoka (_Mycosphaerella_ sp.) menemukan Awak, Jaranang, Kapas, Mas, dan Paikat rentan; Ambon, Kepok, Mas Bantan, Mauli, dan Talas agak tahan; serta Tarati tahan, dengan gejala muncul 2–8 hari setelah inokulasi (Mariana dkk., 2017).",
+  "faktor_pemicu": [
+    "Musim hujan dan kelembapan tinggi",
+    "Jarak tanam rapat dan kebun tidak terawat",
+    "Daun sakit dan daun mati dibiarkan menggantung di rumpun",
+    "Drainase buruk dan gulma lebat",
+    "Kultivar rentan yang ditanam seragam"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat dan jangan membawa bibit atau daun pisang dari daerah terserang, karena penyakit ini termasuk OPT karantina.",
+      "Atur jarak tanam dan jumlah anakan per rumpun agar kebun tidak terlalu rapat dan lembap.",
+      "Perbaiki drainase, kendalikan gulma, dan pupuk secara berimbang.",
+      "Tanam kultivar yang lebih tahan sesuai anjuran setempat."
+    ],
+    "hayati": [
+      "Jamur endofit dan khamir antagonis dari tanaman pisang sedang diteliti di Indonesia untuk menekan jamur penyebab bercak Sigatoka."
+    ],
+    "mekanis_fisik": [
+      "Pangkas daun atau bagian daun yang bergejala berat secara rutin, terutama pada musim hujan, dan jangan biarkan daun mati menggantung.",
+      "Kumpulkan potongan daun sakit lalu benamkan atau musnahkan agar tidak menjadi sumber spora."
+    ],
+    "kimia": {
+      "catatan": "Di perkebunan pisang, fungisida pelindung dan sistemik disemprotkan bergiliran. Gunakan hanya fungisida yang terdaftar untuk bercak daun pada pisang, ikuti dosis label, dan rotasi kelompok cara kerja (FRAC), karena jamur ini cepat kebal terhadap fungisida sistemik yang dipakai berulang. Di kebun rakyat, utamakan pemangkasan daun dan sanitasi.",
+      "bahan_aktif": ["mankozeb", "propikonazol"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting pisang", "OPTK A2"],
+  "sebaran": "Tercatat dengan sebaran terbatas di Sumatera, Jawa, Kalimantan, Maluku, dan Papua (EPPO); Permentan No. 25 Tahun 2020 mencatat daerah sebarnya di Sumatera Utara. Bercak Sigatoka, termasuk Sigatoka kuning, banyak dijumpai pada pisang rakyat, misalnya di Kalimantan Selatan dan Kalimantan Barat.",
+  "terkait": ["layu-fusarium-pisang", "penyakit-darah-pisang", "kerdil-pisang", "ulat-penggulung-daun-pisang"],
+  "halaman_terkait": ["/hortikultura/pisang/", "/opt/opt-karantina/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Sigatoka kuning (_Pseudocercospora musae_) menimbulkan gejala serupa, tetapi garisnya mula-mula kekuningan dan lebih jelas di permukaan atas daun; kepastian jenisnya memerlukan pemeriksaan laboratorium. Sigatoka hitam tercantum sebagai OPTK A2 dalam Permentan No. 25 Tahun 2020; periksa daftar OPTK terbaru dari Badan Karantina Indonesia.",
+  "sumber": [
+    { "judul": "Mycosphaerella fijiensis, the black leaf streak pathogen of banana: progress towards understanding pathogen biology and detection, disease development, and the challenges of control", "penerbit": "A.C.L. Churchill — Molecular Plant Pathology 12(4): 307–328", "tahun": 2011, "url": "https://doi.org/10.1111/j.1364-3703.2010.00672.x" },
+    { "judul": "Pseudocercospora fijiensis (MYCOFI): distribution", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/MYCOFI/distribution" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 25 Tahun 2020 tentang Jenis Organisme Pengganggu Tumbuhan Karantina", "penerbit": "Kementerian Pertanian", "tahun": 2020, "url": "https://peraturan.bpk.go.id/Details/201266/permentan-no-25-tahun-2020" },
+    { "judul": "Ketahanan Kultivar Pisang Lokal Kalimantan Selatan terhadap Penyakit Bercak Sigatoka (Mycosphaerella sp.)", "penerbit": "Mariana, Rodinah & I.S. Budi — Jurnal Fitopatologi Indonesia 13(2)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314903" },
+    { "judul": "Tingkat Serangan Penyakit Sigatoka pada Pisang Kepok dan Barangan di Kebun Masyarakat", "penerbit": "A. Fitriani, I. Suswanto & Sarbino — Jurnal Sains Pertanian Equator 4(2), Universitas Tanjungpura", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1531480" }
+  ],
+  "diperbarui": "2026-11-19"
+}

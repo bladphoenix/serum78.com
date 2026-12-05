@@ -1,0 +1,41 @@
+{
+  "slug": "magnesium",
+  "nama": "Magnesium",
+  "simbol": "Mg",
+  "kelompok": "makro-sekunder",
+  "ringkas": "Atom pusat molekul klorofil sehingga mutlak untuk fotosintesis; mudah dipindahkan ke daun muda, maka kekurangannya tampak sebagai daun tua menguning di antara tulang daun.",
+  "bentuk_diserap": ["Mg²⁺"],
+  "mobilitas": "Mobil",
+  "lokasi_gejala": "Daun tua, di antara tulang daun",
+  "fungsi": [
+    "Atom pusat molekul klorofil — tanpa Mg tidak ada fotosintesis",
+    "Mengaktifkan enzim dan berperan dalam transfer energi",
+    "Menjaga keseimbangan muatan listrik sel",
+    "Mendukung pembentukan protein dan metabolisme karbohidrat"
+  ],
+  "gejala_kekurangan": [
+    "Daun tua menguning di antara tulang daun, sedangkan tulang daun tetap hijau (klorosis interveinal)",
+    "Pada kekurangan berat seluruh helai pucat, lalu cokelat dan mati",
+    "Daun kecil dan rapuh; ranting lemah dan daun gugur lebih awal",
+    "Bentuk gejala sangat beragam antarjenis tanaman"
+  ],
+  "gejala_kelebihan": [
+    "Mg tanah sangat tinggi dapat menekan serapan K dan memicu kekurangan K"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah masam berpasir yang sangat tercuci dan berkapasitas tukar kation rendah",
+    "Pengapuran hanya dengan kalsit (kaptan) tanpa sumber Mg pada tanah miskin Mg",
+    "Pemupukan K takaran tinggi yang tidak diimbangi Mg; pada kentang di tanah berpasir yang tercuci, pupuk K takaran besar dilaporkan memperparah kekurangan Mg, dan pada kelapa sawit gejala kekurangan Mg juga dapat dipicu ketidakseimbangan Mg dengan kation lain seperti K⁺ dan NH₄⁺",
+    "Tanaman yang terus dipanen tinggi tanpa pengembalian Mg (misalnya kelapa sawit)"
+  ],
+  "sumber_pupuk": ["dolomit", "kieserit"],
+  "kadar_cukup_jaringan": "Kisaran umum 0,1–0,4% bahan kering (FAO 2006); kadar kritis padi 0,15% (seluruh tajuk, fase 1–2 buku); daun ke-17 kelapa sawit menghasilkan optimum 0,25–0,40%",
+  "halaman": "/hara/magnesium/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika magnesium di tanah; Tabel 14 kadar kritis hara tanaman untuk 90% hasil)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Better Crops International 13(1), edisi kelapa sawit: Management of Phosphorus, Potassium and Magnesium in Mature Oil Palm (hlm. 10–15) dan Interpretation and Management of Oil Palm Leaf Analysis Data (hlm. 48–51)", "penerbit": "PPI/PPIC — Rankine, I., Fairhurst, T.H. & Mutert, E.", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (tebu: serapan Mg berlebihan menekan serapan K; kentang: pupuk K takaran besar memperparah kekurangan Mg)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" },
+    { "judul": "Fertilizer use by crop in Indonesia, Bab 3: anjuran pupuk tanaman tahunan (kieserit untuk kelapa sawit dan kelapa hibrida)", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e07.htm" }
+  ]
+}

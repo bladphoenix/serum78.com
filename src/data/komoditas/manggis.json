@@ -1,0 +1,90 @@
+{
+  "slug": "manggis",
+  "nama": "Manggis",
+  "nama_latin": "Garcinia mangostana L.",
+  "famili": "Clusiaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/manggis/",
+  "ringkas": "Pohon buah tropis basah yang tumbuh lambat; bijinya apomiksis sehingga bibit asal biji sama dengan induk, tetapi masa remajanya panjang sebelum berbuah.",
+  "umur_panen": { "min": 6, "max": 10, "satuan": "tahun", "keterangan": "setelah tanam untuk mulai berbuah (bibit asal biji umumnya 8–10 tahun atau lebih; bibit sambung dan perawatan intensif lebih cepat); buah dipetik ±3,5–4 bulan setelah bunga mekar" },
+  "umur_ekonomis_tahun": [30, 50],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 800],
+    "suhu_c": [22, 32],
+    "curah_hujan_mm_th": [1500, 2500],
+    "ph": [5.0, 7.0],
+    "penyinaran": "Bibit dan tanaman muda perlu naungan sebagian; pohon dewasa cahaya penuh",
+    "drainase": "Baik tetapi tanah tetap lembap; tidak tahan genangan maupun kekeringan panjang",
+    "tanah_cocok": ["latosol", "aluvial", "andosol", "podsolik-merah-kuning"],
+    "catatan": "Pembungaan dipicu oleh periode kering singkat setelah musim hujan. Perubahan kelembapan tanah yang tajam saat buah membesar memicu getah kuning dan buah pecah, sehingga pengairan dan mulsa sangat membantu. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-10x10", "nama": "10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum kebun manggis; 100 pohon/ha" },
+    { "id": "persegi-8x8", "nama": "8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Kebun dengan pemangkasan tajuk; 156 pohon/ha" },
+    { "id": "persegi-6x6", "nama": "6 × 6 m (kerapatan tinggi)", "tipe": "persegi", "jarak_m": [6, 6], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Tajuk dijaga kecil dengan pemangkasan; 278 pohon/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Biji dari buah tua yang segar segera disemai karena tidak tahan disimpan. Bibit tumbuh lambat dan dipelihara di persemaian bernaungan sekitar 1–2 tahun. Bibit sambung (sambung pucuk pada batang bawah manggis) dipakai untuk mempercepat berbuah.",
+    "keterangan": "Biji manggis bersifat apomiksis: bibit asal biji sama dengan induknya. Pilih biji dari pohon induk yang produktif dan buahnya bermutu baik; bibit berlabel lebih terjamin."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum untuk pohon menghasilkan. Sebagai pembanding, Buku Lapang Budidaya Manggis (Ditjen Hortikultura) menaikkan NPK 16-16-16 dari 50–100 g per pohon pada umur 1–2 tahun sampai 800–1.000 g pada umur di atas 10 tahun, sedangkan kebun manggis Solok Selatan memberi 2–3 kg NPK Mutiara (16-16-16) per pohon tiap 6 bulan pada umur 10–20 tahun. Rekomendasi menurut status hara tanah (PUTK, Balittanah 2021) ada di tabel alternatif — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "npk-phonska", "dosis": [2, 3], "satuan": "kg/pohon/tahun", "waktu": "Tiga kali: 1/2 setelah panen, 1/4 menjelang berbunga, 1/4 saat pembesaran buah" }
+    ],
+    "alternatif": [
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk tunggal per hektare per tahun: SP-36 250, 200, atau 100 kg bila status P rendah, sedang, atau tinggi; KCl 150, 100, atau 75 kg bila status K rendah, sedang, atau tinggi", "anorganik": [
+        { "pupuk": "urea", "dosis": [300, 300], "satuan": "kg/ha/tahun" },
+        { "pupuk": "sp-36", "dosis": [100, 250], "satuan": "kg/ha/tahun" },
+        { "pupuk": "kcl", "dosis": [75, 150], "satuan": "kg/ha/tahun" }
+      ] },
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk majemuk per hektare per tahun: NPK 15-10-12 600, 500, atau 250 kg ditambah urea 75, 125, atau 200 kg bila status P rendah, sedang, atau tinggi (manggis bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [250, 600], "satuan": "kg/ha/tahun" },
+        { "pupuk": "urea", "dosis": [75, 200], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [30, 50], "satuan": "kg/pohon/tahun", "waktu": "Setelah panen, dibenamkan di bawah tepi tajuk; ditambah mulsa organik" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "kg/pohon/tahun", "syarat": "bila pH tanah < 5,5 atau kalsium rendah; membantu menekan getah kuning" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 60 × 60 × 60 cm diisi tanah atas + 10–20 kg pupuk kandang (+ dolomit bila masam)." },
+      { "waktu": "TBM, tiap 3–4 bulan", "rincian": "NPK menurut umur (lihat tabel di artikel) dibagi 3–4 kali pada musim hujan." },
+      { "waktu": "TM, setelah panen", "rincian": "Pupuk kandang + dolomit + 1/2 NPK, bersamaan dengan pemangkasan ringan." },
+      { "waktu": "TM, menjelang berbunga", "rincian": "1/4 NPK." },
+      { "waktu": "TM, pembesaran buah", "rincian": "1/4 NPK; jaga kelembapan tanah stabil." }
+    ],
+    "keterangan": "Dosis per pohon per tahun untuk pohon menghasilkan umur sekitar 10 tahun ke atas; pohon muda memakai dosis menurut umur. Rekomendasi PUTK ditulis per hektare tanpa menyebut populasi; angka per pohon pada tabel alternatif dihitung pada 100 pohon/ha (10 × 10 m). Akar manggis lemah dan dangkal, jadi pupuk ditabur dangkal dan jangan mencangkul dalam di bawah tajuk."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata sepanjang tahun; tanaman muda disiram pada kemarau. Pohon dewasa perlu periode kering singkat untuk berbunga, lalu air cukup dan stabil saat buah membesar.",
+    "kritis": "Pembesaran buah; perubahan kelembapan tanah yang tajam memicu getah kuning dan buah pecah."
+  },
+  "hasil": { "potensi": [30, 150], "satuan": "kg/pohon/tahun", "bentuk": "buah segar (pohon menghasilkan; makin tua dan besar pohon, makin tinggi hasilnya)", "rata_nasional": { "nilai": 114.62, "satuan": "kg/pohon/tahun", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 397.175 ton dari 3,47 juta pohon menghasilkan" } },
+  "opt_utama": {
+    "hama": ["Thrips dan tungau penyebab burik kulit buah", "Kutu putih", "Penggerek batang dan cabang", "Ulat pemakan daun muda"],
+    "penyakit": ["Getah kuning (gangguan fisiologis)", "Busuk akar dan kanker batang", "Busuk buah", "Bercak daun (Pestalotiopsis sp.)"]
+  },
+  "varietas": [
+    { "nama": "Wanayasa", "keterangan": "Manggis unggul asal Purwakarta" },
+    { "nama": "Puspahiang", "keterangan": "Manggis unggul asal Tasikmalaya" },
+    { "nama": "Kaligesing", "keterangan": "Manggis unggul asal Purworejo" },
+    { "nama": "Saburai", "keterangan": "Manggis unggul asal Lampung" },
+    { "nama": "Ratu Kamang", "keterangan": "Manggis unggul asal Agam, Sumatera Barat" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "SNI 3211:2009 Manggis", "penerbit": "Badan Standardisasi Nasional", "tahun": 2009 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Buku Lapang Budidaya Manggis (Tabel 2: dosis NPK 16-16-16, pupuk kandang, KCl, dan dolomit per pohon menurut kelompok umur)", "penerbit": "Direktorat Buah dan Florikultura, Direktorat Jenderal Hortikultura, Kementerian Pertanian", "url": "https://hortikultura.pertanian.go.id/wp-content/uploads/2024/10/Buku-Lapang-Budidaya-Manggis_watermark.pdf" },
+    { "judul": "Petunjuk Penggunaan Perangkat Uji Tanah Kering (Upland Soil Test Kit) Versi 3.0 — rekomendasi pupuk tanaman manggis menurut status hara P dan K (Widowati, L.R. dkk.)", "penerbit": "Balai Penelitian Tanah, Balitbangtan, Kementerian Pertanian", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/jica/Materials/Chapter%205/5-4%20Panduan%20Penggunaan%20PUTK.pdf" },
+    { "judul": "Success Story Kampung Manggis Solok Selatan (Ismailir) — bahan webinar: pemupukan NPK dan dolomit menurut umur pohon", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/243/Ismailir_Success_Story_Kampung_Manggis_Solok_Selatan.pdf" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.3 dan Tabel 3.51 (produktivitas manggis per pohon, nasional dan provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

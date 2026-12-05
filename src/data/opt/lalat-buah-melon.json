@@ -1,0 +1,63 @@
+{
+  "slug": "lalat-buah-melon",
+  "nama": "Lalat buah melon",
+  "nama_lain": ["lalat buah labu-labuan", "lalat buah mentimun", "melon fly"],
+  "nama_ilmiah": "Zeugodacus cucurbitae",
+  "penulis_takson": "(Coquillett, 1899)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Tephritidae",
+  "tanaman_inang": ["melon", "semangka", "mentimun"],
+  "inang_lain": "Hampir seluruhnya labu-labuan: pare, oyong (gambas), labu kuning, zukini, dan beligu; kadang juga tomat, kacang panjang atau kacang tunggak, dan pepaya.",
+  "bagian_diserang": ["buah muda", "buah"],
+  "fase_rentan": "Buah muda, sejak bunga rontok sampai masa pembesaran buah.",
+  "ringkas": "Lalat buah khas labu-labuan yang bertelur di buah muda melon, semangka, mentimun, dan pare; belatungnya membuat buah bengkok, busuk, dan rontok.",
+  "gejala": [
+    "Titik-titik bekas tusukan pada kulit buah muda, kadang mengeluarkan cairan bening yang mengering.",
+    "Buah muda tumbuh bengkok atau berkerut di sekitar bekas tusukan.",
+    "Daging buah busuk, lembek, berbau, dan berisi belatung; buah akhirnya rontok.",
+    "Pada buah yang lebih tua, bekas tusukan menjadi bercak busuk yang menurunkan mutu."
+  ],
+  "tanda": "Lalat cokelat kemerahan bersayap bening dengan pita cokelat di tepi depan sayap dan bercak gelap di ujung sayap; belatung putih kekuningan di dalam buah.",
+  "bioekologi": "Betina menusukkan telur di bawah kulit buah muda. Telur menetas dalam 1–3 hari dan belatung makan di dalam buah sekitar 4–7 hari (pada 21 °C), lalu keluar dan berkepompong di tanah di bawah tanaman. Imago keluar setelah 1–2 minggu (lebih lama bila cuaca sejuk) dan ditemukan sepanjang tahun. Lalat jantan tertarik pada atraktan cue-lure, bukan metil eugenol, sehingga perangkap metil eugenol untuk lalat buah biasa hampir tidak menangkap lalat ini; cue-lure diduga menarik lalat dari jarak sampai sekitar 1 km. Nama lamanya _Bactrocera cucurbitae_ atau _Dacus cucurbitae_; pada 2015 jenis ini dipindahkan ke genus _Zeugodacus_.",
+  "faktor_pemicu": [
+    "Buah busuk dan buah rontok yang dibiarkan di lahan",
+    "Penanaman labu-labuan bersambung sepanjang tahun",
+    "Pare, oyong, atau labu liar di sekitar lahan sebagai sumber lalat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Kumpulkan dan musnahkan buah terserang dan buah rontok secara rutin.",
+      "Bungkus buah dengan kantong kertas segera setelah bunga rontok, terutama pada pare, mentimun, dan melon skala kecil.",
+      "Putus siklus dengan rotasi tanaman bukan labu-labuan dan tanam serempak satu hamparan.",
+      "Bersihkan labu-labuan liar dan sisa tanaman setelah panen."
+    ],
+    "hayati": [
+      "Lestarikan predator di tanah (semut, kumbang tanah) yang memangsa belatung dan pupa.",
+      "Parasitoid yang diintroduksi di negara lain, misalnya _Psyttalia fletcheri_, umumnya hanya sedikit menekan lalat ini, sehingga sanitasi dan perangkap tetap menjadi andalan."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap berisi atraktan cue-lure untuk memantau dan mengurangi jantan (teknik pemusnahan jantan); letakkan sekitar 2 m di atas tanah dan periksa rutin.",
+      "Perangkap umpan protein untuk menangkap jantan dan betina.",
+      "Benam buah terserang dalam lubang tertutup atau masukkan ke kantong plastik tertutup sebelum dibuang."
+    ],
+    "kimia": {
+      "catatan": "Bila perlu, gunakan semprotan bercak umpan protein yang dicampur insektisida terdaftar untuk lalat buah, bukan penyemprotan seluruh tanaman. Ikuti dosis label dan batas waktu sebelum panen, karena mentimun dan labu-labuan lain dipanen berulang.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Psyttalia fletcheri_ (parasitoid, Braconidae)", "Semut dan kumbang tanah pemangsa larva dan pupa"],
+  "status": ["OPT utama labu-labuan"],
+  "sebaran": "Asia, Afrika, dan kepulauan Pasifik (termasuk Hawaii). Di Indonesia umum di sentra mentimun, melon, semangka, dan pare.",
+  "terkait": ["lalat-buah"],
+  "halaman_terkait": ["/hortikultura/melon/", "/hortikultura/semangka/", "/hortikultura/mentimun/"],
+  "catatan": "Banyak pustaka, termasuk sebagian halaman budidaya, masih memakai nama lama _Bactrocera cucurbitae_; semuanya merujuk ke spesies yang sama.",
+  "sumber": [
+    { "judul": "Zeugodacus cucurbitae (DACUCU), datasheet", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/DACUCU/datasheet", "catatan": "Biologi, inang, deteksi dengan cue-lure, dan pengendalian. Diakses 19 November 2026" },
+    { "judul": "Higher phylogeny of frugivorous flies (Diptera, Tephritidae, Dacini): localised partition conflicts and a novel generic classification (Virgilio, Jordaens, Verwimp, White & De Meyer)", "penerbit": "Molecular Phylogenetics and Evolution 85: 171–179", "tahun": 2015, "url": "https://doi.org/10.1016/j.ympev.2015.01.007", "catatan": "Zeugodacus dinaikkan menjadi genus" },
+    { "judul": "Taksonomi dan Bioekologi Lalat Buah Penting di Indonesia (Diptera: Tephritidae) (Siwi, Hidayat & Suputa)", "penerbit": "BB-Biogen, Bogor, bekerja sama dengan Department of Agriculture, Fisheries and Forestry Australia", "tahun": 2006 }
+  ],
+  "diperbarui": "2026-11-19"
+}

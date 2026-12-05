@@ -1,0 +1,74 @@
+{
+  "slug": "salak",
+  "nama": "Salak",
+  "nama_latin": "Salacca zalacca (Gaertn.) Voss",
+  "famili": "Arecaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/salak/",
+  "ringkas": "Palem berduri tanpa batang tinggi yang tumbuh berumpun di tempat lembap ternaungi; salak pondoh berumah dua sehingga memerlukan tanaman jantan dan penyerbukan bantuan.",
+  "umur_panen": { "min": 2, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam bibit cangkok untuk mulai berbuah; buah dipetik ±5–6 bulan setelah penyerbukan" },
+  "umur_ekonomis_tahun": [15, 20],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 700],
+    "suhu_c": [20, 30],
+    "curah_hujan_mm_th": [1500, 3000],
+    "ph": [4.5, 7.0],
+    "penyinaran": "Naungan sebagian (umumnya 30–50%), terutama pada tanaman muda",
+    "drainase": "Baik tetapi tanah tetap lembap; tidak tahan genangan maupun kekeringan panjang",
+    "tanah_cocok": ["regosol", "andosol", "latosol", "aluvial"],
+    "catatan": "Salak pondoh berkembang baik di tanah vulkanis lereng Merapi (Sleman, Magelang) dan salak Bali di Karangasem. Kemarau panjang tanpa pengairan menggagalkan pembungaan dan membuat buah kecil. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-2x2", "nama": "2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "default": true, "keterangan": "Jarak umum kebun salak pondoh; 2.500 rumpun/ha" },
+    { "id": "persegi-2x2-5", "nama": "2 × 2,5 m", "tipe": "persegi", "jarak_m": [2, 2.5], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Baris lebih lebar untuk lalu lintas pemeliharaan; 2.000 rumpun/ha" },
+    { "id": "persegi-3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Rumpun dipelihara lebih banyak batang atau ditanam di sela tegakan; 1.111 rumpun/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit cangkok",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Bibit cangkok dibuat dari anakan yang masih menempel pada induk: pangkal anakan ditimbun atau dibungkus media lembap sampai berakar, lalu dipotong dan dipelihara di polibag sebelum ditanam.",
+    "keterangan": "Bibit cangkok sama sifatnya dengan induk, termasuk kelaminnya, dan lebih cepat berbuah. Bibit asal biji menghasilkan sekitar separuh tanaman jantan sehingga tidak dianjurkan untuk kebun salak pondoh."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum dari pustaka budidaya salak — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "npk-phonska", "dosis": [0.3, 0.6], "satuan": "kg/rumpun/tahun", "waktu": "Dua kali: awal musim hujan dan akhir musim hujan, ditabur melingkar 30–50 cm dari rumpun" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "kg/rumpun/tahun", "waktu": "Awal musim hujan, ditimbun di sekeliling rumpun bersama pembumbunan" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [0.25, 0.5], "satuan": "kg/lubang", "syarat": "bila pH tanah < 5,0; dicampur tanah lubang 2–4 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 40 × 40 × 40 cm diisi tanah atas + 5–10 kg pupuk kandang (+ dolomit bila sangat masam)." },
+      { "waktu": "TBM, tiap 4 bulan", "rincian": "NPK menurut umur (lihat tabel di artikel) dibagi 3 kali selama musim hujan." },
+      { "waktu": "TM, awal musim hujan", "rincian": "Pupuk kandang + 1/2 NPK, disertai pembumbunan pangkal rumpun." },
+      { "waktu": "TM, akhir musim hujan", "rincian": "1/2 NPK; siapkan pengairan atau mulsa untuk kemarau." }
+    ],
+    "keterangan": "Dosis per rumpun per tahun untuk rumpun menghasilkan umur 3–4 tahun ke atas. Pada tanah berpasir, pemberian NPK dapat dibagi 3–4 kali."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap sepanjang tahun; pada kemarau kebun diairi atau diberi mulsa tebal dari pelepah yang dipangkas.",
+    "kritis": "Pembungaan sampai pembesaran buah."
+  },
+  "hasil": { "potensi": [5, 10], "satuan": "kg/rumpun/tahun", "bentuk": "buah segar (rumpun dewasa terawat)" },
+  "opt_utama": {
+    "hama": ["Kumbang moncong penggerek bunga dan buah", "Tikus, tupai, dan babi hutan", "Kutu sisik", "Ulat pemakan daun"],
+    "penyakit": ["Busuk buah (Ceratocystis paradoxa)", "Bercak daun (Pestalotiopsis sp.)", "Busuk pangkal anakan"]
+  },
+  "varietas": [
+    { "nama": "Salak pondoh (Pondoh Super, Pondoh Hitam, Pondoh Gading)", "keterangan": "Manis tanpa sepat walau belum tua penuh; sentra Sleman" },
+    { "nama": "Salak Nglumut", "keterangan": "Salak unggul asal Magelang; buah besar dan manis" },
+    { "nama": "Salak Bali (termasuk Gula Pasir)", "keterangan": "Berbunga sempurna sehingga dapat menyerbuk sendiri; Gula Pasir sangat manis" },
+    { "nama": "Salak Padangsidimpuan", "keterangan": "Jenis Salacca sumatrana berdaging merah kekuningan, rasa manis-asam" },
+    { "nama": "Salak Condet dan Manonjaya", "keterangan": "Salak lokal Jakarta dan Tasikmalaya" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.72 (produktivitas salak per rumpun menurut provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

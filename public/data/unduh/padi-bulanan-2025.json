@@ -1,0 +1,137 @@
+{
+ "slug": "padi-bulanan-2025",
+ "judul": "Luas panen dan produksi padi per bulan 2024–2025",
+ "deskripsi": "Luas panen dan produksi padi (GKG) Indonesia setiap bulan pada 2025 dan 2024 untuk melihat pola musim panen, puncak panen, dan masa paceklik.",
+ "sumber": {
+  "nama": "Badan Pusat Statistik",
+  "judul": "BRS No. 16/02/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia 2025 (Angka Tetap), 2 Februari 2026",
+  "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-padi-pada-tahun-2025-mencapai-sekitar-11-32-juta-hektare-dengan-produksi-padi-sebanyak-60-21-juta-ton-gabah-kering-giling--gkg-.html",
+  "diakses": "2026-11-19"
+ },
+ "tahun": [
+  2024,
+  2025
+ ],
+ "catatan": "Angka tetap (Tabel 1 dan 3 BRS No. 16/02/Th. XXIX). Subround I (Januari–April) 2025 menyumbang 4.492.620 ha luas panen dan 24.328.376 ton GKG, atau sekitar 40% produksi setahun. Puncak panen 2025 bergeser ke Maret–April, sedangkan pada 2024 puncaknya April.",
+ "kolom": [
+  {
+   "id": "bulan",
+   "label": "Bulan",
+   "tipe": "teks"
+  },
+  {
+   "id": "luas_panen_2025",
+   "label": "Luas panen 2025",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_gkg_2025",
+   "label": "Produksi 2025",
+   "satuan": "ton GKG",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "luas_panen_2024",
+   "label": "Luas panen 2024",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_gkg_2024",
+   "label": "Produksi 2024",
+   "satuan": "ton GKG",
+   "tipe": "angka",
+   "desimal": 0
+  }
+ ],
+ "baris": [
+  {
+   "bulan": "Januari",
+   "luas_panen_2025": 416298,
+   "produksi_gkg_2025": 2195026,
+   "luas_panen_2024": 293507,
+   "produksi_gkg_2024": 1516040
+  },
+  {
+   "bulan": "Februari",
+   "luas_panen_2025": 756823,
+   "produksi_gkg_2025": 3961133,
+   "luas_panen_2024": 462809,
+   "produksi_gkg_2024": 2409080
+  },
+  {
+   "bulan": "Maret",
+   "luas_panen_2025": 1666939,
+   "produksi_gkg_2025": 9082728,
+   "luas_panen_2024": 1106864,
+   "produksi_gkg_2024": 5955667
+  },
+  {
+   "bulan": "April",
+   "luas_panen_2025": 1652560,
+   "produksi_gkg_2025": 9089488,
+   "luas_panen_2024": 1707515,
+   "produksi_gkg_2024": 9340068
+  },
+  {
+   "bulan": "Mei",
+   "luas_panen_2025": 981416,
+   "produksi_gkg_2025": 5091187,
+   "luas_panen_2024": 1260333,
+   "produksi_gkg_2024": 6443243
+  },
+  {
+   "bulan": "Juni",
+   "luas_panen_2025": 786341,
+   "produksi_gkg_2025": 4013065,
+   "luas_panen_2024": 723213,
+   "produksi_gkg_2024": 3636612
+  },
+  {
+   "bulan": "Juli",
+   "luas_panen_2025": 938758,
+   "produksi_gkg_2025": 4802216,
+   "luas_panen_2024": 704778,
+   "produksi_gkg_2024": 3560388
+  },
+  {
+   "bulan": "Agustus",
+   "luas_panen_2025": 1112647,
+   "produksi_gkg_2025": 5625860,
+   "luas_panen_2024": 1019071,
+   "produksi_gkg_2024": 5118895
+  },
+  {
+   "bulan": "September",
+   "luas_panen_2025": 1134431,
+   "produksi_gkg_2025": 5969147,
+   "luas_panen_2024": 1029962,
+   "produksi_gkg_2024": 5488911
+  },
+  {
+   "bulan": "Oktober",
+   "luas_panen_2025": 862190,
+   "produksi_gkg_2025": 4738398,
+   "luas_panen_2024": 825535,
+   "produksi_gkg_2024": 4558485
+  },
+  {
+   "bulan": "November",
+   "luas_panen_2025": 571339,
+   "produksi_gkg_2025": 3195694,
+   "luas_panen_2024": 551719,
+   "produksi_gkg_2024": 3116578
+  },
+  {
+   "bulan": "Desember",
+   "luas_panen_2025": 441244,
+   "produksi_gkg_2025": 2443158,
+   "luas_panen_2024": 360829,
+   "produksi_gkg_2024": 1998759
+  }
+ ]
+}

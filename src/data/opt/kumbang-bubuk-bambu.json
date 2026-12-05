@@ -1,0 +1,62 @@
+{
+  "slug": "kumbang-bubuk-bambu",
+  "nama": "Kumbang bubuk bambu",
+  "nama_lain": ["bubuk bambu", "bubuk rotan", "kumbang bubuk", "bamboo powder post beetle", "bamboo borer"],
+  "nama_ilmiah": "Dinoderus minutus",
+  "penulis_takson": "(Fabricius, 1775)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Bostrichidae",
+  "tanaman_inang": ["bambu"],
+  "inang_lain": "Batang bambu tebangan dari berbagai jenis, antara lain bambu petung (_Dendrocalamus asper_) dan bambu tali (_Gigantochloa apus_), serta rotan kering, bambu lapis, dan kayu lapis (Jasni & Sulastiningsih, 2005; Jasni & Roliadi, 2011).",
+  "bagian_diserang": ["batang (buluh) tebangan", "barang dari bambu"],
+  "fase_rentan": "Buluh yang baru ditebang dan masih kaya pati, selama pengeringan dan penyimpanan; bambu yang tidak diawetkan tetap dapat diserang setelah menjadi barang.",
+  "ringkas": "Kumbang kecil yang melubangi buluh bambu tebangan dan memakan bagian dalamnya yang kaya pati sehingga bambu menjadi bubuk dan rapuh. Hama paling serius bambu yang sudah dipanen.",
+  "gejala": [
+    "Lubang-lubang kecil bulat pada kulit buluh, sering di dekat buku atau di ujung potongan.",
+    "Serbuk halus seperti tepung keluar dari lubang dan menumpuk di bawah bambu yang disimpan.",
+    "Bagian dalam dinding buluh penuh lorong dan berubah menjadi bubuk sehingga bambu kehilangan kekuatan dan mudah patah.",
+    "Barang dari bambu yang tidak diawetkan, seperti perabot, anyaman, dan rangka bangunan, ikut rusak dan terus mengeluarkan serbuk."
+  ],
+  "tanda": "Kumbang dewasa sangat kecil (beberapa milimeter), silindris, cokelat kemerahan sampai cokelat gelap, dengan kepala tersembunyi di bawah perisai dada (pronotum) yang kasar; larva putih melengkung hidup di dalam dinding buluh.",
+  "bioekologi": "Kumbang menggerek masuk ke buluh bambu yang sudah ditebang, membuat lorong, dan meletakkan telur. Larva memakan jaringan dinding buluh yang kaya pati sambil membuat lorong berisi serbuk, lalu menjadi kumbang yang keluar dan menyerang bambu lain. Kandungan pati bambu berubah menurut musim (pada bambu tali 0,24–0,71%) dan paling rendah pada musim kemarau, sehingga di Indonesia bambu tali dianjurkan dipanen pada April–Oktober (PROSEA). PROSEA menyebut _D. minutus_ sebagai penggerek paling khas pada buluh bambu tali yang sudah dipanen, dan bersama _D. brevis_ menimbulkan kerusakan besar pada buluh bambu petung. Kumbang yang sama juga menyerang rotan kering; dari 16 jenis rotan yang diuji, 11 jenis tergolong kurang tahan sehingga perlu diawetkan sebelum dipakai (Jasni & Roliadi, 2011).",
+  "faktor_pemicu": [
+    "Menebang buluh muda atau menebang pada musim hujan, ketika kandungan pati tinggi",
+    "Bambu tebangan tidak diangin-anginkan, direndam, atau diawetkan",
+    "Bambu disimpan lembap, menyentuh tanah, atau berdekatan dengan bambu lama yang sudah terserang",
+    "Barang dari bambu tanpa pengawetan dan tanpa lapisan pelindung"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tebang hanya buluh yang sudah masak; untuk bambu tali, PROSEA menganjurkan buluh berumur 2 tahun atau lebih.",
+      "Tebang pada musim kemarau, saat kandungan pati paling rendah; di Indonesia bambu tali sebaiknya dipanen April–Oktober (PROSEA).",
+      "Keringkan buluh dengan cara tradisional, yaitu menyandarkannya tegak pada pohon besar selama beberapa hari setelah ditebang (PROSEA).",
+      "Rendam buluh di air atau lumpur untuk menurunkan kandungan pati dan gula yang disukai kumbang (PROSEA).",
+      "Simpan bambu di tempat beratap, kering, dan berventilasi, tidak menyentuh tanah, serta jauh dari tumpukan bambu yang sudah terserang."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Pisahkan bambu yang sudah terserang dan bakar, atau rendam dan awetkan ulang, agar kumbang tidak berpindah ke bambu lain.",
+      "Lapisi barang jadi dari bambu dengan pernis atau melamin; PROSEA mencatat cara ini dipakai pada kerajinan dan perabot bambu tali."
+    ],
+    "kimia": {
+      "catatan": "Untuk bangunan dan perabot, awetkan bambu dengan senyawa boron (boraks dan asam borat); di Indonesia metode Boucherie yang dimodifikasi dengan boraks dan boron disebut paling berhasil (PROSEA). Pada industri bambu lapis, insektisida permetrin yang dicampur ke dalam perekat terbukti mencegah serangan (Jasni & Sulastiningsih, 2005). Gunakan bahan pengawet yang terdaftar, ikuti petunjuk pada label, pakai sarung tangan, jangan buang sisa larutan ke sungai, dan jangan pakai bambu yang diawetkan untuk wadah makanan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama bambu pascapanen"],
+  "sebaran": "Tersebar luas di daerah tropis dan menyebar bersama perdagangan bambu dan rotan; terdapat di sentra bambu dan industri rotan di Indonesia.",
+  "terkait": ["kumbang-gudang-pala", "rayap-coptotermes"],
+  "halaman_terkait": ["/kehutanan/bambu/", "/kehutanan/hasil-hutan-bukan-kayu/"],
+  "catatan": "_Dinoderus brevis_ menimbulkan kerusakan yang sama dan dikendalikan dengan cara yang sama. Rayap juga merusak bambu yang menyentuh tanah; bedanya, rayap membuat lorong tanah dan tidak mengeluarkan serbuk halus yang berjatuhan dari lubang kecil.",
+  "sumber": [
+    { "judul": "Gigantochloa apus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Gigantochloa_apus_(PROSEA)" },
+    { "judul": "Dendrocalamus asper (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Dendrocalamus_asper_(PROSEA)" },
+    { "judul": "Pencegahan Serangan Bubuk Dinoderus minutus Farb. pada Bambu Lapis dan Kayu Lapis", "penerbit": "Jasni & I.M. Sulastiningsih — Jurnal Ilmu dan Teknologi Kayu Tropis 3(2)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/950067" },
+    { "judul": "Daya Tahan 16 Jenis Rotan terhadap Bubuk Rotan (Dinoderus minutus Fabr.)", "penerbit": "Jasni & H. Roliadi — Jurnal Penelitian Hasil Hutan 29(2)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/378356" },
+    { "judul": "Dinoderus minutus (DINDMI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/DINDMI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "kakao",
+  "nama": "Kakao",
+  "nama_latin": "Theobroma cacao L.",
+  "famili": "Malvaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Penyegar",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/kakao/",
+  "ringkas": "Pohon penghasil biji kakao (bahan cokelat) yang tumbuh di bawah naungan di dataran rendah; berbuah di batang dan cabang hampir sepanjang tahun.",
+  "umur_panen": { "min": 2, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam bibit sambung sampai mulai berbuah (bibit asal biji lebih lama); buah masak sekitar 5–6 bulan setelah penyerbukan" },
+  "umur_ekonomis_tahun": [20, 25],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 600],
+    "suhu_c": [24, 28],
+    "curah_hujan_mm_th": [1500, 2500],
+    "ph": [6.0, 7.0],
+    "penyinaran": "Perlu naungan sebagian; bibit dan tanaman muda butuh naungan lebih rapat",
+    "drainase": "Baik; solum dalam (lebih dari 1 m), gembur, kaya bahan organik, tidak tergenang",
+    "tanah_cocok": ["latosol", "aluvial", "podsolik-merah-kuning", "andosol"],
+    "catatan": "Hujan merata dengan bulan kering tidak lebih dari 3 bulan. Suhu minimum sebaiknya tidak di bawah ±18 °C dan maksimum tidak di atas ±32 °C. Pada tanah masam (pH < 5,5) perlu pengapuran; kakao masih tumbuh pada pH 4–8 tetapi produksinya rendah."
+  },
+  "pola_tanam": [
+    { "id": "3x3", "nama": "Persegi 3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak anjuran umum; penaung tetap ditanam di antara barisan" },
+    { "id": "4x2", "nama": "Persegi panjang 4 × 2 m", "tipe": "persegi", "jarak_m": [4, 2], "satuan_tanam": "pohon", "keterangan": "Gawangan lebih lebar untuk lalu lintas panen dan penaung" },
+    { "id": "3x2-5", "nama": "Persegi panjang 3 × 2,5 m", "tipe": "persegi", "jarak_m": [3, 2.5], "satuan_tanam": "pohon", "keterangan": "Lebih rapat, untuk klon bertajuk kecil" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit sambung",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Batang bawah dari semaian biji di polybag disambung pucuk (top grafting) dengan entres klon unggul; bibit dipelihara di bawah naungan sampai sambungan tumbuh kuat lalu ditanam.",
+    "keterangan": "Kebun tua dapat direhabilitasi dengan sambung samping tanpa ditebang. Bibit hasil embriogenesis somatik (SE) dari lembaga riset juga tersedia untuk klon tertentu."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Anjuran umum untuk kakao menghasilkan (umur lebih dari 4 tahun), dibagi 2 kali setahun; takaran urea, SP-36, dan KCl yang sama dipakai sebagai perlakuan pupuk standar dalam uji kakao IPB (Balqis dkk., 2025); sesuaikan dengan analisis tanah dan daun",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [220, 220], "satuan": "g/pohon/tahun", "waktu": "2 kali: awal dan akhir musim hujan" },
+      { "pupuk": "sp-36", "dosis": [180, 180], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" },
+      { "pupuk": "kcl", "dosis": [170, 170], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" },
+      { "pupuk": "kieserit", "dosis": [120, 120], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "kg/lubang", "waktu": "Dicampur tanah galian sebelum tanam; kulit buah kakao dikomposkan dan dikembalikan tiap tahun" }
+    ],
+    "jadwal": [
+      { "waktu": "Sebelum tanam", "rincian": "Pupuk kandang atau kompos di lubang tanam; pada tanah masam tambahkan kapur atau dolomit." },
+      { "waktu": "Awal musim hujan", "rincian": "Separuh dosis tahunan disebar di bawah tajuk sekitar 0,5–1 m dari batang, lalu dicampur tipis dengan tanah." },
+      { "waktu": "Akhir musim hujan", "rincian": "Separuh sisanya dengan cara yang sama." }
+    ],
+    "keterangan": "Dosis untuk tanaman menghasilkan umur lebih dari 4 tahun; tanaman muda memakai dosis bertahap (tabel di artikel). Petani terdaftar e-RDKK dapat memakai NPK formula khusus kakao bersubsidi; kurangi pupuk tunggal sesuai kandungan haranya."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.500–2.500 mm/tahun yang merata; bulan kering tidak lebih dari 3 bulan.",
+    "kritis": "Kemarau panjang menggugurkan bunga dan membuat buah muda layu (cherelle wilt); kelembapan sangat tinggi memicu busuk buah."
+  },
+  "hasil": {
+    "potensi": [1.5, 2.5],
+    "satuan": "t biji kering/ha/tahun",
+    "bentuk": "biji kakao kering terfermentasi dari klon unggul",
+    "keterangan": "Kebun rakyat yang tidak dipangkas dan dipupuk umumnya jauh di bawah 1 t/ha/tahun."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek buah kakao (Conopomorpha cramerella)", "Kepik pengisap buah (Helopeltis spp.)", "Tikus dan tupai", "Penggerek batang (Zeuzera coffeae)"],
+    "penyakit": ["Busuk buah (Phytophthora palmivora)", "Vascular streak dieback (VSD, Ceratobasidium theobromae)", "Kanker batang (Phytophthora palmivora)", "Antraknosa (Colletotrichum)", "Jamur upas"]
+  },
+  "varietas": [
+    { "nama": "Sulawesi 1 dan Sulawesi 2", "keterangan": "Klon unggul yang banyak dipakai dalam program rehabilitasi kakao rakyat" },
+    { "nama": "MCC 01 dan MCC 02", "keterangan": "Masamba Cocoa Clone, berasal dari seleksi kebun petani di Luwu Utara, Sulawesi Selatan" },
+    { "nama": "ICCRI 03 dan ICCRI 04", "keterangan": "Klon anjuran Pusat Penelitian Kopi dan Kakao Indonesia" }
+  ],
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 48/Permentan/OT.140/4/2014 tentang Pedoman Teknis Budidaya Kakao yang Baik (Good Agriculture Practices/GAP on Cocoa), berstatus berlaku", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2014, "url": "https://peraturan.bpk.go.id/Details/198390/permentan-no-48permentanot14042014-tahun-2014" },
+    { "judul": "Uji Efektivitas Pupuk Organik dan Pupuk Kimia pada Tanaman Kakao di Kebun Percobaan Cikabayan IPB (L.A. Balqis, Supijatno, dan S. Zaman)", "penerbit": "Skripsi, Institut Pertanian Bogor", "tahun": 2025, "url": "https://repository.ipb.ac.id/handle/123456789/169912" },
+    { "judul": "Panduan Lengkap Budidaya Kakao", "penerbit": "Pusat Penelitian Kopi dan Kakao Indonesia (AgroMedia Pustaka)", "tahun": 2010 },
+    { "judul": "SNI 2323:2008 Biji kakao", "penerbit": "Badan Standardisasi Nasional", "tahun": 2008 }
+  ]
+}

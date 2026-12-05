@@ -1,0 +1,142 @@
+/* =====================================================================
+   Serum78 — tambahan gaya kalkulator (dimuat otomatis di halaman berwidget).
+   Melengkapi kelas di app.css: calc, calc-head, calc-body, calc-grid, field, …
+   ===================================================================== */
+
+.calc [hidden] { display: none !important; }
+.calc-head .ico-box { width: 36px; height: 36px; }
+.calc-sub { margin: .1rem 0 0; font-size: .85rem; color: var(--c-muted); line-height: 1.35; }
+
+/* ---------- Formulir ---------- */
+.calc-form { display: grid; gap: .9rem; }
+.calc-form > * { min-width: 0; }
+.calc-fieldset { margin: 0; padding: .7rem .85rem .85rem; min-width: 0; }
+.calc-fieldset > legend { font-size: .95rem; }
+.calc-fieldset > .calc-grid + .calc-grid,
+.calc-fieldset > .field + .calc-grid,
+.calc-fieldset > .calc-grid + .field { margin-top: .85rem; }
+.calc-grid > * { min-width: 0; }
+.field-lebar { grid-column: 1 / -1; }
+.calc .field .error:empty { display: none; }
+
+.calc-seg { border: 0; padding: 0; margin: 0; min-width: 0; }
+.calc-seg > legend { font-weight: 650; font-size: .92rem; padding: 0; margin-bottom: .35rem; }
+.seg { display: flex; flex-wrap: wrap; gap: .4rem; }
+.seg-item { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .8rem; min-height: 40px; border: 1px solid var(--c-border-strong); border-radius: 999px; background: var(--c-surface); cursor: pointer; font-weight: 600; font-size: .92rem; line-height: 1.25; }
+.seg-item input { margin: 0; width: 1rem; height: 1rem; accent-color: var(--c-primary); flex: none; }
+.seg-item.aktif { background: var(--c-primary-soft); border-color: var(--c-primary); color: var(--c-primary-strong); }
+
+/* Baris dinamis (bahan kompos, biaya, batang kayu, daftar pupuk) */
+.calc-rows { display: grid; gap: .6rem; margin: 0 0 .6rem; }
+.calc-row { border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface-2); padding: .6rem .75rem .75rem; display: grid; gap: .6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 720px) { .calc-row { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } }
+.calc-row > * { min-width: 0; }
+.calc-row > .hint { grid-column: 1 / -1; margin: 0; font-size: .84rem; color: var(--c-muted); }
+.calc-row .input-unit .unit { min-width: 0; padding: 0 .55rem; }
+.calc-row-head { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-weight: 700; font-size: .9rem; }
+.calc-row-head .btn { min-height: 32px; }
+.calc-row .field > label { font-size: .85rem; }
+.calc-row .field-lebar { grid-column: 1 / -1; }
+
+/* ---------- Hasil ---------- */
+.calc-result { overflow-wrap: anywhere; }
+.calc-result > :first-child { margin-top: 0; }
+.calc-result h3 { font-size: 1.05rem; margin: 1.2rem 0 .5rem; }
+.calc-result h3:first-child, .calc-result .calc-summary + h3 { margin-top: 0; }
+.calc-result .stat-grid { grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); }
+.calc-result .stat-value { font-size: 1.4rem; overflow-wrap: anywhere; }
+@media (max-width: 479px) {
+  .calc-body { padding: .85rem; }
+  .calc-result { padding: .8rem; }
+  .calc-fieldset { padding: .6rem .65rem .75rem; }
+  .calc-result .stat { padding: .6rem .65rem; }
+  .calc-result .stat-value { font-size: 1.15rem; }
+  .calc-result .stat-label { font-size: .8rem; }
+}
+.calc-result .table-wrap { margin-bottom: 1rem; }
+.calc-result .table-wrap th, .calc-result .table-wrap td { overflow-wrap: normal; word-break: normal; }
+.calc-result .table-wrap tbody th[scope="row"] { min-width: 8.5rem; }
+.calc-result .callout { margin: .75rem 0; }
+.calc-result .chips { margin-bottom: .75rem; }
+.calc-result ul { padding-left: 1.2rem; }
+.calc-summary { font-size: .88rem; color: var(--c-muted); margin: 0 0 .8rem; }
+.calc-summary strong { color: var(--c-text); }
+.calc-actions { margin-top: .9rem; }
+.calc-status { min-height: 1.3em; font-size: .88rem; color: var(--c-primary-strong); margin: .45rem 0 0; }
+.calc-url { margin-top: .35rem; font-family: var(--font-mono); font-size: .85rem; }
+.calc-note { margin-top: .75rem; }
+.calc-note p { margin: 0 0 .4rem; font-size: .84rem; color: var(--c-muted); }
+
+details.calc-steps { border: 1px dashed var(--c-border-strong); border-radius: var(--radius-sm); background: var(--c-surface); margin: .75rem 0; }
+details.calc-steps > summary { cursor: pointer; padding: .55rem .8rem; font-weight: 650; font-size: .92rem; }
+details.calc-steps ol { margin: 0; padding: 0 .9rem .7rem 2.1rem; font-family: var(--font-mono); font-size: .84rem; }
+details.calc-steps li { margin: .2rem 0; white-space: pre-wrap; }
+
+.calc-badge { margin-left: .35rem; }
+.calc-mini { font-size: .84rem; color: var(--c-muted); }
+
+/* Denah tanam */
+.calc-denah { margin: .25rem 0 1rem; padding: .6rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-sm); text-align: center; }
+.calc-denah svg { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; color: var(--c-text); }
+.calc-denah figcaption { text-align: left; margin-top: .35rem; }
+.denah-titik { fill: var(--c-primary); }
+.denah-lorong { fill: var(--c-accent-soft); }
+.denah-garis { stroke: var(--c-muted); }
+.denah-teks { fill: var(--c-muted); font-size: 11px; font-family: var(--font); }
+
+/* Grafik batang kecil (komposisi biaya) */
+.calc-bar { display: grid; grid-template-columns: minmax(7rem, 38%) 1fr auto; gap: .35rem .6rem; align-items: center; font-size: .86rem; margin: 0 0 1rem; }
+.calc-bar .bar-track { height: .7rem; border-radius: 999px; background: var(--c-surface-3); overflow: hidden; }
+.calc-bar svg { display: block; width: 100%; height: .7rem; }
+.calc-bar .bar-isi { fill: var(--c-primary); }
+
+/* ---------- Status kesuburan tanah & intensitas serangan ---------- */
+/* Warna klaster = warna peta potensi (docs/SPEK-PETA-POTENSI.md §4); teks dipilih agar kontras ≥ 4,5 : 1. */
+.calc {
+  --k-a: #1d5c30; --k-a-teks: #ffffff;
+  --k-b: #3f8f52; --k-b-teks: #0d1a11;
+  --k-c: #86c08f; --k-c-teks: #10241a;
+}
+@media (prefers-color-scheme: dark) {
+  .calc {
+    --k-a: #a6dcaf; --k-a-teks: #0d1a11;
+    --k-b: #5fae70; --k-b-teks: #0d1a11;
+    --k-c: #2f6e40; --k-c-teks: #e3eae4;
+  }
+}
+.calc-result .stat.bahaya .stat-value, .calc-result .stat.bahaya .stat-unit { color: var(--c-danger); }
+.calc-klaster { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.75rem; height: 1.75rem; border-radius: 6px; font-weight: 800; font-size: .95rem; line-height: 1; }
+.calc-klaster.k-a { background: var(--k-a); color: var(--k-a-teks); }
+.calc-klaster.k-b { background: var(--k-b); color: var(--k-b-teks); }
+.calc-klaster.k-c { background: var(--k-c); color: var(--k-c-teks); }
+.calc-result .calc-klaster-daftar { list-style: none; padding: 0; margin: 0 0 .6rem; display: grid; gap: .4rem; }
+.calc-klaster-daftar li { display: flex; align-items: flex-start; gap: .6rem; margin: 0; padding: .45rem .6rem; border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface); font-size: .92rem; line-height: 1.4; }
+.calc-klaster-daftar li.aktif { border-color: var(--c-primary); box-shadow: inset 0 0 0 1px var(--c-primary); }
+.calc-tanda { color: var(--c-primary-strong); }
+.calc-result tr.calc-cocok > th, .calc-result tr.calc-cocok > td { background: var(--c-accent-soft); font-weight: 650; }
+details.calc-aturan { border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface); margin: .75rem 0; }
+details.calc-aturan > summary { cursor: pointer; padding: .55rem .8rem; font-weight: 650; font-size: .92rem; }
+details.calc-aturan > .table-wrap { width: auto; margin: 0 .6rem .6rem; }
+details.calc-aturan > p { margin: 0 .8rem .7rem; }
+.calc-result details.calc-aturan tbody th[scope="row"] { min-width: 0; }
+/* Tabel kelas parameter & kategori serangan: kepala baris pendek, jadi tanpa lebar minimum agar kolom kelas/kategori
+   tetap terlihat di layar 320–375 px. */
+.calc-result .calc-kelas tbody th[scope="row"], .calc-result .calc-kategori tbody th[scope="row"] { min-width: 0; }
+.calc-kelas .calc-sel-bawah { display: block; font-size: .78rem; font-weight: 400; color: var(--c-muted); }
+.calc-nowrap { white-space: nowrap; }
+.calc-fieldset > p.hint { margin: .45rem 0 0; font-size: .84rem; color: var(--c-muted); }
+.calc-skor { margin-top: .6rem; }
+
+@media (min-width: 720px) {
+  .calc-body { padding: 1.1rem 1.25rem 1.25rem; }
+}
+
+@media print {
+  .calc { border: 0; box-shadow: none; margin: 0; }
+  .calc-head { background: none; padding: 0 0 .5rem; border: 0; }
+  .calc-head .ico-box { display: none; }
+  .calc-form, .calc-actions, .calc-status { display: none !important; }
+  .calc-result { background: none; border: 0; padding: 0; }
+  details.calc-steps { border: 0; }
+  details.calc-steps > summary { display: none; }
+}

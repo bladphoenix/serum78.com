@@ -1,0 +1,70 @@
+{
+  "slug": "layu-fusarium-semangka",
+  "nama": "Layu fusarium semangka",
+  "nama_lain": ["layu Fusarium", "Fusarium wilt of watermelon", "Fon"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. niveum",
+  "penulis_takson": "(E.F. Smith) Snyder & Hansen",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["semangka"],
+  "inang_lain": "Khusus semangka (_Citrullus lanatus_) dan kerabat liarnya; melon dan mentimun diserang forma spesialis lain.",
+  "bagian_diserang": ["akar", "pangkal batang", "jaringan pembuluh", "sulur", "daun"],
+  "fase_rentan": "Bibit sampai pembentukan buah; bibit yang terinfeksi dapat rebah, sedangkan tanaman yang lebih tua layu bertahap mulai dari satu sulur.",
+  "ringkas": "Jamur tular tanah yang menyumbat pembuluh semangka: tanaman layu mulai dari satu sulur, pangkal batang retak kemerahan, lalu mati. Kuncinya varietas tahan, batang bawah sambung, dan rotasi.",
+  "gejala": [
+    "Daun pada satu sulur menguning dan layu lebih dulu, lalu layu meluas ke sulur lain hingga seluruh tanaman mati.",
+    "Pangkal batang dekat tanah pecah membujur dan kemerahan; pada cuaca lembap tampak miselium putih sampai merah muda di permukaannya.",
+    "Jaringan pembuluh pada potongan pangkal batang dan akar berwarna cokelat.",
+    "Bibit yang terserang rebah, atau tumbuh kerdil dan menguning.",
+    "Tanaman sakit berbuah sedikit dan kecil."
+  ],
+  "tanda": "Miselium putih sampai merah muda pada pangkal batang yang mati dalam cuaca lembap.",
+  "bioekologi": "Jamur bertahan bertahun-tahun di tanah sebagai klamidospora dan pada sisa tanaman, dan dilaporkan dapat terbawa benih. Infeksi terjadi melalui akar; jamur lalu tumbuh di pembuluh kayu dan menyumbatnya sehingga tanaman layu. Penyebaran terjadi melalui tanah, air irigasi, alat, bibit, dan benih. Patogen terdiri atas beberapa ras yang berbeda keganasannya; penyakit ini kembali meningkat di banyak negara karena lahan untuk rotasi makin sempit dan ras yang lebih ganas menyebar, sehingga penyambungan pada batang bawah tahan, varietas tahan, tanah supresif, dan agens hayati menjadi andalan (Everts & Himmelstein, 2015). Uji 35 genotipe semangka terhadap isolat asal Karawang, Lampung, dan Purwakarta menunjukkan respons yang beragam: dengan isolat Lampung, 57% tanaman satu genotipe sudah bergejala dalam 10 hari, sedangkan genotipe lain hanya 7% setelah lebih dari 23 hari. Enam genotipe, yaitu New Hope, Sky Mountain, Southern Light, Super Sweet 66, Uranus, dan Yellow Baby, agak tahan terhadap ketiga isolat (Aswani dkk., 2021).",
+  "faktor_pemicu": [
+    "Menanam semangka berturut-turut di lahan yang sama",
+    "Benih atau bibit dari sumber yang tidak jelas",
+    "Tanah masam berpasir dan suhu tanah hangat",
+    "Luka akar akibat nematoda atau pengolahan tanah",
+    "Varietas rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir tanam dengan tanaman bukan labu-labuan dan jangan menanam semangka di bekas pertanaman semangka yang terserang.",
+      "Pakai benih bermutu dari produsen resmi dan bibit sehat dari media semai bersih.",
+      "Tanam varietas atau genotipe yang lebih tahan; uji di Indonesia menemukan beberapa genotipe agak tahan terhadap isolat dari beberapa daerah.",
+      "Di lahan yang sudah tertular, sambung (grafting) semangka pada batang bawah labu yang tahan layu fusarium.",
+      "Buat bedengan tinggi berdrainase baik dan beri kapur bila tanah masam."
+    ],
+    "hayati": [
+      "Berikan _Trichoderma_ spp. atau _Gliocladium_ sp. bersama vermikompos atau pupuk kandang ke media tanam dan lubang tanam.",
+      "Fungi mikoriza arbuskula campuran sedang diteliti untuk menekan kemunculan layu fusarium pada semangka berbiji maupun tanpa biji."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman layu beserta akarnya dan musnahkan di luar lahan.",
+      "Bersihkan alat dan alas kaki dari tanah sebelum berpindah petak.",
+      "Solarisasi bedengan dengan plastik bening pada musim kemarau sebelum tanam untuk menurunkan populasi jamur di lapisan atas tanah."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak menyembuhkan tanaman yang sudah layu. Perlakuan benih atau media semai dengan fungisida yang terdaftar untuk semangka dapat membantu melindungi bibit; ikuti dosis label dan padukan dengan rotasi, varietas tahan, dan penyambungan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp.", "_Gliocladium_ sp.", "Fungi mikoriza arbuskula"],
+  "status": ["OPT utama semangka"],
+  "sebaran": "Dilaporkan dari sentra semangka di Jawa Barat (Karawang, Purwakarta) dan Lampung, serta daerah penanaman semangka lainnya.",
+  "terkait": ["layu-fusarium-melon", "busuk-batang-berblendok", "antraknosa-labu", "nematoda-puru-akar"],
+  "halaman_terkait": ["/hortikultura/semangka/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Fusarium oxysporum f. sp. niveum (FUSANV)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/FUSANV" },
+    { "judul": "Resistance Responses of 35 Watermelon Genotypes to Three Isolates of Fusarium oxysporum f. sp. niveum", "penerbit": "N. Aswani, S. Wiyono & Sobir — Jurnal AgroBiogen 17(2)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2318781" },
+    { "judul": "Fusarium wilt of watermelon: Towards sustainable management of a re-emerging plant disease", "penerbit": "K.L. Everts & J.C. Himmelstein — Crop Protection 73: 93–99", "tahun": 2015, "url": "https://doi.org/10.1016/j.cropro.2015.02.019" },
+    { "judul": "Grafting for Disease Resistance", "penerbit": "S.R. King, A.R. Davis, W. Liu & A. Levi — HortScience 43(6): 1673–1676", "tahun": 2008, "url": "https://doi.org/10.21273/HORTSCI.43.6.1673" },
+    { "judul": "Pengaruh Pemberian Vermikompos pada Media Tanam terhadap Efektivitas Gliocladium sp. dalam Mengendalikan Penyakit Layu Fusarium (Fusarium oxysporum) pada Tanaman Semangka", "penerbit": "W. Ruliyanti & A. Majid — Jurnal Pengendalian Hayati 3(1)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1554957" },
+    { "judul": "Pemberian Inokulum Fungi Mikoriza Arbuskula (FMA) Campuran terhadap Kemunculan Penyakit Layu Fusarium pada Tanaman Semangka Berbiji dan Non Biji", "penerbit": "R. Febriyana, U. Dwiputranto & E.S. Purwati — BioEksakta 2(2), Universitas Jenderal Soedirman", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1796494" }
+  ],
+  "diperbarui": "2026-11-19"
+}

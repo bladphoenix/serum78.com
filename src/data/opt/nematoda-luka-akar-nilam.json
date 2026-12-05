@@ -1,0 +1,64 @@
+{
+  "slug": "nematoda-luka-akar-nilam",
+  "nama": "Nematoda luka akar nilam",
+  "nama_lain": ["penyakit daun kuning/merah nilam", "nematoda peluka akar", "root lesion nematode"],
+  "nama_ilmiah": "Pratylenchus brachyurus",
+  "penulis_takson": "(Godfrey, 1929) Filipjev & Schuurmans Stekhoven, 1941",
+  "kategori": "penyakit",
+  "golongan": "nematoda",
+  "taksonomi": "Nematoda: Pratylenchidae",
+  "tanaman_inang": ["nilam"],
+  "inang_lain": "Polifag; menyerang banyak tanaman semusim dan tahunan lain.",
+  "bagian_diserang": ["akar"],
+  "fase_rentan": "Semua umur; nilam Aceh lebih rentan daripada nilam Jawa dan Girilaya (Mustika & Rostiana, 1992, dalam Ditjenbun, 2022).",
+  "ringkas": "Nematoda yang melukai dan membusukkan akar nilam sehingga tanaman kerdil dengan daun kuning kemerahan (penyakit daun kuning/merah); termasuk nematoda paling merusak pada nilam.",
+  "gejala": [
+    "Pertumbuhan terhambat dan tanaman merana; daun menguning seperti kekurangan unsur N, P, dan K, atau berwarna kemerahan.",
+    "Pada akar timbul luka nekrotik yang sempit dan memanjang, berwarna cokelat sampai kehitaman, sehingga akar tampak kecokelatan dan akar rambut berkurang.",
+    "Bila kerusakan akar parah, daun berwarna kuning kemerahan dan akar membusuk.",
+    "Penyerapan air dan hara terganggu sehingga hasil terna turun."
+  ],
+  "tanda": "Nematoda sangat kecil di dalam jaringan korteks akar dan di tanah sekitar akar; hanya terlihat dengan mikroskop.",
+  "bioekologi": "Nilam diserang beberapa nematoda parasit, antara lain _P. brachyurus_, _P. coffeae_, _Meloidogyne incognita_, dan _Radopholus similis_; di antaranya _P. brachyurus_, _M. incognita_, dan _R. similis_ yang paling merusak (Ditjenbun, 2022). _P. brachyurus_ hidup, makan, dan berpindah di dalam sel korteks akar sehingga jaringan rusak dan membusuk, lalu berpindah mencari akar sehat. Kerusakan akar mengurangi pasokan air ke daun sehingga mulut daun menutup dan fotosintesis menurun, dan pasokan hara juga berkurang. Nematoda menyebar melalui aliran air serta setek atau bibit yang terinfeksi, tetapi mati bila tanah lama terendam air, misalnya bila lahan dipakai untuk sawah. Tanah masam dengan pH 4,5–5,5 sangat sesuai bagi perkembangan nematoda parasit (Mustika, 1998, dalam Ditjenbun, 2022).",
+  "faktor_pemicu": [
+    "Setek atau bibit dari tanaman yang terinfeksi",
+    "Tanah masam (pH 4,5–5,5)",
+    "Nilam Aceh yang rentan ditanam terus-menerus di lahan yang sama",
+    "Tanah miskin bahan organik",
+    "Aliran air dari lahan yang tercemar nematoda"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek dari kebun induk yang sehat dan bebas nematoda.",
+      "Tanam varietas toleran seperti Sidikalang.",
+      "Lakukan pergiliran tanaman 1–2 siklus dengan legum atau palawija, atau gilir dengan nilam Jawa yang tahan _M. incognita_, _P. brachyurus_, dan _R. similis_.",
+      "Beri kapur pertanian (dolomit) pada tanah masam, pupuk kandang, dan mulsa. Di lahan tercemar nematoda di Jawa Barat, pemupukan NPK, dolomit, dan mulsa daun akar wangi atau alang-alang menghasilkan terna basah sekitar 11,44 t/ha, dibanding 9,75 t/ha tanpa mulsa (Mustika dkk., 1995, dalam Ditjenbun, 2022)."
+    ],
+    "hayati": [
+      "Gunakan bakteri parasit nematoda _Pasteuria penetrans_ atau jamur penjerat nematoda (_Arthrobotrys_, _Dactylaria_, _Dactylella_) yang diperbanyak pada media jagung, dipadukan dengan bahan organik atau dolomit (Mustika dkk., 2000, dalam Ditjenbun, 2022).",
+      "Berikan bungkil jarak, atau tepung biji mimba yang dicampur bahan organik (kotoran ayam, sapi, atau kambing, sekam, serbuk gergaji), sebagai bahan organik sekaligus pestisida nabati."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman yang sakit berat beserta akarnya.",
+      "Bila memungkinkan, gunakan lahan untuk sawah atau genangi selama satu musim, karena nematoda mati bila tanah lama terendam."
+    ],
+    "kimia": {
+      "catatan": "Nematisida hanya dipakai bila cara lain tidak mencukupi, dengan produk yang terdaftar untuk nilam sesuai label. Tepung biji mimba yang dipadukan dengan bahan organik dilaporkan sama efektifnya dengan nematisida dalam menekan _Meloidogyne_ dan _P. brachyurus_ (Mustika dkk., 1995, dalam Ditjenbun, 2022).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Pasteuria penetrans_ (bakteri parasit nematoda)", "_Arthrobotrys_ sp., _Dactylaria_ sp., dan _Dactylella_ sp. (jamur penjerat nematoda)"],
+  "status": ["OPT penting nilam"],
+  "sebaran": "Ditemukan di sentra nilam Indonesia, antara lain lahan tercemar nematoda di Jawa Barat (Ditjenbun, 2022).",
+  "terkait": ["nematoda-luka-akar-kopi", "nematoda-puru-akar", "nematoda-pelubang-akar", "budok-nilam", "layu-bakteri"],
+  "halaman_terkait": ["/perkebunan/nilam/", "/budidaya/penyakit-tanaman/", "/pupuk/dolomit/", "/tanah/ph-tanah-dan-pengapuran/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "catatan": "Nilam Jawa (_Pogostemon heyneanus_) berbeda spesies dari nilam Aceh (_P. cablin_) dan tahan terhadap nematoda ini, sehingga dapat dipakai dalam pergiliran tanaman.",
+  "sumber": [
+    { "judul": "Buku Saku OPT Penting Tanaman Nilam", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2022, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/BUKU-SAKU-OPT-PENTING-TANAMAN-NILAM-2022.-ok.pdf" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 },
+    { "judul": "Pratylenchus brachyurus (PRATBR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PRATBR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

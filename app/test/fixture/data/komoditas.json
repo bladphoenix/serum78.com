@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "padi-sawah",
+    "nama": "Padi sawah",
+    "nama_latin": "Oryza sativa L.",
+    "kelompok": "pangan",
+    "tipe_tanaman": "semusim",
+    "halaman": "/pangan/padi/",
+    "umur_panen": { "min": 105, "max": 125, "satuan": "hari", "keterangan": "setelah semai (HSS)" },
+    "syarat_tumbuh": { "ph": [5.5, 7.0], "tanah_cocok": ["aluvial"] },
+    "pola_tanam": [
+      { "id": "jarwo-2-1", "nama": "Jajar legowo 2:1 (25 × 12,5 × 50 cm)", "tipe": "legowo", "jarak_cm": [25, 12.5], "lorong_cm": 50, "baris_per_unit": 2, "isi_per_lubang": [2, 3], "satuan_tanam": "rumpun", "populasi_ha": 213333, "default": true, "populasi_m2": 21.3333 },
+      { "id": "tegel-25x25", "nama": "Tegel 25 × 25 cm", "tipe": "persegi", "jarak_cm": [25, 25], "isi_per_lubang": [2, 3], "satuan_tanam": "rumpun", "populasi_m2": 16 }
+    ],
+    "benih": { "bahan_tanam": "bibit", "satuan_benih": "benih", "kebutuhan_kg_ha": [20, 25] },
+    "pupuk": {
+      "basis": "ha",
+      "sumber": "Anjuran umum PTT padi sawah (fixture uji)",
+      "anorganik": [
+        { "pupuk": "urea", "dosis": [200, 250], "satuan": "kg/ha", "waktu": "3 kali" },
+        { "pupuk": "sp-36", "dosis": [75, 100], "satuan": "kg/ha", "waktu": "saat tanam" },
+        { "pupuk": "kcl", "dosis": [50, 100], "satuan": "kg/ha", "waktu": "2 kali" }
+      ],
+      "organik": [ { "pupuk": "pupuk-kandang", "dosis": [2, 5], "satuan": "t/ha" } ]
+    },
+    "hasil": { "potensi": [6, 9], "satuan": "t/ha", "bentuk": "GKG" },
+    "opt_utama": { "hama": ["Wereng batang cokelat", "Tikus sawah"], "penyakit": ["Blas"] }
+  },
+  {
+    "slug": "jagung",
+    "nama": "Jagung hibrida",
+    "kelompok": "pangan",
+    "tipe_tanaman": "semusim",
+    "halaman": "/pangan/jagung/",
+    "umur_panen": { "min": 95, "max": 110, "satuan": "hari", "keterangan": "setelah tanam (HST)" },
+    "syarat_tumbuh": { "ph": [5.6, 7.5] },
+    "pola_tanam": [
+      { "id": "baris-75x20", "nama": "Baris 75 × 20 cm (1 benih/lubang)", "tipe": "persegi", "jarak_cm": [75, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "populasi_m2": 6.666666666666667 }
+    ],
+    "benih": { "bahan_tanam": "benih", "kebutuhan_kg_ha": [15, 20] },
+    "pupuk": { "basis": "ha", "anorganik": [ { "pupuk": "urea", "dosis": [300, 350], "satuan": "kg/ha" } ] },
+    "hasil": { "potensi": [8, 12], "satuan": "t/ha", "bentuk": "pipilan kering" }
+  }
+]

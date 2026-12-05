@@ -1,0 +1,60 @@
+{
+  "slug": "gmelina",
+  "nama": "Gmelina",
+  "nama_latin": "Gmelina arborea Roxb.",
+  "famili": "Lamiaceae",
+  "nama_lain": ["jati putih", "gamelina", "yemane (nama dagang)"],
+  "ringkas": "Pohon cepat tumbuh asal Asia Selatan untuk kayu serbaguna dan pulp; butuh tanah dalam yang subur dan musim kering yang jelas.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1300],
+    "curah_hujan_mm_th": [750, 5000],
+    "suhu_c": [21, 28],
+    "tanah_cocok": ["latosol", "aluvial", "andosol", "mediteran"],
+    "catatan": "Curah hujan optimum 1.800–2.300 mm/tahun dengan 3–5 bulan kering dan kelembapan udara minimal 40%; suhu rata-rata tahunan 21–28 °C. Tumbuh sampai 1.300 m dpl tetapi sering kerdil di ketinggian itu. Butuh tanah dalam, lembap, subur, dan berdrainase baik; tumbuh buruk di tanah masam yang tercuci."
+  },
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true },
+    { "id": "2.5x2.5", "nama": "2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5] },
+    { "id": "3.5x3.5", "nama": "3,5 × 3,5 m", "tipe": "persegi", "jarak_m": [3.5, 3.5] }
+  ],
+  "daur_tahun": [6, 10],
+  "riap": {
+    "nilai": [20, 25],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Pada kondisi baik; sesekali lebih dari 30 dan maksimum 38 m³/ha/tahun. Tegakan di tanah pasir miskin menghasilkan 84 m³/ha pada umur 12 tahun, di tanah sangat subur 304 m³/ha pada umur 10 tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.4, 0.58],
+    "kelas_kuat": "III",
+    "keterangan": "Kerapatan 400–580 kg/m³ pada kadar air 15%; kelas kuat diturunkan dari berat jenis. Tidak awet: rata-rata 1,3 tahun bila ditanam di tanah; kayu teras yang lebih padat agak awet. Umumnya rentan rayap dan penggerek laut.",
+    "kegunaan": ["konstruksi ringan dan pertukangan", "pengemas dan peti", "mebel sederhana dan vinir dekoratif", "pulp dan kertas", "papan partikel dan korek api", "ukiran dan alat musik"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [400, 400],
+    "butir_per_kg": [2500, 2500],
+    "perlakuan": "Benih yang sudah disimpan direndam air dingin 1–2 hari; benih segar tidak perlu direndam",
+    "keterangan": "Daya berkecambah 65–80%; kecambah muncul 2–3 minggu setelah semai; bibit siap tanam setinggi 23–30 cm setelah sekitar 6 bulan."
+  },
+  "kegunaan": [
+    "Kayu serbaguna dan bahan pulp",
+    "Penaung dan penekan gulma di kebun kopi dan kakao",
+    "Daun untuk pakan ternak",
+    "Pohon peneduh jalan",
+    "Bunga kaya nektar untuk lebah madu"
+  ],
+  "perbanyakan": "Benih disemai di bedeng dengan jarak 2 × 5 cm atau langsung di polybag; penanaman dengan stump tidak dianjurkan karena kematiannya dilaporkan sekitar 50%. Daur kedua dapat berasal dari trubusan tunggul.",
+  "hama_penyakit": [
+    "Jamur akar Armillaria mellea, Ganoderma colossum, dan Poria rhizomorpha",
+    "Kanker batang Ceratocystis fimbriata",
+    "Benalu Loranthus (Scurrula)",
+    "Penggerek batang Xylotrupes gideon",
+    "Kumbang daun Calopepla leayana dan ulat daun Ozola minor",
+    "Rayap pada kayu teras dekat pangkal batang"
+  ],
+  "halaman": "/kehutanan/gmelina/",
+  "sumber": [
+    { "judul": "Gmelina (PROSEA Timbers)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Gmelina_(PROSEA_Timbers)" },
+    { "judul": "Gmelina arborea (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Gmelina_arborea_(PROSEA)" },
+    { "judul": "Peraturan Konstruksi Kayu Indonesia NI-5 (PKKI 1961)", "penerbit": "Departemen Pekerjaan Umum", "tahun": 1961 }
+  ]
+}

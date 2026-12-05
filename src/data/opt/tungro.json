@@ -1,0 +1,72 @@
+{
+  "slug": "tungro",
+  "nama": "Tungro",
+  "nama_lain": ["mentek", "penyakit merah", "RTBV", "RTSV", "rice tungro disease"],
+  "nama_ilmiah": "Tungrovirus (Rice tungro bacilliform virus) dan Waikavirus (Rice tungro spherical virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Tungrovirus (Caulimoviridae) dan Waikavirus (Secoviridae)",
+  "tanaman_inang": ["padi-sawah"],
+  "inang_lain": "Padi dan kerabat liarnya serta beberapa jenis rumput di sekitar sawah; singgang padi menjadi sumber utama virus.",
+  "bagian_diserang": ["seluruh tanaman", "daun", "malai"],
+  "fase_rentan": "Tanaman muda di persemaian sampai fase anakan; penularan berlangsung cepat bila populasi wereng hijau tinggi saat tanaman masih muda.",
+  "ringkas": "Penyakit virus yang ditularkan wereng hijau: daun padi menguning sampai jingga, tanaman kerdil, anakan dan malai sedikit. Kuncinya tanam serempak, varietas tahan yang digilir, dan memusnahkan sumber virus.",
+  "gejala": [
+    "Daun berubah warna menjadi kuning, jingga, atau kuning kecokelatan; perubahan warna dimulai dari daun bagian bawah lalu meluas ke atas, dan tanaman tumbuh kerdil.",
+    "Jumlah anakan dan gabah lebih sedikit; ruas batang memendek sehingga daun tampak menyebar seperti kipas.",
+    "Daun muda kadang menunjukkan bercak atau garis putih sejajar tulang daun dengan panjang bervariasi.",
+    "Warna daun dapat berubah-ubah selama pertumbuhan dan tanaman tua bisa tampak hijau kembali, tetapi gejala klorotik tetap terlihat pada singgangnya.",
+    "Tanaman sakit umumnya bertahan hidup sampai pemasakan, tetapi pembungaannya terlambat sehingga panen tertunda.",
+    "Pola sebaran tanaman sakit di petak membantu membedakan tungro dari gangguan fisiologis seperti kekurangan hara, yang biasanya merata di seluruh petak."
+  ],
+  "tanda": "Tidak tampak tanda patogen. Yang dapat diamati adalah vektornya, wereng hijau, pada daun dan pelepah atau dengan jaring ayun.",
+  "bioekologi": "Tungro disebabkan gabungan dua virus, _Rice tungro bacilliform virus_ (RTBV) dan _Rice tungro spherical virus_ (RTSV). RTBV terutama menimbulkan gejala, sedangkan RTSV dibutuhkan agar wereng dapat menularkan RTBV. Virus tidak menyebar melalui benih, tetapi ditularkan oleh wereng hijau, terutama _Nephotettix virescens_, yang mengisap tanaman sakit lalu menularkannya ke tanaman sehat secara semipersisten: wereng cepat memperoleh virus, tetapi kemampuan menularnya hilang dalam beberapa hari dan setelah berganti kulit. Penyakit menyebar cepat bila populasi wereng hijau tinggi dan banyak tanaman muda. Koloni wereng hijau dari berbagai daerah endemis berbeda kemampuannya menularkan virus pada varietas tahan, dan wereng hijau cepat beradaptasi bila satu varietas tahan ditanam terus-menerus.",
+  "faktor_pemicu": [
+    "Populasi wereng hijau tinggi saat tanaman masih muda",
+    "Tanam tidak serempak sehingga selalu ada tanaman muda di dekat tanaman sakit",
+    "Singgang, padi yang tumbuh sendiri, dan gulma di sekitar pertanaman tidak dibersihkan",
+    "Persemaian dibuat sebelum lahan sekitarnya bersih dari singgang",
+    "Satu varietas tahan ditanam terus-menerus sehingga wereng hijau beradaptasi"
+  ],
+  "ambang": {
+    "teks": "Di daerah endemis tungro, penyemprotan untuk mengendalikan wereng hijau dilakukan bila populasinya mencapai 20 ekor per 25 ayunan jaring.",
+    "sumber": "Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (2026)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Bersihkan singgang, sumber utama virus, sebelum membuat persemaian; buat persemaian paling cepat lima hari setelah pengolahan tanah selesai.",
+      "Tanam serempak dalam hamparan luas agar umur tanaman seragam dan masa tanaman muda yang rawan tertular menjadi singkat.",
+      "Tanam varietas tahan tungro yang sesuai dengan kondisi setempat, misalnya Inpari 7, Inpari 8, Inpari 9, Inpari 36, atau Inpari 37, dan pergilirkan antarmusim karena wereng hijau cepat beradaptasi.",
+      "Gilir tanaman padi dengan tanaman yang bukan inang virus tungro.",
+      "Pupuk N secukupnya dan jaga pertanaman serta pematang bersih dari gulma."
+    ],
+    "hayati": [
+      "Lestarikan predator wereng hijau seperti laba-laba dan kepik predator dengan tidak menyemprot insektisida berspektrum luas tanpa alasan.",
+      "Jamur entomopatogen lokal _Metarhizium_ sp. dan _Beauveria_ sp. mematikan sekitar 80% nimfa wereng hijau dalam uji di Donggala, Sulawesi Tengah."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman bergejala sejak dini lalu benamkan ke lumpur atau musnahkan (eradikasi), dan bersihkan gulma di sekitar pertanaman.",
+      "Pantau wereng hijau dengan jaring ayun (25 ayunan) di persemaian dan pertanaman muda, terutama di daerah endemis."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat dimatikan dengan pestisida; insektisida hanya menekan wereng hijau sebagai vektor. Di daerah endemis, aplikasi insektisida dianjurkan sehari sebelum sebar benih, dan penyemprotan pertanaman dilakukan bila wereng hijau mencapai ambang. Insektisida sistemik yang menghambat makan wereng hijau menurunkan penularan virus. Pakai produk yang terdaftar untuk wereng hijau pada padi, ikuti dosis label, dan gilir kelompok cara kerja (IRAC).",
+      "bahan_aktif": ["imidakloprid"]
+    }
+  },
+  "vektor": "Wereng hijau, terutama _Nephotettix virescens_ (juga spesies _Nephotettix_ lain), semipersisten; tidak ditularkan melalui benih.",
+  "musuh_alami": ["Laba-laba serigala (_Lycosa pseudoannulata_)", "Kepik predator _Cyrtorhinus lividipennis_", "_Metarhizium_ sp.", "_Beauveria_ sp."],
+  "status": ["OPT utama padi"],
+  "sebaran": "Daerah endemis tersebar di banyak provinsi sentra padi. Pada musim tanam 2022/2023, Direktorat Perlindungan Tanaman Pangan mencatat serangan tungro sekitar 781 ha.",
+  "terkait": ["wereng-hijau", "kerdil-rumput-padi", "kerdil-hampa-padi"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama spesies virus menurut ICTV yang dipakai EPPO: _Tungrovirus oryzae_ (RTBV) dan _Waikavirus oryzae_ (RTSV).",
+  "sumber": [
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "R.O. Rachman — Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Biology and Demographic Statistics of the Green Leafhopper (Nephotettix virescens Distant) as the Main Vector of Tungro Virus in Tungro-Resistant Rice Varieties", "penerbit": "R.T. Hutasoit, I.N. Widiarta dkk. — Jurnal Hama dan Penyakit Tumbuhan Tropika 25(1)", "tahun": 2025, "url": "https://jhpttropika.fp.unila.ac.id/index.php/jhpttropika/article/view/816" },
+    { "judul": "Dampak Andrografolid dan Dua Jenis Insektisida Sintetik sebagai Penghambat Makan Nephotettix virescens terhadap Transmisi Virus Tungro", "penerbit": "I.N. Widiarta, M. Muhsin & D. Kusdiaman — Jurnal Perlindungan Tanaman Indonesia 4(1)", "tahun": 1998, "url": "https://journal.ugm.ac.id/jpti/article/view/9832" },
+    { "judul": "Variation in Rice Tungro Virus Transmission Ability by Green Leafhopper, Nephotettix virescens Distant, on Rice Resistant Varieties", "penerbit": "I.N. Widiarta, A. Bastian & S. Pakki — Indonesian Journal of Agricultural Science 15(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/275758" },
+    { "judul": "Identifikasi Cendawan Entomopatogen Lokal dan Tingkat Patogenitasnya terhadap Hama Wereng Hijau (Nephotettix virescens) Vektor Virus Tungro pada Tanaman Padi Sawah di Kabupaten Donggala", "penerbit": "Rosmini & S.A. Lasmini — Agroland 17(3), Universitas Tadulako", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1325473" },
+    { "judul": "Tungrovirus oryzae (RTBV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RTBV00" }
+  ],
+  "diperbarui": "2026-11-19"
+}

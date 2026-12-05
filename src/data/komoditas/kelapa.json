@@ -1,0 +1,74 @@
+{
+  "slug": "kelapa",
+  "nama": "Kelapa",
+  "nama_latin": "Cocos nucifera L.",
+  "famili": "Arecaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Tanaman Industri",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/kelapa/",
+  "ringkas": "Palma serbaguna penghasil buah untuk kopra, minyak, santan, air kelapa, sabut, tempurung, dan nira; tumbuh dari pantai sampai dataran menengah.",
+  "umur_panen": { "min": 3, "max": 8, "satuan": "tahun", "keterangan": "setelah tanam sampai mulai berbuah: kelapa genjah dan hibrida sekitar 3–4 tahun, kelapa dalam paling lama (sekitar 6–8 tahun); buah tua dipanen sekitar 11–12 bulan setelah penyerbukan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 600],
+    "suhu_c": [22, 32],
+    "curah_hujan_mm_th": [1500, 2500],
+    "ph": [5.5, 7.5],
+    "penyinaran": "Penuh; tidak tahan naungan",
+    "drainase": "Baik; tidak tahan genangan lama, tetapi toleran air tanah payau dan angin laut",
+    "tanah_cocok": ["aluvial", "regosol", "latosol", "podsolik-merah-kuning"],
+    "catatan": "Paling produktif di dataran rendah dekat pantai dengan hujan merata; kemarau panjang menurunkan produksi buah 1–2 tahun kemudian. Hujan yang lebih tinggi dari kisaran ini masih dapat diterima bila drainase tanah baik. Kelapa juga ditanam di lahan pasang surut tipe luapan yang tidak tergenang lama dan di tanah berpasir pantai."
+  },
+  "pola_tanam": [
+    { "id": "segitiga-9m", "nama": "Segitiga sama sisi 9 m (kelapa dalam)", "tipe": "segitiga", "jarak_m": [9], "satuan_tanam": "pohon", "populasi_ha": 143, "default": true, "keterangan": "Jarak antarbaris 7,8 m" },
+    { "id": "segitiga-8-5m", "nama": "Segitiga sama sisi 8,5 m (kelapa hibrida dan genjah)", "tipe": "segitiga", "jarak_m": [8.5], "satuan_tanam": "pohon", "populasi_ha": 160, "keterangan": "Tajuk lebih kecil sehingga dapat lebih rapat" },
+    { "id": "persegi-10x10", "nama": "Persegi 10 × 10 m (tumpang sari)", "tipe": "persegi", "jarak_m": [10, 10], "satuan_tanam": "pohon", "keterangan": "Gawangan lebar untuk tanaman sela atau kakao di bawah kelapa" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "butir benih",
+    "sulam_persen": 10,
+    "persemaian": "Butir kelapa tua dari pohon induk terpilih atau kebun benih dikecambahkan di bedeng persemaian, kecambah yang cepat tumbuh dipindah ke pembibitan polybag; bibit siap tanam umur sekitar 9–12 bulan.",
+    "keterangan": "Buang butir yang lambat berkecambah dan bibit abnormal. Benih kelapa hibrida harus berasal dari kebun induk resmi; buah dari pohon hibrida tidak boleh dijadikan benih karena keturunannya beragam."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum kelapa dewasa (rujukan budidaya kelapa Balai Penelitian Tanaman Palma); sesuaikan dengan analisis daun dan tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [1.0, 1.5], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun di piringan" },
+      { "pupuk": "sp-36", "dosis": [0.5, 1.0], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun" },
+      { "pupuk": "kcl", "dosis": [1.5, 2.0], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; kalium dan klor sangat dibutuhkan kelapa" },
+      { "pupuk": "kieserit", "dosis": [0.5, 1.0], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; dapat diganti dolomit pada tanah masam" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk organik dan pupuk P di lubang tanam yang diisi tanah lapisan atas." },
+      { "waktu": "Tanaman muda", "rincian": "Dosis kecil 2–3 kali setahun dengan takaran naik setiap tahun, ditabur di piringan selebar tajuk." },
+      { "waktu": "Tanaman menghasilkan", "rincian": "Separuh dosis tahunan pada awal musim hujan dan separuh menjelang akhir musim hujan, di piringan berjari-jari ±1,5–2 m." }
+    ],
+    "keterangan": "Kisaran untuk kelapa dewasa yang sudah berbuah. Kelapa termasuk tanaman yang membutuhkan klor, sehingga KCl adalah sumber kalium yang tepat. Kebun di dekat pantai yang terkena percikan air laut umumnya sudah cukup klor."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.500–2.500 mm/tahun yang merata; akar serabut kelapa mampu menyerap air tanah dangkal.",
+    "kritis": "Kemarau panjang menggugurkan bunga dan buah muda; dampaknya pada jumlah buah terasa sampai 1–2 tahun kemudian."
+  },
+  "hasil": {
+    "potensi": [1.5, 3],
+    "satuan": "t kopra/ha/tahun",
+    "bentuk": "setara kopra",
+    "keterangan": "Kisaran umum kelapa dalam yang dipelihara; kebun rakyat tanpa pemupukan sering di bawah kisaran ini, sedangkan kelapa hibrida yang dipupuk baik dapat melampauinya."
+  },
+  "opt_utama": {
+    "hama": ["Kumbang badak (Oryctes rhinoceros)", "Kumbang sagu (Rhynchophorus ferrugineus)", "Kumbang janur (Brontispa longissima)", "Belalang pedang (Sexava spp.)", "Tikus dan bajing"],
+    "penyakit": ["Busuk pucuk (Phytophthora palmivora)", "Gugur buah (Phytophthora)", "Bercak daun"]
+  },
+  "varietas": [
+    { "nama": "Kelapa Dalam", "keterangan": "Tipe tinggi, mulai berbuah lebih lama tetapi berumur panjang dan kopranya tebal; misalnya Dalam Mapanget, Dalam Tenga, Dalam Bali, Dalam Palu" },
+    { "nama": "Kelapa Genjah", "keterangan": "Tipe pendek, cepat berbuah, buah kecil; misalnya Genjah Kuning Nias (induk betina kelapa hibrida KHINA) dan genjah unggul lokal" },
+    { "nama": "Kelapa hibrida", "keterangan": "Persilangan genjah × dalam (mis. KHINA-1), cepat berbuah dan produktif bila dipupuk" },
+    { "nama": "Kelapa khas", "keterangan": "Kelapa kopyor dan kelapa pandan wangi untuk pasar khusus" }
+  ],
+  "sumber": [
+    { "judul": "Rujukan umum: publikasi teknis budidaya kelapa Balai Penelitian Tanaman Palma (judul publikasi persis dan angka belum diverifikasi daring)", "penerbit": "Balai Penelitian Tanaman Palma, Kementerian Pertanian" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 130/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Kelapa (Cocos nucifera) yang Baik (berstatus berlaku; lampiran teknis tidak tersedia di JDIH BPK, angka belum dicocokkan)", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2013, "url": "https://peraturan.bpk.go.id/Details/160403/permentan-no-130permentanot140122013-tahun-20" }
+  ]
+}

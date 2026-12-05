@@ -1,0 +1,56 @@
+{
+  "slug": "eukaliptus",
+  "nama": "Eukaliptus",
+  "nama_latin": "Eucalyptus spp. (E. urophylla, E. deglupta, E. pellita)",
+  "famili": "Myrtaceae",
+  "nama_lain": ["ampupu (Eucalyptus urophylla)", "leda (Eucalyptus deglupta)", "eukaliptus hibrida (E. urophylla × E. grandis)"],
+  "ringkas": "Marga pohon cepat tumbuh untuk pulp dan kayu; Indonesia memiliki jenis asli ampupu di Nusa Tenggara serta leda di Sulawesi, Maluku, dan Papua.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1800],
+    "tanah_cocok": ["latosol", "podsolik-merah-kuning", "andosol"],
+    "catatan": "Leda (E. deglupta): 0–1.800 m dpl, curah hujan 2.500–5.000 mm/tahun dengan hujan bulanan umumnya di atas 150 mm, tidak tahan kemarau panjang, genangan lama, dan api; butuh cahaya penuh. Ampupu (E. urophylla): alami 70–2.960 m dpl; di Timor (±1.000 m) curah hujan 1.300–2.200 mm dengan 3–4 bulan kering, di pulau lain 600–1.500 mm dengan 5–8 bulan kering; tanah dalam, lembap, berdrainase baik, masam sampai netral, jarang di tanah kapur."
+  },
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true },
+    { "id": "3x2", "nama": "3 × 2 m", "tipe": "persegi", "jarak_m": [3, 2] },
+    { "id": "4x4", "nama": "4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4] }
+  ],
+  "daur_tahun": [6, 10],
+  "riap": {
+    "nilai": [20, 30],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "E. urophylla 20–30 m³/ha/tahun pada umur 5–10 tahun (provenans unggul di tapak baik sampai 50); E. deglupta rata-rata 15 m³/ha/tahun (kadang sampai 50); hibrida E. urophylla × E. grandis di Brasil 35–70 m³/ha/tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.4, 0.8],
+    "kelas_kuat": "II–III",
+    "keterangan": "E. deglupta 400 kg/m³ (hutan tanaman umur 11–13 tahun) sampai 800 kg/m³ (tegakan alam) pada kadar air 12%; kerapatan dasar E. urophylla 540–570 kg/m³. Kelas kuat diturunkan dari berat jenis. Kayu E. deglupta hutan tanaman tidak awet; kayu E. urophylla agak awet.",
+    "kegunaan": ["pulp dan kertas", "konstruksi dan rangka bangunan", "lantai", "tiang dan pagar", "kayu bakar dan arang"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [2.5, 4.8],
+    "butir_per_kg": [208000, 400000],
+    "keterangan": "Data E. urophylla. Benih E. deglupta jauh lebih halus: 1.000 butir 0,3–0,5 g dan 1 g benih menghasilkan 1.000–2.000 semai dengan daya berkecambah 50–60%. Benih berkecambah dalam 4–20 hari."
+  },
+  "kegunaan": [
+    "Bahan baku pulp hutan tanaman industri",
+    "Kayu pertukangan, tiang, dan pagar",
+    "Kayu bakar dan arang",
+    "Hutan tanaman trubusan (E. urophylla)",
+    "Pohon hias (leda berkulit warna-warni)"
+  ],
+  "perbanyakan": "Benih yang sangat halus disemai di bedeng tabur lalu disapih; di hutan tanaman industri banyak dipakai klon unggul yang diperbanyak dengan stek pucuk. E. urophylla bertunas kembali dengan baik setelah ditebang, E. deglupta tidak.",
+  "hama_penyakit": [
+    "Rebah semai di persemaian",
+    "Bekicot Achatina fulica pada semai (kehilangan sampai 40% bila tidak dilindungi)",
+    "Rayap, kumbang bubuk Lyctus, dan penggerek laut pada kayu gubal",
+    "Busuk hati pada pohon tua, terutama di tapak berdrainase buruk",
+    "Penggerek Agrilus opulentus pada E. deglupta (Papua Nugini)"
+  ],
+  "halaman": "/kehutanan/eukaliptus/",
+  "sumber": [
+    { "judul": "Eucalyptus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Eucalyptus_(PROSEA)" },
+    { "judul": "Eucalyptus urophylla (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Eucalyptus_urophylla_(PROSEA)" },
+    { "judul": "Peraturan Konstruksi Kayu Indonesia NI-5 (PKKI 1961)", "penerbit": "Departemen Pekerjaan Umum", "tahun": 1961 }
+  ]
+}

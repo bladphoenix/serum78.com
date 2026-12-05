@@ -1,0 +1,28 @@
+{
+  "slug": "blas-padi",
+  "nama": "Blas",
+  "nama_lain": ["blast", "busuk leher"],
+  "nama_ilmiah": "Pyricularia oryzae",
+  "penulis_takson": "Cavara, 1892",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pyriculariaceae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo"],
+  "bagian_diserang": ["daun", "leher malai"],
+  "fase_rentan": "Persemaian sampai keluar malai.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak belah ketupat pada daun dan busuk leher malai sehingga gabah hampa.",
+  "gejala": [
+    "Bercak berbentuk belah ketupat dengan pusat kelabu dan tepi cokelat pada daun.",
+    "Leher malai membusuk kehitaman sehingga malai patah dan gabah hampa."
+  ],
+  "bioekologi": "Spora menyebar lewat angin dan berkembang pada kondisi lembap.",
+  "faktor_pemicu": ["Pupuk N berlebih", "Embun lama di daun"],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": ["Gunakan varietas tahan", "Pemupukan N berimbang"],
+    "kimia": { "catatan": "Gunakan fungisida terdaftar untuk sasaran ini sesuai label.", "bahan_aktif": ["trisiklazol"] }
+  },
+  "status": ["OPT utama padi"],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }],
+  "diperbarui": "2026-11-17"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "jamur-upas",
+  "nama": "Jamur upas",
+  "nama_lain": ["penyakit upas", "penyakit merah jambu", "pink disease"],
+  "nama_ilmiah": "Necator salmonicolor",
+  "penulis_takson": "(Berk. & Broome) K.H. Larss., Redhead & T.W. May",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Corticiaceae",
+  "tanaman_inang": ["karet", "kopi-arabika", "kopi-robusta", "kakao", "jeruk", "sengon", "jati"],
+  "inang_lain": "Sangat polifag; di Jawa tercatat pada 23 jenis tumbuhan, antara lain kina, kaliandra, oleander, _Crotalaria_, dan _Tephrosia_ (Tjokrosoedarmo, 1997), serta kemiri sunan (Florina dkk., 2017).",
+  "bagian_diserang": ["cabang", "ranting", "percabangan", "batang", "daun"],
+  "fase_rentan": "Tanaman muda sampai dewasa, terutama di bagian percabangan tajuk pada musim hujan.",
+  "ringkas": "Jamur yang membentuk kerak merah jambu pada cabang dan batang; kulit di bawahnya membusuk sehingga cabang mati dengan daun kering tetap menggantung. Berat di daerah bercurah hujan tinggi.",
+  "gejala": [
+    "Tahap sarang laba-laba: benang jamur putih tipis seperti sarang laba-laba menyelimuti permukaan kulit cabang; pada kopi lapisan ini juga terlihat di permukaan daun.",
+    "Tahap bintil: muncul bintil-bintil putih kecil pada kulit cabang.",
+    "Tahap kerak merah jambu: kerak berwarna merah jambu sampai salem menutupi kulit cabang; kulit di bawahnya membusuk, dan pada karet sering keluar lateks yang kemudian menghitam.",
+    "Tahap nekator: pada kulit yang sudah mati muncul bintil-bintil kecil berwarna jingga kemerahan.",
+    "Bagian cabang di atas tempat serangan layu dan mati; daunnya mengering tetapi tetap menggantung, lalu cabang patah."
+  ],
+  "tanda": "Kerak merah jambu (lapisan pembentuk spora) pada kulit cabang dan bintil jingga kemerahan pada kulit yang mati.",
+  "bioekologi": "Spora disebarkan angin dan percikan air hujan, lalu menginfeksi kulit cabang dalam cuaca basah. Penyakit ini kurang mendapat perhatian dibanding penyakit daun dan akar, tetapi kerusakan cabang dan batang dapat menimbulkan kerugian besar, terutama di daerah bercurah hujan dan berkelembapan tinggi (Fairuzah dkk., 2014). Lapisan miselium tipis pada daun kopi adalah tahap sarang laba-laba dari jamur yang sama dan menjadi sumber inokulum penyakit upas pada cabang (Tjokrosoedarmo, 1996). Daur hidupnya yang lengkap (lima tahap, dari sarang laba-laba sampai tahap nekator) antara lain terjadi pada kopi dan jeruk nipis (Tjokrosoedarmo, 1997). Pertumbuhan jamur optimum pada suhu 28 °C dan tidak dipengaruhi cahaya (Florina dkk., 2017). Pada sengon, jamur ini menimbulkan kanker merah jambu yang dapat merusak tegakan secara serius (PROSEA).",
+  "faktor_pemicu": [
+    "Curah hujan dan kelembapan udara tinggi",
+    "Tajuk dan naungan terlalu rapat",
+    "Kebun jarang dipangkas",
+    "Klon atau varietas yang rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pangkas tajuk tanaman pokok dan atur pohon penaung agar kebun tidak terlalu lembap.",
+      "Periksa percabangan secara rutin pada musim hujan agar serangan ditemukan sejak tahap sarang laba-laba.",
+      "Pupuk berimbang agar tanaman cepat pulih setelah cabang sakit dibuang."
+    ],
+    "hayati": [
+      "Oleskan bakteri antagonis _Pseudomonas_ sp. pada cabang terserang; di kebun karet cara ini menyembuhkan 80,49% cabang, setara dengan fungisida kimia (Fairuzah dkk., 2014)."
+    ],
+    "mekanis_fisik": [
+      "Pada serangan awal, kerok lapisan jamur dan kulit yang sakit, lalu olesi dengan fungisida atau agens hayati.",
+      "Potong cabang yang sudah parah sampai ke bagian yang sehat, lalu musnahkan potongannya jauh dari kebun."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dioleskan pada bagian yang sudah dikerok dan diulang sesuai label. Dalam uji lapangan di kebun karet, triadimefon dan heksakonazol sama efektifnya dengan agens hayati _Pseudomonas_ sp. (Fairuzah dkk., 2014). Di laboratorium, mankozeb menghambat jamur ini lebih kuat daripada tembaga hidroksida (Florina dkk., 2017). Gunakan produk yang terdaftar untuk tanaman yang bersangkutan.",
+      "bahan_aktif": ["triadimefon", "heksakonazol"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting karet, kopi, dan kakao"],
+  "sebaran": "Tersebar di daerah perkebunan bercurah hujan tinggi; tercatat antara lain pada karet di Sumatera Utara, kopi di Pagilaran (Jawa Tengah), dan kemiri sunan di Bogor.",
+  "terkait": ["jamur-akar-putih", "karat-daun-kopi", "busuk-phytophthora-palmivora", "gugur-daun-corynespora", "karat-tumor-sengon"],
+  "halaman_terkait": ["/perkebunan/karet/", "/perkebunan/kopi-arabika/", "/perkebunan/kopi-robusta/", "/perkebunan/kakao/", "/hortikultura/jeruk/", "/kehutanan/sengon/", "/kehutanan/jati/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Dalam pustaka Indonesia jamur ini dikenal sebagai _Corticium salmonicolor_, _Upasia salmonicolor_, atau _Erythricium salmonicolor_; EPPO kini memakai nama _Necator salmonicolor_.",
+  "sumber": [
+    { "judul": "Efektivitas Bakteri Antagonis (Pseudomonas sp.) untuk Mengendalikan Penyakit Cabang Jamur Upas (Corticium salmonicolor)", "penerbit": "Z. Fairuzah, C.I. Dalimunthe & A. Daslin — Jurnal Penelitian Karet 32(1), Pusat Penelitian Karet", "tahun": 2014, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/149" },
+    { "judul": "Jamur Upas (Upasia salmonicolor) pada Daun Kopi di Pagilaran", "penerbit": "A.H. Tjokrosoedarmo — Jurnal Perlindungan Tanaman Indonesia 2(1)", "tahun": 1996, "url": "https://journal.ugm.ac.id/jpti/article/view/9366" },
+    { "judul": "Life Cycle of Pink Fungus (Upasia salmonicolor) in Java", "penerbit": "A.H. Tjokrosoedarmo — Jurnal Perlindungan Tanaman Indonesia 3(2)", "tahun": 1997, "url": "https://journal.ugm.ac.id/jpti/article/view/12956" },
+    { "judul": "Kepekaan Erythricium salmonicolor Penyebab Penyakit Jamur Upas pada Kemiri Sunan terhadap Suhu, Cahaya, dan Fungisida", "penerbit": "D. Florina, D. Wahyuno & Siswanto — Jurnal Fitopatologi Indonesia 13(2)", "tahun": 2017, "url": "https://journal.ipb.ac.id/jfiti/article/view/16982" },
+    { "judul": "Paraserianthes falcataria (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Paraserianthes_falcataria_(PROSEA)" },
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)" },
+    { "judul": "Necator salmonicolor (CORTSA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CORTSA" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

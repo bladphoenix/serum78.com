@@ -1,0 +1,71 @@
+{
+  "slug": "rayap-coptotermes",
+  "nama": "Rayap Coptotermes",
+  "nama_lain": ["rayap tanah", "rubber termite", "subterranean termite"],
+  "nama_ilmiah": "Coptotermes curvignathus",
+  "penulis_takson": "Holmgren, 1913",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Blattodea (Isoptera): Rhinotermitidae",
+  "tanaman_inang": ["kelapa-sawit", "karet", "akasia"],
+  "inang_lain": "Juga menyerang tunggul, kayu mati, dan kayu olahan; di Indonesia rayap ini banyak dipakai sebagai rayap uji keawetan kayu.",
+  "bagian_diserang": ["akar", "pangkal batang", "batang", "pelepah dan tajuk (kelapa sawit)"],
+  "fase_rentan": "Tanaman muda sampai menghasilkan, terutama di areal peremajaan bekas kebun tua atau hutan yang menyisakan tunggul dan kayu, serta kelapa sawit di lahan gambut.",
+  "ringkas": "Rayap tanah yang masuk ke pohon hidup lewat akar dan pangkal batang lalu melubangi batang; hama penting kelapa sawit di lahan gambut, karet, dan akasia yang dapat mematikan pohon.",
+  "gejala": [
+    "Lorong-lorong tanah menempel di permukaan pangkal batang dan batang pohon.",
+    "Batang dan pangkal batang berongga karena kayu bagian dalam dimakan, sehingga pohon mudah patah atau tumbang.",
+    "Daun menguning, layu, dan mengering; tanaman karet muda dapat mati.",
+    "Pada kelapa sawit, lorong rayap naik ke pelepah, bunga, dan buah sampai titik tumbuh; bila titik tumbuh sudah dimakan, daun di sekitarnya menguning lalu mengering dan pokok sulit diselamatkan walau sudah disemprot termitisida.",
+    "Bila lorong dibongkar tampak banyak rayap pekerja berwarna putih dan rayap prajurit berkepala kekuningan."
+  ],
+  "tanda": "Rayap prajurit memiliki kepala kekuningan dengan rahang melengkung (asal nama curvignathus) dan mengeluarkan cairan putih seperti susu dari kepalanya sebagai pertahanan diri bila diganggu. Rayap pekerja berwarna putih pucat dan menghindari cahaya.",
+  "bioekologi": "Rayap ini hidup berkoloni dan bersarang di dalam tanah, tunggul, kayu mati, atau rongga batang pohon yang diserang. Rayap pekerja masuk ke pohon melalui akar atau luka di pangkal batang, lalu membuat lorong di dalam batang dan lorong tanah di permukaan kulit. Serangan banyak terjadi di areal peremajaan karet bekas kebun tua atau hutan yang pembersihan lahannya kurang sempurna, serta pada kelapa sawit di lahan gambut. Di Kapuas Hulu, Kalimantan Barat, intensitas serangan pada kelapa sawit di lahan rawa (2,7%, kategori sedang) lebih tinggi daripada di tanah Spodosol (0,5%, kategori ringan). Karena koloni tinggal di dalam tanah, penyemprotan racun kontak tidak menjangkaunya dan rayap dapat menyerang pohon lain lagi.",
+  "faktor_pemicu": [
+    "Tunggul, akar, dan sisa kayu yang ditinggalkan saat pembukaan lahan atau peremajaan",
+    "Kebun di lahan gambut atau bekas rawa",
+    "Luka mekanis pada akar dan pangkal batang",
+    "Pengendalian yang hanya menyemprot racun kontak tanpa memusnahkan koloni"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Bersihkan tunggul, akar, dan sisa kayu saat pembukaan lahan atau peremajaan karena menjadi sumber koloni.",
+      "Periksa pangkal batang secara berkala untuk menemukan lorong tanah sejak dini, terutama pada tanaman muda dan kebun di lahan gambut.",
+      "Hindari melukai akar dan pangkal batang saat pemeliharaan."
+    ],
+    "hayati": [
+      "Jamur entomopatogen _Metarhizium brunneum_ paling patogenik terhadap rayap ini di antara beberapa isolat Indonesia yang diuji; _M. anisopliae_ dan _Beauveria bassiana_ juga dapat dipakai.",
+      "Aplikasikan jamur dengan teknik umpan agar spora terbawa rayap pekerja ke dalam sarang."
+    ],
+    "mekanis_fisik": [
+      "Bongkar lorong tanah dan sarang di sekitar pohon yang diserang, lalu musnahkan rayap di dalamnya.",
+      "Tebang dan musnahkan pohon mati atau tunggul yang menjadi sarang agar koloni tidak menyebar."
+    ],
+    "kimia": {
+      "catatan": "Sistem umpan berbahan penghambat pembentukan kitin lebih tepat daripada penyemprotan racun kontak karena dapat memusnahkan koloni: di Mempawah, Kalimantan Barat, umpan heksaflumuron yang dipasang pada pokok sawit terserang habis dimakan dan rayap tereliminasi dalam 28 hari, tanpa serangan baru selama dua bulan pengamatan. Pakai umpan atau termitisida yang terdaftar dan ikuti petunjuk pada label.",
+      "bahan_aktif": ["heksaflumuron", "fipronil"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Jamur _Metarhizium brunneum_",
+    "Jamur _Metarhizium anisopliae_",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT penting kelapa sawit di lahan gambut", "OPT penting karet", "OPT penting akasia"],
+  "sebaran": "Sumatra dan Kalimantan, terutama di perkebunan kelapa sawit lahan gambut, kebun karet, dan hutan tanaman akasia (termasuk _Acacia crassicarpa_).",
+  "terkait": ["rayap-macrotermes", "inger-inger", "jamur-akar-putih", "busuk-pangkal-batang-ganoderma"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/perkebunan/karet/", "/kehutanan/akasia/", "/kehutanan/pemeliharaan-tegakan/"],
+  "catatan": "Rayap _Coptotermes_ lain, misalnya _C. sepangensis_, dilaporkan menyerang hutan tanaman _Eucalyptus pellita_ di Riau, sehingga jenis rayap di lapangan sebaiknya dipastikan oleh petugas sebelum memilih cara pengendalian.",
+  "sumber": [
+    { "judul": "The effectiveness of chitosan toxicity to control thermites (Coptotermes curvignathus Holmgren) at rubber plant", "penerbit": "Widyariset 14(2) (Z. Fairuzah, A. Daslin)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/414188" },
+    { "judul": "Pengendalian Rayap Coptotermes curvignathus Holmgren dengan Umpan Rayap Hexaflumuron Bentuk Briquette pada Perkebunan Kelapa Sawit (Elaeis guineensis Jacq)", "penerbit": "Jurnal Hutan Lestari 4(1), Universitas Tanjungpura (I. Toni, F. Diba, Nurhaida)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1971541" },
+    { "judul": "Analisis Intensitas Serangan Hama Rayap (Coptotermes curvignathus) pada Tanaman Menghasilkan Kelapa Sawit di Jenis Lahan yang Berbeda", "penerbit": "Agribios 22(1) (R.A. Sitorus, R. Ekawati, R. Muningsih)", "tahun": 2024, "url": "https://unars.ac.id/ojs/index.php/agribios/article/view/4591" },
+    { "judul": "Patogenisitas Beberapa Isolat Cendawan Entomopatogen terhadap Coptotermes curvignathus Holmgren dan Schedorhinotermes javanicus Kemmer", "penerbit": "Jurnal Agro Teknologi Tropika 2(1), Universitas Riau (I.S. Harahap)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/315577" },
+    { "judul": "Biodiversity of subterranean termites on the Acacia crassicarpa plantation", "penerbit": "Biodiversitas 18(4): 1657–1662 (N.F. Haneda, I.Y. Retmadhona, D. Nandika, Arinana)", "tahun": 2017, "url": "https://doi.org/10.13057/biodiv/d180445" },
+    { "judul": "Termite diversity and infestation levels on Eucalyptus pellita plantations in Riau, Indonesia", "penerbit": "Biodiversitas 26(11): 5495–5504 (S.R. Prastyaningsih dkk.)", "tahun": 2025, "url": "https://doi.org/10.13057/biodiv/d261111" },
+    { "judul": "Coptotermes curvignathus (rubber termite)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.15282" }
+  ],
+  "diperbarui": "2026-11-19"
+}

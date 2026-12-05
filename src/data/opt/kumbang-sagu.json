@@ -1,0 +1,61 @@
+{
+  "slug": "kumbang-sagu",
+  "nama": "Kumbang sagu",
+  "nama_lain": ["kumbang moncong merah", "red palm weevil"],
+  "nama_ilmiah": "Rhynchophorus ferrugineus",
+  "penulis_takson": "(Olivier, 1790)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Dryophthoridae",
+  "tanaman_inang": ["kelapa", "aren"],
+  "inang_lain": "Lebih dari 40 spesies palma, antara lain sagu, kelapa sawit, nipah, pinang, kurma, dan palma hias.",
+  "bagian_diserang": ["pucuk", "titik tumbuh", "batang"],
+  "fase_rentan": "Palma muda dan palma yang terluka, misalnya bekas gerekan kumbang badak, bekas pemotongan pelepah, atau bekas sadapan.",
+  "ringkas": "Kumbang moncong merah kecokelatan yang larvanya menggerek pucuk dan batang palma dari dalam sehingga pucuk layu dan pohon mati; sering masuk lewat luka gerekan kumbang badak.",
+  "gejala": [
+    "Lubang pada batang atau pangkal pelepah yang mengeluarkan serat kunyahan dan cairan kental cokelat berbau busuk.",
+    "Daun pucuk layu, menguning, lalu patah; tajuk akhirnya rebah dan pohon mati.",
+    "Dari dalam batang kadang terdengar suara larva yang sedang makan.",
+    "Gejala awal sulit dikenali; ketika pucuk sudah layu, kerusakan di dalam biasanya sudah parah."
+  ],
+  "tanda": "Kumbang moncong besar berwarna merah kecokelatan dengan bercak hitam pada punggung. Larva gemuk tidak berkaki, berwarna krem dengan kepala cokelat, hidup di dalam batang dan pucuk; kepompong terbungkus kokon dari serat palma.",
+  "bioekologi": "Betina meletakkan telur pada luka atau celah di batang dan pangkal pelepah; seekor betina dapat bertelur lebih dari 200 butir. Telur menetas dalam sekitar 3 hari, lalu larva menggerek jaringan lunak di dalam batang dan pucuk selama sekitar 1–3 bulan (di India 36–78 hari). Larva berkepompong di dalam kokon serat selama sekitar 12–20 hari; satu siklus hidup rata-rata sekitar 82 hari di India, dan imago hidup 2–3 bulan. Kumbang tertarik pada bau palma yang terluka; di Indonesia serangan banyak terjadi pada tanaman muda dan tanaman yang terluka, dan sering menyusul serangan kumbang badak. Penyebaran jarak jauh terjadi melalui pengangkutan bibit atau tanaman palma yang terinfestasi, sedangkan penyebaran jarak dekat melalui terbangnya kumbang dewasa.",
+  "faktor_pemicu": [
+    "Luka pada batang dan pelepah akibat gerekan kumbang badak, pemangkasan, atau penyadapan",
+    "Pohon mati atau tumbang yang dibiarkan membusuk di kebun",
+    "Pengangkutan bibit atau tanaman palma dari daerah serangan",
+    "Tidak ada pemeriksaan rutin pada palma muda"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Kendalikan kumbang badak karena lubang gerekannya menjadi pintu masuk utama kumbang sagu.",
+      "Hindari melukai batang dan pelepah; bila pemotongan pelepah tak terhindarkan, segera obati atau tutup luka bekas potongan.",
+      "Periksa palma muda secara berkala untuk menemukan lubang dan cairan yang keluar dari batang.",
+      "Jangan memindahkan bibit atau batang palma dari kebun yang terserang."
+    ],
+    "hayati": [
+      "Jamur entomopatogen dan nematoda entomopatogen sedang dikembangkan untuk kumbang sagu, tetapi belum menjadi anjuran baku di Indonesia."
+    ],
+    "mekanis_fisik": [
+      "Tebang pohon yang terserang berat atau mati, belah batangnya, lalu musnahkan larva dan kepompong di dalamnya (dibakar atau dikubur) agar tidak menjadi sumber kumbang baru.",
+      "Pasang perangkap feromon agregasi yang diberi umpan potongan batang palma atau bahan yang difermentasi untuk memantau dan menangkap kumbang dewasa."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya untuk pohon bernilai pada serangan awal, misalnya dengan memasukkan insektisida terdaftar ke lubang gerekan atau lubang bor sesuai label dan petunjuk petugas; perlakuan biasanya perlu diulang. Pohon yang pucuknya sudah rebah tidak dapat diselamatkan dan harus dimusnahkan.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT utama kelapa"],
+  "sebaran": "Tersebar di sentra kelapa, aren, dan sagu di seluruh Indonesia; kawasan asalnya Asia Selatan dan Asia Tenggara.",
+  "terkait": ["kumbang-badak", "kumbang-janur-kelapa", "belalang-pedang", "penggerek-bonggol-pisang"],
+  "halaman_terkait": ["/perkebunan/kelapa/", "/perkebunan/aren/"],
+  "catatan": "Larva kumbang ini dan kerabatnya dikenal sebagai ulat sagu yang dikonsumsi di Papua dan Maluku; larva dari batang yang ditebang boleh dimanfaatkan asalkan batangnya dibongkar dan dimusnahkan. Di luar Asia kumbang ini menjadi hama invasif kurma dan palma hias, dan EPPO memasukkannya ke Daftar A2 sejak 2005. EPPO kini memperlakukan _Rhynchophorus vulneratus_ sebagai spesies tersendiri, sehingga sebagian catatan kumbang sagu di Asia Tenggara mungkin sebenarnya spesies tersebut atau _R. bilineatus_; cara pengendaliannya sama.",
+  "sumber": [
+    { "judul": "EPPO Datasheet: Rhynchophorus ferrugineus", "penerbit": "EPPO Global Database", "tahun": 2020, "url": "https://gd.eppo.int/taxon/RHYCFE/datasheet" },
+    { "judul": "Pengaruh Beberapa Jenis Pakan Alami terhadap Siklus Hidup Rhynchophorus ferrugineus Oliv. (Coleoptera: Curculionidae) di Laboratorium", "penerbit": "A. Rusdiana & D.B. Karsono — MAPETA 4(13), UPN Veteran Jawa Timur", "tahun": 2002, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/181173" },
+    { "judul": "Karakterisasi Komponen Minor Feromon Agregat Kumbang Hama Kelapa Rhynchophorus ferrugineus Jantan", "penerbit": "D.E. Pratiwi — Chemica: Jurnal Ilmiah Kimia dan Pendidikan Kimia 9(2)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1535093" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

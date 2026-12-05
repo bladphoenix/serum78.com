@@ -1,0 +1,43 @@
+{
+  "slug": "wereng-batang-cokelat",
+  "nama": "Wereng batang cokelat",
+  "nama_lain": ["WBC", "brown planthopper"],
+  "nama_ilmiah": "Nilaparvata lugens",
+  "penulis_takson": "(Stål, 1854)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Delphacidae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo"],
+  "inang_lain": "Hanya padi dan kerabat liarnya (_Oryza_ spp.).",
+  "bagian_diserang": ["pangkal batang", "pelepah daun"],
+  "fase_rentan": "Anakan sampai bunting.",
+  "ringkas": "Mengisap cairan pangkal batang hingga tanaman kering (hopperburn) dan menularkan virus kerdil rumput.",
+  "gejala": [
+    "Daun menguning dari bawah lalu mengering seperti terbakar (hopperburn), biasanya berupa bercak melingkar di petak.",
+    "Pada ambang < 40 HST populasi dihitung per rumpun."
+  ],
+  "tanda": "Nimfa dan imago cokelat bergerombol di pangkal rumpun dekat permukaan air.",
+  "bioekologi": "Imago bersayap pendek (brakhiptera) bertelur banyak di pelepah daun.\nImago bersayap panjang (makroptera) berpindah ke pertanaman lain.",
+  "faktor_pemicu": ["Pemupukan N berlebih", "Tanam tidak serempak"],
+  "ambang": { "teks": "Contoh teks ambang untuk uji.", "sumber": "Data uji (fixture)" },
+  "pengendalian": {
+    "pencegahan": ["Tanam serempak dalam satu hamparan", "Gunakan varietas tahan wereng"],
+    "hayati": ["Lestarikan musuh alami: laba-laba _Lycosa pseudoannulata_ dan kepik _Cyrtorhinus lividipennis_"],
+    "mekanis_fisik": ["Lampu perangkap untuk memantau imago migran"],
+    "kimia": {
+      "catatan": "Hanya bila populasi melampaui ambang. Pakai insektisida terdaftar untuk sasaran ini dan rotasi kelompok cara kerja (IRAC).",
+      "bahan_aktif": ["pimetrozin", "dinotefuran"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Lycosa pseudoannulata_ (laba-laba serigala)", "_Cyrtorhinus lividipennis_"],
+  "status": ["OPT utama padi"],
+  "sebaran": "Seluruh sentra padi Indonesia.",
+  "terkait": ["kerdil-rumput-padi"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78", "tahun": 2026 }
+  ],
+  "diperbarui": "2026-11-19"
+}

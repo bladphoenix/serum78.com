@@ -1,0 +1,69 @@
+{
+  "slug": "hawar-pelepah",
+  "nama": "Hawar pelepah",
+  "nama_lain": ["busuk pelepah", "hawar upih", "sheath blight", "banded leaf and sheath blight (jagung)"],
+  "nama_ilmiah": "Rhizoctonia solani",
+  "penulis_takson": "Kühn, 1858",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Ceratobasidiaceae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo", "jagung", "sorgum"],
+  "inang_lain": "Jamur tular tanah berinang sangat luas. Kelompok anastomosis AG-1 IA yang menyerang padi juga menginfeksi kacang-kacangan dan rumput-rumputan di sekitar sawah yang menjadi inang alternatif; famili lain seperti terung-terungan dan labu-labuan juga dapat terserang.",
+  "bagian_diserang": ["pelepah daun", "batang", "daun", "kelobot dan tongkol (jagung)"],
+  "fase_rentan": "Padi: anakan maksimum sampai pengisian malai, saat kanopi menutup rapat. Jagung dan sorgum: fase vegetatif akhir sampai pengisian biji.",
+  "ringkas": "Penyakit jamur tular tanah yang membuat bercak lonjong keabu-abuan pada pelepah dekat permukaan air lalu merambat ke daun; batang rapuh, tanaman rebah, gabah hampa. Juga menyerang jagung dan sorgum.",
+  "gejala": [
+    "Padi: bercak lonjong atau bulat telur berwarna hijau keabu-abuan pada pelepah daun dekat permukaan air; bagian tengah bercak kemudian memutih keabu-abuan dengan tepi cokelat.",
+    "Bercak membesar dan menyatu membentuk pola belang tidak beraturan, lalu merambat ke pelepah di atasnya, helai daun, sampai daun bendera.",
+    "Jamur masuk ke ruas batang sehingga batang rapuh dan tanaman mudah rebah; bila rebah saat pengisian, malai tidak terisi sempurna dan banyak gabah hampa.",
+    "Serangan biasanya mulai dari bagian petak yang paling rapat, lembap, dan banyak dipupuk N, lalu meluas ke rumpun di sekitarnya.",
+    "Jagung dan sorgum: bercak mulai dari pelepah daun paling bawah, mula-mula agak kemerahan lalu berubah abu-abu dan meluas berpita-pita, naik ke pelepah atas dan kelobot; tongkol dapat busuk dan bijinya tidak penuh."
+  ],
+  "tanda": "Benang-benang jamur (miselium) keputihan di permukaan bercak dan sklerotium, yaitu butiran keras seukuran biji sawi yang mula-mula putih lalu cokelat, menempel pada atau di dekat bercak dan mudah lepas.",
+  "bioekologi": "Patogen tular tanah. Jamur bertahan sebagai sklerotium dan miselium di tanah, tumpukan jerami, dan sisa tanaman; sklerotium mampu bertahan hidup sekitar satu tahun di dalam tanah. Saat pengolahan tanah, sklerotium dan potongan jerami terinfeksi tersebar terbawa air lalu menempel pada pelepah dekat permukaan air, sehingga menjadi sumber infeksi awal musim berikutnya. Dari rumpun sakit, jamur menjalar ke rumpun di sebelahnya melalui daun dan pelepah yang bersentuhan. Penyakit berkembang pesat di bawah kanopi yang hangat dan lembap: pertanaman rapat, varietas tipe pendek beranakan banyak dan berdaun lebat, pupuk N tinggi, dan sawah yang tergenang terus. Pengamatan di Jawa menunjukkan penyakit lebih parah di dataran rendah (0–200 m dpl) daripada di tempat yang lebih tinggi.",
+  "faktor_pemicu": [
+    "Jarak tanam rapat dan varietas tipe pendek beranakan banyak berdaun lebat",
+    "Pupuk N (urea) berlebihan, apalagi tanpa kalium yang cukup",
+    "Sawah tergenang terus-menerus dan drainase buruk",
+    "Tumpukan jerami sisa panen yang terinfeksi dan rumput inang di sekitar sawah",
+    "Cuaca hangat dan lembap di dataran rendah"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Atur jarak tanam agar kanopi tidak terlalu rapat, misalnya dengan jajar legowo. Belum ada varietas padi yang tahan; varietas tipe tinggi beranakan sedikit cenderung lebih ringan serangannya.",
+      "Pupuk berimbang: jangan berlebihan N (atur dengan bagan warna daun) dan cukupkan kalium.",
+      "Gunakan pengairan berselang atau penggenangan dalam parit keliling, bukan penggenangan terus-menerus, dan perbaiki saluran pembuangan agar kelembapan di bawah kanopi turun.",
+      "Kurangi sumber infeksi awal: jangan menumpuk jerami sakit di petakan, bersihkan rumput inang di pematang, dan kembalikan jerami ke sawah dalam bentuk kompos matang, bukan bahan segar.",
+      "Jagung dan sorgum: jangan menanam terlalu rapat, pupuk berimbang, dan musnahkan sisa tanaman sakit setelah panen."
+    ],
+    "hayati": [
+      "Aplikasikan agens antagonis _Trichoderma_ spp. atau _Gliocladium_ spp. ke tanah bersama pupuk organik; pada jagung, cendawan mikoriza arbuskular juga dilaporkan menekan penyakit.",
+      "Gunakan bakteri antagonis _Bacillus subtilis_ atau _Pseudomonas_ kelompok pendar-fluor; formulasi _B. subtilis_ yang diuji pada jagung menekan keparahan hawar pelepah sekitar 39%.",
+      "Kompos matang, apalagi yang diperkaya bakteri antagonis, menekan perkecambahan sklerotium di tanah sawah."
+    ],
+    "mekanis_fisik": [
+      "Pada jagung, kupas dan musnahkan pelepah daun bawah yang bergejala agar infeksi tidak naik ke pelepah atas dan tongkol.",
+      "Jangan membiarkan tumpukan jerami atau batang sakit di lahan setelah panen; olah menjadi kompos sampai matang."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipertimbangkan bila serangan mulai meluas pada pertanaman di daerah yang sering terserang, dengan semprotan diarahkan ke pelepah dan pangkal rumpun. Pakai fungisida yang terdaftar untuk hawar pelepah pada tanaman tersebut, ikuti dosis label, dan gilir kelompok cara kerja (FRAC). Dalam uji efikasi pada padi (2024), campuran trifloksistrobin + tebukonazol memberi hasil terbaik.",
+      "bahan_aktif": ["trifloksistrobin + tebukonazol", "azoksistrobin + difenokonazol"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp.", "_Gliocladium_ spp.", "_Bacillus subtilis_", "_Pseudomonas_ kelompok pendar-fluor"],
+  "status": ["OPT penting padi", "OPT penting jagung dan sorgum"],
+  "sebaran": "Tersebar di sentra padi Indonesia dan makin penting di sawah intensif. Pemantauan di Jawa Barat, Jawa Tengah, dan DIY pada 2012–2013 mencatat keparahan 21–48%. Juga dijumpai pada jagung dan sorgum.",
+  "terkait": ["busuk-batang-sclerotium", "blas", "bercak-cokelat-padi", "hawar-daun-jagung"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/pangan/jagung/", "/pangan/sorgum/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Artikel padi di situs ini menyebutnya busuk pelepah. Kehilangan hasil padi di Indonesia dilaporkan sekitar 20%; pada keparahan di atas 25%, hasil turun sekitar 4% untuk setiap kenaikan keparahan 10%. Fase seksual (teleomorf) jamur ini dikenal sebagai _Thanatephorus cucumeris_.",
+  "sumber": [
+    { "judul": "Penyakit Hawar Pelepah (Rhizoctonia solani) pada Padi dan Taktik Pengelolaannya", "penerbit": "B. Nuryanto — Jurnal Perlindungan Tanaman Indonesia 21(2): 63–71", "tahun": 2017, "url": "https://journal.ugm.ac.id/jpti/article/view/22494" },
+    { "judul": "Cendawan Tular Tanah (Rhizoctonia solani) Penyebab Penyakit Busuk Pelepah pada Tanaman Jagung dan Sorgum dengan Komponen Pengendaliannya", "penerbit": "Soenartiningsih, M. Akil & N.N. Andayani — Iptek Tanaman Pangan 10(2), Balai Penelitian Tanaman Serealia", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394975" },
+    { "judul": "Efektivitas Biopestisida Bacillus subtilis BNt 8 dan Pestisida Nabati untuk Pengendalian Penyakit Hawar Pelepah dan Upih Daun Jagung", "penerbit": "N. Djaenuddin & A. Muis — Jurnal Hama dan Penyakit Tumbuhan Tropika 17(1): 53–61", "tahun": 2017, "url": "https://jhpttropika.fp.unila.ac.id/index.php/jhpttropika/article/view/364" },
+    { "judul": "Uji Efikasi Fungisida untuk Pengendalian Penyakit Hawar Pelepah (Rhizoctonia solani) pada Tanaman Padi secara In Vitro dan In Vivo", "penerbit": "A.S. Utami dkk. — Agroplantae 13(1)", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4242573" },
+    { "judul": "Rhizoctonia solani (RHIZSO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RHIZSO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

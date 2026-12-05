@@ -1,0 +1,62 @@
+{
+  "slug": "oleng-oleng",
+  "nama": "Oleng-oleng",
+  "nama_lain": ["penggerek lubang lebah jati", "teak beehole borer", "Xyleutes ceramica"],
+  "nama_ilmiah": "Duomitus ceramicus",
+  "penulis_takson": "(Walker, 1865)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Cossidae",
+  "tanaman_inang": ["jati", "gmelina"],
+  "bagian_diserang": ["batang", "kayu gubal", "kayu teras"],
+  "fase_rentan": "Pada jati, makin tua pohon makin banyak yang terserang, dan serangan lebih berat di daerah bercurah hujan tinggi. Pada gmelina, satu penelitian di Kalimantan Timur hanya menemukan serangan pada tegakan muda umur 2–3 tahun yang kayunya masih lunak.",
+  "ringkas": "Ulat ngengat kayu yang menggerek batang jati dan gmelina hidup, meninggalkan lubang besar seperti sarang lebah sehingga mutu kayu turun. Pada jati di Jawa tidak umum; di Kalimantan Timur menyerang gmelina muda.",
+  "gejala": [
+    "Lubang gerek pada batang yang mengeluarkan serbuk kayu kasar bercampur kotoran ulat, kadang disertai noda basah pada kulit di sekitarnya.",
+    "Di dalam batang terdapat lorong-lorong besar bekas gerekan ulat; papan hasil gergajian tampak berlubang-lubang seperti sarang lebah.",
+    "Satu batang dapat berisi beberapa ulat sehingga kayu penuh lubang dan turun kelas.",
+    "Pohon umumnya tetap hidup sehingga serangan sering baru diketahui saat penebangan.",
+    "Pada gmelina muda, lubang gerek mengeluarkan serbuk kayu, kadang disertai rajutan benang halus seperti sutera (saat ulat akan berkepompong) atau kulit kepompong yang tertinggal di lubang; lorong gerek tunggal mengarah ke atas sampai sekitar 30 cm dari lubang masuk."
+  ],
+  "tanda": "Ulat besar berwarna pucat dengan kepala gelap di dalam lorong batang. Setelah ngengat keluar, kulit kepompong yang kosong kadang tertinggal menonjol di mulut lubang. Ngengat dewasa berukuran besar dan aktif pada malam hari.",
+  "bioekologi": "Ulat ngengat ini hidup dan makan di dalam batang jati yang masih hidup, membuat lorong besar ke dalam kayu, lalu berkepompong di dalam lorong; ngengat keluar melalui lubang di batang. Beberapa ulat sering menyerang batang yang sama sehingga batang tertembus banyak lubang dan kayunya turun mutu. Hama ini paling banyak di hutan jati Myanmar dan Thailand utara; di sebagian hutan tanaman di Thailand utara, 87–100% pohon terserang dan persentasenya naik seiring umur pohon (Chaiglom, 1990 dalam Nair, 2001); keparahannya juga meningkat dengan curah hujan tahunan (Beeson, 1941 dalam Nair, 2001). Di Sabah, Malaysia, 5–16% pohon terserang. Di Jawa, oleng-oleng tercatat di KPH Kendal (Jawa Tengah) dan Ciamis (Jawa Barat), tetapi tidak umum (Intari, 1975 dalam Nair & Sumardi, 2000). Pustaka kehutanan Indonesia juga mencatatnya pada gmelina (Rachmatsyah & Haneda, 1998 dalam Nair & Sumardi, 2000). Di hutan tanaman gmelina PT Sumalindo, Kalimantan Timur, serangan hanya ditemukan pada tegakan umur 2–3 tahun, dengan luas serangan tertinggi 22% dan intensitas serangan 13% pada tegakan umur 2 tahun, sedangkan tegakan umur 5 dan 7 tahun tidak terserang. Larva muda menggerek tegak lurus sampai empulur, lalu berbelok ke atas ke arah tajuk sampai sekitar 30 cm dari lubang masuk dan tinggal di sana sampai menjelang berkepompong, kemudian turun kembali ke dekat lubang masuk; ngengat keluar dari lubang yang sama dan meninggalkan kulit kepompong (Triyogo dkk., 2010). Di luar Indonesia, gmelina juga sesekali digerek di Thailand dan Myanmar serta di hutan tanaman gmelina di Malaysia (Nair, 2001).",
+  "faktor_pemicu": [
+    "Tegakan jati tua dan daur yang panjang",
+    "Tegakan gmelina muda (umur 2–3 tahun) yang kayunya masih lunak",
+    "Daerah bercurah hujan tinggi",
+    "Pohon terserang dibiarkan di tegakan sebagai sumber ngengat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Saat penjarangan, tebang lebih dahulu pohon yang berlubang gerek dan mengeluarkan serbuk.",
+      "Utamakan bibit dari pohon plus atau klon terseleksi; program pemuliaan jati memasukkan ketahanan terhadap penggerek ini sebagai salah satu sasarannya (PROSEA).",
+      "Tanam jati di daerah yang sesuai, yaitu yang memiliki musim kemarau tegas, karena serangan lebih berat di daerah yang sangat basah.",
+      "Periksa batang saat inventarisasi untuk menemukan lubang gerek yang masih aktif.",
+      "Pada hutan tanaman gmelina, mulai pemantauan lubang gerek sejak tegakan berumur 2 tahun."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Pada pohon bernilai tinggi atau jati rakyat, tusuk dan bunuh ulat dengan kawat lentur melalui lubang gerek yang masih mengeluarkan serbuk segar, lalu tutup lubangnya.",
+      "Keluarkan dan olah batang terserang dari petak."
+    ],
+    "kimia": {
+      "catatan": "Belum ada pengendalian kimia yang dianjurkan untuk oleng-oleng di tegakan jati. Bila petugas menganjurkan perlakuan pada lubang gerek pohon bernilai tinggi, pakai insektisida yang terdaftar untuk sasaran ini dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting jati (di Jawa tidak umum)"],
+  "sebaran": "Di Indonesia tercatat pada jati di Jawa Tengah dan Jawa Barat (KPH Kendal dan Ciamis) tetapi tidak umum, serta pada gmelina di hutan tanaman Kalimantan Timur; hama utama jati di Myanmar dan Thailand utara, dan juga ada di Sabah, Malaysia.",
+  "terkait": ["penggerek-batang-merah", "inger-inger", "penggerek-batang-jati", "ulat-jati"],
+  "halaman_terkait": ["/kehutanan/jati/", "/kehutanan/gmelina/"],
+  "catatan": "Banyak pustaka menulis namanya _Xyleutes ceramica_ atau _X. ceramicus_; nama yang kini dipakai adalah _Duomitus ceramicus_ (Walker, 1865). Kerabatnya dari famili yang sama, penggerek batang merah (_Zeuzera coffeae_), pernah menyerang sebagian kecil anakan di hutan tanaman jati umur 18 bulan di Kendal, Jawa Tengah (Nair & Sumardi, 2000). Pada gmelina di Kalimantan Timur juga ditemukan kumbang penggerek _Acalolepta rusticatrix_ (Cerambycidae), yang menyerang sampai tegakan umur 7 tahun dan serbuk gereknya lebih kasar dan kering (Triyogo dkk., 2010). Penggerek Cossidae pada sapihan gmelina di Kalimantan Timur juga pernah dilaporkan sebagai _Prionoxystus_ sp. (Nair & Sumardi, 2000), sehingga identifikasi oleh ahli membantu memastikan jenisnya.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pest Outbreaks in Tropical Forest Plantations: Is There a Greater Risk for Exotic Tree Species? (K.S.S. Nair)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2001, "url": "https://doi.org/10.17528/cifor/000984" },
+    { "judul": "Hasil pengamatan hama oleng-oleng (Duomitus ceramicus Wlk.) pada tegakan jati di KPH Kendal dan Ciamis", "penerbit": "S.E. Intari — Laporan Lembaga Penelitian Hutan No. 204, Bogor", "tahun": 1975 },
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)" },
+    { "judul": "Identifikasi Hama Penggerek Batang dan Deskripsi Kerusakan pada Tanaman Melina (Gmelina arborea)", "penerbit": "A. Triyogo, Sumardi & Y.A. Trisyono — Biota 15(1): 141–148, Universitas Atma Jaya Yogyakarta", "tahun": 2010, "url": "https://doi.org/10.24002/biota.v15i1.2659" }
+  ],
+  "diperbarui": "2026-11-19"
+}

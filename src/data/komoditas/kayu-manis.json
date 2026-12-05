@@ -1,0 +1,57 @@
+{
+  "slug": "kayu-manis",
+  "nama": "Kayu manis",
+  "nama_latin": "Cinnamomum burmannii (Nees & T.Nees) Blume",
+  "famili": "Lauraceae",
+  "kelompok": "perkebunan",
+  "kategori": "Rempah",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/kayu-manis/",
+  "ringkas": "Pohon penghasil kulit kayu manis (cassia vera) yang terkenal dari Kerinci dan Sumatera Barat; kulit batang dipanen setelah pohon berumur beberapa tahun.",
+  "umur_panen": { "min": 6, "max": 10, "satuan": "tahun", "keterangan": "setelah tanam sampai kulit batang dipanen; makin tua pohon, kulit makin tebal dan beraroma" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [500, 1500],
+    "penyinaran": "Penuh sampai naungan ringan",
+    "drainase": "Baik; tanah gembur dan dalam",
+    "tanah_cocok": ["andosol", "latosol", "podsolik-merah-kuning"],
+    "catatan": "Kayu manis Kerinci tumbuh di lereng pegunungan bercurah hujan tinggi. Mutu dan kadar minyak kulit dipengaruhi ketinggian tempat dan umur pohon. Lahan miring perlu ditanam mengikuti kontur."
+  },
+  "pola_tanam": [
+    { "id": "2x2", "nama": "Persegi 2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2], "satuan_tanam": "pohon", "default": true, "keterangan": "Tanam rapat; pohon dipanen atau dijarangkan bertahap" },
+    { "id": "3x3", "nama": "Persegi 3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "satuan_tanam": "pohon", "keterangan": "Untuk panen kulit dari pohon yang lebih besar" },
+    { "id": "4x4", "nama": "Persegi 4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4], "satuan_tanam": "pohon", "keterangan": "Kebun campuran atau tumpang sari dengan tanaman lain" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Biji dari buah masak (berwarna ungu kehitaman) dibersihkan dan segera disemai di bedeng bernaungan, lalu dipindah ke polybag; kebun yang sudah ditebang juga dapat diremajakan dari tunas tunggul (trubusan).",
+    "keterangan": "Pilih pohon induk yang tumbuh cepat, kulitnya tebal, dan beraroma kuat."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Prinsip umum pemeliharaan kayu manis; takaran pupuk ditetapkan dari uji tanah dan anjuran penyuluh setempat",
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang atau kompos dicampur tanah lubang tanam." },
+      { "waktu": "Tahun-tahun awal", "rincian": "Pupuk organik dan NPK dosis kecil pada awal musim hujan agar tanaman cepat menutup dan bersaing dengan gulma." },
+      { "waktu": "Setelah panen kulit", "rincian": "Bila kebun diremajakan dari trubusan, beri pupuk organik di sekitar tunggul untuk memacu tunas baru." }
+    ],
+    "keterangan": "Kebun kayu manis rakyat umumnya jarang dipupuk, tetapi pupuk organik dan NPK pada tahun-tahun awal mempercepat pertumbuhan batang. Kebutuhan kapur dan pupuk P disesuaikan dengan hasil uji tanah."
+  },
+  "air": {
+    "kebutuhan": "Hujan tinggi dan merata khas pegunungan basah.",
+    "kritis": "Bibit dan tanaman muda peka kekeringan pada bulan-bulan pertama setelah tanam."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek batang", "Ulat pemakan daun", "Kutu dan serangga pengisap pucuk"],
+    "penyakit": ["Jamur akar", "Bercak daun", "Busuk kulit batang"]
+  },
+  "varietas": [
+    { "nama": "Kayu manis Kerinci (Cinnamomum burmannii)", "keterangan": "Dikenal di pasar dunia sebagai cassia vera atau Korintje cinnamon" },
+    { "nama": "Kayu manis Sri Lanka (C. verum) dan cassia Tiongkok (C. cassia)", "keterangan": "Jenis lain yang dibudidayakan di luar Indonesia; berbeda aroma dan ketebalan kulit" }
+  ],
+  "sumber": [
+    { "judul": "Rujukan umum: publikasi teknis budidaya dan pascapanen kayu manis Balai Penelitian Tanaman Rempah dan Obat (judul publikasi persis dan angka belum diverifikasi daring)", "penerbit": "Balai Penelitian Tanaman Rempah dan Obat (Balittro), Kementerian Pertanian" },
+    { "judul": "Rujukan umum: pedoman teknis budidaya kayu manis Direktorat Jenderal Perkebunan (judul publikasi persis belum diverifikasi daring)", "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian" }
+  ]
+}

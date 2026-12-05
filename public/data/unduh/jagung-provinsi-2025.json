@@ -1,0 +1,409 @@
+{
+ "slug": "jagung-provinsi-2025",
+ "judul": "Luas panen dan produksi jagung pipilan menurut provinsi 2025",
+ "deskripsi": "Luas panen jagung pipilan dan produksi jagung pipilan kering berkadar air 14% dan 28% per provinsi pada 2025 (angka tetap BPS), diurutkan dari produksi terbesar, dengan angka 2024 sebagai pembanding.",
+ "sumber": {
+  "nama": "Badan Pusat Statistik",
+  "judul": "BRS No. 17/02/Th. XXIX: Luas Panen dan Produksi Jagung di Indonesia 2025 (Angka Tetap), 2 Februari 2026",
+  "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2538/luas-panen-jagung-pipilan-pada-2025-sebesar-2-71-juta-hektare--mengalami-kenaikan-sebesar-0-16-juta-hektare-atau-6-35-persen.html",
+  "diakses": "2026-11-19"
+ },
+ "tahun": [
+  2024,
+  2025
+ ],
+ "catatan": "Angka tetap (Tabel 5–7 BRS No. 17/02/Th. XXIX). Total nasional: luas panen pipilan 2.548.654 ha (2024) dan 2.710.457 ha (2025); produksi KA 14% 15.138.912 ton (2024) dan 16.159.166 ton (2025); produksi KA 28% 20.478.691 ton (2024) dan 21.858.809 ton (2025). Jumlah angka provinsi berbeda 1–2 satuan dari total nasional karena pembulatan; pakai total nasional resmi untuk angka Indonesia. Kepulauan Bangka Belitung tidak memiliki angka 2024 (tanda – pada tabel sumber), dan sampel KSA jagung tidak mencakup DKI Jakarta. Konversi BPS dari tongkol kering panen (SKJG 2020): 75,67% menjadi pipilan KA 28% dan 55,94% menjadi pipilan KA 14%. *Hasil per hektare dihitung Serum78 = produksi KA 14% ÷ luas panen pipilan × 10.",
+ "kolom": [
+  {
+   "id": "provinsi",
+   "label": "Provinsi",
+   "tipe": "teks"
+  },
+  {
+   "id": "luas_panen_2025",
+   "label": "Luas panen pipilan 2025",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_ka14_2025",
+   "label": "Produksi 2025 (KA 14%)",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "hasil_per_ha_2025",
+   "label": "Hasil per hektare 2025*",
+   "satuan": "ku/ha KA 14%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "produksi_ka28_2025",
+   "label": "Produksi 2025 (KA 28%)",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "luas_panen_2024",
+   "label": "Luas panen pipilan 2024",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_ka14_2024",
+   "label": "Produksi 2024 (KA 14%)",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  }
+ ],
+ "baris": [
+  {
+   "provinsi": "Jawa Timur",
+   "luas_panen_2025": 758469,
+   "produksi_ka14_2025": 4587516,
+   "hasil_per_ha_2025": 60.48,
+   "produksi_ka28_2025": 6205619,
+   "luas_panen_2024": 739157,
+   "produksi_ka14_2024": 4595792
+  },
+  {
+   "provinsi": "Jawa Tengah",
+   "luas_panen_2025": 454363,
+   "produksi_ka14_2025": 2750971,
+   "hasil_per_ha_2025": 60.55,
+   "produksi_ka28_2025": 3721291,
+   "luas_panen_2024": 412338,
+   "produksi_ka14_2024": 2426509
+  },
+  {
+   "provinsi": "Sulawesi Selatan",
+   "luas_panen_2025": 205723,
+   "produksi_ka14_2025": 1295646,
+   "hasil_per_ha_2025": 62.98,
+   "produksi_ka28_2025": 1752644,
+   "luas_panen_2024": 191012,
+   "produksi_ka14_2024": 1131504
+  },
+  {
+   "provinsi": "Sumatera Utara",
+   "luas_panen_2025": 203610,
+   "produksi_ka14_2025": 1279169,
+   "hasil_per_ha_2025": 62.82,
+   "produksi_ka28_2025": 1730356,
+   "luas_panen_2024": 210586,
+   "produksi_ka14_2024": 1373900
+  },
+  {
+   "provinsi": "Lampung",
+   "luas_panen_2025": 194488,
+   "produksi_ka14_2025": 1259482,
+   "hasil_per_ha_2025": 64.76,
+   "produksi_ka28_2025": 1703725,
+   "luas_panen_2024": 170017,
+   "produksi_ka14_2024": 1107739
+  },
+  {
+   "provinsi": "Nusa Tenggara Barat",
+   "luas_panen_2025": 173088,
+   "produksi_ka14_2025": 1175152,
+   "hasil_per_ha_2025": 67.89,
+   "produksi_ka28_2025": 1589650,
+   "luas_panen_2024": 173760,
+   "produksi_ka14_2024": 1209784
+  },
+  {
+   "provinsi": "Jawa Barat",
+   "luas_panen_2025": 108667,
+   "produksi_ka14_2025": 794815,
+   "hasil_per_ha_2025": 73.14,
+   "produksi_ka28_2025": 1075162,
+   "luas_panen_2024": 77993,
+   "produksi_ka14_2024": 564291
+  },
+  {
+   "provinsi": "Gorontalo",
+   "luas_panen_2025": 130518,
+   "produksi_ka14_2025": 653286,
+   "hasil_per_ha_2025": 50.05,
+   "produksi_ka28_2025": 883713,
+   "luas_panen_2024": 128231,
+   "produksi_ka14_2024": 625972
+  },
+  {
+   "provinsi": "Sumatera Barat",
+   "luas_panen_2025": 85779,
+   "produksi_ka14_2025": 550410,
+   "hasil_per_ha_2025": 64.17,
+   "produksi_ka28_2025": 744549,
+   "luas_panen_2024": 83918,
+   "produksi_ka14_2024": 518316
+  },
+  {
+   "provinsi": "Sumatera Selatan",
+   "luas_panen_2025": 60438,
+   "produksi_ka14_2025": 401175,
+   "hasil_per_ha_2025": 66.38,
+   "produksi_ka28_2025": 542677,
+   "luas_panen_2024": 53171,
+   "produksi_ka14_2024": 338999
+  },
+  {
+   "provinsi": "Nusa Tenggara Timur",
+   "luas_panen_2025": 114516,
+   "produksi_ka14_2025": 305335,
+   "hasil_per_ha_2025": 26.66,
+   "produksi_ka28_2025": 413033,
+   "luas_panen_2024": 108816,
+   "produksi_ka14_2024": 293052
+  },
+  {
+   "provinsi": "DI Yogyakarta",
+   "luas_panen_2025": 41527,
+   "produksi_ka14_2025": 210518,
+   "hasil_per_ha_2025": 50.69,
+   "produksi_ka28_2025": 284772,
+   "luas_panen_2024": 37547,
+   "produksi_ka14_2024": 189378
+  },
+  {
+   "provinsi": "Kalimantan Barat",
+   "luas_panen_2025": 34320,
+   "produksi_ka14_2025": 181842,
+   "hasil_per_ha_2025": 52.98,
+   "produksi_ka28_2025": 245981,
+   "luas_panen_2024": 19450,
+   "produksi_ka14_2024": 90419
+  },
+  {
+   "provinsi": "Kalimantan Selatan",
+   "luas_panen_2025": 25944,
+   "produksi_ka14_2025": 159093,
+   "hasil_per_ha_2025": 61.32,
+   "produksi_ka28_2025": 215208,
+   "luas_panen_2024": 18766,
+   "produksi_ka14_2024": 109438
+  },
+  {
+   "provinsi": "Sulawesi Utara",
+   "luas_panen_2025": 26271,
+   "produksi_ka14_2025": 108365,
+   "hasil_per_ha_2025": 41.25,
+   "produksi_ka28_2025": 146588,
+   "luas_panen_2024": 30190,
+   "produksi_ka14_2024": 112772
+  },
+  {
+   "provinsi": "Sulawesi Tengah",
+   "luas_panen_2025": 18145,
+   "produksi_ka14_2025": 82890,
+   "hasil_per_ha_2025": 45.68,
+   "produksi_ka28_2025": 112127,
+   "luas_panen_2024": 19061,
+   "produksi_ka14_2024": 84798
+  },
+  {
+   "provinsi": "Bengkulu",
+   "luas_panen_2025": 10446,
+   "produksi_ka14_2025": 66704,
+   "hasil_per_ha_2025": 63.86,
+   "produksi_ka28_2025": 90232,
+   "luas_panen_2024": 9861,
+   "produksi_ka14_2024": 62877
+  },
+  {
+   "provinsi": "Sulawesi Tenggara",
+   "luas_panen_2025": 14612,
+   "produksi_ka14_2025": 54804,
+   "hasil_per_ha_2025": 37.51,
+   "produksi_ka28_2025": 74135,
+   "luas_panen_2024": 20135,
+   "produksi_ka14_2024": 79444
+  },
+  {
+   "provinsi": "Aceh",
+   "luas_panen_2025": 8456,
+   "produksi_ka14_2025": 46745,
+   "hasil_per_ha_2025": 55.28,
+   "produksi_ka28_2025": 63233,
+   "luas_panen_2024": 10090,
+   "produksi_ka14_2024": 52249
+  },
+  {
+   "provinsi": "Kalimantan Tengah",
+   "luas_panen_2025": 9953,
+   "produksi_ka14_2025": 43874,
+   "hasil_per_ha_2025": 44.08,
+   "produksi_ka28_2025": 59349,
+   "luas_panen_2024": 8556,
+   "produksi_ka14_2024": 44638
+  },
+  {
+   "provinsi": "Bali",
+   "luas_panen_2025": 7479,
+   "produksi_ka14_2025": 38139,
+   "hasil_per_ha_2025": 50.99,
+   "produksi_ka28_2025": 51592,
+   "luas_panen_2024": 7670,
+   "produksi_ka14_2024": 39055
+  },
+  {
+   "provinsi": "Jambi",
+   "luas_panen_2025": 4508,
+   "produksi_ka14_2025": 26738,
+   "hasil_per_ha_2025": 59.31,
+   "produksi_ka28_2025": 36168,
+   "luas_panen_2024": 1514,
+   "produksi_ka14_2024": 10531
+  },
+  {
+   "provinsi": "Sulawesi Barat",
+   "luas_panen_2025": 4727,
+   "produksi_ka14_2025": 23811,
+   "hasil_per_ha_2025": 50.37,
+   "produksi_ka28_2025": 32209,
+   "luas_panen_2024": 6019,
+   "produksi_ka14_2024": 30296
+  },
+  {
+   "provinsi": "Banten",
+   "luas_panen_2025": 2644,
+   "produksi_ka14_2025": 14646,
+   "hasil_per_ha_2025": 55.39,
+   "produksi_ka28_2025": 19812,
+   "luas_panen_2024": 2112,
+   "produksi_ka14_2024": 12677
+  },
+  {
+   "provinsi": "Kalimantan Timur",
+   "luas_panen_2025": 2108,
+   "produksi_ka14_2025": 10292,
+   "hasil_per_ha_2025": 48.82,
+   "produksi_ka28_2025": 13923,
+   "luas_panen_2024": 919,
+   "produksi_ka14_2024": 3955
+  },
+  {
+   "provinsi": "Maluku",
+   "luas_panen_2025": 2628,
+   "produksi_ka14_2025": 6931,
+   "hasil_per_ha_2025": 26.37,
+   "produksi_ka28_2025": 9376,
+   "luas_panen_2024": 2239,
+   "produksi_ka14_2024": 7583
+  },
+  {
+   "provinsi": "Kalimantan Utara",
+   "luas_panen_2025": 1052,
+   "produksi_ka14_2025": 5061,
+   "hasil_per_ha_2025": 48.11,
+   "produksi_ka28_2025": 6846,
+   "luas_panen_2024": 210,
+   "produksi_ka14_2024": 1058
+  },
+  {
+   "provinsi": "Papua Tengah",
+   "luas_panen_2025": 920,
+   "produksi_ka14_2025": 4392,
+   "hasil_per_ha_2025": 47.74,
+   "produksi_ka28_2025": 5941,
+   "luas_panen_2024": 1244,
+   "produksi_ka14_2024": 5036
+  },
+  {
+   "provinsi": "Riau",
+   "luas_panen_2025": 998,
+   "produksi_ka14_2025": 4310,
+   "hasil_per_ha_2025": 43.19,
+   "produksi_ka28_2025": 5830,
+   "luas_panen_2024": 327,
+   "produksi_ka14_2024": 1139
+  },
+  {
+   "provinsi": "Maluku Utara",
+   "luas_panen_2025": 1162,
+   "produksi_ka14_2025": 4134,
+   "hasil_per_ha_2025": 35.58,
+   "produksi_ka28_2025": 5592,
+   "luas_panen_2024": 1317,
+   "produksi_ka14_2024": 4530
+  },
+  {
+   "provinsi": "Kepulauan Bangka Belitung",
+   "luas_panen_2025": 1108,
+   "produksi_ka14_2025": 3302,
+   "hasil_per_ha_2025": 29.8,
+   "produksi_ka28_2025": 4466,
+   "luas_panen_2024": null,
+   "produksi_ka14_2024": null
+  },
+  {
+   "provinsi": "Papua Selatan",
+   "luas_panen_2025": 539,
+   "produksi_ka14_2025": 2910,
+   "hasil_per_ha_2025": 53.99,
+   "produksi_ka28_2025": 3936,
+   "luas_panen_2024": 409,
+   "produksi_ka14_2024": 2098
+  },
+  {
+   "provinsi": "Papua Barat Daya",
+   "luas_panen_2025": 431,
+   "produksi_ka14_2025": 2735,
+   "hasil_per_ha_2025": 63.46,
+   "produksi_ka28_2025": 3700,
+   "luas_panen_2024": 228,
+   "produksi_ka14_2024": 1189
+  },
+  {
+   "provinsi": "Papua",
+   "luas_panen_2025": 484,
+   "produksi_ka14_2025": 2415,
+   "hasil_per_ha_2025": 49.9,
+   "produksi_ka28_2025": 3266,
+   "luas_panen_2024": 990,
+   "produksi_ka14_2024": 3913
+  },
+  {
+   "provinsi": "Papua Barat",
+   "luas_panen_2025": 287,
+   "produksi_ka14_2025": 1304,
+   "hasil_per_ha_2025": 45.44,
+   "produksi_ka28_2025": 1764,
+   "luas_panen_2024": 749,
+   "produksi_ka14_2024": 3720
+  },
+  {
+   "provinsi": "Papua Pegunungan",
+   "luas_panen_2025": 42,
+   "produksi_ka14_2025": 231,
+   "hasil_per_ha_2025": 55,
+   "produksi_ka28_2025": 313,
+   "luas_panen_2024": 48,
+   "produksi_ka14_2024": 247
+  },
+  {
+   "provinsi": "Kepulauan Riau",
+   "luas_panen_2025": 6,
+   "produksi_ka14_2025": 24,
+   "hasil_per_ha_2025": 40,
+   "produksi_ka28_2025": 32,
+   "luas_panen_2024": 2,
+   "produksi_ka14_2024": 12
+  },
+  {
+   "provinsi": "DKI Jakarta",
+   "luas_panen_2025": null,
+   "produksi_ka14_2025": null,
+   "hasil_per_ha_2025": null,
+   "produksi_ka28_2025": null,
+   "luas_panen_2024": null,
+   "produksi_ka14_2024": null
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "kutu-sisik-cendana",
+  "nama": "Kutu sisik cendana",
+  "nama_lain": ["kutu perisai", "armored scale"],
+  "nama_ilmiah": "Chionaspis sp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Diaspididae",
+  "tanaman_inang": ["cendana"],
+  "inang_lain": "Jenisnya baru diidentifikasi sampai marga sehingga inang lainnya belum diketahui; kutu sisik secara umum bersifat polifag (Molana dkk., 2022).",
+  "bagian_diserang": ["daun", "pucuk", "ranting muda", "batang"],
+  "fase_rentan": "Bibit di persemaian dan tanaman muda; populasinya juga dapat tinggi pada tegakan umur 9–10 tahun.",
+  "ringkas": "Kutu perisai yang mengisap cairan daun, pucuk, dan ranting cendana sehingga daun menggulung, berpuru, menguning, lalu gugur. Menyerang bibit dan tanaman muda di Timor dan dapat mematikannya.",
+  "gejala": [
+    "Pucuk tanaman menggulung (keriting).",
+    "Muncul puru memanjang yang terbuka seperti terowongan pada daun muda; puru itu menguning (klorosis). Inilah tanda yang paling khas.",
+    "Bintik kuning sampai cokelat muncul pada daun tua; daun yang terserang akhirnya mengering dan gugur sebelum waktunya.",
+    "Ranting muda yang diisap melemah, mengering, lalu mati (mati pucuk).",
+    "Bibit dan tanaman muda yang terserang berat dapat mati."
+  ],
+  "tanda": "Kutu hidup berkelompok di permukaan atas dan bawah daun, pada ranting, dan pada batang; tubuhnya terlindung perisai lilin sehingga tampak seperti sisik kecil yang menempel.",
+  "bioekologi": "Kutu sisik dari famili Diaspididae (kutu perisai) hidup menetap di bawah perisai lilin dan mengisap cairan tanaman. Di Pulau Timor kutu ini menyerang bibit dan tanaman muda cendana dan dapat mematikannya (Windyarini & Anggraeni, 2011). Di persemaian Balai Penelitian Kehutanan Kupang tercatat 188 dari 910 bibit umur 7 bulan (20,66%) terserang, dan di Desa Ponain 72 dari 715 tanaman muda umur 4 bulan (10,07%) terserang (Windyarini & Anggraeni, dikutip Molana dkk., 2022). Populasinya dapat naik cepat: di hutan rakyat cendana Nunka, Desa Ponain, Kecamatan Amarasi, kutu belum ditemukan pada minggu pertama pengamatan, tetapi pada minggu keempat rata-ratanya sudah 315,24 ekor per pohon pada tegakan umur 9–10 tahun. Laju pertumbuhan populasinya dipengaruhi angin, intensitas cahaya, iklim, dan kesesuaian tanaman inang. Tegakan umur 9–10 tahun yang terserang dapat pulih sendiri, tetapi serangan yang dibiarkan terus-menerus akhirnya dapat mematikan pohon (Molana dkk., 2022).",
+  "faktor_pemicu": [
+    "Bibit dan tanaman muda, fase yang paling rentan",
+    "Bibit terserang yang dibawa ke lapangan",
+    "Angin, intensitas cahaya, dan iklim yang mendukung perkembangan populasi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa bibit di persemaian secara rutin; pisahkan dan musnahkan bibit yang terserang berat.",
+      "Tanam di lapangan hanya bibit yang bebas kutu sisik.",
+      "Pantau tegakan secara berkala, karena populasi kutu dapat naik tajam dalam waktu sekitar satu bulan (Molana dkk., 2022)."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu sisik, seperti kumbang predator dan tawon parasitoid, dengan tidak menyemprot insektisida berspektrum luas.",
+      "Molana dkk. (2022) menyarankan ekstrak daun mimba sebagai pengendali yang tidak mencemari lingkungan; keefektifannya terhadap kutu sisik cendana belum diuji."
+    ],
+    "mekanis_fisik": [
+      "Pangkas dan musnahkan pucuk, daun, dan ranting yang penuh kutu atau berpuru.",
+      "Pada bibit, sikat atau lap kutu dari batang dan daun."
+    ],
+    "kimia": {
+      "catatan": "Uji insektisida kimia di Kupang menekan populasi kutu di persemaian, tetapi di lapangan tingkat serangan hanya turun dari 10,07% menjadi 8,67% (Windyarini & Anggraeni, 2011). Karena itu insektisida hanya dipakai untuk serangan berat di persemaian, dengan insektisida yang terdaftar untuk kutu sisik, sesuai dosis pada label dan atas saran petugas kehutanan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting bibit dan tanaman muda cendana di Pulau Timor"],
+  "sebaran": "Tercatat di Kota dan Kabupaten Kupang, Pulau Timor, NTT: persemaian Balai Penelitian Kehutanan Kupang, Desa Ponain, dan hutan rakyat cendana Nunka di Kecamatan Amarasi.",
+  "terkait": ["kumbang-moncong-hijau", "kutu-perisai-rimpang"],
+  "halaman_terkait": ["/kehutanan/cendana/", "/budidaya/pembibitan-dan-persemaian/"],
+  "catatan": "Jenis kutu ini baru diidentifikasi sampai marga (_Chionaspis_ sp.). PROSEA menyebut _Chionapsis_ sp. (salah eja dari _Chionaspis_) sebagai salah satu serangga yang dapat merusak cendana, tetapi menilai tidak satu pun dari serangga yang disebutnya menjadi hama serius dan tersebar luas. Pada tegakan di Desa Ponain juga ditemukan kutu putih _Nipaecoccus viridis_ (rata-rata 44,84 ekor per pohon); intensitas kerusakan tegakan oleh kedua kutu itu 33,05% (kategori sedang).",
+  "sumber": [
+    { "judul": "Kutu Sisik pada Cendana (Santalum album L.) di Kupang, Nusa Tenggara Timur", "penerbit": "E. Windyarini & I. Anggraeni — Jurnal Penelitian Hutan Tanaman 8(1): 51–58", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/573834" },
+    { "judul": "Identifikasi Hama pada Tegakan Cendana (Santalum album L.) di Hutan Rakyat Cendana Nunka Wilayah Dusun III, Desa Ponain, Kecamatan Amarasi, Kabupaten Kupang", "penerbit": "N.S. Molana, Y.L. Kleden & M.M.E. Purnama — Jurnal Wana Lestari 4(2): 283–292, Universitas Nusa Cendana", "tahun": 2022, "url": "https://doi.org/10.35508/wanalestari.v7i02.9454" },
+    { "judul": "Santalum album (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Santalum_album_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

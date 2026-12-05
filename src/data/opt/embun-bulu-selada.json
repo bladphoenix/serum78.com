@@ -1,0 +1,60 @@
+{
+  "slug": "embun-bulu-selada",
+  "nama": "Embun bulu selada",
+  "nama_lain": ["downy mildew selada", "lettuce downy mildew"],
+  "nama_ilmiah": "Bremia lactucae",
+  "penulis_takson": "Regel, 1843",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["selada"],
+  "inang_lain": "Kerabat selada dari suku Asteraceae, misalnya selada liar (_Lactuca serriola_) dan artichoke; isolat dari tiap jenis inang umumnya hanya menyerang inang asalnya.",
+  "bagian_diserang": ["daun", "kotiledon semai"],
+  "fase_rentan": "Semua umur. Semai dapat mati bila kotiledonnya terinfeksi, dan bibit dari persemaian dapat membawa penyakit ke lahan.",
+  "ringkas": "Penyakit oomisetes daun selada: bercak kuning bersudut di atas daun dan lapisan putih halus di bawahnya; daun tua mengering dan selada turun mutunya. Berkembang saat sejuk, lembap, dan daun basah.",
+  "gejala": [
+    "Bercak hijau muda sampai kuning bersudut di permukaan atas daun yang dibatasi tulang daun; daun tua terserang lebih dulu.",
+    "Di bawah bercak tampak lapisan putih halus seperti beludru berisi spora, terutama pada pagi hari yang lembap.",
+    "Bercak lama berubah cokelat dan mengering; daun yang terserang berat mati dan harus dibuang saat panen.",
+    "Semai yang kotiledonnya terinfeksi dapat mati.",
+    "Jaringan yang rusak mudah dimasuki bakteri busuk lunak sehingga daun membusuk di lahan maupun setelah panen."
+  ],
+  "tanda": "Lapisan putih halus (sporangiofor bercabang dengan sporangium di ujungnya) di permukaan bawah bercak.",
+  "bioekologi": "_Bremia lactucae_ adalah oomisetes parasit obligat. Sporanya berumur pendek dan tersebar terbawa angin pada periode lembap. Infeksi dan perkembangan gejala memerlukan cuaca sejuk dan lembap serta permukaan daun yang basah, sehingga penyakit cenderung lebih sering dijumpai pada selada di daerah sejuk atau di rumah tanam yang lembap. Patogen memiliki banyak ras (patotipe) dan ras baru terus muncul, sehingga ketahanan varietas dapat patah; sebagian isolat juga kurang peka terhadap fungisida tertentu. Kadang patogen berkembang sistemik dan menimbulkan warna gelap pada jaringan batang. Bibit dari persemaian yang terinfeksi dapat membawa penyakit ke lahan.",
+  "faktor_pemicu": [
+    "Cuaca sejuk dan lembap dengan embun panjang",
+    "Daun basah karena penyiraman dari atas, terutama sore hari",
+    "Pertanaman rapat dengan sirkulasi udara buruk",
+    "Bibit dari persemaian yang sudah tertular",
+    "Sisa tanaman selada sakit di lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan bila tersedia; karena ras patogen beragam, pantau terus pertanaman walaupun memakai varietas tahan.",
+      "Gunakan bibit sehat dan lindungi persemaian agar penyakit tidak terbawa ke lahan.",
+      "Gunakan irigasi tetes atau siram di pangkal tanaman agar daun tidak lama basah; cara ini mengurangi keparahan walaupun tidak mencegah epidemi saat cuaca sangat mendukung.",
+      "Atur jarak tanam dan ventilasi rumah tanam agar kelembapan di sekitar daun turun.",
+      "Lakukan rotasi tanaman dan bersihkan sisa tanaman selada setelah panen."
+    ],
+    "mekanis_fisik": [
+      "Buang daun tua yang bergejala dan musnahkan; jangan ditinggalkan di bedengan.",
+      "Pada rumah tanam dan sistem hidroponik, atur ventilasi agar tidak terjadi pengembunan pada daun."
+    ],
+    "kimia": {
+      "catatan": "Bila varietas tahan tidak tersedia, fungisida perlu diberikan sebelum penyakit berkembang karena sebagian besar produknya bersifat protektan. Gunakan produk yang terdaftar untuk embun bulu pada selada, perhatikan masa tunggu panen yang pendek pada sayuran daun, dan gilir kelompok cara kerja (FRAC); sebagian isolat sudah tidak peka terhadap metalaksil-M (mefenoksam).",
+      "bahan_aktif": ["mankozeb", "fosetil-aluminium", "mandipropamid"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting selada"],
+  "sebaran": "Tersebar di daerah penanaman selada di seluruh dunia, terutama di daerah beriklim sejuk dan pada budi daya di rumah tanam. Basis data EPPO mencatat patogen ini ada di Indonesia.",
+  "terkait": ["busuk-lunak", "lalat-pengorok-daun", "kutu-daun-persik", "rebah-kecambah", "embun-bulu-labu"],
+  "halaman_terkait": ["/hortikultura/selada/", "/budidaya/hidroponik/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pustaka Indonesia tentang embun bulu selada masih sedikit; isi berkas ini terutama mengacu pada pedoman internasional. Patogen ini khas pada selada dan kerabatnya, sehingga tidak menular ke labu-labuan atau bawang yang embun bulunya disebabkan spesies lain.",
+  "sumber": [
+    { "judul": "Lettuce Pest Management Guidelines: Downy Mildew", "penerbit": "UC Statewide IPM Program, University of California Agriculture and Natural Resources (UC ANR Publication 3450)", "url": "https://ipm.ucanr.edu/agriculture/lettuce/downy-mildew/", "catatan": "Gejala, kondisi pemicu, ras patogen, ketahanan varietas, irigasi tetes, dan daftar fungisida termasuk ketidakpekaan terhadap mefenoksam" },
+    { "judul": "Bremia lactucae (BREMLA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/BREMLA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "inger-inger-jati",
+  "nama": "Inger-inger",
+  "nama_lain": ["rayap pohon jati"],
+  "nama_ilmiah": "Neotermes tectonae",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Blattodea: Kalotermitidae",
+  "tanaman_inang": ["jati"],
+  "bagian_diserang": ["batang"],
+  "ringkas": "Rayap kayu kering yang bersarang di dalam batang jati hidup dan menimbulkan pembengkakan batang.",
+  "gejala": ["Batang membengkak di tempat koloni bersarang."],
+  "bioekologi": "Koloni hidup di dalam kayu batang tanpa berhubungan dengan tanah.",
+  "pengendalian": {
+    "pencegahan": ["Pantau tegakan secara berkala"],
+    "kimia": { "catatan": "Konsultasikan dengan petugas perlindungan hutan sebelum memakai pestisida.", "bahan_aktif": [] }
+  },
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }],
+  "diperbarui": "2026-11-19"
+}

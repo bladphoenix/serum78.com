@@ -1,0 +1,61 @@
+{
+  "slug": "kumbang-daun-terung",
+  "nama": "Kumbang daun terung",
+  "nama_lain": ["kumbang epilakna", "kumbang koksi pemakan daun", "kumbang 28 bintik", "28-spotted ladybird", "Epilachna vigintioctopunctata"],
+  "nama_ilmiah": "Henosepilachna vigintioctopunctata",
+  "penulis_takson": "(Fabricius, 1775)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Coccinellidae",
+  "tanaman_inang": ["terung", "kentang"],
+  "inang_lain": "Terung-terungan liar seperti takokak (_Solanum torvum_), leunca (_Solanum nigrum_), dan kecubung gunung (_Brugmansia suaveolens_); di Nusa Tenggara juga tercatat memakan kacang-kacangan liar _Centrosema molle_.",
+  "bagian_diserang": ["daun", "buah"],
+  "fase_rentan": "Sepanjang pertumbuhan, terutama fase vegetatif saat daun muda banyak.",
+  "ringkas": "Kumbang koksi jingga berbintik hitam yang bersama larvanya mengikis daun terung dan kentang hingga tinggal kerangka tulang daun seperti jala. Kendalikan dengan memungut kumbang, larva, dan telur.",
+  "gejala": [
+    "Daun dikikis dari permukaan bawah atau atas sehingga tinggal lapisan tipis dan kerangka tulang daun seperti jala.",
+    "Bekas gigitan khas berupa jalur-jalur sejajar berbentuk setengah lingkaran.",
+    "Daun yang rusak mengering kecokelatan dan rontok; serangan berat membuat tanaman gundul dan pertumbuhannya terhambat.",
+    "Kulit buah terung kadang dikikis sehingga bernoda cokelat dan mutunya turun."
+  ],
+  "tanda": "Kumbang bulat cembung berwarna jingga kemerahan kusam dan berbulu halus, dengan 28 bintik hitam (14 di tiap sayap). Larva kuning dengan duri-duri bercabang; kelompok telur kuning lonjong berdiri di permukaan bawah daun; kepompong menempel pada daun.",
+  "bioekologi": "Kumbang dewasa dan larvanya sama-sama memakan daun. Telur diletakkan berkelompok di permukaan bawah daun; larva hidup dan makan di daun, lalu berkepompong menempel pada daun atau batang. Di antara empat tumbuhan inang yang diuji di Indonesia, takokak (_Solanum torvum_) paling cocok bagi pertumbuhan dan perkembangbiakannya, sedangkan kumbang dewasa hidup paling lama pada leunca (_S. nigrum_); karena itu terung-terungan liar di sekitar kebun menjadi sumber serangan. Di daerah tropis generasinya bertumpang tindih sepanjang tahun.",
+  "faktor_pemicu": [
+    "Takokak, leunca, dan terung-terungan liar dibiarkan tumbuh di sekitar kebun",
+    "Pertanaman terung atau kentang yang bertumpang tindih sepanjang tahun",
+    "Musuh alami berkurang akibat penyemprotan insektisida berspektrum luas"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Bersihkan takokak, leunca, dan terung-terungan liar di sekitar kebun yang menjadi tempat kumbang berkembang biak.",
+      "Rotasi dengan tanaman bukan terung-terungan dan hindari menanam terung atau kentang terus-menerus di lahan yang sama.",
+      "Amati permukaan bawah daun secara rutin sejak bibit dipindah tanam."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami seperti tawon parasitoid larva (_Pediobius foveolatus_), kepik predator, dan laba-laba dengan membatasi insektisida berspektrum luas.",
+      "Jamur entomopatogen _Beauveria bassiana_ atau pestisida nabati seperti ekstrak mimba dapat dipakai untuk menekan larva."
+    ],
+    "mekanis_fisik": [
+      "Pungut kumbang, larva, kepompong, dan kelompok telur di permukaan bawah daun lalu musnahkan; lakukan serentak di satu hamparan.",
+      "Petik dan musnahkan daun yang dipenuhi larva."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya dipakai bila populasi tetap tinggi setelah pemungutan dan cara lain tidak cukup. Pilih yang terdaftar untuk terung atau kentang, ikuti dosis label, dan patuhi batas waktu sebelum panen karena buah terung dipetik berulang kali.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Pediobius foveolatus_ (parasitoid larva)", "Kepik predator", "Laba-laba", "_Beauveria bassiana_"],
+  "status": ["OPT penting terung"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["penggerek-buah-terung", "kutu-daun-kapas", "tungau-kuning"],
+  "halaman_terkait": ["/hortikultura/terung/", "/hortikultura/kentang/"],
+  "catatan": "Jangan keliru dengan kumbang koksi pemangsa yang bermanfaat (misalnya _Cheilomenes sexmaculata_): kumbang daun terung berwarna kusam, berbulu halus, dan berbintik banyak, sedangkan koksi pemangsa mengilap dan tidak memakan daun. EPPO memakai nama _Epilachna vigintioctopunctata_ untuk spesies ini.",
+  "sumber": [
+    { "judul": "Neraca Kehidupan dan Parameter Demografi Henosepilachna vigintioctopunctata Fabricius (Coleoptera: Coccinellidae) pada Empat Tanaman Inang Berbeda", "penerbit": "A. Waskito, T. Atmowidi & S. Kahono — Jurnal Entomologi Indonesia 15(3)", "tahun": 2018, "url": "https://doi.org/10.5994/jei.15.3.115" },
+    { "judul": "Extent of Use of the Novel Fabaceous Host Centrosema molle by Henosepilachna vigintioctopunctata (Coleoptera: Coccinellidae) in Nusa Tenggara, Indonesia", "penerbit": "N. Fujiyama dkk. — Treubia 40", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6284088" },
+    { "judul": "The Pests of Crops in Indonesia", "penerbit": "L.G.E. Kalshoven, direvisi dan diterjemahkan P.A. van der Laan — PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 },
+    { "judul": "Epilachna vigintioctopunctata (EPILVG)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/EPILVG" }
+  ],
+  "diperbarui": "2026-11-19"
+}

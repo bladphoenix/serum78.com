@@ -1,0 +1,25 @@
+{
+  "slug": "kerdil-rumput-padi",
+  "nama": "Kerdil rumput",
+  "nama_lain": ["RGSV", "grassy stunt"],
+  "nama_ilmiah": "Rice grassy stunt virus",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Tenuivirus (Phenuiviridae)",
+  "tanaman_inang": ["padi-sawah"],
+  "bagian_diserang": ["seluruh tanaman"],
+  "ringkas": "Penyakit virus yang membuat padi sangat kerdil dengan anakan sangat banyak sehingga rumpun tampak seperti rumput; ditularkan wereng batang cokelat.",
+  "gejala": [
+    "Tanaman sangat kerdil dengan anakan sangat banyak sehingga tampak seperti rumput.",
+    "Daun sempit, pendek, kaku, dan berwarna hijau pucat sampai kuning."
+  ],
+  "bioekologi": "Virus tidak menular lewat benih; penularan hanya oleh wereng batang cokelat.",
+  "pengendalian": {
+    "pencegahan": ["Kendalikan wereng batang cokelat sebagai vektornya", "Cabut dan musnahkan tanaman bergejala"],
+    "kimia": { "catatan": "Tidak ada pestisida untuk virusnya; pengendalian kimia ditujukan pada vektor bila melewati ambang.", "bahan_aktif": [] }
+  },
+  "vektor": "Wereng batang cokelat (_Nilaparvata lugens_), persisten-propagatif.",
+  "status": [],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }],
+  "diperbarui": "2026-11-18"
+}

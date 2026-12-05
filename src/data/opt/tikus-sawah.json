@@ -1,0 +1,76 @@
+{
+  "slug": "tikus-sawah",
+  "nama": "Tikus sawah",
+  "nama_lain": ["tikus", "rice-field rat"],
+  "nama_ilmiah": "Rattus argentiventer",
+  "penulis_takson": "(Robinson & Kloss, 1916)",
+  "kategori": "hama",
+  "golongan": "tikus",
+  "taksonomi": "Rodentia: Muridae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo", "jagung", "kedelai", "kacang-tanah", "ubi-jalar", "tebu"],
+  "inang_lain": "Rumput dan gulma di tanggul serta tanaman pekarangan; juga gabah di gudang penyimpanan.",
+  "bagian_diserang": ["bibit", "batang", "malai", "gabah", "tongkol", "polong", "umbi"],
+  "fase_rentan": "Sejak persemaian sampai panen, bahkan di gudang; puncak kerusakan padi pada fase bunting sampai bermalai.",
+  "ringkas": "Hama utama padi yang memotong batang dan malai mulai dari tengah petak; menyerang sejak persemaian sampai panen dengan puncak saat bunting. Rata-rata kerusakan padi sekitar 20% per tahun.",
+  "gejala": [
+    "Batang padi terpotong miring dengan bekas gigitan; kerusakan dimulai dari tengah petak lalu meluas ke pinggir, sering menyisakan beberapa baris di tepi pematang.",
+    "Pada fase bunting, batang dipotong untuk memakan malai muda sehingga rumpun rusak berat.",
+    "Malai dan gabah dimakan; potongan batang dan malai berserakan di petak.",
+    "Lubang aktif di pematang dan tanggul, jejak kaki, kotoran, dan jalur lintasan tikus di sekitar petak.",
+    "Pada palawija, benih dan bibit dibongkar, serta tongkol jagung, polong kacang tanah dan kedelai, dan umbi dimakan."
+  ],
+  "tanda": "Tikus berbulu cokelat kekuningan di punggung dan putih keperakan di perut, aktif malam hari, dan bersarang di lubang pada tanggul irigasi, pematang besar, tanggul jalan, dan tepi kampung.",
+  "bioekologi": "Tikus sawah aktif berkembang biak ketika padi memasuki fase generatif, sehingga makin lama padi generatif tersedia dalam satu hamparan, makin banyak generasi tikus yang lahir. Tikus bersarang di lubang pada habitat utama seperti tanggul irigasi, tanggul jalan, pematang besar, dan tepi kampung, lalu keluar malam hari untuk makan di sawah. Sebagian tikus bermigrasi dari tempat lain ke pertanaman yang menjadi sumber pakan. Karena itu pengendalian tikus berbeda dari hama lain: harus dimulai dini, serempak, intensif, dan dilakukan bersama-sama oleh seluruh petani satu hamparan.",
+  "faktor_pemicu": [
+    "Tanam tidak serempak sehingga padi generatif tersedia lama dan tikus terus berbiak",
+    "Pematang lebar dan tinggi serta tanggul bergulma yang menjadi tempat bersarang",
+    "Pengendalian terlambat, baru dilakukan setelah ada serangan",
+    "Pengendalian tidak kompak dan tidak berkelanjutan dalam satu hamparan"
+  ],
+  "ambang": {
+    "teks": "Tidak menunggu ambang populasi: pengendalian diprioritaskan pada awal musim tanam secara serempak satu hamparan. Di wilayah endemis, lakukan pengendalian intensif terutama 2 minggu sebelum dan sesudah tanam; di wilayah sporadis, pantau dan tekan populasi awal, misalnya dengan TBS tanam awal; di wilayah aman, pantau jejak kaki, lubang aktif, dan gejala kerusakan.",
+    "sumber": "Kementerian Pertanian, Pengendalian Hama Tikus Terpadu pada Tanaman Padi (materi Balai Besar Penelitian Tanaman Padi)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam dan panen serempak; usahakan selisih waktu tanam dalam satu hamparan tidak lebih dari 2 minggu agar pakan terbatas dan tikus tidak terus berkembang biak.",
+      "Sanitasi habitat: bersihkan tanggul irigasi, tanggul jalan, pematang, saluran, dan tepi kampung; buat lebar dan tinggi pematang kurang dari 30 cm agar tidak dipakai bersarang.",
+      "Gilir atau beri jeda dengan palawija, dan tanam dengan jajar legowo agar pengamatan lebih mudah.",
+      "Pantau tanda keberadaan tikus seperti jejak kaki, lubang aktif, dan gejala kerusakan sejak sebelum tanam."
+    ],
+    "hayati": [
+      "Burung hantu _Tyto alba_ yang dipelihara dengan rumah burung hantu (rubuha) membantu menekan tikus, tetapi hanya sebagai pelengkap: di sawah populasi tikus anjlok setelah panen sehingga burung hantu kekurangan mangsa, dan ahli IPB menilai cara ini kurang efektif bila dipakai sendirian.",
+      "Lestarikan pemangsa alami tikus seperti ular sawah dan elang; jangan diburu."
+    ],
+    "mekanis_fisik": [
+      "Gropyok massal yang melibatkan seluruh petani satu hamparan: menggali dan menggenangi lubang aktif, menjerat, menjaring, berburu dengan anjing, dan ngobor malam, terutama saat bera, olah tanah, dan persemaian.",
+      "Fumigasi atau pengemposan lubang aktif untuk membunuh tikus beserta anaknya di dalam sarang; tutup lubang dengan lumpur setelah difumigasi.",
+      "TBS (sistem bubu perangkap): petak padi 25 × 25 m yang ditanam 3 minggu lebih awal sebagai tanaman perangkap, dipagar plastik setinggi 70–80 cm yang ujung bawahnya terendam air, dengan bubu perangkap kawat di setiap sisi.",
+      "LTBS (bubu perangkap linier): bentangan plastik setinggi 60–70 cm dengan ajir setiap 1 m dan bubu setiap 20 m yang arah corongnya berselang-seling, dipasang di antara habitat tikus dan sawah atau memotong jalur migrasi.",
+      "Manfaatkan persemaian sebagai petak TBS dengan pagar plastik dan bubu perangkap."
+    ],
+    "kimia": {
+      "catatan": "Rodentisida (umpan beracun, umumnya golongan antikoagulan) hanya dipakai bila populasi tikus sangat tinggi, terutama saat awal tanam atau bera, ketika pakan di sawah sedikit sehingga umpan dimakan. Pasang umpan di habitat utama tikus seperti tanggul irigasi, jalan sawah, pematang besar, dan tepi kampung, sesuai dosis anjuran label, serta jauhkan dari anak-anak, ternak, dan hewan peliharaan. Jangan memasang jebakan tikus beraliran listrik: sangat berbahaya dan sudah banyak menewaskan petani.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Burung hantu _Tyto alba_", "Ular sawah", "Elang dan burung pemangsa lain"],
+  "status": ["OPT utama padi"],
+  "sebaran": "Seluruh sentra padi Indonesia, terutama sawah irigasi dataran rendah yang ditanami terus-menerus, termasuk lahan rawa.",
+  "terkait": ["tikus-pohon", "burung-pipit", "keong-mas"],
+  "halaman_terkait": [
+    "/pangan/hama-penyakit-padi/",
+    "/pangan/padi/",
+    "/pangan/persemaian-padi/",
+    "/pangan/padi-lahan-rawa/",
+    "/pangan/padi-jajar-legowo/"
+  ],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Pengendalian Hama Tikus Terpadu pada Tanaman Padi (materi Dr. Agus Wahyana, Balai Besar Penelitian Tanaman Padi)", "penerbit": "Kementerian Pertanian", "url": "https://bdsp2.pertanian.go.id/siperditan/artpdf/Pengendalian_Hama_Tikus_Terpadu_Pada_Tanaman_Padi.pdf" },
+    { "judul": "Ahli IPB: pengendalian tikus sawah dengan burung hantu kurang efektif", "penerbit": "Kompas", "tahun": 2025, "url": "https://lestari.kompas.com/read/2025/05/13/111902886/ahli-ipb-pengendalian-tikus-sawah-dengan-burung-hantu-kurang-efektif" },
+    { "judul": "Ethogram perilaku alami individu tikus sawah (Rattus argentiventer Robinson and Kloss, 1916) dalam laboratorium (A.W. Anggara, D.D. Solihin, W. Manalu, Irzaman)", "penerbit": "Zoo Indonesia 24(2)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/468283" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "dap",
+  "nama": "DAP (diamonium fosfat)",
+  "nama_lain": ["Diammonium phosphate", "Diamonium hidrogen fosfat", "NP 18-46-0"],
+  "jenis": "anorganik-majemuk",
+  "rumus": "(NH₄)₂HPO₄",
+  "ringkas": "Pupuk majemuk nitrogen–fosfat berkadar tinggi (18% N dan 46% P₂O₅) yang larut air; sumber P pekat untuk pupuk dasar.",
+  "kandungan": { "N": 18, "P2O5": 46 },
+  "bentuk": "Granul",
+  "reaksi_tanah": "Basa di sekitar butiran (pH larutan 7,5–8), lalu memasamkan setelah amonium mengalami nitrifikasi",
+  "kelarutan": "Sangat mudah larut: 588 g per liter air pada 20 °C",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi; beredar sebagai pupuk komersial."
+  },
+  "kegunaan": "Sumber P dan N untuk pupuk dasar tanaman pangan, hortikultura, dan pembibitan; P₂O₅ per kilogram jauh lebih tinggi daripada SP-36 sehingga lebih ringan diangkut.",
+  "cara_aplikasi": "Benamkan di larikan atau lubang tanam, jangan bersentuhan langsung dengan benih. 1 kg DAP setara P₂O₅ dari ±1,28 kg SP-36 dan sekaligus memberi 0,18 kg N.",
+  "perhatian": "Saat melarut DAP melepaskan amonia yang dapat merusak kecambah dan akar muda, terutama bila pH tanah di atas 7; beri jarak dari benih. Kurangi takaran urea karena DAP sudah memberi N.",
+  "halaman": "/pupuk/npk-majemuk/",
+  "sumber": [
+    { "judul": "Diammonium phosphate (Nutrient Source Specifics No. 17)", "penerbit": "International Plant Nutrition Institute, via Mosaic Crop Nutrition", "url": "https://www.cropnutrition.com/resource-library/diammonium-phosphate" }
+  ]
+}

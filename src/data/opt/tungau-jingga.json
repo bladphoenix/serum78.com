@@ -1,0 +1,60 @@
+{
+  "slug": "tungau-jingga",
+  "nama": "Tungau jingga",
+  "nama_lain": ["scarlet mite", "red crevice mite", "false spider mite"],
+  "nama_ilmiah": "Brevipalpus phoenicis",
+  "penulis_takson": "(Geijskes, 1939)",
+  "kategori": "hama",
+  "golongan": "tungau",
+  "taksonomi": "Trombidiformes: Tenuipalpidae",
+  "tanaman_inang": ["teh"],
+  "inang_lain": "Sangat polifag pada banyak tanaman tropis dan subtropis, antara lain jeruk dan kopi.",
+  "bagian_diserang": ["daun tua (daun pemeliharaan)", "tangkai daun", "ranting muda"],
+  "fase_rentan": "Tanaman teh muda dan perdu menghasilkan, terutama pada musim kemarau.",
+  "ringkas": "Tungau sangat kecil berwarna jingga kemerahan yang mengisap daun tua teh sehingga muncul noda cokelat kemerahan dan daun gugur, terutama pada musim kemarau; daun pemeliharaan berkurang dan hasil pucuk turun.",
+  "gejala": [
+    "Noda cokelat kemerahan seperti karat pada permukaan bawah daun tua, biasanya mulai di pangkal daun dekat tangkai dan di sepanjang tulang daun.",
+    "Daun yang rusak menjadi kusam dan keras, lalu gugur sebelum waktunya sehingga perdu kehilangan daun pemeliharaan.",
+    "Pada serangan berat tangkai daun dan ranting muda ikut berwarna cokelat dan perdu tampak merana.",
+    "Pertumbuhan pucuk melambat sehingga hasil petikan turun."
+  ],
+  "tanda": "Tungau dewasa sangat kecil (sekitar 0,3 mm), pipih, berwarna jingga sampai merah, bergerak lambat, dan berkumpul di permukaan bawah daun tua dekat tulang daun dan tangkai daun. Telurnya lonjong berwarna merah jingga. Kaca pembesar diperlukan untuk melihatnya.",
+  "bioekologi": "Tungau hidup di permukaan bawah daun tua dan celah-celah ranting, tempat semua stadiumnya (telur, larva, nimfa, dan dewasa) berkembang. Populasinya hampir seluruhnya terdiri atas betina yang berkembang biak tanpa kawin (partenogenesis), sehingga dapat meningkat dengan cepat. Ledakan populasi umumnya terjadi pada musim kemarau. Kecukupan kalium menekan perkembangan populasi: pada teh muda di Gambung (rumah kaca, tanah Andisol, 1.250 m dpl), pupuk 70–100 kg K₂O/ha/tahun menekan populasi tungau dan menambah jumlah daun dibandingkan takaran standar 40 kg K₂O/ha/tahun.",
+  "faktor_pemicu": [
+    "Musim kemarau panjang",
+    "Kekurangan kalium",
+    "Klon teh yang rentan",
+    "Penyemprotan insektisida berspektrum luas yang membunuh tungau predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam klon yang lebih tahan; dari 16 klon yang diuji, PS 324 dan TRI 2024 paling tahan terhadap tungau jingga.",
+      "Pupuk berimbang dengan kalium yang cukup sesuai rekomendasi analisis tanah dan daun.",
+      "Jaga kesehatan dan kelembapan kebun pada musim kemarau.",
+      "Amati permukaan bawah daun tua secara rutin menjelang dan selama musim kemarau."
+    ],
+    "hayati": [
+      "Lestarikan tungau predator (famili Phytoseiidae) dan kumbang predator kecil dengan menghindari insektisida berspektrum luas."
+    ],
+    "kimia": {
+      "catatan": "Akarisida hanya bila serangan meluas dan cara lain tidak cukup. Pakai akarisida yang terdaftar untuk tungau pada teh, semprotkan sampai mengenai permukaan bawah daun tua, ikuti dosis dan batas waktu sebelum petik pada label, dan rotasi bahan aktif agar tungau tidak menjadi tahan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Tungau predator famili Phytoseiidae"],
+  "status": ["OPT penting teh"],
+  "sebaran": "Perkebunan teh di Indonesia, antara lain di Jawa Barat.",
+  "terkait": ["tungau-laba-laba", "tungau-kuning", "ulat-jengkal-teh", "kepik-helopeltis", "cacar-daun-teh"],
+  "halaman_terkait": ["/perkebunan/teh/"],
+  "catatan": "Revisi taksonomi menunjukkan bahwa _Brevipalpus phoenicis_ dalam arti luas sebenarnya kompleks beberapa spesies yang sangat mirip (Beard dkk., 2015), sehingga identitas spesies pada teh di Indonesia perlu dikonfirmasi ahli. Di beberapa negara tungau ini juga dikenal sebagai penular virus pada jeruk dan kopi.",
+  "sumber": [
+    { "judul": "Resistensi Beberapa Klon Teh (Camellia sinensis L.) terhadap Serangan Tungau Jingga (Brevipalpus phoenicis Geijsk)", "penerbit": "Berita Biologi 3(1): 1–4, LIPI (A.H. Atmowidjojo)", "tahun": 1985, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1470672" },
+    { "judul": "The effect of pottasium (K) on the development of scarlet mite (Brevipalpus phoenicis Geijske) population at tea crop (Camellia sinensis (L.) O. Kuntze)", "penerbit": "Jurnal Penelitian Teh dan Kina 17(1), Pusat Penelitian Teh dan Kina (O. Sucherman)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/517368" },
+    { "judul": "Brevipalpus phoenicis (Geijskes) species complex (Acari: Tenuipalpidae) — a closer look", "penerbit": "Zootaxa 3944(1) (J.J. Beard, R. Ochoa, W.E. Braswell, G.R. Bauchan)", "tahun": 2015, "url": "https://doi.org/10.11646/zootaxa.3944.1.1" },
+    { "judul": "A Mite Species That Consists Entirely of Haploid Females", "penerbit": "Science 292: 2479–2482 (A.R. Weeks, F. Marec, J.A.J. Breeuwer)", "tahun": 2001, "url": "https://doi.org/10.1126/science.1060411" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (L.G.E. Kalshoven)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

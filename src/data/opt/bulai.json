@@ -1,0 +1,67 @@
+{
+  "slug": "bulai",
+  "nama": "Bulai",
+  "nama_lain": ["downy mildew jagung", "maize downy mildew"],
+  "nama_ilmiah": "Peronosclerospora spp.",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["jagung"],
+  "inang_lain": "Beberapa rumput-rumputan liar dapat menjadi inang sebagian spesies penyebab bulai.",
+  "bagian_diserang": ["daun", "pucuk", "tongkol"],
+  "fase_rentan": "Tanaman muda sejak tumbuh sampai sekitar umur 40 hari; makin muda tanaman tertular, makin besar kerugiannya.",
+  "ringkas": "Penyakit paling merusak pada jagung muda: daun bergaris kuning keputihan dengan lapisan tepung putih, tanaman kerdil, dan sering tidak bertongkol.",
+  "gejala": [
+    "Daun bergaris kuning pucat sampai putih sejajar tulang daun, biasanya mulai dari pangkal helaian daun.",
+    "Pada pagi hari yang lembap, permukaan daun bergejala, terutama sisi bawah daun, tertutup lapisan tepung putih berupa spora.",
+    "Tanaman yang tertular sejak muda menjadi kerdil dengan daun sempit dan kaku.",
+    "Tanaman sakit sering tidak membentuk tongkol, atau tongkolnya kecil dan tidak berisi penuh.",
+    "Tanaman yang terinfeksi berat pada umur muda dapat mati."
+  ],
+  "tanda": "Lapisan tepung putih (konidiofor dan konidia) di permukaan daun pada dini hari saat embun masih ada.",
+  "bioekologi": "Patogen menghasilkan konidia pada malam sampai dini hari saat kelembapan tinggi; konidia diterbangkan angin ke tanaman jagung muda di sekitarnya dan cepat kehilangan daya tular setelah matahari terbit. Sumber penularan utama adalah tanaman jagung sakit di pertanaman yang lebih tua, sehingga penanaman jagung tidak serempak sepanjang tahun sangat memperparah bulai. Di Indonesia ditemukan tiga spesies penyebab bulai, yaitu _P. maydis_, _P. philippinensis_, dan _P. sorghi_ (Rustiani dkk., 2015). Di Jawa sebagian besar isolat adalah _P. maydis_, dengan satu isolat dari Kediri teridentifikasi _P. philippinensis_, dan isolat dari berbagai sentra berbeda tingkat keganasannya (Adhi dkk., 2021). Infeksi pada tanaman berumur 1–2 minggu dapat menyebabkan kehilangan hasil hingga 100% (puso), dan berbagai rumput-rumputan dapat menjadi sumber inokulum (BBPOPT, 2026).",
+  "faktor_pemicu": [
+    "Tanam tidak serempak sehingga tanaman sakit di petak yang lebih tua menjadi sumber spora bagi tanaman muda",
+    "Jagung ditanam terus-menerus tanpa jeda",
+    "Varietas rentan",
+    "Kelembapan tinggi dan embun pada malam hari",
+    "Benih tanpa perlakuan fungisida di daerah endemis"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan bulai, mis. hibrida Bima-14, Bima-15, atau Bima 20 URI, atau komposit Lagaligo dan Lamuru.",
+      "Gunakan benih yang sudah diberi perlakuan fungisida terdaftar untuk bulai.",
+      "Tanam serempak dalam satu hamparan dan beri jeda tanpa jagung agar sumber spora terputus, terutama di daerah endemis.",
+      "Gilir jagung dengan tanaman bukan serealia, mis. kacang-kacangan, dan bersihkan rumput-rumputan inang di sekitar lahan.",
+      "Periksa tanaman setiap minggu sampai umur 40 hari, sebaiknya pada pagi hari saat lapisan tepung mudah terlihat."
+    ],
+    "hayati": [
+      "Bakteri agens hayati seperti _Brevibacillus laterosporus_ yang dipadukan dengan perlakuan benih fungisida dan pelembapan benih dalam media arang sekam (matriconditioning) memperbaiki mutu benih dan hasil jagung manis (Sonhaji dkk., 2013); agens hayati dipakai sebagai pelengkap, bukan pengganti varietas tahan dan perlakuan benih fungisida."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan (benamkan atau bakar) tanaman bergejala sedini mungkin, sebelum menghasilkan spora.",
+      "Lakukan pencabutan secara serempak di satu hamparan agar sumber spora benar-benar berkurang."
+    ],
+    "kimia": {
+      "catatan": "Perlakuan benih dengan fungisida khusus oomisetes paling efektif bila dipadukan dengan varietas tahan dan tanam serempak. Kepekaan patogen terhadap metalaksil dilaporkan menurun di beberapa daerah, sehingga bahan aktif lain seperti dimetomorf diuji sebagai alternatif (Anugrah & Widiantini, 2018). Gunakan fungisida yang terdaftar untuk bulai, ikuti label, dan jangan mengandalkan satu bahan aktif terus-menerus.",
+      "bahan_aktif": ["metalaksil", "dimetomorf"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama jagung"],
+  "sebaran": "Tersebar di sentra jagung seluruh Indonesia; sampel bulai dari 13 provinsi mengandung ketiga spesies penyebab. Di Jawa, _P. maydis_ paling banyak ditemukan, dan _P. philippinensis_ juga ditemukan di Kediri, Jawa Timur.",
+  "terkait": ["hawar-daun-jagung", "karat-daun-jagung"],
+  "halaman_terkait": ["/pangan/jagung/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Bulai disebabkan oomisetes, kerabat alga dan bukan jamur sejati, sehingga banyak fungisida biasa untuk jamur tidak efektif; pilih fungisida yang memang ditujukan untuk oomisetes. Spesies _P. sorghi_ juga dapat menyerang sorgum.",
+  "sumber": [
+    { "judul": "Tiga Spesies Peronosclerospora Penyebab Penyakit Bulai Jagung di Indonesia", "penerbit": "Berita Biologi 14(1), LIPI (Rustiani, Sinaga, Hidayat, Wiyono)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1613421" },
+    { "judul": "Morphometric and Pathogenecity Variation of Peronosclerospora spp. the Causal Agent of Maize Downy Mildew in Java Island, Indonesia", "penerbit": "Jurnal Fitopatologi Indonesia 17(5) (Adhi, Widiantini, Yulia)", "tahun": 2021, "url": "https://journal.ipb.ac.id/index.php/jfiti/article/view/33568" },
+    { "judul": "Perlakuan Benih untuk Meningkatkan Mutu dan Produksi Benih serta Mengendalikan Penyakit Bulai pada Jagung Manis", "penerbit": "Jurnal Agronomi Indonesia 41(3), IPB (Sonhaji, Surahman, Ilyas, Giyanto)", "tahun": 2013, "url": "https://journal.ipb.ac.id/jurnalagronomi/article/view/8103" },
+    { "judul": "The effect of metalaxyl, fenamidone, and dimetomorf fungicide towards conidia Peronosclerospora spp. isolated from Klaten", "penerbit": "Jurnal Penelitian Saintek 23(1), Universitas Negeri Yogyakarta (Anugrah & Widiantini)", "tahun": 2018, "url": "https://journal.uny.ac.id/index.php/saintek/article/view/19224" },
+    { "judul": "Adaptasi Beberapa Varietas Jagung Hibrida di Lahan Kering Tegalan Kabupaten Lombok Timur", "penerbit": "Prosiding Seminar Nasional, Universitas Muhammadiyah Mataram (Triguna dkk.)", "tahun": 2021, "url": "https://journal.ummat.ac.id/index.php/SEMNASPUMMAT/article/download/6864/3795" },
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "Peronosclerospora maydis (PRSCMA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PRSCMA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

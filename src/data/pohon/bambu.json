@@ -1,0 +1,44 @@
+{
+  "slug": "bambu",
+  "nama": "Bambu",
+  "nama_latin": "Dendrocalamus asper, Gigantochloa apus, Bambusa spp.",
+  "famili": "Poaceae (subfamili Bambusoideae)",
+  "nama_lain": ["bambu betung (Dendrocalamus asper)", "bambu tali atau apus (Gigantochloa apus)", "pring (Jawa)", "awi (Sunda)"],
+  "ringkas": "Rumput raksasa berumpun yang dipanen batangnya secara tebang pilih setiap tahun tanpa menanam ulang; diperbanyak dengan stek rimpang, stek batang, atau stek cabang.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "tanah_cocok": ["latosol", "aluvial", "andosol", "regosol"],
+    "catatan": "Bambu betung tumbuh dari dataran rendah sampai 1.500 m dpl, paling baik pada 400–500 m dpl dengan curah hujan rata-rata ±2.400 mm/tahun; tumbuh di berbagai tanah, lebih baik di tanah berat yang berdrainase baik. Bambu tali menyukai dataran rendah yang lembap tetapi tumbuh sampai 1.500 m dpl di tanah berpasir atau berliat; di daerah kering batangnya lebih kecil."
+  },
+  "jarak_tanam": [
+    { "id": "5x5", "nama": "5 × 5 m (400 rumpun/ha)", "tipe": "persegi", "jarak_m": [5, 5], "default": true, "keterangan": "Kerapatan kebun bambu betung yang dikelola baik" },
+    { "id": "7x7", "nama": "7 × 7 m", "tipe": "persegi", "jarak_m": [7, 7] },
+    { "id": "10x10", "nama": "10 × 10 m (100 rumpun/ha)", "tipe": "persegi", "jarak_m": [10, 10] }
+  ],
+  "riap": {
+    "nilai": [1000, 1000],
+    "satuan": "batang/ha/tahun",
+    "keterangan": "Bambu tali: sekitar 1.000 batang per hektare per tahun yang dipanen April–Oktober (sekitar 6 batang per hari pada musim kemarau). Rebung bambu betung: 10–11 t/ha/tahun di kebun Thailand yang dikelola baik dan sampai 20 t/ha/tahun pada kebun 400 rumpun/ha."
+  },
+  "kayu": {
+    "keterangan": "Batang bambu betung setinggi 20–30 m, diameter pangkal 8–20 cm, tebal dinding 11–36 mm; bambu tali setinggi 8–30 m, diameter 4–13 cm, tebal dinding sampai 1,5 cm. Batang tebangan mudah diserang kumbang bubuk sehingga perlu diawetkan.",
+    "kegunaan": ["bahan bangunan rumah dan jembatan", "perabot dan anyaman", "wadah air dan alat dapur", "perancah dan dinding", "alat musik"]
+  },
+  "kegunaan": [
+    "Batang untuk bangunan, perabot, dan kerajinan",
+    "Rebung sebagai sayuran",
+    "Pengendali erosi tebing dan sempadan sungai",
+    "Pagar hidup dan penahan angin"
+  ],
+  "perbanyakan": "Stek rimpang (bonggol) dengan 1–2 mata tunas, stek batang dari batang umur ±1 tahun yang bermata tunas dua, stek cabang, atau kultur jaringan. Pada bambu tali, zat pengatur tumbuh perangsang akar belum memberi hasil yang baik.",
+  "hama_penyakit": [
+    "Kumbang bubuk Dinoderus minutus dan D. brevis pada batang tebangan",
+    "Penyakit sapu (witches' broom) Epichloe bambusae, umumnya tanpa kerugian berarti",
+    "Jamur busuk pada stek rimpang"
+  ],
+  "halaman": "/kehutanan/bambu/",
+  "sumber": [
+    { "judul": "Dendrocalamus asper (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Dendrocalamus_asper_(PROSEA)" },
+    { "judul": "Gigantochloa apus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Gigantochloa_apus_(PROSEA)" }
+  ]
+}

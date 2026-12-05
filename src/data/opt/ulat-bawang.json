@@ -1,0 +1,75 @@
+{
+  "slug": "ulat-bawang",
+  "nama": "Ulat bawang",
+  "nama_lain": ["beet armyworm", "onion armyworm"],
+  "nama_ilmiah": "Spodoptera exigua",
+  "penulis_takson": "(Hübner, 1808)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Noctuidae",
+  "tanaman_inang": ["bawang-merah", "bawang-putih"],
+  "inang_lain": "Sangat polifag: bawang daun, bawang bombai, bit, asparagus, kapas, alfalfa (lucerne), serta gulma bayam-bayaman.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Sejak fase vegetatif awal sampai pembentukan umbi, sepanjang tahun pada musim kemarau maupun musim hujan.",
+  "ringkas": "Hama utama bawang merah: ulat masuk ke rongga daun bawang dan memakannya dari dalam sehingga daun menerawang, terkulai, lalu habis; menyerang sepanjang tahun.",
+  "gejala": [
+    "Ulat muda mengerok permukaan daun sehingga muncul bercak putih bening seperti jendela.",
+    "Ulat yang lebih besar masuk ke rongga daun dan makan dari dalam; daun tampak menerawang, berlubang tidak beraturan, lalu terkulai.",
+    "Bila daun dibelah, di dalamnya ditemukan ulat dan kotorannya.",
+    "Pada serangan berat seluruh daun habis sehingga umbi kecil atau gagal panen."
+  ],
+  "tanda": "Kelompok telur di daun tertutup bulu putih seperti kapas. Ulat hijau sampai cokelat kehijauan dengan garis terang di sisi tubuh, panjang dewasa sekitar 30 mm. Ngengat cokelat kelabu, aktif pada malam hari dan tertarik cahaya.",
+  "bioekologi": "Seekor ngengat betina meletakkan 300–600 telur di daun, dalam kelompok berisi 50–150 butir yang ditutupi bulu putih. Ulat melewati lima instar; setelah menetas ulat hidup berkelompok, lalu menyebar dan masuk ke dalam daun sehingga terlindung dari semprotan. Kepompong dibentuk di dalam tanah dan ngengat keluar setelah 6–9 hari. Satu generasi sekitar 25 hari sehingga beberapa generasi bertumpang tindih dalam satu musim. Ngengat penerbang kuat dan dapat bermigrasi jauh. Di sentra bawang merah Indonesia hama ini menyerang sepanjang tahun, baik pada musim kemarau maupun musim hujan.",
+  "faktor_pemicu": [
+    "Penanaman bawang terus-menerus dan tidak serempak dalam satu hamparan",
+    "Kelompok telur dan ulat muda tidak dipungut pada awal serangan",
+    "Penyemprotan insektisida terlalu sering dengan bahan yang sama sehingga ulat menjadi resisten",
+    "Insektisida berspektrum luas yang membunuh musuh alami dan dapat memicu resurjensi"
+  ],
+  "ambang": {
+    "teks": "Balitsa memakai ambang kerusakan daun sekitar 5% per tanaman contoh pada musim kemarau dan sekitar 10% pada musim hujan, disertai patokan populasi 0,1 dan 0,3 per tanaman contoh. Di bawah ambang ini cukup lakukan pemungutan telur dan ulat serta cara hayati.",
+    "sumber": "Udiarto, Setiawati, dan Suryaningsih (2005), Balai Penelitian Tanaman Sayuran; dikutip Pratiwi dkk. (2022)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dan gilir bawang dengan tanaman bukan inang, misalnya padi; jeda 1–2 tahun membuat ngengat dari kepompong di tanah tidak menemukan inang.",
+      "Bersihkan gulma di dalam dan sekitar petak.",
+      "Amati daun setiap 3–4 hari sejak awal tanam untuk menemukan kelompok telur dan gejala awal.",
+      "Pada skala kecil, pembibitan, atau tanam di luar musim, tanam bawang di bawah kelambu kasa."
+    ],
+    "hayati": [
+      "Semprotkan virus patogen serangga (nukleopolihedrovirus, NPV); petani Indonesia dilatih memakai NPV bersama pemungutan ulat.",
+      "Insektisida hayati _Bacillus thuringiensis_ efektif terhadap ulat muda; semprot merata segera setelah gejala tampak karena ulat harus memakannya, dan telur tidak terpengaruh.",
+      "Lestarikan predator dan parasitoid yang biasanya menjaga populasi tetap rendah dengan menghindari insektisida berspektrum luas.",
+      "Pestisida nabati seperti mimba dapat dipakai pada serangan ringan; tambahkan sabun agar menjangkau ulat di dalam daun."
+    ],
+    "mekanis_fisik": [
+      "Pungut dan musnahkan kelompok telur dan ulat, dan petik daun yang berisi ulat.",
+      "Pasang perangkap feromon seks untuk menangkap ngengat jantan dan memantau populasi.",
+      "Pasang lampu perangkap untuk menangkap ngengat bila tersedia listrik."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida hanya bila ambang terlampaui. Pilih insektisida yang terdaftar untuk ulat bawang pada bawang merah, utamakan yang selektif, tambahkan perata agar menjangkau ulat di dalam daun, dan rotasi kelompok cara kerja (IRAC) karena ulat bawang mudah menjadi resisten. Hindari mencampur beberapa insektisida sekaligus dan menyemprot terlalu sering.",
+      "bahan_aktif": ["spinosad", "abamektin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Nukleopolihedrovirus (NPV) _Spodoptera exigua_",
+    "Bakteri _Bacillus thuringiensis_",
+    "Berbagai predator dan parasitoid telur serta ulat"
+  ],
+  "status": ["OPT utama bawang merah"],
+  "sebaran": "Seluruh sentra bawang merah Indonesia, antara lain Brebes, Cirebon, Tegal, Nganjuk, Probolinggo, Bima, dan Sumbawa; serangan berat dapat menimbulkan kehilangan hasil sampai 100% (Pratiwi dkk., 2022).",
+  "terkait": ["ulat-grayak", "ulat-grayak-jagung", "thrips-bawang", "lalat-pengorok-daun-bawang"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/hortikultura/bawang-putih/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Ulat grayak (_Spodoptera litura_) kadang juga menyerang bawang dengan gejala mirip; bedanya, kelompok telur _S. litura_ tertutup sisik cokelat keemasan dan ulatnya lebih besar.",
+  "sumber": [
+    { "judul": "Pengenalan HPT pada Tanaman Bawang Merah dan Pengendaliannya", "penerbit": "Balai Penelitian Tanaman Sayuran, Bandung (Udiarto, B.K., Setiawati, W., dan Suryaningsih, E.)", "tahun": 2005 },
+    { "judul": "Populasi dan Intensitas Serangan Hama Ulat Bawang (Spodoptera exigua Hubner) pada Tanaman Bawang Merah di Kecamatan Plampang", "penerbit": "Jurnal Ilmiah Mahasiswa Agrokomplek 1(1): 10–20, Universitas Mataram (Pratiwi, Y., Haryanto, H., dan Jayaputra)", "tahun": 2022, "url": "https://doi.org/10.29303/jima.v1i1.1163" },
+    { "judul": "Shallot Spodoptera army worm (lembar fakta no. 178)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G. dan Mua, M.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/shallot_spodoptera_army_worm_178.htm" },
+    { "judul": "Allium: Budidaya, Perbenihan, serta Pengelolaan Hama dan Penyakit", "penerbit": "Pertanian Press, Kementerian Pertanian (Krestini, E.H. dkk.)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/301" },
+    { "judul": "Spodoptera exigua (LAPHEG)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/LAPHEG" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "boktor-sengon",
+  "nama": "Boktor sengon",
+  "nama_lain": ["boktor", "penggerek batang sengon", "sengon borer", "albizia borer"],
+  "nama_ilmiah": "Xystrocera festiva",
+  "penulis_takson": "Thomson, 1861",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Cerambycidae",
+  "tanaman_inang": ["sengon", "akasia"],
+  "inang_lain": "Tercatat juga pada _Pithecellobium_, trembesi (_Samanea saman_), _Enterolobium_, dan _Albizia_ yang ditanam sebagai pohon pelindung di kebun teh (Nair & Sumardi, 2000; Nair, 2001).",
+  "bagian_diserang": ["kulit batang", "kambium", "kayu batang"],
+  "fase_rentan": "Tegakan umur 2–3 tahun ke atas; persentase pohon yang terserang terus naik seiring bertambahnya umur tegakan.",
+  "ringkas": "Larva kumbang sungut panjang yang hidup berkelompok di bawah kulit lalu menggerek ke kayu batang sengon; mutu kayu turun, batang mudah patah, dan pohon dapat mati. Hama paling merusak sengon.",
+  "gejala": [
+    "Kulit batang tampak basah atau bernoda gelap dan mengeluarkan cairan kehitaman, disertai serbuk gerek halus dari celah kulit.",
+    "Bila kulit dikupas, tampak lorong gerekan yang lebar dan berkelok di bawah kulit, penuh kotoran dan serbuk, dengan beberapa larva di satu tempat.",
+    "Kulit batang di bagian yang terserang mengering, retak, lalu mengelupas; luka dapat meluas mengelilingi batang.",
+    "Larva yang besar masuk ke kayu sehingga kayu berlubang dan berlorong; hasil dan mutu kayu turun.",
+    "Batang yang terserang berat mudah patah oleh angin, tajuk merana, dan pohon dapat mati."
+  ],
+  "tanda": "Larva putih kekuningan, memanjang dan agak pipih, dengan kepala cokelat gelap; beberapa larva biasanya ditemukan berdekatan di bawah kulit atau di dalam kayu. Kumbang dewasa termasuk kumbang sungut panjang (Cerambycidae) berwarna kecokelatan, dan tertarik pada cahaya lampu.",
+  "bioekologi": "Kumbang betina meletakkan telur pada celah-celah kulit batang. Larva mula-mula makan di bawah kulit, lalu menggerek makin dalam ke kayu sambil tumbuh dan mencapai dewasa dalam sekitar 4 bulan; larva agak berkelompok sehingga di satu titik serangan terdapat beberapa larva. Serangan biasanya mulai pada tegakan umur 2–3 tahun dan persentase pohon yang terserang meningkat seiring umur. Di Jawa Timur, kehilangan hasil diperkirakan sekitar 12% bila sengon dipanen pada umur 4 tahun dan sekitar 74% bila dipanen setelah 8 tahun (Notoatmodjo, 1963 dalam Nair & Sumardi, 2000). Boktor pertama dilaporkan pada 1897 dan kini ada di hampir semua daerah penanaman sengon, paling berat di Jawa yang sudah lama menanam sengon. Di kebun teh Ciater, Jawa Barat, serangan boktor pada sengon pelindung mencapai 40–90% dan sebagian pohon mati (Darwiati Jusuf & Anggraeni, 2018). Kumbang dewasa tertarik pada cahaya, termasuk cahaya hijau, sehingga lampu perangkap sedang dikembangkan untuk menangkapnya (Husaeni dkk., 1998 dalam Nair & Sumardi, 2000).",
+  "faktor_pemicu": [
+    "Hamparan sengon monokultur yang luas dan ditanam berulang di tempat yang sama",
+    "Daur panjang atau panen yang ditunda (makin tua tegakan, makin banyak pohon terserang)",
+    "Pohon terserang dibiarkan di tegakan sehingga menjadi sumber kumbang baru",
+    "Kulit batang yang retak atau luka, tempat kumbang meletakkan telur"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa batang setiap 3 bulan untuk menemukan serangan awal (noda basah, cairan hitam, serbuk gerek), terutama sejak tegakan berumur 2 tahun (Kasno & Husaeni, 1998 dalam Nair & Sumardi, 2000).",
+      "Jadikan penjarangan (di hutan tanaman pada umur 3, 4, 5, dan 6 tahun) sebagai tindakan sanitasi dengan menebang lebih dahulu pohon yang terserang; cara ini menekan serangan menjadi 4–10% pohon, walaupun belum cukup bila dipakai sendiri (Nair & Sumardi, 2000).",
+      "Keluarkan dan olah segera batang dari pohon terserang (kupas kulitnya atau gergaji) agar larva di dalamnya tidak berkembang menjadi kumbang.",
+      "Hindari daur yang terlalu panjang di lokasi yang sudah banyak boktor, dan bila memungkinkan tanam sengon bercampur dengan jenis lain daripada monokultur yang sangat luas.",
+      "Jaga kesehatan tegakan dan hindari melukai kulit batang saat pemeliharaan."
+    ],
+    "hayati": [
+      "Jamur entomopatogen _Beauveria bassiana_ isolat Bogor membunuh 84,9–100% larva boktor pada uji laboratorium; pada kerapatan spora tertinggi semua larva mati dalam 7 hari (Darwiati & Suhaeriyah, 2009). Pemakaiannya di lapangan masih perlu dibakukan.",
+      "Parasitoid telur _Anagyrus_ sp. pernah diusulkan untuk dilepas, tetapi cara perbanyakan dan keefektifannya di lapangan belum dibakukan (Nair & Sumardi, 2000)."
+    ],
+    "mekanis_fisik": [
+      "Pada serangan awal, kupas kulit di bagian yang terserang lalu cungkil dan bunuh larva muda yang masih berada di bawah kulit.",
+      "Pasang lampu perangkap, termasuk lampu bercahaya hijau, untuk menangkap kumbang dewasa; cara ini menjanjikan tetapi masih perlu dibakukan (Nair & Sumardi, 2000).",
+      "Tebang dan musnahkan pohon yang terserang berat."
+    ],
+    "kimia": {
+      "catatan": "Belum ada insektisida yang praktis dan dianjurkan secara umum untuk boktor karena larva terlindung di bawah kulit dan di dalam kayu. Utamakan pemeriksaan rutin, pengupasan kulit pada serangan awal, dan penjarangan sanitasi. Bila petugas perlindungan hutan menganjurkan insektisida, pakai hanya produk yang terdaftar untuk sasaran ini dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Beauveria bassiana_ (jamur entomopatogen)",
+    "Parasitoid telur _Anagyrus_ sp."
+  ],
+  "status": ["OPT utama sengon"],
+  "sebaran": "Hampir semua daerah penanaman sengon di Indonesia, terutama Jawa dan Sumatra; juga tercatat di Kalimantan Timur. Pada akasia (_Acacia mangium_), boktor menyerang hutan rakyat di Jawa Timur dan hutan tanaman di Sumatera Selatan dengan serangan sampai 11% pohon (Matsumoto, 1994 dalam Nair & Sumardi, 2000). Juga menjadi hama sengon di Malaysia.",
+  "terkait": ["karat-tumor-sengon", "ulat-kuning-sengon", "penggerek-batang-merah", "jamur-upas", "jamur-akar-merah"],
+  "halaman_terkait": ["/kehutanan/sengon/", "/kehutanan/pemeliharaan-tegakan/", "/kehutanan/hutan-rakyat/"],
+  "catatan": "Pustaka Indonesia sering menulis _Xystrocera festiva_ Pascoe; EPPO dan GBIF memakai _X. festiva_ Thomson. Kerabatnya, _X. globosa_, juga ditemukan pada sengon dan akasia, tetapi populasinya jauh lebih rendah dan larvanya kurang berkelompok. Pada akasia, boktor jarang mematikan pohon karena siklus hidupnya tahunan dan pohon yang diserang umumnya tetap hidup (Nair & Sumardi, 2000).",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pest Outbreaks in Tropical Forest Plantations: Is There a Greater Risk for Exotic Tree Species? (K.S.S. Nair)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2001, "url": "https://doi.org/10.17528/cifor/000984" },
+    { "judul": "Potensi Cendawan Beauveria bassiana (Balsamo) Vuillemin Isolat Bogor terhadap Mortalitas Larva Penggerek Batang Sengon (Xystrocera festiva) Pascoe di Laboratorium", "penerbit": "W. Darwiati & Suhaeriyah — Jurnal Penelitian Hutan Tanaman 6(3)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/573804" },
+    { "judul": "Serangan Boktor (Xystrocera festiva Pascoe) dan Karat Tumor (Uromycladium tepperianum (Sacc.) McAlpine) pada Sengon (Falcataria mollucana (Miq.)) di Perkebunan Teh Ciater", "penerbit": "W. Darwiati Jusuf & I. Anggraeni — Jurnal Sains Natural 8(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/764422" },
+    { "judul": "Paraserianthes falcataria (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Paraserianthes_falcataria_(PROSEA)" },
+    { "judul": "Xystrocera festiva (XYSTFE)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/XYSTFE" }
+  ],
+  "diperbarui": "2026-11-19"
+}

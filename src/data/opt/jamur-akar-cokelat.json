@@ -1,0 +1,66 @@
+{
+  "slug": "jamur-akar-cokelat",
+  "nama": "Jamur akar cokelat",
+  "nama_lain": ["penyakit akar cokelat", "JAC", "busuk akar cokelat", "brown root rot", "Phellinus noxius (sinonim)", "Fomes noxius (sinonim)"],
+  "nama_ilmiah": "Pyrrhoderma noxium",
+  "penulis_takson": "(Corner) L.W. Zhou & Y.C. Dai",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Hymenochaetaceae",
+  "tanaman_inang": ["akasia", "karet", "kakao", "kopi-robusta", "kopi-arabika", "teh"],
+  "inang_lain": "Kisaran inangnya sangat luas, meliputi ratusan jenis pohon dan perdu dari banyak famili, termasuk pohon buah, pohon peneduh jalan, dan tanaman hias.",
+  "bagian_diserang": ["akar", "leher akar", "pangkal batang"],
+  "fase_rentan": "Semua umur. Tanaman yang ditanam di bekas tebangan atau kebun lama yang masih menyisakan tunggul dan akar sakit paling cepat tertular, terutama pada rotasi kedua dan seterusnya.",
+  "ringkas": "Jamur tular tanah yang membusukkan akar sehingga tanaman menguning, layu, dan mati berkelompok; akar sakit terbungkus kerak tanah yang direkatkan miselium cokelat. Menyerang akasia, karet, kakao, kopi, dan teh.",
+  "gejala": [
+    "Daun kusam, menguning, dan layu; tanaman dapat merana perlahan selama berbulan-bulan atau layu mendadak dengan daun kering yang masih melekat di ranting.",
+    "Tanaman mati berkelompok, dan pusat serangan meluas ke tanaman di sekitarnya melalui persinggungan akar.",
+    "Akar dan leher akar terbungkus kerak berupa butiran tanah dan pasir yang direkatkan miselium cokelat sampai cokelat tua; kerak ini sulit dilepas walaupun akar dicuci.",
+    "Di tepi bagian yang baru terserang tampak miselium cokelat keemasan seperti beludru pada permukaan akar atau di bawah kulit.",
+    "Kayu akar yang busuk menjadi ringan, kering, dan rapuh, dengan jalinan garis cokelat tua yang membentuk pola seperti sarang lebah.",
+    "Pohon yang akarnya sudah busuk mudah tumbang, terutama saat angin kencang."
+  ],
+  "tanda": "Tubuh buah jarang ditemukan. Bila ada, bentuknya berupa kerak atau kipas keras yang menempel di pangkal batang, berwarna cokelat tua sampai kehitaman dengan permukaan pori cokelat keabuan; tepi yang masih tumbuh berwarna putih kekuningan. Tanda yang paling mudah dikenali di lapangan adalah kerak tanah bercampur miselium cokelat pada akar.",
+  "bioekologi": "_Pyrrhoderma noxium_ (dahulu _Phellinus noxius_) adalah jamur pembusuk kayu yang hidup dan bertahan pada akar serta tunggul. Penularan utama terjadi ketika akar tanaman sehat bersinggungan dengan akar atau tunggul sakit; miselium menjalar di permukaan akar lalu masuk ke jaringan kayu. Jamur dapat bertahan bertahun-tahun dalam sisa akar dan kayu yang terkubur, sehingga tunggul bekas pembukaan lahan atau peremajaan menjadi sumber infeksi utama. Spora dari tubuh buah dapat menginfeksi tunggul segar atau luka dan membentuk pusat serangan baru di tempat lain. Pada hutan tanaman _Acacia mangium_, busuk akar cokelat dan busuk akar merah (_Ganoderma_) adalah penyakit paling merugikan, dengan kematian pohon tinggi pada rotasi kedua dan ketiga.",
+  "faktor_pemicu": [
+    "Tunggul dan sisa akar pohon lama yang tidak dibongkar saat pembukaan lahan atau peremajaan",
+    "Penanaman ulang di lubang bekas tanaman mati tanpa membersihkan akar sakit",
+    "Luka pada akar dan leher akar akibat alat atau pekerjaan tanah",
+    "Penanaman jenis rentan berulang kali di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Saat pembukaan lahan atau peremajaan, bongkar dan musnahkan tunggul serta sisa akar sebanyak mungkin; jangan biarkan potongan kayu terkubur di lubang tanam.",
+      "Periksa leher akar tanaman yang daunnya kusam atau menguning secara berkala agar serangan ditemukan sedini mungkin.",
+      "Bongkar tanaman yang mati atau sakit berat beserta seluruh akarnya lalu musnahkan; periksa dan rawat tanaman tetangga yang akarnya bersinggungan.",
+      "Buat parit isolasi di sekeliling kelompok tanaman sakit untuk memutus persinggungan akar dengan tanaman sehat.",
+      "Biarkan bekas lubang tanaman sakit terbuka dan terkena sinar matahari beberapa waktu sebelum disulam."
+    ],
+    "hayati": [
+      "Berikan jamur antagonis _Trichoderma_ spp. bersama kompos atau pupuk kandang ke lubang tanam dan ke sekitar leher akar tanaman di sekeliling pusat serangan."
+    ],
+    "mekanis_fisik": [
+      "Pada tanaman yang baru terserang ringan, buka tanah di sekitar leher akar, potong dan musnahkan akar yang busuk, lalu biarkan leher akar terbuka beberapa waktu sebelum ditimbun kembali."
+    ],
+    "kimia": {
+      "catatan": "Fungisida hanya pelengkap sanitasi dan tidak dapat menyelamatkan tanaman yang akarnya sudah busuk berat. Pada tanaman perkebunan, gunakan fungisida yang terdaftar untuk penyakit akar pada tanaman tersebut, berikan di sekitar leher akar sesuai cara dan dosis pada label, dan ulangi sesuai anjuran label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)"],
+  "status": ["OPT penting akasia, karet, kakao, kopi, dan teh"],
+  "sebaran": "Tersebar luas di daerah tropis dan subtropis Asia, Oseania, dan Australia. Di Indonesia dikenal di perkebunan karet, kakao, kopi, dan teh serta di hutan tanaman akasia di Sumatra dan Kalimantan.",
+  "terkait": ["jamur-akar-merah", "jamur-akar-putih", "busuk-pangkal-batang-ganoderma"],
+  "halaman_terkait": ["/kehutanan/akasia/", "/perkebunan/karet/", "/perkebunan/kakao/", "/perkebunan/kopi-robusta/", "/perkebunan/teh/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Busuk akar cokelat dapat dibedakan dari busuk akar lain dengan memeriksa akarnya: akar cokelat berselubung kerak tanah bercampur miselium cokelat; jamur akar putih (_Rigidoporus microporus_) membentuk benang jamur putih yang melekat di permukaan akar; jamur akar merah (_Ganoderma philippii_) membentuk selaput merah kecokelatan. Pustaka perkebunan lama di Indonesia kadang menyebut penyebab akar cokelat kopi dan kakao sebagai _Phellinus lamaensis_. Pada akasia, jamur ini juga dilaporkan berkaitan dengan busuk hati batang.",
+  "sumber": [
+    { "judul": "Phellinus noxius (brown tea root disease)", "penerbit": "CABI Compendium", "tahun": 2022, "url": "https://doi.org/10.1079/cabicompendium.40154" },
+    { "judul": "Phellinus noxius Brown Root Rot of Fruit and Ornamental Trees in Taiwan", "penerbit": "Plant Disease 86(8): 820–826 (Ann, P.J., Chang, T.T., Ko, W.H.)", "tahun": 2002, "url": "https://doi.org/10.1094/PDIS.2002.86.8.820" },
+    { "judul": "Management of fungal root-rot pathogens in tropical Acacia mangium plantations", "penerbit": "Forest Pathology 38(5): 332–355 (Eyles, A., Beadle, C., Barry, K., Francis, A., Glen, M., Mohammed, C.)", "tahun": 2008, "url": "https://doi.org/10.1111/j.1439-0329.2008.00549.x", "catatan": "Busuk akar cokelat (Phellinus) dan merah (Ganoderma) sebagai penyakit paling merugikan A. mangium, kematian tinggi pada rotasi kedua dan ketiga" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2000 },
+    { "judul": "A Manual of Diseases of Tropical Acacias in Australia, South-East Asia and India", "penerbit": "Center for International Forestry Research (CIFOR), Jakarta (Old, K.M., Lee, S.S., Sharma, J.K., Yuan, Z.Q.)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

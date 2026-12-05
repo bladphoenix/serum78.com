@@ -1,0 +1,65 @@
+{
+  "slug": "ulat-jengkal-teh",
+  "nama": "Ulat jengkal teh",
+  "nama_lain": ["ulat jengkal", "tea looper", "looper caterpillar"],
+  "nama_ilmiah": "Hyposidra talaca",
+  "penulis_takson": "(Walker, 1860)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Geometridae",
+  "tanaman_inang": ["teh"],
+  "inang_lain": "Polifag; juga dilaporkan pada kina (_Cinchona_ spp.) dan pada bibit pohon hutan pakoba (_Syzygium luzonense_) di persemaian.",
+  "bagian_diserang": ["pucuk", "daun muda", "daun tua"],
+  "fase_rentan": "Perdu teh menghasilkan; kerugian terbesar terjadi pada musim kemarau.",
+  "ringkas": "Ulat jengkal yang memakan pucuk dan daun teh hingga berlubang dan gundul; tanpa pengendalian yang tepat kehilangan hasil dapat mencapai 40–100% pada musim kemarau.",
+  "gejala": [
+    "Daun muda dan pucuk berlubang atau habis dimakan dari tepi, sering tinggal tulang daun.",
+    "Pada serangan berat perdu tampak gundul dan pucuk yang dapat dipetik berkurang drastis.",
+    "Ulat ditemukan diam menyerupai ranting kecil di antara daun dan bergerak dengan cara menjengkal."
+  ],
+  "tanda": "Ulat hanya berkaki di bagian depan dan belakang tubuh sehingga berjalan menjengkal; warnanya cokelat keabuan sampai kehitaman dan sering diam tegak menyerupai ranting. Ngengatnya aktif pada malam hari.",
+  "bioekologi": "Ulat memakan daun muda dan pucuk teh, kemudian berkepompong di tanah di sekitar pangkal perdu. Kerusakan paling berat terjadi pada musim kemarau. Musuh alaminya meliputi predator dan parasitoid yang menyerang telur, ulat, kepompong, dan ngengat, serta patogen seperti _Hyposidra talaca_ nucleopolyhedrovirus (HytaNPV) yang diisolasi dari kebun teh Gunung Mas, Bogor. Isolat Bogor ini 93,9% homolog dengan isolat dari India. Ulat jengkal pertama kali dilaporkan merusak tanaman budi daya di Indonesia pada 1925.",
+  "faktor_pemicu": [
+    "Musim kemarau",
+    "Pemantauan dan pengendalian yang terlambat",
+    "Penggunaan insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Amati perdu secara rutin, terutama menjelang dan selama musim kemarau, agar serangan ditemukan saat ulat masih kecil.",
+      "Lestarikan musuh alami dengan membatasi insektisida sintetik."
+    ],
+    "hayati": [
+      "Manfaatkan virus HytaNPV; isolat Bogor sangat virulen terhadap ulat instar 2 dengan waktu kematian 50% populasi (LT50) sekitar 1,9 hari pada konsentrasi tertinggi yang diuji.",
+      "Semprotkan _Bacillus thuringiensis_; formulasi isolat lokal menekan ulat sampai 37,5% dan bekerja lebih lambat daripada produk komersial.",
+      "Insektisida nabati berbahan _Lantana camara_ (bentuk tepung maupun cairan) efektif terhadap ulat jengkal teh dengan efektivitas rata-rata sekitar 45%, setara dengan insektisida pembanding."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan ulat dan kepompong pada kebun kecil atau selagi serangan masih setempat."
+    ],
+    "kimia": {
+      "catatan": "Insektisida sintetik hanya bila serangan luas dan cara hayati tidak cukup. Atur penyemprotan sesudah pemetikan, pakai insektisida yang terdaftar untuk ulat jengkal pada teh, ikuti dosis pada label, dan patuhi batas waktu sebelum petik agar pucuk bebas residu.",
+      "bahan_aktif": ["deltametrin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Hyposidra talaca_ nucleopolyhedrovirus (HytaNPV)",
+    "Bakteri _Bacillus thuringiensis_",
+    "Predator dan parasitoid telur, ulat, dan kepompong"
+  ],
+  "status": ["OPT penting teh"],
+  "sebaran": "Perkebunan teh di Jawa Barat, antara lain Gunung Mas (Bogor), Pasir Sarongge (Cianjur), dan Kabupaten Bandung.",
+  "terkait": ["tungau-jingga", "kepik-helopeltis", "cacar-daun-teh"],
+  "halaman_terkait": ["/perkebunan/teh/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Selain _H. talaca_, ulat jengkal _Ectropis bhurmitra_ dan _Biston suppressaria_ juga menyerang teh dengan gejala serupa dan dikendalikan dengan cara yang sama. Di Indonesia _H. talaca_ juga pernah dilaporkan merusak kopi, kina, dan kakao; pada 1970-an ulat ini menyerang perkebunan kakao di Jawa Timur dan Sumatra Utara.",
+  "sumber": [
+    { "judul": "Analisis filogenetik Hyposidra talaca nucleopolyhedrovirus (HytaNPV) yang diisolasi dari perkebunan teh Gunung Mas, Bogor, Jawa Barat dan virulensinya terhadap Hyposidra talaca Walker", "penerbit": "Jurnal Entomologi Indonesia 20(2): 151 (R.Y.M. Kusumah, F. Kurniawati, E.D. Kristanto, F. Parasian, M. Christian)", "tahun": 2023, "url": "https://doi.org/10.5994/jei.20.2.151" },
+    { "judul": "Formulasi bioinsektisida Bacillus thuringiensis isolat indigenos untuk pengendalian Hyposidra talaca pada tanaman teh", "penerbit": "Menara Perkebunan 87(1) (H. Widiastuti, T. Panji, C.A. Yusup, I. Rusmana, T.E. Wahyono)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/998247" },
+    { "judul": "The effectiveness of formulation of Lantana camara-based insecticides on looper caterpillar (Hyposidra talaca, Ectropis bhurmitra, Biston suppressaria) on tea plant", "penerbit": "Jurnal Penelitian Teh dan Kina 14(2), Pusat Penelitian Teh dan Kina (D.J. Rayati)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/517310" },
+    { "judul": "Kajian penggunaan insektisida nabati terhadap ulat jengkal (Hyposidra talaca) pada tanaman teh di Kabupaten Bandung", "penerbit": "Jurnal Pengkajian dan Pengembangan Teknologi Pertanian 13(3) (A. Nurawan, Y. Haryati)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185176" },
+    { "judul": "Serangan ulat jengkal (Hyposidra talaca Wlk.) pada bibit pakoba (Syzygium luzonense (Merr.) Merr.) di persemaian", "penerbit": "Agrologia 6(1) (H.N. Hidayah, A. Irawan, I. Anggraini)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1008793" }
+  ],
+  "diperbarui": "2026-11-19"
+}

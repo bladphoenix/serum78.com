@@ -1,0 +1,36 @@
+{
+  "slug": "molibdenum",
+  "nama": "Molibdenum",
+  "simbol": "Mo",
+  "kelompok": "mikro",
+  "ringkas": "Unsur hara yang dibutuhkan paling sedikit, tetapi mutlak untuk enzim nitrat reduktase dan nitrogenase penambat N. Satu-satunya unsur mikro yang makin tersedia bila pH tanah naik.",
+  "bentuk_diserap": ["MoO₄²⁻ (molibdat)"],
+  "mobilitas": "Agak mobil",
+  "lokasi_gejala": "Daun tengah dan daun tua",
+  "fungsi": [
+    "Komponen enzim nitrat reduktase yang mengubah nitrat menjadi bentuk yang dapat dipakai tanaman",
+    "Komponen enzim nitrogenase pada bakteri bintil akar (penambatan N₂)",
+    "Karena itu terlibat langsung dalam sintesis protein dan penambatan N kacang-kacangan"
+  ],
+  "gejala_kekurangan": [
+    "Pada kacang-kacangan mirip kekurangan N: daun pucat kekuningan dan tanaman kerdil karena penambatan N terganggu",
+    "Tepi daun hangus, daun menggulung atau melengkung seperti mangkuk",
+    "Gejala khas: whiptail pada kubis bunga (helai daun menyempit) dan bercak kuning (yellow spot) pada jeruk"
+  ],
+  "gejala_kelebihan": [
+    "Jarang meracuni tanaman, tetapi hijauan pakan berkadar lebih dari 5 ppm Mo dapat meracuni ternak (molibdenosis)"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah masam (pH < 6) — molibdat dijerap kuat oleh mineral dan koloid tanah",
+    "Tanah yang sangat melapuk dengan oksida dan aluminosilikat yang mengikat Mo",
+    "Kacang-kacangan dan kubis-kubisan yang ditanam di tanah masam tanpa pengapuran"
+  ],
+  "kadar_cukup_jaringan": "Kurang dari 1 ppm bahan kering (FAO 2006); kadar kritis padi 0,3 ppm (seluruh tajuk, fase 1–2 buku); kisaran cukup daun atas kedelai 0,1–5,0 ppm",
+  "halaman": "/hara/molibdenum/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika molibdenum; Tabel 14 kadar kritis hara tanaman untuk 90% hasil)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Plant Analysis Handbook for Georgia — kisaran cukup hara daun kedelai", "penerbit": "Plank, C.O. & Kissel, D.E. — University of Georgia, Agricultural and Environmental Services Laboratories", "url": "https://aesl.ces.uga.edu/publications/plant/Soybeans.html" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (perlakuan benih molibdat pada kacang tanah; SSP bermolibdenum untuk padang rumput)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

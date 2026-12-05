@@ -1,0 +1,61 @@
+{
+  "slug": "gugur-daun-corynespora",
+  "nama": "Gugur daun Corynespora",
+  "nama_lain": ["GDC", "Corynespora leaf fall (CLF)"],
+  "nama_ilmiah": "Corynespora cassiicola",
+  "penulis_takson": "(Berk. & M.A. Curtis) C.T. Wei",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Corynesporascaceae",
+  "tanaman_inang": ["karet"],
+  "bagian_diserang": ["daun", "tangkai daun", "ranting muda"],
+  "fase_rentan": "Daun muda maupun tua sepanjang tahun; pembibitan, kebun entres, dan tanaman belum menghasilkan dari klon rentan paling dirugikan.",
+  "ringkas": "Jamur penyebab gugur daun karet sepanjang tahun: bercak cokelat dengan tulang daun menghitam seperti tulang ikan, daun menguning lalu rontok; matang sadap tertunda dan produksi lateks turun.",
+  "gejala": [
+    "Pada daun muda timbul bercak cokelat sampai hitam; daun keriput, layu, lalu gugur.",
+    "Pada daun tua timbul bercak bulat atau tidak beraturan berwarna cokelat dengan tepi kuning, dan jaringan di sekitarnya menguning.",
+    "Tulang daun di sekitar bercak berwarna cokelat kehitaman sehingga membentuk pola seperti tulang ikan, ciri khas penyakit ini.",
+    "Daun yang terserang menguning lalu gugur di luar musim gugur daun alami; serangan berulang membuat tajuk menipis dan ranting muda dapat mati.",
+    "Pada klon yang sangat rentan, tanaman dapat mati (Daslin dkk., 2011)."
+  ],
+  "tanda": "Konidium berbentuk gada, bersekat, dan berwarna cokelat pada bercak dalam cuaca lembap; hanya terlihat dengan mikroskop.",
+  "bioekologi": "Jamur menginfeksi daun muda maupun tua sehingga gugur daun dapat terjadi sepanjang tahun. Akibatnya matang sadap tanaman belum menghasilkan tertunda dan produksi lateks tanaman menghasilkan turun (Daslin dkk., 2011). Konidium disebarkan angin dan percikan air, dan penyakit berkembang pada cuaca lembap dan hujan. Jamur menghasilkan toksin cassiicolin yang ikut menentukan kerusakan daun; aktivitas toksin ini dipakai untuk menguji ketahanan plasma nutfah karet (Oktavia dkk., 2016). Isolat di Indonesia beragam virulensinya: isolat dari Sumatera Utara lebih virulen daripada isolat dari Aceh (Daslin dkk., 2011).",
+  "faktor_pemicu": [
+    "Klon rentan ditanam dalam hamparan luas",
+    "Cuaca lembap dan curah hujan tinggi",
+    "Tanaman kurang pupuk sehingga lambat membentuk daun baru",
+    "Pembibitan dan kebun entres yang terlalu rapat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam klon anjuran yang tahan; dalam uji cakram daun, PB 260 dan RRIC 100 tergolong tahan (Daslin, 2013).",
+      "Klon harapan IRR 301, 302, 303, 304, 305, 307, 308, 309, 312, 315, 316, 318, dan 323 menunjukkan ketahanan tinggi terhadap penyakit ini (Kusdiana dkk., 2018).",
+      "Jangan menanam satu klon rentan dalam hamparan yang sangat luas; tanam beberapa klon anjuran untuk menyebar risiko.",
+      "Pupuk berimbang sesuai anjuran agar tanaman cepat membentuk daun baru setelah gugur daun.",
+      "Atur kerapatan pembibitan dan kebun entres agar tidak terlalu lembap."
+    ],
+    "mekanis_fisik": [
+      "Di pembibitan dan kebun entres, buang lalu musnahkan daun dan tunas yang sakit.",
+      "Kumpulkan daun gugur di pembibitan agar tidak menjadi sumber spora."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan fungisida terutama ditujukan bagi pembibitan, kebun entres, dan tanaman belum menghasilkan yang terserang berat, dimulai saat daun muda mulai terbentuk. Pakai fungisida yang direkomendasikan Pusat Penelitian Karet dan terdaftar untuk karet, ikuti label, dan rotasi kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting karet"],
+  "sebaran": "Tersebar di sentra karet Indonesia; isolat dengan tingkat virulensi berbeda ditemukan antara lain di Sumatera Utara dan Aceh. Penyakit ini juga penting di Malaysia, Thailand, Sri Lanka, India, dan beberapa negara Afrika.",
+  "terkait": ["gugur-daun-pestalotiopsis", "jamur-akar-putih", "jamur-upas"],
+  "halaman_terkait": ["/perkebunan/karet/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "_Corynespora cassiicola_ sangat polifag dan juga menyebabkan bercak target pada tanaman lain seperti tomat, mentimun, dan kedelai; isolat dari tanaman berbeda dapat berbeda kekhususan inangnya. Halaman ini membahas penyakitnya pada karet.",
+  "sumber": [
+    { "judul": "Uji Resistensi Genotipe Terpilih dari Plasma Nutfah IRRDB terhadap Penyakit Gugur Daun Corynespora dengan Metode Cakram Daun", "penerbit": "A. Daslin, Z. Fairuzah & C.I. Dalimunthe — Jurnal Penelitian Karet 29(1), Pusat Penelitian Karet", "tahun": 2011, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/106" },
+    { "judul": "Ketahanan Genetik Berbagai Klon Karet Introduksi terhadap Penyakit Gugur Daun", "penerbit": "A. Daslin — Jurnal Penelitian Karet 31(2)", "tahun": 2013, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/135" },
+    { "judul": "Resistensi Tanaman Karet Klon IRR Seri 300 terhadap Penyakit Gugur Daun Corynespora", "penerbit": "A.P.J. Kusdiana, A. Syafaah & F. Oktavia — Jurnal Penelitian Karet 35(2)", "tahun": 2018, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/374" },
+    { "judul": "Identifikasi Ketahanan Plasma Nutfah Karet IRRDB 1981 Terpilih terhadap Penyakit Gugur Daun Corynespora berdasarkan Aktivitas Toksin Cassiicolin", "penerbit": "F. Oktavia, Sudarsono, Kuswanhadi, D. Dinarty & Widodo — Jurnal Penelitian Karet 34(1): 35–48", "tahun": 2016, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/225" },
+    { "judul": "Corynespora cassiicola (CORYCA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CORYCA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

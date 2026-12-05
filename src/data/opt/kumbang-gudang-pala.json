@@ -1,0 +1,65 @@
+{
+  "slug": "kumbang-gudang-pala",
+  "nama": "Kumbang gudang pala",
+  "nama_lain": ["kumbang biji kopi", "coffee-bean weevil", "cacao weevil", "areca nut weevil"],
+  "nama_ilmiah": "Araecerus fasciculatus",
+  "penulis_takson": "(De Geer, 1775)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Anthribidae",
+  "tanaman_inang": ["pala", "kakao", "kopi-robusta", "kopi-arabika"],
+  "inang_lain": "Hama gudang kosmopolitan pada banyak bahan kering, antara lain biji pinang, jagung pipilan, gaplek, rempah, dan biji-bijian lain.",
+  "bagian_diserang": ["biji"],
+  "fase_rentan": "Biji kering selama penyimpanan, terutama yang kadar airnya masih tinggi dan disimpan lama.",
+  "ringkas": "Kumbang kecil yang larvanya menggerek biji pala, kakao, dan kopi di gudang sehingga biji berlubang, berbubuk, dan turun mutu; sering ditemukan pada pala yang akan diekspor.",
+  "gejala": [
+    "Biji berlubang-lubang kecil bulat bekas keluarnya kumbang dewasa.",
+    "Di dalam biji terdapat lorong gerekan berisi bubuk dan kotoran; biji keropos dan bobotnya turun.",
+    "Bubuk halus menumpuk di dasar karung atau wadah penyimpanan.",
+    "Biji yang rusak mudah ditumbuhi jamur sehingga mutu dan harganya jatuh."
+  ],
+  "tanda": "Kumbang kecil berwarna cokelat keabu-abuan berbintik yang aktif dan mudah terbang; larva putih, gemuk, tidak berkaki, dan hidup di dalam biji.",
+  "bioekologi": "Kumbang betina meletakkan telur pada biji, lalu larva hidup dan berkembang di dalam biji sampai menjadi kepompong; kumbang dewasa keluar dengan membuat lubang bulat sehingga stadium muda tersembunyi di dalam biji. Hama ini berkembang baik pada suhu hangat dan kelembapan tinggi, dan serangannya makin berat bila kadar air biji tinggi: pada biji kopi liberika yang disimpan, kerusakan terendah terjadi pada kadar air 10,7% dan makin tinggi kadar air makin berat serangannya. Pala Indonesia yang akan diekspor sering terinfestasi hama ini sehingga harus diberi perlakuan sebelum dikapalkan.",
+  "faktor_pemicu": [
+    "Biji kurang kering saat disimpan",
+    "Gudang lembap, kotor, dan banyak sisa biji lama",
+    "Penyimpanan terlalu lama dan tercampur bahan yang sudah terserang",
+    "Karung atau wadah bekas yang tidak dibersihkan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Keringkan biji sampai kadar air aman sesuai standar mutu komoditasnya sebelum disimpan; makin kering biji, makin rendah serangan.",
+      "Bersihkan gudang, lantai, dan wadah dari sisa biji dan bubuk sebelum menyimpan hasil panen baru.",
+      "Simpan biji dalam karung atau wadah bersih di atas alas kayu (palet), tidak menempel lantai dan dinding, di gudang yang kering dan berventilasi.",
+      "Jangan mencampur hasil panen baru dengan biji lama yang sudah terserang, dan jangan menyimpan terlalu lama."
+    ],
+    "hayati": [
+      "Fumigan dan insektisida nabati sedang diteliti: tablet daun salam (_Syzygium polyanthum_) dan minyak atsiri daun jeruk purut bersifat fumigan terhadap kumbang ini, sedangkan umpan dari daun legundi (_Vitex trifolia_) dan serai wangi bersifat sangat menolak (repelen) kumbang dalam uji pada biji kakao simpanan; rimpang dlingo (_Acorus calamus_) justru menarik kumbang sehingga tidak cocok dipakai."
+    ],
+    "mekanis_fisik": [
+      "Perlakuan panas: pemanasan pala pada 45–50 °C selama 12–24 jam mematikan kumbang dewasa, sedangkan 55 °C selama 24 jam mematikan semua stadium di dalam biji dengan penurunan kadar air dan bobot yang kecil.",
+      "Sortir dan buang biji berlubang sebelum penyimpanan dan sebelum dijual.",
+      "Untuk biji kakao, pemanasan dengan gelombang mikro sedang dikembangkan sebagai cara pengendalian."
+    ],
+    "kimia": {
+      "catatan": "Fumigasi gudang atau muatan hanya boleh dilakukan oleh petugas fumigasi bersertifikat dengan fumigan terdaftar, di ruang kedap gas, dan dengan alat pelindung diri. Jangan menaburkan insektisida langsung pada biji pala, kakao, atau kopi yang akan dikonsumsi. Utamakan pengeringan, kebersihan gudang, dan perlakuan panas.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT penting pascapanen pala, kakao, dan kopi"],
+  "sebaran": "Kosmopolitan di daerah tropis; di Indonesia sering ditemukan pada pala ekspor, biji kakao, dan kopi simpanan.",
+  "terkait": ["jamur-aspergillus", "penggerek-batang-pala", "busuk-buah-pala", "penggerek-buah-kopi"],
+  "halaman_terkait": ["/perkebunan/pala/", "/perkebunan/kakao/", "/perkebunan/kopi-robusta/", "/perkebunan/kopi-arabika/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Fumigan lama yang dulu umum dipakai untuk pala ekspor kini dilarang atau sangat dibatasi, sehingga perlakuan panas diteliti sebagai alternatif perlakuan karantina.",
+  "sumber": [
+    { "judul": "Optimalization of Temperature to Control Araecerus fasciculatus de Geer (Coleoptera: Anthribidae) on Nutmeg", "penerbit": "D. Rachmanto, F.X. Wagiman & S. Indarti — Jurnal Perlindungan Tanaman Indonesia 22(1)", "tahun": 2018, "url": "https://doi.org/10.22146/jpti.26014" },
+    { "judul": "Pengaruh Kadar Air Biji Kopi Liberika Tungkal Komposit (Coffea liberica L.) dalam Penyimpanan terhadap Serangan Araecerus fasciculatus (De Geer)", "penerbit": "T. Wahyuni, A. Meilin & Nasamsir — Jurnal Media Pertanian 7(2)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3004752" },
+    { "judul": "Pengujian Ekstrak Tumbuhan Vitex trifolia L., Acorus colomus L., dan Andropogon nardus L. terhadap Hama Pasca Panen Araecerus fasciculatus De Geer (Coleoptera: Anthribidae) pada Biji Kakao", "penerbit": "S. Sjam, Melina & S. Thamrin — Jurnal Entomologi Indonesia 7(1)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944703" },
+    { "judul": "Potensi minyak atsiri daun jeruk purut sebagai fumigan nabati terhadap Araecerus fasciculatus (De Geer) (Coleoptera: Anthribidae) pada biji kakao di tempat penyimpanan", "penerbit": "P.D. Atikah, I.S. Harahap & D. Sartiami — Jurnal Entomologi Indonesia 19(1)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2848196" },
+    { "judul": "Bioactivities of bay leaf (Syzygium polyanthum) fumigant tablets againts Araecerus fasciculatus (De Geer) (Coleoptera: Anthribidae)", "penerbit": "Hasby, L.P. Astuti & A. Rizali — Jurnal Entomologi Indonesia 21(2)", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4593059" },
+    { "judul": "Aplikasi Energi Gelombang Mikro untuk Pengendalian Hama Gudang Araecerus fasciculatus (De Geer) pada Biji Kakao", "penerbit": "E. Hartulistiyoso, S. Widodo & A.M.A. Mukhlis — Jurnal Keteknikan Pertanian 6(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1586852" },
+    { "judul": "Araecerus fasciculatus (ARAEFA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ARAEFA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

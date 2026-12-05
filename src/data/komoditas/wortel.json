@@ -1,0 +1,77 @@
+{
+  "slug": "wortel",
+  "nama": "Wortel",
+  "nama_latin": "Daucus carota L.",
+  "famili": "Apiaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran umbi",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/wortel/",
+  "ringkas": "Sayuran umbi dataran tinggi yang ditabur langsung dalam larikan di bedengan, dijarangkan, lalu dipanen umbinya sekitar tiga bulan setelah tanam.",
+  "umur_panen": { "min": 90, "max": 110, "satuan": "hari", "keterangan": "setelah tabur benih (HST), tergantung varietas" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [1200, 1500],
+    "suhu_c": [15.6, 21.1],
+    "ph": [5.5, 6.8],
+    "kelembapan_persen": [80, 90],
+    "penyinaran": "9–10 jam per hari",
+    "drainase": "Baik, tidak menggenang; lapisan olah dalam dan gembur",
+    "tanah_cocok": ["andosol", "aluvial", "latosol", "regosol"],
+    "catatan": "Sesuai di iklim basah (1–3 bulan kering per tahun) dan agak basah (3–4 bulan kering). Suhu terlalu tinggi membuat umbi kecil dan pucat; terlalu rendah membuat umbi panjang dan kecil. Pada pH di bawah 5 umbi sulit terbentuk; kelembapan terlalu tinggi memicu penyakit (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-5larikan-20x10", "nama": "Bedengan 100 cm + parit 30 cm, 5 larikan 20 × 10 cm", "tipe": "baris-ganda", "jarak_cm": [20, 10], "lorong_cm": 50, "baris_per_unit": 5, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Lima larikan melintang bedengan berjarak 20 cm, tanaman dijarangkan menjadi ±10 cm dalam larikan. Unit bedengan + parit 130 cm, sehingga populasi efektif ±384.600 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-100-6larikan-15x10", "nama": "Bedengan 100 cm + parit 30 cm, 6 larikan 15 × 10 cm", "tipe": "baris-ganda", "jarak_cm": [15, 10], "lorong_cm": 55, "baris_per_unit": 6, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Lebih rapat untuk wortel berumbi kecil–sedang; ±461.500 tanaman/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [2, 4],
+    "persemaian": "Tidak disemai: benih ditabur langsung dalam larikan karena umbi (akar tunggang) rusak dan bercabang bila dipindah.",
+    "keterangan": "Campur benih dengan pasir halus agar taburan merata, tutup tipis dengan tanah halus atau kompos. Jarangkan 2–4 minggu setelah tumbuh sampai jarak ±10 cm."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 28 (umbi: lobak, wortel, bit) — rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "Dibagi 3 kali: pupuk dasar, setelah penjarangan (3–4 minggu), dan 6–7 minggu" },
+      { "pupuk": "sp-36", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 75, sedang 100, rendah 125 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Setengah pupuk dasar, setengah pada 6–7 minggu (K tinggi 75, sedang 100, rendah 125 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea untuk status P dan K sedang (Tabel 28)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [425, 425], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [75, 75], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Harus matang; dicampur ke bedengan 1–2 minggu sebelum tabur benih" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "1–2 minggu sebelum tabur", "rincian": "Pupuk kandang matang + seluruh SP-36 + 1/2 KCl + 1/3 urea diaduk rata dengan tanah bedengan." },
+      { "waktu": "3–4 minggu (setelah penjarangan)", "rincian": "1/3 urea di alur di antara larikan, lalu ditutup tanah." },
+      { "waktu": "6–7 minggu", "rincian": "Sisa urea + 1/2 KCl di antara larikan, sekaligus membumbun pangkal umbi." }
+    ],
+    "keterangan": "Pupuk kandang yang belum matang dan tanah bergumpal membuat umbi bercabang. Contoh status sedang per ha: urea 200 + SP-36 100 + KCl 100 kg, atau NPK 15-10-12 425 + urea 75 kg. Wortel bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata sejak tabur sampai perkecambahan (7–14 hari) dan selama pembesaran umbi.",
+    "kritis": "Pembesaran umbi: tanah kering lalu tiba-tiba basah membuat umbi retak."
+  },
+  "hasil": { "potensi": [15, 30], "satuan": "t/ha", "bentuk": "umbi segar", "rata_nasional": { "nilai": 19.3, "satuan": "t/ha", "bentuk": "umbi segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Ulat tanah (Agrotis ipsilon)", "Kutu daun", "Nematoda puru akar (Meloidogyne spp.)"],
+    "penyakit": ["Bercak daun (Alternaria dauci, Cercospora carotae)", "Busuk lunak bakteri", "Embun tepung"]
+  },
+  "varietas": [
+    { "nama": "Tipe umbi pendek", "keterangan": "Untuk lahan berlapisan olah dangkal" },
+    { "nama": "Tipe umbi sedang–panjang", "keterangan": "Untuk tanah gembur dan dalam seperti andosol" },
+    { "nama": "Varietas lokal dan impor (mis. tipe Kuroda)", "keterangan": "Banyak ditanam di Berastagi, Lembang, Dieng, dan Batu" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab wortel dan Tabel 28)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas wortel 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

@@ -1,0 +1,1645 @@
+{
+ "slug": "komoditas-budidaya",
+ "judul": "Parameter budidaya komoditas",
+ "deskripsi": "Syarat tumbuh, pola tanam acuan, populasi per hektare dan per m², kebutuhan benih, dan potensi hasil untuk komoditas pangan, hortikultura, dan perkebunan.",
+ "sumber": {
+  "nama": "Serum78 — dihimpun dari pustaka resmi (lihat halaman tiap komoditas)"
+ },
+ "kolom": [
+  {
+   "id": "nama",
+   "label": "Komoditas",
+   "tipe": "teks"
+  },
+  {
+   "id": "nama_latin",
+   "label": "Nama ilmiah",
+   "tipe": "teks"
+  },
+  {
+   "id": "kelompok",
+   "label": "Kelompok",
+   "tipe": "teks"
+  },
+  {
+   "id": "umur",
+   "label": "Umur panen",
+   "tipe": "teks"
+  },
+  {
+   "id": "ketinggian",
+   "label": "Ketinggian",
+   "satuan": "m dpl",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "ph",
+   "label": "pH",
+   "tipe": "angka",
+   "desimal": 1
+  },
+  {
+   "id": "pola",
+   "label": "Pola tanam acuan",
+   "tipe": "teks"
+  },
+  {
+   "id": "populasi_m2",
+   "label": "Populasi",
+   "satuan": "titik/m²",
+   "tipe": "angka",
+   "desimal": 3
+  },
+  {
+   "id": "populasi_ha",
+   "label": "Populasi",
+   "satuan": "titik/ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "benih_kg_ha",
+   "label": "Benih",
+   "satuan": "kg/ha",
+   "tipe": "angka",
+   "desimal": 1
+  },
+  {
+   "id": "hasil",
+   "label": "Potensi hasil",
+   "tipe": "angka",
+   "desimal": 1
+  },
+  {
+   "id": "hasil_satuan",
+   "label": "Satuan hasil",
+   "tipe": "teks"
+  },
+  {
+   "id": "rata_nasional",
+   "label": "Rata-rata nasional",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "rata_keterangan",
+   "label": "Satuan & tahun rata-rata",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "nama": "Alpukat",
+   "nama_latin": "Persea americana Mill.",
+   "kelompok": "hortikultura",
+   "umur": "3–5 tahun",
+   "ketinggian": [
+    0,
+    1500
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "8 × 8 m",
+   "populasi_m2": 0.0156,
+   "populasi_ha": 156,
+   "benih_kg_ha": null,
+   "hasil": [
+    40,
+    200
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah segar (pohon sambung umur 6 tahun ke atas; makin tua dan besar pohon, makin tinggi hasilnya)",
+   "rata_nasional": 168.23,
+   "rata_keterangan": "kg/pohon/tahun · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 874.046 ton dari 5,20 juta pohon menghasilkan"
+  },
+  {
+   "nama": "Aren",
+   "nama_latin": "Arenga pinnata (Wurmb) Merr.",
+   "kelompok": "perkebunan",
+   "umur": "5–10 tahun",
+   "ketinggian": [
+    0,
+    1400
+   ],
+   "ph": null,
+   "pola": "Persegi 7 × 7 m (monokultur)",
+   "populasi_m2": 0.0204,
+   "populasi_ha": 204,
+   "benih_kg_ha": null,
+   "hasil": null,
+   "hasil_satuan": "",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Bawang merah",
+   "nama_latin": "Allium cepa L. kelompok Aggregatum (sin. Allium ascalonicum auct.)",
+   "kelompok": "hortikultura",
+   "umur": "55–70 hari",
+   "ketinggian": [
+    0,
+    2000
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "Lahan sawah: bedengan 150 cm + parit 50 cm, jarak 20 × 15 cm",
+   "populasi_m2": 23.3333,
+   "populasi_ha": 233333,
+   "benih_kg_ha": [
+    1000,
+    1500
+   ],
+   "hasil": [
+    10,
+    20
+   ],
+   "hasil_satuan": "t/ha umbi kering panen",
+   "rata_nasional": 10.93,
+   "rata_keterangan": "t/ha · umbi · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Bawang putih",
+   "nama_latin": "Allium sativum L.",
+   "kelompok": "hortikultura",
+   "umur": "95–125 hari",
+   "ketinggian": [
+    700,
+    1500
+   ],
+   "ph": [
+    6,
+    6.8
+   ],
+   "pola": "Bedengan 100 cm + parit 40 cm, jarak 15 × 10 cm",
+   "populasi_m2": 42.8571,
+   "populasi_ha": 428571,
+   "benih_kg_ha": [
+    650,
+    850
+   ],
+   "hasil": [
+    5,
+    10
+   ],
+   "hasil_satuan": "t/ha umbi kering panen",
+   "rata_nasional": 7.35,
+   "rata_keterangan": "t/ha · umbi · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Bayam",
+   "nama_latin": "Amaranthus tricolor L. (bayam cabut) dan Amaranthus hybridus L. (bayam kakap/petik)",
+   "kelompok": "hortikultura",
+   "umur": "23–35 hari",
+   "ketinggian": [
+    0,
+    1400
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "Bedengan 100 cm + parit 30 cm, 5 larikan 20 cm, tanaman ±5 cm (bayam cabut)",
+   "populasi_m2": 76.9231,
+   "populasi_ha": 769231,
+   "benih_kg_ha": null,
+   "hasil": [
+    8,
+    15
+   ],
+   "hasil_satuan": "t/ha tanaman segar",
+   "rata_nasional": 3.65,
+   "rata_keterangan": "t/ha · tanaman segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Buah naga",
+   "nama_latin": "Selenicereus undatus (Haw.) D.R. Hunt dan S. costaricensis (syn. Hylocereus spp.)",
+   "kelompok": "hortikultura",
+   "umur": "12–18 bulan",
+   "ketinggian": [
+    0,
+    500
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Tiang panjat 2,5 × 2,5 m (4 setek per tiang)",
+   "populasi_m2": 0.16,
+   "populasi_ha": 1600,
+   "benih_kg_ha": null,
+   "hasil": [
+    10,
+    25
+   ],
+   "hasil_satuan": "t/ha/tahun buah segar (tanaman umur 3 tahun ke atas)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Buncis",
+   "nama_latin": "Phaseolus vulgaris L.",
+   "kelompok": "hortikultura",
+   "umur": "50–65 hari",
+   "ketinggian": [
+    300,
+    1500
+   ],
+   "ph": [
+    5.5,
+    6
+   ],
+   "pola": "Buncis rambat: bedengan 110 cm + parit 40 cm, 2 baris 60 × 40 cm (2 benih per lubang)",
+   "populasi_m2": 3.3333,
+   "populasi_ha": 33333,
+   "benih_kg_ha": [
+    20,
+    30
+   ],
+   "hasil": [
+    8,
+    15
+   ],
+   "hasil_satuan": "t/ha polong muda segar",
+   "rata_nasional": 13.69,
+   "rata_keterangan": "t/ha · polong segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Cabai merah",
+   "nama_latin": "Capsicum annuum L.",
+   "kelompok": "hortikultura",
+   "umur": "75–90 hari",
+   "ketinggian": [
+    0,
+    1400
+   ],
+   "ph": [
+    5.5,
+    6.8
+   ],
+   "pola": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 60 cm (zigzag)",
+   "populasi_m2": 2.0833,
+   "populasi_ha": 20833,
+   "benih_kg_ha": [
+    0.15,
+    0.3
+   ],
+   "hasil": [
+    10,
+    20
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 10.71,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, cabai besar (keriting + TW), Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Cabai rawit",
+   "nama_latin": "Capsicum frutescens L.",
+   "kelompok": "hortikultura",
+   "umur": "80–100 hari",
+   "ketinggian": null,
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Bedengan 100 cm + parit 50 cm, 2 baris 50 × 50 cm",
+   "populasi_m2": 2.6667,
+   "populasi_ha": 26667,
+   "benih_kg_ha": [
+    0.15,
+    0.2
+   ],
+   "hasil": [
+    6,
+    12
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 7.79,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Cengkeh",
+   "nama_latin": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+   "kelompok": "perkebunan",
+   "umur": "5–7 tahun",
+   "ketinggian": [
+    0,
+    900
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Persegi 8 × 8 m",
+   "populasi_m2": 0.0156,
+   "populasi_ha": 156,
+   "benih_kg_ha": null,
+   "hasil": null,
+   "hasil_satuan": "",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Durian",
+   "nama_latin": "Durio zibethinus Murr.",
+   "kelompok": "hortikultura",
+   "umur": "4–6 tahun",
+   "ketinggian": [
+    0,
+    800
+   ],
+   "ph": [
+    5,
+    7
+   ],
+   "pola": "10 × 10 m",
+   "populasi_m2": 0.01,
+   "populasi_ha": 100,
+   "benih_kg_ha": null,
+   "hasil": [
+    100,
+    250
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah utuh (pohon dewasa terawat)",
+   "rata_nasional": 158.03,
+   "rata_keterangan": "kg/pohon/tahun · buah utuh · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 1.852.045 ton dari 11,72 juta pohon menghasilkan"
+  },
+  {
+   "nama": "Jagung hibrida",
+   "nama_latin": "Zea mays L.",
+   "kelompok": "pangan",
+   "umur": "95–110 hari",
+   "ketinggian": [
+    0,
+    1800
+   ],
+   "ph": [
+    5.6,
+    7.5
+   ],
+   "pola": "Baris 75 × 20 cm (1 benih/lubang)",
+   "populasi_m2": 6.6667,
+   "populasi_ha": 66667,
+   "benih_kg_ha": [
+    15,
+    20
+   ],
+   "hasil": [
+    8,
+    12
+   ],
+   "hasil_satuan": "t/ha pipilan kering",
+   "rata_nasional": 5.96,
+   "rata_keterangan": "t/ha · pipilan kering KA 14% · 2025 · Dihitung dari rilis BPS 2 Februari 2026 (angka tetap 2025): produksi 16,16 juta ton pipilan kering KA 14% dari luas panen 2,71 juta ha"
+  },
+  {
+   "nama": "Jahe",
+   "nama_latin": "Zingiber officinale Rosc.",
+   "kelompok": "hortikultura",
+   "umur": "8–10 bulan",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    4.5,
+    7.4
+   ],
+   "pola": "60 × 40 cm",
+   "populasi_m2": 4.1667,
+   "populasi_ha": 41667,
+   "benih_kg_ha": [
+    900,
+    2800
+   ],
+   "hasil": [
+    10,
+    30
+   ],
+   "hasil_satuan": "t/ha rimpang segar jahe tua (tergantung jenis)",
+   "rata_nasional": 23.8,
+   "rata_keterangan": "t/ha · rimpang segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2,38 kg/m² dari 8.343 ha luas panen"
+  },
+  {
+   "nama": "Jambu mete",
+   "nama_latin": "Anacardium occidentale L.",
+   "kelompok": "perkebunan",
+   "umur": "3–4 tahun",
+   "ketinggian": [
+    0,
+    700
+   ],
+   "ph": [
+    5.5,
+    7.3
+   ],
+   "pola": "Persegi 10 × 10 m",
+   "populasi_m2": 0.01,
+   "populasi_ha": 100,
+   "benih_kg_ha": null,
+   "hasil": [
+    0.62,
+    0.62
+   ],
+   "hasil_satuan": "t gelondong/ha/tahun gelondong mete; rata-rata nasional 2022 (estimasi Ditjenbun)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Jeruk siam dan keprok",
+   "nama_latin": "Citrus nobilis Lour. (siam), Citrus reticulata Blanco (keprok)",
+   "kelompok": "hortikultura",
+   "umur": "2–5 tahun",
+   "ketinggian": [
+    0,
+    1200
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "5 × 5 m",
+   "populasi_m2": 0.04,
+   "populasi_ha": 400,
+   "benih_kg_ha": null,
+   "hasil": [
+    30,
+    150
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah segar (pohon umur 5 tahun ke atas; makin tua dan besar pohon, makin tinggi hasilnya)",
+   "rata_nasional": 129.06,
+   "rata_keterangan": "kg/pohon/tahun · buah segar jeruk siam/keprok · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2.831.099 ton dari 21,94 juta pohon menghasilkan"
+  },
+  {
+   "nama": "Kacang hijau",
+   "nama_latin": "Vigna radiata (L.) R. Wilczek",
+   "kelompok": "pangan",
+   "umur": "55–65 hari",
+   "ketinggian": [
+    0,
+    500
+   ],
+   "ph": [
+    5.8,
+    7
+   ],
+   "pola": "Baris 40 × 15 cm (2 biji/lubang)",
+   "populasi_m2": 16.6667,
+   "populasi_ha": 166667,
+   "benih_kg_ha": [
+    15,
+    20
+   ],
+   "hasil": [
+    1.2,
+    2
+   ],
+   "hasil_satuan": "t/ha biji kering",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kacang panjang",
+   "nama_latin": "Vigna unguiculata (L.) Walp. subsp. sesquipedalis (L.) Verdc.",
+   "kelompok": "hortikultura",
+   "umur": "45–60 hari",
+   "ketinggian": [
+    0,
+    1500
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Bedengan 110 cm + parit 40 cm, 2 baris 60 × 40 cm (2–3 benih per lubang)",
+   "populasi_m2": 3.3333,
+   "populasi_ha": 33333,
+   "benih_kg_ha": [
+    10,
+    15
+   ],
+   "hasil": [
+    10,
+    20
+   ],
+   "hasil_satuan": "t/ha polong muda segar",
+   "rata_nasional": 7.03,
+   "rata_keterangan": "t/ha · polong segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Kacang tanah",
+   "nama_latin": "Arachis hypogaea L.",
+   "kelompok": "pangan",
+   "umur": "85–100 hari",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Baris 40 × 10 cm (1 biji/lubang)",
+   "populasi_m2": 25,
+   "populasi_ha": 250000,
+   "benih_kg_ha": [
+    90,
+    100
+   ],
+   "hasil": [
+    3,
+    4
+   ],
+   "hasil_satuan": "t/ha polong kering",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kakao",
+   "nama_latin": "Theobroma cacao L.",
+   "kelompok": "perkebunan",
+   "umur": "2–3 tahun",
+   "ketinggian": [
+    0,
+    600
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "Persegi 3 × 3 m",
+   "populasi_m2": 0.1111,
+   "populasi_ha": 1111,
+   "benih_kg_ha": null,
+   "hasil": [
+    1.5,
+    2.5
+   ],
+   "hasil_satuan": "t biji kering/ha/tahun biji kakao kering terfermentasi dari klon unggul",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kangkung",
+   "nama_latin": "Ipomoea reptans Poir. (kangkung darat) dan Ipomoea aquatica Forssk. (kangkung air)",
+   "kelompok": "hortikultura",
+   "umur": "28–42 hari",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Bedengan 100 cm + parit 30 cm, 5 baris 20 × 20 cm (3–5 benih per lubang)",
+   "populasi_m2": 19.2308,
+   "populasi_ha": 192308,
+   "benih_kg_ha": null,
+   "hasil": [
+    6,
+    12
+   ],
+   "hasil_satuan": "t/ha tanaman segar",
+   "rata_nasional": 5.63,
+   "rata_keterangan": "t/ha · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: produksi 322.083 ton dari luas panen 57.218 ha"
+  },
+  {
+   "nama": "Karet",
+   "nama_latin": "Hevea brasiliensis (Willd. ex A.Juss.) Müll.Arg.",
+   "kelompok": "perkebunan",
+   "umur": "5–6 tahun",
+   "ketinggian": [
+    0,
+    600
+   ],
+   "ph": [
+    4,
+    6.5
+   ],
+   "pola": "Persegi panjang 6 × 3 m",
+   "populasi_m2": 0.0556,
+   "populasi_ha": 556,
+   "benih_kg_ha": null,
+   "hasil": [
+    1.5,
+    2.5
+   ],
+   "hasil_satuan": "t karet kering/ha/tahun karet kering dari klon unggul",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kayu manis",
+   "nama_latin": "Cinnamomum burmannii (Nees & T.Nees) Blume",
+   "kelompok": "perkebunan",
+   "umur": "6–10 tahun",
+   "ketinggian": [
+    500,
+    1500
+   ],
+   "ph": null,
+   "pola": "Persegi 2 × 2 m",
+   "populasi_m2": 0.25,
+   "populasi_ha": 2500,
+   "benih_kg_ha": null,
+   "hasil": null,
+   "hasil_satuan": "",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kedelai",
+   "nama_latin": "Glycine max (L.) Merr.",
+   "kelompok": "pangan",
+   "umur": "75–90 hari",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.8,
+    7
+   ],
+   "pola": "Baris 40 × 15 cm (2 biji/lubang)",
+   "populasi_m2": 16.6667,
+   "populasi_ha": 166667,
+   "benih_kg_ha": [
+    55,
+    75
+   ],
+   "hasil": [
+    2,
+    3
+   ],
+   "hasil_satuan": "t/ha biji kering",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kelapa",
+   "nama_latin": "Cocos nucifera L.",
+   "kelompok": "perkebunan",
+   "umur": "3–8 tahun",
+   "ketinggian": [
+    0,
+    600
+   ],
+   "ph": [
+    5.5,
+    7.5
+   ],
+   "pola": "Segitiga sama sisi 9 m (kelapa dalam)",
+   "populasi_m2": 0.0143,
+   "populasi_ha": 143,
+   "benih_kg_ha": null,
+   "hasil": [
+    1.5,
+    3
+   ],
+   "hasil_satuan": "t kopra/ha/tahun setara kopra",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kelapa sawit",
+   "nama_latin": "Elaeis guineensis Jacq.",
+   "kelompok": "perkebunan",
+   "umur": "24–36 bulan",
+   "ketinggian": [
+    0,
+    400
+   ],
+   "ph": [
+    4,
+    6.5
+   ],
+   "pola": "Segitiga sama sisi 9 m",
+   "populasi_m2": 0.0143,
+   "populasi_ha": 143,
+   "benih_kg_ha": null,
+   "hasil": [
+    25,
+    35
+   ],
+   "hasil_satuan": "t TBS/ha/tahun tandan buah segar (TBS) pada umur produktif puncak",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kelengkeng",
+   "nama_latin": "Dimocarpus longan Lour.",
+   "kelompok": "hortikultura",
+   "umur": "2–4 tahun",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "6 × 6 m",
+   "populasi_m2": 0.0278,
+   "populasi_ha": 278,
+   "benih_kg_ha": null,
+   "hasil": [
+    20,
+    50
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah segar (pohon dewasa umur 5–8 tahun)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kentang",
+   "nama_latin": "Solanum tuberosum L.",
+   "kelompok": "hortikultura",
+   "umur": "90–120 hari",
+   "ketinggian": [
+    1000,
+    2000
+   ],
+   "ph": [
+    5,
+    6.5
+   ],
+   "pola": "Guludan 80 cm (puncak ke puncak) × 30 cm",
+   "populasi_m2": 4.1667,
+   "populasi_ha": 41667,
+   "benih_kg_ha": [
+    1500,
+    2000
+   ],
+   "hasil": [
+    20,
+    30
+   ],
+   "hasil_satuan": "t/ha umbi segar",
+   "rata_nasional": 19.63,
+   "rata_keterangan": "t/ha · umbi segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Kopi arabika",
+   "nama_latin": "Coffea arabica L.",
+   "kelompok": "perkebunan",
+   "umur": "2,5–3 tahun",
+   "ketinggian": [
+    1000,
+    2000
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Persegi 2,5 × 2,5 m",
+   "populasi_m2": 0.16,
+   "populasi_ha": 1600,
+   "benih_kg_ha": null,
+   "hasil": [
+    1,
+    2
+   ],
+   "hasil_satuan": "t kopi biji/ha/tahun kopi biji (green bean) dari varietas unggul",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kopi robusta",
+   "nama_latin": "Coffea canephora Pierre ex A.Froehner",
+   "kelompok": "perkebunan",
+   "umur": "2,5–3 tahun",
+   "ketinggian": [
+    100,
+    600
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Persegi 2,5 × 2,5 m",
+   "populasi_m2": 0.16,
+   "populasi_ha": 1600,
+   "benih_kg_ha": null,
+   "hasil": [
+    1.5,
+    2.5
+   ],
+   "hasil_satuan": "t kopi biji/ha/tahun kopi biji (green bean) dari klon unggul",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Kubis",
+   "nama_latin": "Brassica oleracea L. var. capitata L.",
+   "kelompok": "hortikultura",
+   "umur": "70–100 hari",
+   "ketinggian": [
+    1000,
+    2000
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Jarak 60 × 50 cm (guludan/bedengan berjarak 60 cm)",
+   "populasi_m2": 3.3333,
+   "populasi_ha": 33333,
+   "benih_kg_ha": [
+    0.15,
+    0.3
+   ],
+   "hasil": [
+    25,
+    40
+   ],
+   "hasil_satuan": "t/ha krop segar",
+   "rata_nasional": 22.59,
+   "rata_keterangan": "t/ha · krop segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Kunyit",
+   "nama_latin": "Curcuma longa L. (syn. C. domestica Val.)",
+   "kelompok": "hortikultura",
+   "umur": "8–12 bulan",
+   "ketinggian": [
+    0,
+    1500
+   ],
+   "ph": [
+    5.6,
+    7.8
+   ],
+   "pola": "50 × 50 cm",
+   "populasi_m2": 4,
+   "populasi_ha": 40000,
+   "benih_kg_ha": [
+    1000,
+    1600
+   ],
+   "hasil": [
+    10,
+    30
+   ],
+   "hasil_satuan": "t/ha rimpang segar",
+   "rata_nasional": 24.7,
+   "rata_keterangan": "t/ha · rimpang segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2,47 kg/m² dari 8.334 ha luas panen"
+  },
+  {
+   "nama": "Lada",
+   "nama_latin": "Piper nigrum L.",
+   "kelompok": "perkebunan",
+   "umur": "2–3 tahun",
+   "ketinggian": [
+    0,
+    500
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Persegi panjang 2 × 2,5 m",
+   "populasi_m2": 0.2,
+   "populasi_ha": 2000,
+   "benih_kg_ha": null,
+   "hasil": null,
+   "hasil_satuan": "",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Mangga",
+   "nama_latin": "Mangifera indica L.",
+   "kelompok": "hortikultura",
+   "umur": "3–5 tahun",
+   "ketinggian": [
+    0,
+    500
+   ],
+   "ph": [
+    5.5,
+    7.5
+   ],
+   "pola": "8 × 8 m",
+   "populasi_m2": 0.0156,
+   "populasi_ha": 156,
+   "benih_kg_ha": null,
+   "hasil": [
+    50,
+    150
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah segar (pohon dewasa terawat)",
+   "rata_nasional": 124.29,
+   "rata_keterangan": "kg/pohon/tahun · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 3.302.620 ton dari 26,57 juta pohon menghasilkan"
+  },
+  {
+   "nama": "Manggis",
+   "nama_latin": "Garcinia mangostana L.",
+   "kelompok": "hortikultura",
+   "umur": "6–10 tahun",
+   "ketinggian": [
+    0,
+    800
+   ],
+   "ph": [
+    5,
+    7
+   ],
+   "pola": "10 × 10 m",
+   "populasi_m2": 0.01,
+   "populasi_ha": 100,
+   "benih_kg_ha": null,
+   "hasil": [
+    30,
+    150
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah segar (pohon menghasilkan; makin tua dan besar pohon, makin tinggi hasilnya)",
+   "rata_nasional": 114.62,
+   "rata_keterangan": "kg/pohon/tahun · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 397.175 ton dari 3,47 juta pohon menghasilkan"
+  },
+  {
+   "nama": "Melon",
+   "nama_latin": "Cucumis melo L.",
+   "kelompok": "hortikultura",
+   "umur": "60–85 hari",
+   "ketinggian": [
+    0,
+    900
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "Baris ganda 60 × 60 cm (bedengan 100 cm + parit 60 cm)",
+   "populasi_m2": 2.0833,
+   "populasi_ha": 20833,
+   "benih_kg_ha": null,
+   "hasil": [
+    20,
+    30
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 16.74,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 117.794 ton dari 7.039 ha luas panen"
+  },
+  {
+   "nama": "Mentimun",
+   "nama_latin": "Cucumis sativus L.",
+   "kelompok": "hortikultura",
+   "umur": "30–45 hari",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Bedengan 100 cm + parit 50 cm, 2 baris 60 × 40 cm",
+   "populasi_m2": 3.3333,
+   "populasi_ha": 33333,
+   "benih_kg_ha": [
+    1,
+    1.5
+   ],
+   "hasil": [
+    15,
+    30
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 10.25,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Nanas",
+   "nama_latin": "Ananas comosus (L.) Merr.",
+   "kelompok": "hortikultura",
+   "umur": "12–24 bulan",
+   "ketinggian": [
+    0,
+    800
+   ],
+   "ph": [
+    4.5,
+    6.5
+   ],
+   "pola": "Baris ganda 60 × 30 cm, lorong 90 cm",
+   "populasi_m2": 4.4444,
+   "populasi_ha": 44444,
+   "benih_kg_ha": null,
+   "hasil": [
+    25,
+    60
+   ],
+   "hasil_satuan": "t/ha buah segar bermahkota (tanaman pertama, tergantung varietas)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Nilam",
+   "nama_latin": "Pogostemon cablin (Blanco) Benth.",
+   "kelompok": "perkebunan",
+   "umur": "5–6 bulan",
+   "ketinggian": [
+    0,
+    700
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Baris 100 × 50 cm (1 setek/lubang)",
+   "populasi_m2": 2,
+   "populasi_ha": 20000,
+   "benih_kg_ha": null,
+   "hasil": null,
+   "hasil_satuan": "",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Padi gogo",
+   "nama_latin": "Oryza sativa L.",
+   "kelompok": "pangan",
+   "umur": "105–125 hari",
+   "ketinggian": null,
+   "ph": null,
+   "pola": "Larikan gogo jajar legowo 2:1 (25 × 12,5 × 50 cm)",
+   "populasi_m2": 21.3333,
+   "populasi_ha": 213333,
+   "benih_kg_ha": [
+    25,
+    30
+   ],
+   "hasil": [
+    4,
+    6
+   ],
+   "hasil_satuan": "t/ha GKG",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Padi sawah",
+   "nama_latin": "Oryza sativa L.",
+   "kelompok": "pangan",
+   "umur": "105–125 hari",
+   "ketinggian": [
+    0,
+    1500
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Jajar legowo 2:1 (25 × 12,5 × 50 cm)",
+   "populasi_m2": 21.3333,
+   "populasi_ha": 213333,
+   "benih_kg_ha": [
+    20,
+    25
+   ],
+   "hasil": [
+    6,
+    9
+   ],
+   "hasil_satuan": "t/ha GKG",
+   "rata_nasional": 5.32,
+   "rata_keterangan": "t/ha · GKG · 2025 · Dihitung dari rilis BPS 2 Februari 2026 (angka tetap 2025): produksi 60,21 juta ton GKG (setara 71,95 juta ton GKP) dari luas panen 11,32 juta ha, ±53,2 ku/ha"
+  },
+  {
+   "nama": "Pala",
+   "nama_latin": "Myristica fragrans Houtt.",
+   "kelompok": "perkebunan",
+   "umur": "5–7 tahun",
+   "ketinggian": [
+    0,
+    700
+   ],
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Persegi 10 × 10 m",
+   "populasi_m2": 0.01,
+   "populasi_ha": 100,
+   "benih_kg_ha": null,
+   "hasil": null,
+   "hasil_satuan": "",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Pepaya",
+   "nama_latin": "Carica papaya L.",
+   "kelompok": "hortikultura",
+   "umur": "7–9 bulan",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "2,5 × 2,5 m",
+   "populasi_m2": 0.16,
+   "populasi_ha": 1600,
+   "benih_kg_ha": null,
+   "hasil": [
+    30,
+    60
+   ],
+   "hasil_satuan": "t/ha/tahun buah segar (tanaman produktif, varietas unggul)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Pisang",
+   "nama_latin": "Musa spp.",
+   "kelompok": "hortikultura",
+   "umur": "10–15 bulan",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    4.5,
+    7.5
+   ],
+   "pola": "3 × 3 m",
+   "populasi_m2": 0.1111,
+   "populasi_ha": 1111,
+   "benih_kg_ha": null,
+   "hasil": [
+    15,
+    40
+   ],
+   "hasil_satuan": "t/ha/tahun tandan segar (tergantung jenis dan pemeliharaan)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Porang",
+   "nama_latin": "Amorphophallus muelleri Blume",
+   "kelompok": "pangan",
+   "umur": "6–24 bulan",
+   "ketinggian": [
+    0,
+    800
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "50 × 50 cm (bibit katak atau umbi kecil)",
+   "populasi_m2": 4,
+   "populasi_ha": 40000,
+   "benih_kg_ha": null,
+   "hasil": [
+    10,
+    20
+   ],
+   "hasil_satuan": "t/ha umbi segar (periode tumbuh ke-2 atau ke-3)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Rambutan",
+   "nama_latin": "Nephelium lappaceum L.",
+   "kelompok": "hortikultura",
+   "umur": "3–4 tahun",
+   "ketinggian": [
+    0,
+    500
+   ],
+   "ph": [
+    4.5,
+    6.5
+   ],
+   "pola": "8 × 8 m",
+   "populasi_m2": 0.0156,
+   "populasi_ha": 156,
+   "benih_kg_ha": null,
+   "hasil": [
+    50,
+    150
+   ],
+   "hasil_satuan": "kg/pohon/tahun buah segar (pohon dewasa umur 8 tahun ke atas)",
+   "rata_nasional": 88.8,
+   "rata_keterangan": "kg/pohon/tahun · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 845.107 ton dari 9,52 juta pohon menghasilkan"
+  },
+  {
+   "nama": "Salak",
+   "nama_latin": "Salacca zalacca (Gaertn.) Voss",
+   "kelompok": "hortikultura",
+   "umur": "2–3 tahun",
+   "ketinggian": [
+    0,
+    700
+   ],
+   "ph": [
+    4.5,
+    7
+   ],
+   "pola": "2 × 2 m",
+   "populasi_m2": 0.25,
+   "populasi_ha": 2500,
+   "benih_kg_ha": null,
+   "hasil": [
+    5,
+    10
+   ],
+   "hasil_satuan": "kg/rumpun/tahun buah segar (rumpun dewasa terawat)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Sawi dan pakcoy",
+   "nama_latin": "Brassica rapa L. (caisim, pakcoy, petsai) dan Brassica juncea (L.) Czern. (sawi pahit, sawi hijau untuk asinan)",
+   "kelompok": "hortikultura",
+   "umur": "30–50 hari",
+   "ketinggian": [
+    5,
+    1200
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "Bedengan 100 cm + parit 30 cm, 5 baris 20 × 20 cm",
+   "populasi_m2": 19.2308,
+   "populasi_ha": 192308,
+   "benih_kg_ha": [
+    0.5,
+    0.75
+   ],
+   "hasil": [
+    15,
+    25
+   ],
+   "hasil_satuan": "t/ha tanaman segar",
+   "rata_nasional": 9.93,
+   "rata_keterangan": "t/ha · tanaman segar · 2023 · Angka Tetap Hortikultura 2023, petsai/sawi, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Selada",
+   "nama_latin": "Lactuca sativa L.",
+   "kelompok": "hortikultura",
+   "umur": "30–45 hari",
+   "ketinggian": null,
+   "ph": [
+    6,
+    6.8
+   ],
+   "pola": "Bedengan 100 cm + parit 30 cm, 4 baris 25 × 25 cm",
+   "populasi_m2": 12.3077,
+   "populasi_ha": 123077,
+   "benih_kg_ha": [
+    0.15,
+    0.3
+   ],
+   "hasil": [
+    10,
+    15
+   ],
+   "hasil_satuan": "t/ha tanaman segar",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Semangka",
+   "nama_latin": "Citrullus lanatus (Thunb.) Matsum. & Nakai",
+   "kelompok": "hortikultura",
+   "umur": "60–85 hari",
+   "ketinggian": [
+    0,
+    600
+   ],
+   "ph": [
+    6,
+    7
+   ],
+   "pola": "Bedengan 1 baris: 300 × 60 cm",
+   "populasi_m2": 0.5556,
+   "populasi_ha": 5556,
+   "benih_kg_ha": null,
+   "hasil": [
+    20,
+    35
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 12.97,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 408.115 ton dari 31.458 ha luas panen"
+  },
+  {
+   "nama": "Sorgum",
+   "nama_latin": "Sorghum bicolor (L.) Moench",
+   "kelompok": "pangan",
+   "umur": "90–110 hari",
+   "ketinggian": null,
+   "ph": [
+    5.5,
+    7.5
+   ],
+   "pola": "Baris 75 × 25 cm (3–4 benih/lubang, dijarangkan menjadi 2 tanaman)",
+   "populasi_m2": 5.3333,
+   "populasi_ha": 53333,
+   "benih_kg_ha": [
+    6,
+    10
+   ],
+   "hasil": [
+    3,
+    4
+   ],
+   "hasil_satuan": "t/ha biji kering",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Talas",
+   "nama_latin": "Colocasia esculenta (L.) Schott",
+   "kelompok": "pangan",
+   "umur": "6–9 bulan",
+   "ketinggian": [
+    0,
+    1300
+   ],
+   "ph": [
+    5.5,
+    6.5
+   ],
+   "pola": "Baris 75 × 50 cm (1 bibit)",
+   "populasi_m2": 2.6667,
+   "populasi_ha": 26667,
+   "benih_kg_ha": null,
+   "hasil": [
+    15,
+    25
+   ],
+   "hasil_satuan": "t/ha umbi segar",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Tebu",
+   "nama_latin": "Saccharum officinarum L.",
+   "kelompok": "perkebunan",
+   "umur": "11–12 bulan",
+   "ketinggian": [
+    0,
+    500
+   ],
+   "ph": [
+    5,
+    7.5
+   ],
+   "pola": "Juring tunggal PKP 110 cm, bagal 3 mata ujung ke ujung",
+   "populasi_m2": 2.2727,
+   "populasi_ha": 22727,
+   "benih_kg_ha": null,
+   "hasil": [
+    80,
+    120
+   ],
+   "hasil_satuan": "t/ha batang tebu giling",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Teh",
+   "nama_latin": "Camellia sinensis (L.) Kuntze var. assamica",
+   "kelompok": "perkebunan",
+   "umur": "2–3 tahun",
+   "ketinggian": [
+    700,
+    2000
+   ],
+   "ph": [
+    4.5,
+    5.6
+   ],
+   "pola": "Baris 120 × 60 cm",
+   "populasi_m2": 1.3889,
+   "populasi_ha": 13889,
+   "benih_kg_ha": null,
+   "hasil": [
+    2,
+    4
+   ],
+   "hasil_satuan": "t teh kering/ha/tahun teh kering (setara pucuk basah ±4–5 kali lipat)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Tembakau",
+   "nama_latin": "Nicotiana tabacum L.",
+   "kelompok": "perkebunan",
+   "umur": "60–120 hari",
+   "ketinggian": [
+    0,
+    900
+   ],
+   "ph": [
+    5,
+    6
+   ],
+   "pola": "Baris 100 × 50 cm (1 bibit/lubang)",
+   "populasi_m2": 2,
+   "populasi_ha": 20000,
+   "benih_kg_ha": null,
+   "hasil": [
+    0.7,
+    2.2
+   ],
+   "hasil_satuan": "t/ha daun kering (rajangan atau krosok)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Temulawak",
+   "nama_latin": "Curcuma zanthorrhiza Roxb.",
+   "kelompok": "hortikultura",
+   "umur": "9–12 bulan",
+   "ketinggian": [
+    5,
+    1500
+   ],
+   "ph": [
+    5,
+    6.5
+   ],
+   "pola": "75 × 50 cm",
+   "populasi_m2": 2.6667,
+   "populasi_ha": 26667,
+   "benih_kg_ha": [
+    800,
+    1500
+   ],
+   "hasil": [
+    10,
+    25
+   ],
+   "hasil_satuan": "t/ha rimpang segar",
+   "rata_nasional": 24.3,
+   "rata_keterangan": "t/ha · rimpang segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2,43 kg/m² dari 1.002 ha luas panen"
+  },
+  {
+   "nama": "Terung",
+   "nama_latin": "Solanum melongena L.",
+   "kelompok": "hortikultura",
+   "umur": "60–80 hari",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.5,
+    6.8
+   ],
+   "pola": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 60 cm",
+   "populasi_m2": 2.0833,
+   "populasi_ha": 20833,
+   "benih_kg_ha": [
+    0.15,
+    0.25
+   ],
+   "hasil": [
+    15,
+    30
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 14.15,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Tomat",
+   "nama_latin": "Solanum lycopersicum L. (sin. Lycopersicon esculentum Mill.)",
+   "kelompok": "hortikultura",
+   "umur": "60–80 hari",
+   "ketinggian": null,
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 50 cm",
+   "populasi_m2": 2.5,
+   "populasi_ha": 25000,
+   "benih_kg_ha": [
+    0.1,
+    0.15
+   ],
+   "hasil": [
+    20,
+    40
+   ],
+   "hasil_satuan": "t/ha buah segar",
+   "rata_nasional": 18.67,
+   "rata_keterangan": "t/ha · buah segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  },
+  {
+   "nama": "Ubi jalar",
+   "nama_latin": "Ipomoea batatas (L.) Lam.",
+   "kelompok": "pangan",
+   "umur": "3,5–5 bulan",
+   "ketinggian": [
+    0,
+    1000
+   ],
+   "ph": [
+    5.5,
+    7.5
+   ],
+   "pola": "Guludan 100 × 25 cm (1 setek)",
+   "populasi_m2": 4,
+   "populasi_ha": 40000,
+   "benih_kg_ha": null,
+   "hasil": [
+    25,
+    35
+   ],
+   "hasil_satuan": "t/ha umbi segar",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Ubi kayu",
+   "nama_latin": "Manihot esculenta Crantz",
+   "kelompok": "pangan",
+   "umur": "8–11 bulan",
+   "ketinggian": [
+    0,
+    1500
+   ],
+   "ph": [
+    4.5,
+    7.5
+   ],
+   "pola": "Baris 100 × 70 cm (1 setek/lubang)",
+   "populasi_m2": 1.4286,
+   "populasi_ha": 14286,
+   "benih_kg_ha": null,
+   "hasil": [
+    25,
+    40
+   ],
+   "hasil_satuan": "t/ha umbi segar",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Vanili",
+   "nama_latin": "Vanilla planifolia Jacks. ex Andrews",
+   "kelompok": "perkebunan",
+   "umur": "2–3 tahun",
+   "ketinggian": null,
+   "ph": [
+    5.5,
+    7
+   ],
+   "pola": "Persegi 1,5 × 1,5 m (tiang panjat)",
+   "populasi_m2": 0.4444,
+   "populasi_ha": 4444,
+   "benih_kg_ha": null,
+   "hasil": [
+    0.14,
+    0.85
+   ],
+   "hasil_satuan": "t/ha/tahun vanili; kisaran produktivitas teramati 2020 dari rata-rata nasional sampai Jawa Timur (bukan potensi varietas)",
+   "rata_nasional": null,
+   "rata_keterangan": ""
+  },
+  {
+   "nama": "Wortel",
+   "nama_latin": "Daucus carota L.",
+   "kelompok": "hortikultura",
+   "umur": "90–110 hari",
+   "ketinggian": [
+    1200,
+    1500
+   ],
+   "ph": [
+    5.5,
+    6.8
+   ],
+   "pola": "Bedengan 100 cm + parit 30 cm, 5 larikan 20 × 10 cm",
+   "populasi_m2": 38.4615,
+   "populasi_ha": 384615,
+   "benih_kg_ha": [
+    2,
+    4
+   ],
+   "hasil": [
+    15,
+    30
+   ],
+   "hasil_satuan": "t/ha umbi segar",
+   "rata_nasional": 19.3,
+   "rata_keterangan": "t/ha · umbi segar · 2023 · Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS"
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "slug": "pupuk-kandungan-hara",
+ "judul": "Kandungan hara pupuk",
+ "deskripsi": "Kadar hara (%) pupuk anorganik, organik, dan pembenah tanah yang umum di Indonesia, beserta standar dan status subsidinya.",
+ "sumber": {
+  "nama": "Serum78 — dihimpun dari SNI, label produsen, dan Kementan (lihat halaman tiap pupuk)"
+ },
+ "kolom": [
+  {
+   "id": "nama",
+   "label": "Pupuk",
+   "tipe": "teks"
+  },
+  {
+   "id": "jenis",
+   "label": "Jenis",
+   "tipe": "teks"
+  },
+  {
+   "id": "N",
+   "label": "N",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "P2O5",
+   "label": "P₂O₅",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "K2O",
+   "label": "K₂O",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "S",
+   "label": "S",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "CaO",
+   "label": "CaO",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "MgO",
+   "label": "MgO",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "B",
+   "label": "B",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "Zn",
+   "label": "Zn",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "C_organik",
+   "label": "C-organik",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "standar",
+   "label": "Standar",
+   "tipe": "teks"
+  },
+  {
+   "id": "subsidi",
+   "label": "Subsidi",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "nama": "Biochar (arang hayati)",
+   "jenis": "pembenah",
+   "standar": "Pembenah tanah yang diedarkan wajib terdaftar (Permentan No. 01 Tahun 2019) dan memenuhi persyaratan teknis minimal Kepmentan 261/KPTS/SR.310/M/4/2019",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Bokashi",
+   "jenis": "organik",
+   "standar": "Belum ada SNI khusus; produk yang diedarkan mengikuti Kepmentan 261/KPTS/SR.310/M/4/2019 (pupuk organik padat)",
+   "subsidi": "Tidak",
+   "N": [
+    0.8,
+    2.8
+   ],
+   "P2O5": [
+    0.6,
+    0.7
+   ],
+   "K2O": [
+    0.8,
+    1.9
+   ],
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": [
+    24,
+    27
+   ]
+  },
+  {
+   "nama": "Borat (boraks)",
+   "jenis": "mikro",
+   "standar": "",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": [
+    11,
+    15
+   ],
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "DAP (diamonium fosfat)",
+   "jenis": "anorganik-majemuk",
+   "standar": "",
+   "subsidi": "Tidak",
+   "N": [
+    18,
+    18
+   ],
+   "P2O5": [
+    46,
+    46
+   ],
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Dolomit",
+   "jenis": "kapur",
+   "standar": "SNI 02-2804-2005: MgO min. 18%, CaO min. 29%, Al₂O₃+Fe₂O₃ maks. 3%, SiO₂ maks. 3%, kadar air maks. 3%, lolos 25 mesh 100% dan 80 mesh min. 50%, daya netralisasi (setara CaCO₃) min. 100%",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": [
+    29,
+    29
+   ],
+   "MgO": [
+    18,
+    18
+   ],
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Fosfat alam",
+   "jenis": "anorganik-tunggal",
+   "standar": "SNI 02-3776-2005 (wajib), mutu A–D: P₂O₅ total min. 28/24/14/10%, larut asam sitrat 2% min. 7/6/3,5/2,5%, kadar air maks. 5%, lolos 80 mesh min. 50% dan 25 mesh min. 80%",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": [
+    10,
+    28
+   ],
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Gipsum",
+   "jenis": "pembenah",
+   "standar": "",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": [
+    18.6,
+    18.6
+   ],
+   "CaO": [
+    32.6,
+    32.6
+   ],
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Kaptan (kapur pertanian)",
+   "jenis": "kapur",
+   "standar": "SNI 482:2018 Kapur untuk pertanian — batu kapur/kapur kerang/kapur buatan: setara CaCO₃ min. 80%, CaO min. 44%, Al₂O₃+Fe₂O₃ maks. 1,5%, lolos 8 mesh min. 95% dan 60 mesh min. 55%; kapur tohor setara CaCO₃ min. 140%, kapur padam min. 110%",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": [
+    44,
+    44
+   ],
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "KCl",
+   "jenis": "anorganik-tunggal",
+   "standar": "SNI 02-2805-2005 (wajib): K₂O min. 60%, kadar air maks. 1%",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": [
+    60,
+    60
+   ],
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Kieserit",
+   "jenis": "anorganik-tunggal",
+   "standar": "",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": [
+    20,
+    20.8
+   ],
+   "CaO": null,
+   "MgO": [
+    25,
+    25
+   ],
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "KNO₃ (kalium nitrat)",
+   "jenis": "anorganik-majemuk",
+   "standar": "",
+   "subsidi": "Tidak",
+   "N": [
+    13,
+    13
+   ],
+   "P2O5": null,
+   "K2O": [
+    46,
+    46
+   ],
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Kompos",
+   "jenis": "organik",
+   "standar": "SNI 19-7030-2004 Spesifikasi kompos dari sampah organik domestik; Kepmentan 261/KPTS/SR.310/M/4/2019 untuk pupuk organik yang diedarkan",
+   "subsidi": "Tidak",
+   "N": [
+    0.4,
+    2
+   ],
+   "P2O5": [
+    0.1,
+    1.3
+   ],
+   "K2O": [
+    0.2,
+    1.1
+   ],
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": [
+    9.8,
+    32
+   ]
+  },
+  {
+   "nama": "NPK 16-16-16",
+   "jenis": "anorganik-majemuk",
+   "standar": "SNI 2803:2024 Pupuk NPK padat (wajib; total N+P₂O₅+K₂O min. 30%, kadar air maks. 3%)",
+   "subsidi": "Tidak",
+   "N": [
+    16,
+    16
+   ],
+   "P2O5": [
+    16,
+    16
+   ],
+   "K2O": [
+    16,
+    16
+   ],
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "NPK bersubsidi 15-10-12 (NPK Phonska)",
+   "jenis": "anorganik-majemuk",
+   "standar": "SNI 2803:2024 Pupuk NPK padat (wajib; toleransi hasil uji tiap hara maks. 8% di bawah formula)",
+   "subsidi": "Ya",
+   "N": [
+    15,
+    15
+   ],
+   "P2O5": [
+    10,
+    10
+   ],
+   "K2O": [
+    12,
+    12
+   ],
+   "S": [
+    10,
+    10
+   ],
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "NPK Phonska 15-15-15",
+   "jenis": "anorganik-majemuk",
+   "standar": "SNI 2803:2024 Pupuk NPK padat (wajib; menggantikan SNI 2803:2012)",
+   "subsidi": "Tidak",
+   "N": [
+    15,
+    15
+   ],
+   "P2O5": [
+    15,
+    15
+   ],
+   "K2O": [
+    15,
+    15
+   ],
+   "S": [
+    9,
+    10
+   ],
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Pupuk hayati",
+   "jenis": "hayati",
+   "standar": "Persyaratan teknis minimal: Kepmentan 261/KPTS/SR.310/M/4/2019; wajib terdaftar menurut Permentan No. 01 Tahun 2019 tentang Pendaftaran Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Pupuk kandang",
+   "jenis": "organik",
+   "standar": "Pupuk kandang olahan yang diedarkan mengikuti Kepmentan 261/KPTS/SR.310/M/4/2019 (C-organik ≥15%, C/N ≤25)",
+   "subsidi": "Tidak",
+   "N": [
+    0.4,
+    2
+   ],
+   "P2O5": [
+    0.2,
+    1.3
+   ],
+   "K2O": [
+    0.1,
+    0.9
+   ],
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Pupuk organik cair (POC)",
+   "jenis": "organik",
+   "standar": "Kepmentan 261/KPTS/SR.310/M/4/2019 untuk POC yang diedarkan: C-organik minimal 10% (b/v), N-organik minimal 0,5%, N + P₂O₅ + K₂O 2–6%, pH 4–9, E. coli dan Salmonella kurang dari 1×10² MPN/mL, logam berat di bawah batas maksimum (mis. Pb 5 ppm, Cd 1 ppm)",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Pupuk organik granul",
+   "jenis": "organik",
+   "standar": "Kepmentan 261/KPTS/SR.310/M/4/2019 (persyaratan teknis minimal pupuk organik padat: C-organik ≥15%, C/N ≤25, kadar air 8–20%, pH 4–9, N + P₂O₅ + K₂O ≥2%); SNI 7763:2024 pupuk organik padat (sebelumnya SNI 7763:2018). Label Petroganik: C-organik 15%, C/N 15–25, kadar air 8–20%, pH 4–9",
+   "subsidi": "Ya",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": [
+    15,
+    15
+   ]
+  },
+  {
+   "nama": "SP-36",
+   "jenis": "anorganik-tunggal",
+   "standar": "SNI 02-3769-2005 (wajib): P₂O₅ total min. 36%, larut asam sitrat 2% min. 34%, larut air min. 30%, S min. 5%, asam bebas (H₃PO₄) maks. 6%, kadar air maks. 5%",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": [
+    36,
+    36
+   ],
+   "K2O": null,
+   "S": [
+    5,
+    5
+   ],
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "TSP (tripel superfosfat)",
+   "jenis": "anorganik-tunggal",
+   "standar": "SNI 02-0086-2005 Pupuk tripel super fosfat (wajib)",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": [
+    44,
+    46
+   ],
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Urea",
+   "jenis": "anorganik-tunggal",
+   "standar": "SNI 2801:2010 (wajib): N min. 46,0%, kadar air maks. 0,5%, biuret maks. 1,2% (butiran) atau 1,5% (gelintiran)",
+   "subsidi": "Ya",
+   "N": [
+    46,
+    46
+   ],
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "Vermikompos (kascing)",
+   "jenis": "organik",
+   "standar": "Produk yang diedarkan mengikuti Kepmentan 261/KPTS/SR.310/M/4/2019 (pupuk organik padat)",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": null,
+   "S": null,
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "ZA (amonium sulfat)",
+   "jenis": "anorganik-tunggal",
+   "standar": "SNI 02-1760-2005 (wajib): N min. 20,8%, S min. 23,8%, asam bebas (H₂SO₄) maks. 0,1%, kadar air maks. 1,0%",
+   "subsidi": "Ya",
+   "N": [
+    20.8,
+    21
+   ],
+   "P2O5": null,
+   "K2O": null,
+   "S": [
+    23.8,
+    24
+   ],
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  },
+  {
+   "nama": "ZK (kalium sulfat)",
+   "jenis": "anorganik-tunggal",
+   "standar": "Label produsen BUMN: K₂O 50%, S 17%",
+   "subsidi": "Tidak",
+   "N": null,
+   "P2O5": null,
+   "K2O": [
+    50,
+    50
+   ],
+   "S": [
+    17,
+    17
+   ],
+   "CaO": null,
+   "MgO": null,
+   "B": null,
+   "Zn": null,
+   "C_organik": null
+  }
+ ]
+}

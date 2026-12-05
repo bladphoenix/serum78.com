@@ -1,0 +1,38 @@
+{
+  "slug": "mangan",
+  "nama": "Mangan",
+  "simbol": "Mn",
+  "kelompok": "mikro",
+  "ringkas": "Pengaktif enzim dan unsur kunci pemecahan molekul air dalam fotosintesis. Kekurangannya mirip kekurangan Mg tetapi muncul di daun muda; pada tanah sangat masam Mn justru dapat meracuni.",
+  "bentuk_diserap": ["Mn²⁺"],
+  "mobilitas": "Imobil",
+  "lokasi_gejala": "Daun muda",
+  "fungsi": [
+    "Mutlak untuk pemecahan molekul air pada fotosintesis",
+    "Mengaktifkan sejumlah enzim; sifatnya mirip Mg",
+    "Berperan dalam metabolisme N dan asimilasi CO₂"
+  ],
+  "gejala_kekurangan": [
+    "Daun muda menguning di antara tulang daun (klorosis interveinal); berbeda dengan Mg yang mulai di daun tua",
+    "Pada kacang-kacangan daun muda berbercak klorosis di antara tulang daun",
+    "Pada oat muncul bercak kelabu (grey speck) dan malai dapat hampa"
+  ],
+  "gejala_kelebihan": [
+    "Bercak cokelat terutama pada daun tua dan warna hijau tidak merata",
+    "Terjadi di tanah sangat masam dan tanah tergenang yang tereduksi",
+    "Contoh gangguan: daun keriting berbercak pada kapas dan nekrosis batang pada kentang"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah basa atau berkapur — Mn tersedia turun bila pH dan kadar kapur naik",
+    "Pengapuran berlebihan (pada kacang tanah, kekurangan Mn umumnya akibat overliming)",
+    "Tanah bertekstur kasar dengan reaksi netral sampai agak basa"
+  ],
+  "kadar_cukup_jaringan": "Kisaran umum 20–500 ppm bahan kering (FAO 2006); kadar kritis padi 30 ppm (seluruh tajuk, fase 1–2 buku); kisaran cukup daun atas kedelai 15–200 ppm",
+  "halaman": "/hara/mangan/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika mangan; Tabel 14 kadar kritis hara tanaman untuk 90% hasil)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Plant Analysis Handbook for Georgia — kisaran cukup hara daun kedelai", "penerbit": "Plank, C.O. & Kissel, D.E. — University of Georgia, Agricultural and Environmental Services Laboratories", "url": "https://aesl.ces.uga.edu/publications/plant/Soybeans.html" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (koreksi kekurangan Mn pada kedelai dan kacang tanah)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "penggerek-batang-lada",
+  "nama": "Penggerek batang lada",
+  "nama_lain": ["kumbang penggerek batang lada", "pepper stem weevil"],
+  "nama_ilmiah": "Lophobaris piperis",
+  "penulis_takson": "Marshall, 1930",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae",
+  "tanaman_inang": ["lada"],
+  "inang_lain": "Terutama lada (_Piper nigrum_).",
+  "bagian_diserang": ["batang", "cabang", "ruas (buku)", "pucuk", "tangkai bunga", "buah"],
+  "fase_rentan": "Tanaman muda sampai produktif; cabang muda dan buku-buku batang paling sering digerek.",
+  "ringkas": "Kumbang moncong kecil yang larvanya menggerek batang dan cabang lada sehingga cabang layu, kering, dan mudah patah; kumbang dewasanya juga merusak pucuk, bunga, dan buah muda.",
+  "gejala": [
+    "Lubang gerek kecil pada batang dan cabang, terutama di sekitar buku-buku.",
+    "Cabang di atas bagian yang digerek layu, menguning, lalu kering dan mudah patah pada buku.",
+    "Bila larva menggerek batang utama dekat pangkal, seluruh tanaman dapat layu dan mati.",
+    "Bekas gigitan kumbang dewasa pada pucuk, tangkai bunga, dan buah muda; bunga dan buah rontok."
+  ],
+  "tanda": "Kumbang moncong kecil berwarna gelap pada pucuk dan bunga; larva putih tidak berkaki dengan kepala cokelat di dalam cabang atau batang.",
+  "bioekologi": "Betina meletakkan telur pada batang atau cabang, lalu larva menggerek dan makan jaringan di dalamnya, berkepompong di dalam lorong gerekan, dan kumbang muda keluar melalui lubang. Kumbang dewasa makan pucuk, tangkai bunga, dan buah muda. Karena larva tersembunyi di dalam cabang, sisa pangkasan dan cabang terserang yang dibiarkan di kebun dapat menjadi sumber kumbang baru. Bersama kepik pengisap buah dan pengisap bunga, hama ini termasuk hama utama lada di Indonesia.",
+  "faktor_pemicu": [
+    "Sisa pangkasan, cabang terserang, dan batang mati yang dibiarkan di kebun",
+    "Kebun kurang terawat dan bergulma",
+    "Setek bibit dari tanaman terserang",
+    "Penyemprotan insektisida berspektrum luas yang membunuh parasitoid"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek bibit dari tanaman induk yang sehat dan tidak berlubang gerek.",
+      "Periksa tanaman secara rutin, terutama buku-buku batang dan cabang, untuk menemukan gejala layu dan lubang gerek sejak dini.",
+      "Sanitasi kebun: kumpulkan dan musnahkan sisa pangkasan, cabang terserang, dan batang mati; bersihkan gulma di sekitar tanaman.",
+      "Rawat tanaman dan tajar dengan pemupukan berimbang serta pemangkasan teratur."
+    ],
+    "hayati": [
+      "Aplikasikan jamur _Beauveria bassiana_ untuk menekan kumbang dan larva.",
+      "Nematoda entomopatogen _Heterorhabditis_ spp. mematikan sekitar 61% larva dalam uji, tetapi belum efektif terhadap kumbang dewasa.",
+      "Lestarikan parasitoid larva _Spathius piperis_ (Braconidae) dengan menghindari insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Potong cabang yang layu atau berlubang gerek di bawah bagian yang terserang, lalu musnahkan (dibakar atau dikubur) agar larva dan kepompong di dalamnya mati.",
+      "Tangkap dan musnahkan kumbang dewasa yang dijumpai pada pucuk dan bunga."
+    ],
+    "kimia": {
+      "catatan": "Insektisida dipakai hanya bila serangan tinggi dan cara lain tidak cukup. Gunakan insektisida terdaftar untuk lada, ikuti dosis label, dan patuhi masa henti sebelum panen agar residu pada lada tidak melampaui batas pasar ekspor.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Spathius piperis_ (parasitoid larva, Braconidae)", "Jamur _Beauveria bassiana_", "Nematoda _Heterorhabditis_ spp."],
+  "status": ["OPT utama lada"],
+  "sebaran": "Sentra lada di Indonesia, terutama Bangka Belitung dan Lampung.",
+  "terkait": ["kepik-pengisap-buah-lada", "pengisap-bunga-lada", "kerdil-lada"],
+  "halaman_terkait": ["/perkebunan/lada/"],
+  "sumber": [
+    { "judul": "Nematoda Patogen Serangga Heterorhabditis spp. untuk Pengendalian Hama Penggerek Batang Lada", "penerbit": "G. Indriati & I.M. Trisawa — Buletin Riset Tanaman Rempah dan Aneka Tanaman Industri 2(3)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/627175" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

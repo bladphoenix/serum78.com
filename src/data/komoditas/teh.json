@@ -1,0 +1,79 @@
+{
+  "slug": "teh",
+  "nama": "Teh",
+  "nama_latin": "Camellia sinensis (L.) Kuntze var. assamica",
+  "famili": "Theaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Penyegar",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/teh/",
+  "ringkas": "Perdu dataran tinggi yang dipelihara rendah sebagai bidang petik; pucuk mudanya diolah menjadi teh hitam atau teh hijau.",
+  "umur_panen": { "min": 2, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam sampai petikan pertama (jendangan); selanjutnya pucuk dipetik setiap 1–2 minggu" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [700, 2000],
+    "suhu_c": [13, 25],
+    "ph": [4.5, 5.6],
+    "penyinaran": "Penuh di dataran tinggi; pada ketinggian 400–800 m dpl perlu pohon penaung tetap atau sementara",
+    "drainase": "Baik; tanah subur, kaya bahan organik, tidak berlapisan cadas",
+    "tanah_cocok": ["andosol", "latosol", "podsolik-merah-kuning"],
+    "catatan": "Kelembapan udara siang hari di atas 70%, curah hujan tahunan tidak kurang dari 2.000 mm, dan bulan dengan hujan < 60 mm tidak lebih dari 2 bulan. Teks Kementan (2024) menyebut suhu optimal 13–15 °C (mengutip Effendi dkk., 2010); kisaran 13–25 °C pada panel adalah rentang suhu udara kebun teh yang lebih lebar dan belum dicocokkan dengan sumber primernya. Andisol di lereng gunung api paling serasi; latosol dan podsolik serasi bersyarat. Teh menyukai tanah masam sehingga tidak perlu dikapur."
+  },
+  "pola_tanam": [
+    { "id": "120x60", "nama": "Baris 120 × 60 cm", "tipe": "persegi", "jarak_cm": [120, 60], "satuan_tanam": "perdu", "default": true, "keterangan": "Jarak rapat yang umum di kebun teh datar sampai landai" },
+    { "id": "120x75", "nama": "Baris 120 × 75 cm", "tipe": "persegi", "jarak_cm": [120, 75], "satuan_tanam": "perdu", "keterangan": "Kerapatan sedang" },
+    { "id": "120x90", "nama": "Baris 120 × 90 cm", "tipe": "persegi", "jarak_cm": [120, 90], "satuan_tanam": "perdu", "keterangan": "Lahan miring atau klon bertajuk lebar" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit setek",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Setek satu ruas berdaun satu dari kebun induk klon unggul, ditanam di polybag dalam bedeng bernaungan dan bersungkup sampai berakar dan bertunas; bibit ditanam setelah cukup kuat (umumnya kurang dari satu tahun).",
+    "keterangan": "Gunakan klon unggul (mis. seri GMB dari PPTK Gambung). Siapkan cadangan bibit untuk sulaman karena populasi per hektare sangat tinggi."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan (2024), Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Tabel 28 (teh); rentang mengikuti status P dan K tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [150, 150], "satuan": "kg/ha/tahun", "waktu": "Dibagi beberapa kali selama musim hujan" },
+      { "pupuk": "sp-36", "dosis": [80, 120], "satuan": "kg/ha/tahun", "waktu": "1–2 kali setahun; 120 kg untuk status P rendah, 80 kg untuk status tinggi" },
+      { "pupuk": "kcl", "dosis": [80, 120], "satuan": "kg/ha/tahun", "waktu": "2 kali setahun; 120 kg untuk status K rendah, 80 kg untuk status tinggi" }
+    ],
+    "alternatif": [
+      { "nama": "Pupuk majemuk NPK 15-10-12 (Kementan 2024)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [400, 550], "satuan": "kg/ha/tahun" },
+        { "pupuk": "urea", "dosis": [0, 15], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "jadwal": [
+      { "waktu": "Awal musim hujan", "rincian": "Sebagian urea (atau ZA) bersama SP-36 dan separuh KCl, dibenamkan 10–15 cm di daerah akar aktif sekitar 30–40 cm dari perdu." },
+      { "waktu": "Pertengahan musim hujan", "rincian": "Sisa urea dibagi 1–2 kali lagi; pada lahan miring pupuk dimasukkan ke rorak." },
+      { "waktu": "Akhir musim hujan", "rincian": "Separuh KCl sisanya; pada kebun yang tajuknya sudah menutup, pupuk boleh ditabur merata." }
+    ],
+    "keterangan": "Dosis Kementan (2024) adalah acuan untuk kebun rakyat berdasarkan status hara P dan K per kabupaten. Kebun dengan target hasil tinggi (≥ 2 t teh kering/ha/tahun) membutuhkan N 250–350 kg/ha/tahun, P₂O₅ 60–120 kg (andisol/regosol) atau 15–40 kg (latosol/podsolik), K₂O 60–180 kg, MgO 30–75 kg, dan ZnO 5–10 kg (Effendi dkk., 2010)."
+  },
+  "air": {
+    "kebutuhan": "Hujan tidak kurang dari 2.000 mm/tahun dan merata; kelembapan udara tinggi.",
+    "kritis": "Kemarau lebih dari 2 bulan menghentikan pertumbuhan pucuk; mulsa dan naungan menahan suhu tanah."
+  },
+  "hasil": {
+    "potensi": [2, 4],
+    "satuan": "t teh kering/ha/tahun",
+    "bentuk": "teh kering (setara pucuk basah ±4–5 kali lipat)",
+    "keterangan": "Target minimal TM 2 t teh kering/ha/tahun (Effendi dkk., 2010); klon unggul dengan pemeliharaan baik dapat lebih tinggi."
+  },
+  "opt_utama": {
+    "hama": ["Kepik pengisap pucuk (Helopeltis spp.)", "Tungau jingga (Brevipalpus phoenicis)", "Ulat jengkal (Hyposidra talaca)", "Ulat penggulung daun"],
+    "penyakit": ["Cacar daun teh (Exobasidium vexans)", "Penyakit akar (jamur akar)", "Busuk leher akar"]
+  },
+  "varietas": [
+    { "nama": "Klon GMB (GMB 1 sampai GMB 11)", "keterangan": "Klon unggul seri Gambung dari Pusat Penelitian Teh dan Kina (PPTK) Gambung" },
+    { "nama": "TRI 2025", "keterangan": "Klon introduksi yang banyak ditanam di kebun teh Indonesia" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (Tabel 19: kebutuhan hara teh; Tabel 28: rekomendasi pupuk teh)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" },
+    { "judul": "Budi Daya dan Pasca Panen Teh (Effendi, D.S., M. Syakir, M. Yusron, dan Wiratno; dikutip dalam Kementan 2024)", "penerbit": "Pusat Penelitian dan Pengembangan Perkebunan, Bogor", "tahun": 2010 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 50/Permentan/OT.140/4/2014 tentang Pedoman Teknis Budidaya Teh yang Baik (Good Agriculture Practices/GAP on Tea), berstatus berlaku", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2014, "url": "https://peraturan.bpk.go.id/Details/160425/permentan-no-50permentanot14042014-tahun-2014" },
+    { "judul": "Petunjuk Kultur Teknis Tanaman Teh", "penerbit": "Pusat Penelitian Teh dan Kina (PPTK) Gambung" },
+    { "judul": "Statistik Teh Indonesia (produksi teh kering perkebunan besar 2018–2022, dikutip dalam Kementan 2024)", "penerbit": "Badan Pusat Statistik" }
+  ]
+}

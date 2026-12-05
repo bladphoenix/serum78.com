@@ -1,0 +1,71 @@
+{
+  "slug": "lalat-buah",
+  "nama": "Lalat buah",
+  "nama_lain": ["lalat buah oriental", "laler buah", "oriental fruit fly"],
+  "nama_ilmiah": "Bactrocera dorsalis",
+  "penulis_takson": "(Hendel, 1912)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Tephritidae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit", "mangga", "jeruk", "pepaya", "alpukat", "buah-naga"],
+  "inang_lain": "Sangat polifag (hampir 450 inang dari sekitar 80 famili tumbuhan): jambu biji, jambu air, belimbing, sawo, pisang yang sudah matang, tomat, dan banyak buah lain.",
+  "bagian_diserang": ["buah"],
+  "fase_rentan": "Buah menjelang matang sampai matang; buah yang dibiarkan matang di pohon paling banyak terserang.",
+  "ringkas": "Lalat yang bertelur di bawah kulit buah; belatungnya merusak daging buah sehingga buah busuk dan rontok. Hama utama cabai, mangga, jeruk, pepaya, dan banyak buah lain.",
+  "gejala": [
+    "Titik-titik kecil bekas tusukan alat peletak telur pada kulit buah; pada awal serangan sering sulit terlihat.",
+    "Daging buah lembek, berair, dan busuk dari dalam, sering sebelum gejala luar tampak; bila dibelah berisi belatung putih kekuningan.",
+    "Buah menguning atau matang sebelum waktunya lalu rontok.",
+    "Bekas tusukan menjadi jalan masuk jamur dan bakteri pembusuk, misalnya pada buah cabai."
+  ],
+  "tanda": "Lalat kira-kira seukuran lalat rumah dengan punggung dada hitam berpita kuning di kedua sisi dan perut cokelat kekuningan bergaris hitam berbentuk huruf T; belatung putih kekuningan meloncat-loncat bila dikeluarkan dari buah.",
+  "bioekologi": "Betina meletakkan telur di bawah kulit buah. Belatung (larva) melewati tiga instar di dalam buah; lamanya sekitar 7 hari pada 35 °C sampai 36 hari pada 15 °C. Larva tua keluar dari buah dan berkepompong di dalam tanah; imago keluar setelah 9–34 hari (pada 30–15 °C). Satu siklus hidup sekitar 37 hari pada 25 °C. Imago dapat hidup sampai 11 minggu dan mulai bertelur 18–48 hari setelah keluar dari pupa, tergantung suhu. Jarak terbangnya biasanya sampai sekitar 2 km; penyebaran jarak jauh terutama lewat buah terserang yang diangkut. Lalat jantan sangat tertarik pada metil eugenol, sedangkan betina tidak. Sejak revisi taksonomi 2015, _Bactrocera papayae_, _B. philippinensis_, dan _B. invadens_ dianggap sinonim _B. dorsalis_. Di Indonesia, kerabatnya _B. carambolae_ dan _B. umbrosa_ sering tertangkap bersama, misalnya pada pertanaman cabai di Lembang.",
+  "faktor_pemicu": [
+    "Buah busuk dan buah rontok yang dibiarkan di kebun",
+    "Panen terlambat atau buah dibiarkan terlalu matang di pohon",
+    "Musim buah raya ketika banyak inang tersedia",
+    "Pohon inang di pekarangan atau kebun liar (jambu, belimbing) di sekitar lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Sanitasi: kumpulkan buah rontok dan buah terserang secara rutin lalu musnahkan, misalnya dibenam dalam lubang yang cukup dalam dan ditutup tanah, atau dimasukkan ke kantong plastik tertutup dan dijemur.",
+      "Panen tepat waktu; jangan biarkan buah terlalu matang di pohon.",
+      "Bungkus buah (mangga, jambu, belimbing, buah naga) dengan kantong kertas atau plastik khusus sejak buah masih kecil.",
+      "Kendalikan bersama satu hamparan karena lalat mudah berpindah antarkebun.",
+      "Pangkas tajuk agar tidak terlalu rimbun sehingga buah mudah diamati, dibungkus, dan dipanen."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid lalat buah (Braconidae), misalnya _Fopius arisanus_ dan _Diachasmimorpha longicaudata_, dengan mengurangi insektisida berspektrum luas.",
+      "Predator di tanah seperti semut, kumbang tanah, dan laba-laba memangsa larva dan pupa yang jatuh.",
+      "Jamur entomopatogen (_Metarhizium_ atau _Beauveria_) terdaftar dapat diaplikasikan ke tanah di bawah tajuk untuk menginfeksi pupa."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap berisi metil eugenol (atraktan khusus lalat jantan) untuk memantau dan mengurangi jumlah jantan; sebar merata di kebun dan ganti atraktan sesuai anjuran produk.",
+      "Perangkap umpan protein menarik lalat jantan dan betina; berguna untuk memantau dan mengurangi betina.",
+      "Pembungkusan buah adalah cara fisik paling andal untuk buah bernilai tinggi."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan seluruh tajuk kurang dianjurkan. Lebih baik semprotan bercak (spot) umpan protein yang dicampur insektisida terdaftar untuk lalat buah, karena menarik jantan dan betina dengan dampak lebih kecil pada musuh alami. Atraktan dan insektisida yang dipakai harus terdaftar; ikuti label dan batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Fopius arisanus_ (parasitoid, Braconidae)",
+    "_Diachasmimorpha longicaudata_ (parasitoid, Braconidae)",
+    "Semut, kumbang tanah, dan laba-laba pemangsa larva dan pupa"
+  ],
+  "status": ["OPT utama buah dan cabai"],
+  "sebaran": "Asia Selatan, Asia Tenggara, Pasifik, dan Afrika. Di Indonesia tersebar luas dari dataran rendah sampai dataran tinggi, bersama kerabatnya _B. carambolae_ dan _B. umbrosa_.",
+  "terkait": ["lalat-buah-melon"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/hortikultura/mangga/", "/hortikultura/jeruk/", "/hortikultura/pepaya/", "/hortikultura/alpukat/", "/hortikultura/buah-naga/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Bactrocera dorsalis (DACUDO), datasheet", "penerbit": "EPPO Global Database", "tahun": 2021, "url": "https://gd.eppo.int/taxon/DACUDO/datasheet", "catatan": "Direvisi 2021; biologi, gejala, inang, deteksi metil eugenol, dan pengendalian. Diakses 19 November 2026" },
+    { "judul": "Taksonomi dan Bioekologi Lalat Buah Penting di Indonesia (Diptera: Tephritidae) (Siwi, Hidayat & Suputa)", "penerbit": "BB-Biogen, Bogor, bekerja sama dengan Department of Agriculture, Fisheries and Forestry Australia", "tahun": 2006 },
+    { "judul": "Pengaruh formulasi metil eugenol block plus terhadap tangkapan lalat buah Bactrocera spp. pada tanaman cabai (Susanto, Permana, Hartati, Tohidin & Saragih)", "penerbit": "Jurnal Entomologi Indonesia 18(2): 93", "tahun": 2021, "url": "https://doi.org/10.5994/jei.18.2.93", "catatan": "Metil eugenol tidak menarik betina; spesies tertangkap di Lembang: B. dorsalis, B. carambolae, B. umbrosa" },
+    { "judul": "Synonymization of key pest species within the Bactrocera dorsalis species complex (Diptera: Tephritidae) (Schutze dkk.)", "penerbit": "Systematic Entomology 40(2): 456–471", "tahun": 2015, "url": "https://doi.org/10.1111/syen.12113" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "ulat-daun-kubis",
+  "nama": "Ulat daun kubis",
+  "nama_lain": ["ulat tritip", "diamondback moth", "DBM", "ngengat punggung berlian"],
+  "nama_ilmiah": "Plutella xylostella",
+  "penulis_takson": "(Linnaeus, 1758)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Plutellidae",
+  "tanaman_inang": ["kubis", "sawi"],
+  "inang_lain": "Kubis-kubisan lain seperti kubis bunga, brokoli, petsai, lobak, dan selada air, serta gulma kubis-kubisan.",
+  "bagian_diserang": ["daun", "titik tumbuh", "krop"],
+  "fase_rentan": "Sejak bibit sampai pembentukan krop; kerusakan paling berat saat krop mulai terbentuk.",
+  "ringkas": "Ulat hijau kecil yang memakan daun kubis-kubisan dari permukaan bawah sehingga daun berlubang-lubang seperti jendela; populasinya cepat menjadi resisten terhadap insektisida.",
+  "gejala": [
+    "Ulat muda memakan jaringan daun dari permukaan bawah dan menyisakan lapisan lilin atas, sehingga tampak bercak bening berukuran 1–2 cm seperti jendela.",
+    "Ulat yang lebih besar melubangi daun; pada serangan berat daun tinggal tulang daun.",
+    "Serangan saat krop mulai terbentuk merusak titik tumbuh dan daun pembungkus sehingga krop kecil, cacat, atau tidak terbentuk.",
+    "Kotoran ulat berupa butiran hijau kecil di daun dan krop menurunkan mutu hasil."
+  ],
+  "tanda": "Ulat hijau ramping yang meruncing di kedua ujung, panjang dewasa sekitar 12 mm, menggeliat cepat dan menjatuhkan diri dengan benang bila disentuh. Kepompong dalam kokon jala tipis di permukaan daun. Ngengat kelabu kecokelatan, panjang sekitar 10 mm, dengan pola belah ketupat terang di punggung saat sayap terlipat.",
+  "bioekologi": "Ngengat aktif pada malam hari. Betina meletakkan 100–150 telur selama hidupnya yang 3–7 hari, satu per satu atau dua sampai tiga butir di permukaan bawah daun; telur menetas dalam 3–8 hari bergantung suhu. Ulat melewati empat instar, lalu menjadi kepompong selama 5–10 hari. Satu generasi kurang dari sebulan (sekitar 14 hari pada suhu 25 °C) sehingga banyak generasi terjadi dalam satu musim tanam. Parasitoid _Diadegma semiclausum_ umum di dataran tinggi di atas 800 m, sedangkan _Cotesia vestalis_ lebih banyak di dataran rendah. Tanpa pengendalian, serangan ulat daun kubis bersama ulat krop pada musim kemarau dapat menyebabkan kehilangan hasil kubis sampai 100%.",
+  "faktor_pemicu": [
+    "Musim kemarau",
+    "Penanaman kubis-kubisan terus-menerus dan bertumpang tindih dalam satu hamparan",
+    "Gulma kubis-kubisan dan sisa tanaman di sekitar lahan",
+    "Bibit yang sudah membawa telur atau ulat",
+    "Penyemprotan insektisida terlalu sering, dicampur, dan tanpa rotasi sehingga memicu resistensi dan membunuh parasitoid"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat bebas telur dan ulat; semai di bawah kasa bila memungkinkan.",
+      "Tanam tanaman perangkap seperti sawi (_Brassica juncea_), petsai, atau collard di pinggir atau di antara barisan kubis, lalu musnahkan sebelum telur di dalamnya menetas.",
+      "Musnahkan gulma kubis-kubisan dan sisa tanaman setelah panen; hindari menanam kubis-kubisan terus-menerus.",
+      "Amati telur dan ulat pada tanaman contoh setiap minggu sejak tanam."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid _Diadegma semiclausum_ (dataran tinggi) dan _Cotesia vestalis_ (dataran rendah), juga _Oomyzus sokolowskii_, _Microplitis plutellae_, dan parasitoid telur _Trichogrammatoidea bactrae_.",
+      "Semprot insektisida hayati _Bacillus thuringiensis_ var. _kurstaki_ atau var. _aizawai_ saat ulat masih kecil, sebaiknya sore atau menjelang malam.",
+      "Laba-laba dan predator umum lain ikut memangsa ulat.",
+      "Pestisida nabati seperti mimba atau ekstrak cabai dengan sabun dapat dipakai saat populasi masih rendah."
+    ],
+    "mekanis_fisik": [
+      "Pungut ulat dengan tangan selagi populasi masih rendah.",
+      "Pada skala kecil atau pembibitan, tanam di bawah kelambu kasa atau di rumah kasa.",
+      "Pasang perangkap feromon seks untuk memantau kedatangan ngengat jantan."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida sintetis hanya bila populasi ulat terus naik dan kerusakan ekonomi mengancam; ikuti ambang yang dianjurkan petugas POPT setempat. Pakai insektisida yang terdaftar untuk ulat daun kubis, ikuti dosis dan batas waktu sebelum panen di label, dan rotasi kelompok cara kerja (IRAC): satu kelompok cukup dipakai sekali dalam satu generasi hama lalu ganti kelompok lain. Hindari mencampur beberapa insektisida dan menyemprot dengan interval sangat pendek karena mempercepat resistensi dan membunuh _Diadegma_.",
+      "bahan_aktif": ["spinosad", "emamektin benzoat", "klorantraniliprol", "indoksakarb"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Diadegma semiclausum_ (parasitoid larva, dataran tinggi)",
+    "_Cotesia vestalis_ (parasitoid larva, dataran rendah)",
+    "_Oomyzus sokolowskii_ (parasitoid larva dan pupa)",
+    "_Trichogrammatoidea bactrae_ (parasitoid telur)",
+    "Laba-laba (predator)"
+  ],
+  "status": ["OPT utama kubis-kubisan"],
+  "sebaran": "Kosmopolitan; di Indonesia terdapat di semua sentra kubis-kubisan, antara lain dataran tinggi Jawa Tengah, Kabupaten Karo (Sumatera Utara), Sulawesi Tengah, dan Maluku.",
+  "terkait": ["ulat-krop", "ulat-grayak", "kumbang-loncat"],
+  "halaman_terkait": ["/hortikultura/kubis/", "/hortikultura/sawi-dan-pakcoy/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Resistensi adalah masalah utama hama ini. Pemantauan di sentra kubis Jawa Tengah menemukan populasi lapangan yang kepekaannya terhadap emamektin benzoat sudah menurun hampir empat kali lipat, dan petani kubis di Kabupaten Karo banyak menyemprot dengan dosis dan interval yang tidak sesuai anjuran. Tingkat parasitisasi _Diadegma_ di lapangan juga turun bila penyemprotan insektisida intensif.",
+  "sumber": [
+    { "judul": "Cabbage diamondback moth (lembar fakta no. 020)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G. dan Furlong, M.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/cabbage_diamondback_moth_020.htm" },
+    { "judul": "Monitoring resistensi populasi Plutella xylostella terhadap residu emamektin benzoat di sentra produksi tanaman kubis Provinsi Jawa Tengah", "penerbit": "Jurnal Manusia dan Lingkungan 21(2): 202–212, Universitas Gadjah Mada (Tarwotjo, U., Situmorang, J., Soesilohadi, R.C.H., dan Martono, E.)", "tahun": 2014, "url": "https://journal.ugm.ac.id/jml/article/view/18545" },
+    { "judul": "The Effect of Level Farmers' Knowledge in Some Active Chemical Insecticides Resistance to Control Plutella xylostella Scale Laboratory", "penerbit": "JERAMI: Indonesian Journal of Crop Science 2(1): 50–59, Universitas Andalas (Hermanto, C., Tarigan, R., dan Manik, F., Balai Penelitian Tanaman Sayuran)", "tahun": 2019, "url": "https://jerami.faperta.unand.ac.id/index.php/Jerami-JIJCS/article/view/38" },
+    { "judul": "Kelimpahan Serangga Musuh Alami dalam Ekosistem Budidaya Kubis Konvensional", "penerbit": "Agrologia 15(2): 214–222, Universitas Pattimura (Hasinu, J.V. dan Kalay, A.M.)", "tahun": 2026, "url": "https://ojs3.unpatti.ac.id/index.php/agrologia/article/view/28571" },
+    { "judul": "Pengenalan dan Pengendalian OPT Kubis", "penerbit": "Pertanian Press, Kementerian Pertanian (Khairia, W. dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/36" }
+  ],
+  "diperbarui": "2026-11-19"
+}

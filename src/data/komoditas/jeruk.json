@@ -1,0 +1,93 @@
+{
+  "slug": "jeruk",
+  "nama": "Jeruk siam dan keprok",
+  "nama_latin": "Citrus nobilis Lour. (siam), Citrus reticulata Blanco (keprok)",
+  "famili": "Rutaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/jeruk/",
+  "ringkas": "Pohon buah yang diperbanyak dengan okulasi di atas batang bawah tahan penyakit; jeruk siam dominan di dataran rendah termasuk lahan pasang surut, jeruk keprok di dataran menengah–tinggi.",
+  "umur_panen": { "min": 2, "max": 5, "satuan": "tahun", "keterangan": "setelah tanam bibit okulasi untuk mulai berbuah: jeruk siam umumnya 2–3 tahun, keprok di dataran tinggi dapat 3–5 tahun; buah dipetik ±6–8 bulan setelah bunga mekar" },
+  "umur_ekonomis_tahun": [15, 25],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1200],
+    "suhu_c": [22, 32],
+    "curah_hujan_mm_th": [1000, 3000],
+    "ph": [5.5, 7.0],
+    "penyinaran": "Penuh; kebun ternaungi menghasilkan buah sedikit dan kulit kurang berwarna",
+    "drainase": "Baik; permukaan air tanah tidak terlalu dangkal, akar peka busuk bila tergenang",
+    "tanah_cocok": ["aluvial", "latosol", "andosol", "regosol", "podsolik-merah-kuning"],
+    "catatan": "Jeruk siam umumnya ditanam di dataran rendah sampai ±700 m dpl, termasuk lahan rawa pasang surut yang ditata dengan sistem surjan. Jeruk keprok lebih baik di 700–1.200 m dpl agar kulit buah berwarna jingga. Bulan kering 2–4 bulan memacu pembungaan. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-5x5", "nama": "5 × 5 m", "tipe": "persegi", "jarak_m": [5, 5], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum kebun jeruk siam dan keprok; 400 pohon/ha" },
+    { "id": "persegi-4x5", "nama": "4 × 5 m", "tipe": "persegi", "jarak_m": [4, 5], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Baris 5 m memudahkan lalu lintas pemeliharaan; 500 pohon/ha" },
+    { "id": "persegi-4x4", "nama": "4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Kebun intensif dengan pemangkasan rutin; 625 pohon/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit okulasi",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Batang bawah JC (Japansche Citroen) atau RL (Rough Lemon) disemai dari biji, lalu diokulasi dengan mata tempel dari Blok Penggandaan Mata Tempel (BPMT) bersertifikat. Bibit umumnya siap tanam 8–12 bulan setelah okulasi.",
+    "keterangan": "Wajib memakai bibit berlabel bebas penyakit dari penangkar bersertifikat. Bibit tanpa asal-usul jelas adalah jalan utama penyebaran penyakit CVPD/HLB."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum budidaya jeruk untuk pohon menghasilkan; sejalan dengan jadwal TNAU untuk jeruk keprok (600–700 g N, 200–375 g P₂O₅, dan 400–600 g K₂O per pohon dewasa per tahun) — sesuaikan dengan uji tanah dan analisis daun",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [0.8, 1.5], "satuan": "kg/pohon/tahun", "waktu": "Tiga kali: setelah panen, menjelang berbunga, dan saat buah sebesar kelereng" },
+      { "pupuk": "sp-36", "dosis": [0.5, 1], "satuan": "kg/pohon/tahun", "waktu": "Dua kali: setelah panen dan menjelang berbunga" },
+      { "pupuk": "kcl", "dosis": [0.5, 1], "satuan": "kg/pohon/tahun", "waktu": "Tiga kali bersama urea; porsi terbesar saat pembesaran buah" }
+    ],
+    "alternatif": [
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk tunggal per hektare per tahun: takaran terbesar untuk status P dan K tanah rendah, terkecil untuk status tinggi", "anorganik": [
+        { "pupuk": "urea", "dosis": [250, 475], "satuan": "kg/ha/tahun" },
+        { "pupuk": "sp-36", "dosis": [225, 400], "satuan": "kg/ha/tahun" },
+        { "pupuk": "kcl", "dosis": [25, 100], "satuan": "kg/ha/tahun" }
+      ] },
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk majemuk per hektare per tahun: takaran terbesar untuk status P dan K tanah rendah (jeruk bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [150, 450], "satuan": "kg/ha/tahun" },
+        { "pupuk": "urea", "dosis": [200, 325], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [30, 40], "satuan": "kg/pohon/tahun", "waktu": "Awal musim hujan, dibenamkan dalam alur di bawah tepi tajuk" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "kg/pohon", "syarat": "bila pH tanah < 5,5, terutama di lahan pasang surut dan tanah podsolik; ditabur merata di bawah tajuk" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 60 × 60 × 60 cm diisi tanah atas + 20 kg pupuk kandang (+ dolomit bila masam)." },
+      { "waktu": "TBM, tiap 3–4 bulan", "rincian": "Pupuk menurut umur (lihat tabel di artikel) dibagi 3–4 kali, ditabur di bawah tepi tajuk lalu ditutup tanah." },
+      { "waktu": "TM, setelah panen", "rincian": "Pupuk kandang + 1/3 urea + 1/2 SP-36 + 1/3 KCl bersamaan dengan pemangkasan pemeliharaan." },
+      { "waktu": "TM, menjelang berbunga", "rincian": "1/3 urea + 1/2 SP-36 + 1/3 KCl." },
+      { "waktu": "TM, buah sebesar kelereng", "rincian": "1/3 urea + 1/3 KCl; siram bila tanah kering agar buah tidak rontok." }
+    ],
+    "keterangan": "Dosis per pohon per tahun untuk pohon menghasilkan umur 5 tahun ke atas; pohon muda memakai dosis menurut umur. Jeruk peka kekurangan seng (Zn), mangan (Mn), magnesium (Mg), dan boron (B): daun muda kecil berbelang kuning di antara tulang daun perlu disemprot pupuk mikro sesuai anjuran."
+  },
+  "air": {
+    "kebutuhan": "Air cukup saat pertunasan dan pembesaran buah; masa kering 2–4 bulan memacu bunga. Pada kemarau panjang kebun diairi agar buah tidak rontok.",
+    "kritis": "Pembungaan sampai buah sebesar kelereng."
+  },
+  "hasil": { "potensi": [30, 150], "satuan": "kg/pohon/tahun", "bentuk": "buah segar (pohon umur 5 tahun ke atas; makin tua dan besar pohon, makin tinggi hasilnya)", "rata_nasional": { "nilai": 129.06, "satuan": "kg/pohon/tahun", "bentuk": "buah segar jeruk siam/keprok", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2.831.099 ton dari 21,94 juta pohon menghasilkan" } },
+  "opt_utama": {
+    "hama": ["Kutu loncat jeruk (Diaphorina citri), penular CVPD", "Kutu daun (Toxoptera citricida), penular tristeza", "Pengorok daun (Phyllocnistis citrella)", "Tungau karat dan tungau merah", "Lalat buah (Bactrocera spp.)", "Thrips"],
+    "penyakit": ["CVPD/Huanglongbing (Candidatus Liberibacter asiaticus)", "Tristeza (Citrus tristeza virus)", "Blendok (Botryodiplodia theobromae)", "Busuk pangkal batang dan akar (Phytophthora spp.)", "Kudis (Elsinoe fawcettii)", "Embun jelaga"]
+  },
+  "varietas": [
+    { "nama": "Siam Pontianak", "keterangan": "Jeruk siam khas Kalimantan Barat; kulit tipis, sari buah banyak" },
+    { "nama": "Siam Banjar", "keterangan": "Ditanam luas di lahan pasang surut Kalimantan Selatan dengan sistem surjan" },
+    { "nama": "Siam Madu", "keterangan": "Rasa manis; banyak ditanam di Sumatera Utara (Karo) dan Jawa" },
+    { "nama": "Keprok Batu 55", "keterangan": "Keprok dataran tinggi Jawa Timur; kulit jingga, mudah dikupas" },
+    { "nama": "Keprok SoE", "keterangan": "Keprok khas NTT yang adaptif di dataran tinggi beriklim kering" },
+    { "nama": "Keprok Garut, Terigas, Tejakula, Gayo", "keterangan": "Keprok unggulan daerah Jawa Barat, Kalimantan Barat, Bali, dan Aceh" },
+    { "nama": "Jeruk besar (pamelo) Nambangan", "keterangan": "Jeruk besar khas Madiun; dibudidayakan dengan cara serupa" }
+  ],
+  "sumber": [
+    { "judul": "Pengelolaan Terpadu Kebun Jeruk Sehat (PTKJS)", "penerbit": "Balai Penelitian Tanaman Jeruk dan Buah Subtropika (Balitjestro), Kementerian Pertanian" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Petunjuk Penggunaan Perangkat Uji Tanah Kering (Upland Soil Test Kit) Versi 3.0 — rekomendasi pupuk tanaman jeruk menurut status hara P dan K (Widowati, L.R. dkk.)", "penerbit": "Balai Penelitian Tanah, Balitbangtan, Kementerian Pertanian", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/jica/Materials/Chapter%205/5-4%20Panduan%20Penggunaan%20PUTK.pdf" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.3 dan Tabel 3.42 (produktivitas jeruk siam/keprok per pohon, nasional dan provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Mandarin orange — manures and fertilizers per plant by age, spacing, climate, soil, bearing age (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_mandarin%20orange.html" },
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 }
+  ]
+}

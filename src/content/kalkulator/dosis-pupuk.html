@@ -1,0 +1,75 @@
+<!--meta
+{
+  "title": "Kalkulator Dosis Pupuk: Dari Kebutuhan Hara N, P, K ke Kilogram Pupuk",
+  "summary": "Ubah kebutuhan hara N, P₂O₅, dan K₂O (kg/ha) menjadi kilogram urea, ZA, SP-36, KCl, atau NPK untuk luas lahan Anda, lengkap dengan karung, gram per m², dan biaya. Bisa juga menghitung hara dari pupuk yang diberikan.",
+  "group": "Pupuk & Tanah",
+  "order": 1,
+  "tags": ["dosis pupuk", "menghitung pupuk", "kebutuhan hara", "urea SP-36 KCl", "NPK Phonska", "pupuk per m2", "konversi hara ke pupuk"],
+  "updated": "2026-11-19",
+  "related": ["/pupuk/cara-menghitung-dosis-pupuk/", "/pupuk/pemupukan-berimbang/", "/pupuk/npk-majemuk/", "/kalkulator/kebutuhan-tanam/", "/tanah/membaca-hasil-uji-tanah/"],
+  "sources": [
+    { "title": "Data pupuk Serum78 (kadar hara sesuai SNI dan label produsen)", "publisher": "Serum78 — lihat halaman tiap pupuk", "note": "Urea 46% N; SP-36 36% P₂O₅; KCl 60% K₂O; NPK Phonska 15-15-15" }
+  ]
+}
+-->
+<p>Rekomendasi pemupukan dari uji tanah atau penyuluh sering ditulis sebagai kebutuhan <strong>hara</strong>, misalnya "N 100 kg, P<sub>2</sub>O<sub>5</sub> 36 kg, dan K<sub>2</sub>O 60 kg per hektare". Padahal yang dibeli di kios adalah <strong>pupuk</strong>. Kalkulator ini menghitung berapa kilogram tiap pupuk yang diperlukan, berapa karung, berapa gram per meter persegi, dan berapa biayanya.</p>
+
+<div data-widget="kalkulator" data-kalkulator="dosis-pupuk">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li><strong>Mode kebutuhan hara → pupuk.</strong> Isi target N, P<sub>2</sub>O<sub>5</sub>, dan K<sub>2</sub>O dalam kg/ha, atau pilih komoditas agar target terisi dari anjuran umumnya (nilai tengah).</li>
+  <li>Pilih strategi. <em>Pupuk tunggal</em>: pilih sumber N (urea atau ZA), P (SP-36, TSP, dan lain-lain), dan K (KCl atau ZK). <em>NPK lalu ditambal</em>: pilih pupuk NPK; dosisnya otomatis sampai salah satu hara terpenuhi, lalu kekurangannya ditambal pupuk tunggal.</li>
+  <li>Isi luas lahan dan, bila perlu, harga per kg untuk menghitung biaya.</li>
+  <li><strong>Mode pupuk → hara.</strong> Daftarkan pupuk yang diberikan beserta jumlahnya untuk melihat total hara per hektare dan per m².</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Pupuk (kg/ha) = kebutuhan hara (kg/ha) × 100 ÷ kadar hara pupuk (%)
+Pupuk untuk lahan (kg) = pupuk (kg/ha) × luas (ha)
+Per m² (g)  = pupuk (kg/ha) ÷ 10
+Karung      = pupuk (kg) ÷ 50
+Hara dari pupuk (kg) = pupuk (kg) × kadar hara (%) ÷ 100
+
+Strategi NPK: dosis NPK = nilai terkecil dari (kebutuhan hara ÷ kadar hara NPK) untuk N, P₂O₅, K₂O,
+lalu sisa kebutuhan setiap hara dipenuhi pupuk tunggal.</div>
+<p>Urutan hitung pupuk tunggal adalah P, lalu K, lalu N, agar nitrogen yang ikut terbawa sumber P atau K (misalnya DAP atau KNO<sub>3</sub>) dikurangkan dari kebutuhan N.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: target N 100, P<sub>2</sub>O<sub>5</sub> 36, dan K<sub>2</sub>O 60 kg/ha untuk lahan 1 ha dengan pupuk tunggal urea, SP-36, dan KCl.</p>
+<div class="formula">SP-36 = 36 × 100 ÷ 36 = 100 kg/ha  → 2 karung, 10 g/m²
+KCl   = 60 × 100 ÷ 60 = 100 kg/ha  → 2 karung, 10 g/m²
+Urea  = 100 × 100 ÷ 46 = 217 kg/ha → 4,35 karung, 21,7 g/m²</div>
+<p>Pilihan ini juga memberi belerang 5 kg/ha dari SP-36 (kadar S 5%) dan klorida dari KCl.</p>
+<p>Dengan strategi <strong>NPK Phonska 15-15-15 lalu ditambal</strong> untuk target yang sama:</p>
+<div class="formula">NPK = 36 ÷ 15% = 240 kg/ha  (P₂O₅ habis lebih dulu)  → memberi N 36, P₂O₅ 36, K₂O 36 kg
+Sisa N 64 kg   → urea 64 ÷ 46% = 139 kg/ha
+Sisa K₂O 24 kg → KCl 24 ÷ 60% = 40 kg/ha</div>
+<table>
+  <caption>Perbandingan dua strategi untuk 1 ha</caption>
+  <thead><tr><th scope="col">Strategi</th><th scope="col">Pupuk yang dibeli</th><th scope="col" class="num">Total pupuk</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Pupuk tunggal</th><td>Urea 217 kg + SP-36 100 kg + KCl 100 kg</td><td class="num">417 kg</td></tr>
+    <tr><th scope="row">NPK + tambalan</th><td>NPK 15-15-15 240 kg + urea 139 kg + KCl 40 kg</td><td class="num">419 kg</td></tr>
+  </tbody>
+</table>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Kadar hara mengikuti data pupuk Serum78 (SNI dan label produsen). Selalu periksa label karung karena formula NPK, termasuk NPK bersubsidi, bisa berbeda.</li>
+  <li>Fosfor dan kalium ditulis sebagai oksida (P<sub>2</sub>O<sub>5</sub> dan K<sub>2</sub>O) seperti pada label pupuk Indonesia. Untuk mengubah ke unsur: P = P<sub>2</sub>O<sub>5</sub> × 0,436 dan K = K<sub>2</sub>O × 0,830.</li>
+  <li>Bagi pupuk N menjadi beberapa kali pemberian sesuai fase tanaman; P umumnya diberikan sekaligus saat tanam.</li>
+  <li>Kalkulator tidak menggantikan rekomendasi spesifik lokasi. Gunakan target hara dari uji tanah, Perangkat Uji Tanah Sawah/Kering, atau penyuluh setempat.</li>
+  <li>Bila target suatu hara lebih tinggi daripada anjuran umum tertinggi di basis data Serum78, kalkulator memberi peringatan. Periksa apakah yang terisi justru bobot pupuk atau dosis per tanaman, bukan kebutuhan hara per hektare.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/pupuk/cara-menghitung-dosis-pupuk/">Cara menghitung dosis pupuk</a></li>
+  <li><a class="chip" href="/pupuk/pemupukan-berimbang/">Pemupukan berimbang</a></li>
+  <li><a class="chip" href="/pupuk/npk-majemuk/">Pupuk NPK majemuk</a></li>
+  <li><a class="chip" href="/kalkulator/kebutuhan-tanam/">Kebutuhan tanam per luas</a></li>
+  <li><a class="chip" href="/tanah/membaca-hasil-uji-tanah/">Membaca hasil uji tanah</a></li>
+</ul>

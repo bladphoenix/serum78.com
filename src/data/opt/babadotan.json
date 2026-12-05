@@ -1,0 +1,64 @@
+{
+  "slug": "babadotan",
+  "nama": "Babadotan",
+  "nama_lain": ["bandotan", "babandotan", "wedusan", "goatweed", "billygoat weed"],
+  "nama_ilmiah": "Ageratum conyzoides",
+  "penulis_takson": "L.",
+  "kategori": "gulma",
+  "golongan": "daun-lebar",
+  "taksonomi": "Asteraceae",
+  "tanaman_inang": ["kentang", "kubis", "sawi", "selada", "wortel", "tomat", "cabai-merah", "cabai-rawit", "terung", "buncis", "kacang-panjang", "mentimun", "kedelai", "jagung"],
+  "inang_lain": "Tumbuh di hampir semua lahan kering terbuka: tegalan, pekarangan, kebun sayur, perkebunan muda, pinggir jalan, dan lahan bera.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Awal pertumbuhan tanaman budi daya sampai tajuknya menutup tanah.",
+  "ringkas": "Gulma daun lebar semusim berbunga putih sampai ungu muda yang cepat berbiji; bersaing dengan sayuran dan palawija, mengeluarkan zat alelopati, dan menjadi inang begomovirus yang ditularkan kutu kebul.",
+  "ciri": [
+    "Terna semusim tegak, batang bulat berbulu, dan berbau tidak sedap (seperti kambing) bila diremas.",
+    "Daun tunggal berhadapan, bulat telur dengan tepi bergerigi, kedua permukaannya berbulu.",
+    "Bunga majemuk berupa bongkol kecil berwarna putih, ungu muda, atau biru pucat, tersusun rapat di ujung batang.",
+    "Buah kecil berwarna hitam dengan sisik di ujungnya, sehingga mudah terbawa angin, air, alat, dan pakaian.",
+    "Berkembang biak dengan biji yang sangat banyak dan cepat berbunga, sehingga dapat menghasilkan beberapa generasi dalam setahun.",
+    "Tumbuh dari dataran rendah sampai dataran tinggi, terutama di tanah gembur yang terbuka dan cukup subur."
+  ],
+  "dampak": "Bersaing dengan tanaman budi daya dalam memperebutkan hara, air, dan cahaya, terutama pada awal pertumbuhan. Eksudat akar babadotan yang mengandung tanin dan fenol bersifat alelopati dan dalam uji di Indonesia memengaruhi pertumbuhan serta hasil kedelai. Babadotan juga menjadi inang alternatif begomovirus yang ditularkan kutu kebul; begomovirus yang ditemukan pada babadotan bergejala kuning di Magelang berkerabat dekat dengan virus keriting daun tomat, sehingga gulma ini dapat menjadi sumber virus bagi tomat dan cabai di sekitarnya.",
+  "bioekologi": "Gulma asal Amerika tropis yang kini tersebar di seluruh daerah tropis, termasuk Indonesia, dan tergolong gulma paling umum. Bijinya kecil dan ringan serta mudah berkecambah di permukaan tanah, sehingga babadotan cepat muncul kembali setelah tanah diolah. Tanaman cepat berbunga dan berbiji, sehingga penyiangan yang terlambat menambah cadangan biji di tanah untuk musim berikutnya. Tumbuh baik pada bedengan sayuran yang gembur dan banyak dipupuk.",
+  "faktor_pemicu": [
+    "Penyiangan terlambat sehingga gulma sempat berbunga dan berbiji",
+    "Lahan terbuka tanpa mulsa atau tanaman penutup",
+    "Pupuk kandang atau kompos yang belum matang membawa biji gulma",
+    "Alat dan bibit dari lahan bergulma"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Cegah babadotan berbunga dan berbiji: siangi sebelum bunga muncul, termasuk di pematang, saluran, dan pinggir lahan.",
+      "Gunakan pupuk kandang atau kompos yang sudah matang agar tidak membawa biji gulma, dan bersihkan alat dari tanah serta sisa gulma.",
+      "Tutup permukaan bedengan dengan mulsa plastik hitam perak atau mulsa jerami; di perkebunan, gunakan tanaman penutup tanah kacang-kacangan.",
+      "Atur jarak tanam dan pemupukan agar tajuk tanaman cepat menutup tanah; pergiliran tanaman ikut menekan populasi gulma."
+    ],
+    "hayati": [
+      "Ekstrak beberapa jenis tumbuhan sedang diteliti sebagai bioherbisida untuk menekan babadotan, tetapi belum menjadi anjuran lapang."
+    ],
+    "mekanis_fisik": [
+      "Siangi dengan tangan atau kored saat gulma masih muda dan cabut sampai akarnya, terutama pada periode kritis awal pertumbuhan tanaman.",
+      "Kumpulkan gulma yang sudah berbunga dan jangan ditinggalkan di bedengan; olah dalam tumpukan kompos sampai matang.",
+      "Olah tanah sebelum tanam untuk mematikan gulma yang sudah tumbuh, lalu segera tanam agar tanaman budi daya lebih dulu menguasai lahan."
+    ],
+    "kimia": {
+      "catatan": "Herbisida hanya pelengkap dan harus terdaftar untuk tanaman serta gulma sasaran. Untuk persiapan lahan dapat dipakai herbisida nonselektif sistemik (HRAC Grup 9) atau kontak (HRAC Grup 22). Pada jagung tersedia herbisida pratumbuh dan purnatumbuh untuk gulma berdaun lebar, misalnya dari HRAC Grup 5 dan Grup 27. Pada sayuran pilihan herbisida sangat terbatas, jadi utamakan mulsa dan penyiangan. Ikuti dosis label, jangan menyemprot saat berangin agar tidak mengenai tanaman, dan gilir cara kerja agar tidak muncul gulma resisten.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT penting sayuran dan palawija lahan kering"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi; termasuk gulma yang paling umum di lahan kering dan kebun sayur.",
+  "terkait": ["kirinyu", "sembung-rambat", "teki", "kutu-kebul", "virus-kuning-keriting"],
+  "halaman_terkait": ["/budidaya/gulma-dan-pengendaliannya/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Babadotan bermanfaat sebagai bahan pestisida nabati karena mengandung prekosen yang menghambat perkembangan serangga, dan ekstraknya juga diteliti sebagai bioherbisida bagi gulma lain. Meski begitu, di dalam lahan budi daya babadotan tetap harus dikendalikan.",
+  "sumber": [
+    { "judul": "Respon Alelopati Gulma Ageratum conyzoides dan Borreria alata terhadap Pertumbuhan dan Hasil Tiga Varietas Kedelai (Glycine max)", "penerbit": "A.K. Kilkoda — Jurnal Agro 2(1), UIN Sunan Gunung Djati Bandung", "tahun": 2015, "url": "https://doi.org/10.15575/162" },
+    { "judul": "Molecular Characterization of Betasatellite Associated with Begomovirus on Ageratum conyzoides in Magelang, Central Java", "penerbit": "A. Kandito, S. Hartono, S. Sulandari & S. Somowiyarjo — Jurnal Perlindungan Tanaman Indonesia 23(2)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1208653" },
+    { "judul": "Uji Efektivitas Beberapa Jenis Tanaman Berpotensi Bioherbisida untuk Mengendalikan Gulma Babandotan (Ageratum conyzoides)", "penerbit": "K.R. Kusumaningsih — Hutan Tropika 16(2)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2482249" },
+    { "judul": "Ageratum conyzoides (AGECO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/AGECO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

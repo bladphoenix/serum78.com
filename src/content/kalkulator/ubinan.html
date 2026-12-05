@@ -1,0 +1,63 @@
+<!--meta
+{
+  "title": "Kalkulator Ubinan: Menaksir Produktivitas Padi GKP, GKG, dan Beras",
+  "summary": "Ubah bobot gabah dari petak ubinan (2,5 × 2,5 m atau sejumlah rumpun) menjadi produktivitas gabah kering panen, gabah kering giling, dan beras dalam ton per hektare, serta taksiran produksi lahan Anda.",
+  "group": "Panen & Hasil",
+  "order": 1,
+  "tags": ["ubinan", "produktivitas padi", "ton per hektar", "GKP", "GKG", "rendemen beras", "taksiran panen"],
+  "updated": "2026-11-19",
+  "related": ["/riset/ubinan/", "/kalkulator/kadar-air/", "/pangan/panen-pascapanen-padi/", "/pangan/padi/"],
+  "sources": [
+    { "title": "2025 Sub-Round I Rice Cropping Survey Activities", "publisher": "BPS Kabupaten Barru", "year": 2025, "url": "https://barrukab.bps.go.id/en/news/2025/04/07/69/2025-sub-round-i-rice-cropping-survey-activities.html", "note": "Ubinan memakai petak 2,5 × 2,5 m" },
+    { "title": "Konversi Gabah ke Beras (SKGB) Tahun 2018", "publisher": "Badan Pusat Statistik", "year": 2018, "url": "https://www.bps.go.id/en/publication/2018/12/21/029eabe94ce2660ca5ade63a/konversi-gabah-ke-beras-skgb-tahun-2018.html", "note": "Nasional: GKP ke GKG 83,38% (per provinsi 74,12–89,39%), GKG ke beras 64,02%; kadar air GKP umumnya sekitar 25% dan GKG sekitar 14% (mengacu Inpres No. 5/2015)" },
+    { "title": "BPS revisi konversi GKG ke beras sekarang jadi 64,02%", "publisher": "Kontan", "year": 2018, "url": "https://industri.kontan.co.id/news/bps-revisi-konversi-gkg-ke-beras-sekarang-jadi-6402" },
+    { "title": "Tok! Pemerintah revisi aturan harga pembelian gabah petani (Kepbadan No. 14 Tahun 2025)", "publisher": "CNBC Indonesia", "year": 2025, "url": "https://www.cnbcindonesia.com/news/20250130090109-4-606576/tok-pemerintah-revisi-aturan-harga-pembelian-gabah-petani/amp", "note": "Ditetapkan 24 Januari 2025: HPP GKP di petani tetap Rp6.500/kg, ketentuan kualitas dan rafaksi Kepbadan No. 2/2025 dicabut" }
+  ]
+}
+-->
+<p>Ubinan adalah cara baku menaksir hasil padi: sebuah petak kecil yang mewakili sawah dipanen, gabahnya dirontok dan ditimbang, lalu hasilnya dikonversi ke ton per hektare. Badan Pusat Statistik (BPS) memakai petak 2,5 × 2,5 m. Kalkulator ini menghitung produktivitas gabah kering panen (GKP), gabah kering giling (GKG), dan beras dari bobot ubinan Anda.</p>
+
+<div data-widget="kalkulator" data-kalkulator="ubinan">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Tentukan luas ubinan: ukuran petak (panjang × lebar) atau jumlah rumpun dipanen × luas per rumpun. Cara kedua cocok untuk jajar legowo, karena petak persegi sulit diletakkan tepat di antara baris dan lorong.</li>
+  <li>Isi bobot gabah hasil ubinan setelah dirontok dan dibersihkan.</li>
+  <li>Isi kadar air saat gabah ditimbang (dari alat ukur kadar air). Kadar air acuan GKG adalah 14%.</li>
+  <li>Rendemen beras bawaan 64,02% (angka nasional SKGB 2018 BPS); ganti dengan hasil penggilingan Anda bila ada.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Luas ubinan (m²) = panjang × lebar   atau   jumlah rumpun × luas per rumpun
+GKP (t/ha) = bobot ubinan (kg) ÷ luas ubinan (m²) × 10
+GKG (t/ha) = GKP × (100 − kadar air saat timbang) ÷ (100 − 14)
+Beras (t/ha) = GKG × rendemen (%) ÷ 100
+Produksi lahan (kg) = t/ha × luas (ha) × 1.000</div>
+<p>Angka 10 berasal dari kg/m² × 10.000 m² ÷ 1.000 kg per ton.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: ubinan 2,5 × 2,5 m, bobot gabah <strong>4 kg</strong> pada kadar air <strong>25%</strong>, rendemen 64,02%, taksiran untuk lahan <strong>1.000 m²</strong>.</p>
+<div class="formula">Luas ubinan = 2,5 × 2,5 = 6,25 m²
+GKP   = 4 ÷ 6,25 × 10 = 6,4 t/ha
+GKG   = 6,4 × (100 − 25) ÷ (100 − 14) = 6,4 × 75 ÷ 86 = 5,58 t/ha
+Beras = 5,58 × 64,02% = 3,57 t/ha
+Lahan 1.000 m²: 640 kg GKP = 558 kg GKG = 357 kg beras</div>
+<p>Untuk jajar legowo 2:1 (25 × 12,5 × 50 cm), luas per rumpun = 1 ÷ 21,33 = 0,046875 m², sehingga 100 rumpun mewakili 4,69 m².</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Letakkan petak ubinan secara acak di bagian sawah yang mewakili, bukan di pinggir atau di bagian yang paling bagus. Ulangi di beberapa titik dan pakai rata-ratanya.</li>
+  <li>Taksiran ubinan belum dikurangi susut panen, tercecer, dan kotoran. Hasil nyata di gudang biasanya lebih rendah.</li>
+  <li>Survei Konversi Gabah ke Beras (SKGB) 2018 BPS menghasilkan angka konversi nasional GKP ke GKG 83,38% dan GKG ke beras 64,02%; angka per provinsi berbeda, misalnya GKP ke GKG dari 74,12% (Kepulauan Bangka Belitung) sampai 89,39% (Nusa Tenggara Timur). Kalkulator memakai koreksi kadar air yang diukur langsung.</li>
+  <li>Sebagai acuan umum, GKP berkadar air sekitar 25% dan GKG sekitar 14% (BPS, SKGB 2018). HPP GKP di tingkat petani Rp6.500/kg kini berlaku untuk semua kualitas (Kepbadan No. 14/2025); rinciannya ada di <a href="/pangan/panen-pascapanen-padi/">panen dan pascapanen padi</a>.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/riset/ubinan/">Prosedur ubinan</a></li>
+  <li><a class="chip" href="/kalkulator/kadar-air/">Kadar air &amp; susut bobot</a></li>
+  <li><a class="chip" href="/kalkulator/usaha-tani/">Analisis usaha tani</a></li>
+  <li><a class="chip" href="/pangan/panen-pascapanen-padi/">Panen dan pascapanen padi</a></li>
+</ul>

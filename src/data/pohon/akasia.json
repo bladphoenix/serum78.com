@@ -1,0 +1,60 @@
+{
+  "slug": "akasia",
+  "nama": "Akasia",
+  "nama_latin": "Acacia mangium Willd.",
+  "famili": "Fabaceae",
+  "nama_lain": ["mangium", "brown salwood (Inggris)", "akasia daun kecil (Acacia auriculiformis)", "Acacia crassicarpa"],
+  "ringkas": "Pohon legum cepat tumbuh asal Maluku, Papua, dan Australia utara; jenis utama hutan tanaman pulp di Sumatra dan Kalimantan yang tahan tanah masam dan padang alang-alang.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "ph": [4.0, 6.0],
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol", "laterit"],
+    "catatan": "Di Malesia tumbuh alami sampai 200 m dpl, di Australia sampai 500(–800) m dpl. Sebaran alaminya bercurah hujan 1.450–2.100 mm/tahun dengan kemarau tegas; di Indonesia banyak ditanam di Sumatra dan Kalimantan yang lebih basah. pH optimum 4–6. Tahan tanah masam miskin hara dan padang alang-alang, tetapi tidak tahan genangan dan tanah dari batuan ultrabasa."
+  },
+  "jarak_tanam": [
+    { "id": "4x2", "nama": "4 × 2 m (1.250 pohon/ha, pulp)", "tipe": "persegi", "jarak_m": [4, 2], "default": true, "keterangan": "Kerapatan awal 1.250 pohon/ha untuk kayu pulp" },
+    { "id": "3.33x3.33", "nama": "3,33 × 3,33 m (±900 pohon/ha, kayu gergajian)", "tipe": "persegi", "jarak_m": [3.33, 3.33], "keterangan": "Kerapatan awal ±900 pohon/ha untuk kayu gergajian" },
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3] },
+    { "id": "2x2", "nama": "2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2], "keterangan": "Pertumbuhan diameter dan tinggi 2 tahun pertama lebih cepat daripada 3 × 3 m" },
+    { "id": "4x4", "nama": "4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4] }
+  ],
+  "daur_tahun": [6, 8],
+  "riap": {
+    "nilai": [20, 46],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Riap ±20 m³/ha/tahun sering dicapai bahkan di tapak miskin; tegakan umur 9 tahun tanpa pemeliharaan di Sabah mencapai 46 m³/ha/tahun. Daur 6–8 tahun untuk pulp, 15–20 tahun untuk kayu gergajian."
+  },
+  "kayu": {
+    "berat_jenis": [0.45, 0.69],
+    "kelas_kuat": "II–III",
+    "keterangan": "Kerapatan (450–)530–690 kg/m³ pada kadar air 15%; kelas kuat diturunkan dari berat jenis. Cukup awet bila terkena cuaca tetapi tidak bila bersentuhan dengan tanah; umumnya tahan rayap. Pulpnya sangat baik untuk kertas.",
+    "kegunaan": ["pulp dan kertas", "konstruksi ringan sampai sedang", "mebel", "vinir dan papan partikel", "kayu bakar dan arang"]
+  },
+  "benih": {
+    "butir_per_kg": [63000, 189000],
+    "perlakuan": "Tuang benih ke air mendidih sebanyak 5–10 kali volume benih, aduk 30 detik, tiriskan, lalu rendam dalam air dingin 24 jam",
+    "keterangan": "Daya berkecambah 75–90%; benih A. mangium berkecambah dalam 2–10 (–35) hari. A. auriculiformis 30.000–62.000 butir/kg (aduk 2 menit), A. crassicarpa 35.000–50.000 butir/kg."
+  },
+  "kegunaan": [
+    "Bahan baku pulp hutan tanaman industri",
+    "Rehabilitasi padang alang-alang dan lahan kritis",
+    "Penyubur tanah melalui bintil akar penambat nitrogen",
+    "Sekat bakar dan pemecah angin",
+    "Kayu bakar dan arang"
+  ],
+  "perbanyakan": "Benih yang diberi perlakuan air panas lalu disemai; bibit siap tanam setinggi 25–40 cm setelah 9–16 minggu di persemaian. Penunggalan batang dilakukan 4–6 bulan setelah tanam.",
+  "hama_penyakit": [
+    "Busuk hati (heart rot) yang masuk lewat luka cabang dan bekas pangkasan; penyebab yang teridentifikasi Phellinus noxius",
+    "Busuk akar Ganoderma spp. dan Phellinus spp.",
+    "Layu Ceratocystis pada hutan tanaman di Sumatra dan Kalimantan",
+    "Rayap Coptotermes curvignathus pada akar dan batang bibit",
+    "Rebah semai di persemaian",
+    "Penggerek Zeuzera coffeae dan kumbang Sinoxylon anale"
+  ],
+  "halaman": "/kehutanan/akasia/",
+  "sumber": [
+    { "judul": "Acacia (PROSEA Timbers)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Acacia_(PROSEA_Timbers)" },
+    { "judul": "Acacia mangium (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Acacia_mangium_(PROSEA)" },
+    { "judul": "Peraturan Konstruksi Kayu Indonesia NI-5 (PKKI 1961)", "penerbit": "Departemen Pekerjaan Umum", "tahun": 1961 }
+  ]
+}

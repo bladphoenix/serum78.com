@@ -1,0 +1,40 @@
+{
+  "slug": "tembaga",
+  "nama": "Tembaga",
+  "simbol": "Cu",
+  "kelompok": "mikro",
+  "ringkas": "Unsur mikro penyusun enzim pernapasan dan plastosianin untuk fotosintesis. Sangat kuat diikat bahan organik, sehingga kekurangan Cu sering dijumpai di tanah gambut; gejala khasnya pucuk pucat dan malai hampa.",
+  "bentuk_diserap": ["Cu²⁺", "Cu⁺"],
+  "mobilitas": "Imobil",
+  "lokasi_gejala": "Daun muda dan pucuk",
+  "fungsi": [
+    "Berperan dalam pembentukan klorofil; hingga 70% Cu tanaman berada di kloroplas",
+    "Penyusun enzim seperti sitokrom oksidase dan plastosianin (rantai transpor elektron fotosintesis)",
+    "Terlibat dalam pembentukan lignin serta metabolisme protein dan karbohidrat",
+    "Diduga diperlukan untuk penambatan N secara simbiosis"
+  ],
+  "gejala_kekurangan": [
+    "Daun muda sempit dan terpuntir, ujung pucuk pucat keputihan",
+    "Saat masak, malai atau tongkol terisi buruk bahkan hampa bila kekurangan berat",
+    "Pada pohon buah ujung ranting mati (dieback); pada jeruk daun belang dan tunas baru mati",
+    "Pada jagung daun menguning di antara tulang daun"
+  ],
+  "gejala_kelebihan": [
+    "Gejala keracunan beragam antarjenis tanaman",
+    "Cu berlebihan memicu kekurangan Fe sehingga daun klorosis"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah gambut dan tanah yang sangat kaya bahan organik: Cu terikat kuat dalam kompleks organik, termasuk oleh senyawa fenolat gambut",
+    "Tanah basa atau setelah pengapuran tanah masam (kelarutan Cu turun bila pH naik)",
+    "Tanah berpasir"
+  ],
+  "kadar_cukup_jaringan": "Kisaran umum 5–20 ppm bahan kering (FAO 2006); kadar kritis padi 5 ppm (seluruh tajuk, fase 1–2 buku); daun ke-17 kelapa sawit menghasilkan optimum 5–8 ppm",
+  "halaman": "/hara/tembaga/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika tembaga; Tabel 14 kadar kritis hara tanaman untuk 90% hasil)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Better Crops International 13(1), edisi kelapa sawit: Interpretation and Management of Oil Palm Leaf Analysis Data (hlm. 48–51) dan Some Nutritional Disorders in Oil Palm (hlm. 16–21)", "penerbit": "PPI/PPIC — Fairhurst, T.H., Mutert, E. & von Uexküll, H.R.", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (Cu kurang pada tanah berpasir; tebu)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" },
+    { "judul": "Karakteristik dan Pengelolaan Lahan Gambut untuk Pengembangan Pertanian (Jurnal Lahan Suboptimal 1(2): 197–206)", "penerbit": "Ratmini, N.P.S. — BPTP Sumatera Selatan", "tahun": 2012, "url": "https://jlsuboptimal.unsri.ac.id/index.php/jlso/article/download/26/23" }
+  ]
+}

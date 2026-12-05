@@ -1,0 +1,73 @@
+{
+  "slug": "layu-fusarium-pisang",
+  "nama": "Layu fusarium pisang",
+  "nama_lain": ["penyakit Panama", "layu panama", "Panama disease", "Fusarium wilt of banana", "Foc"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. cubense",
+  "penulis_takson": "(E.F. Smith) Snyder & Hansen",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["pisang"],
+  "inang_lain": "Pisang budidaya dan pisang liar (_Musa_ spp.).",
+  "bagian_diserang": ["akar", "bonggol", "batang semu", "daun"],
+  "fase_rentan": "Semua umur tanaman; anakan dari rumpun sakit sudah membawa jamur walaupun tampak sehat.",
+  "ringkas": "Penyakit pembuluh paling merusak pada pisang: daun tua menguning dari tepi lalu patah menggantung, batang semu bergaris cokelat kemerahan di dalam. Jamurnya bertahan puluhan tahun di tanah.",
+  "gejala": [
+    "Daun tua menguning mulai dari tepi helai, lalu layu dan patah pada tangkainya sehingga menggantung mengelilingi batang semu seperti rok.",
+    "Daun yang muncul kemudian pucat dan kecil; akhirnya seluruh rumpun layu dan mati.",
+    "Pangkal batang semu sering pecah membujur di dekat permukaan tanah.",
+    "Bila batang semu atau bonggol dipotong, tampak garis atau bintik cokelat kemerahan sampai kehitaman pada berkas pembuluh.",
+    "Tandan tidak terbentuk atau buahnya kecil; berbeda dengan penyakit darah, buahnya tidak busuk kemerahan dan potongan batang tidak mengeluarkan lendir bakteri."
+  ],
+  "tanda": "Tidak ada tanda yang mudah dilihat di lapangan; jamur dapat diisolasi dari berkas pembuluh yang berubah warna.",
+  "bioekologi": "Jamur menginfeksi akar, lalu masuk ke berkas pembuluh bonggol dan batang semu sehingga aliran air terhambat. Jamur membentuk klamidospora yang bertahan sangat lama di tanah, sampai puluhan tahun tanpa tanaman pisang, sehingga lahan yang sudah tertular sulit ditanami lagi dengan kultivar rentan. Penyebaran jarak jauh terutama melalui anakan atau bonggol dari rumpun sakit; di dalam kebun jamur terbawa tanah yang menempel pada alat, alas kaki, kendaraan, dan air permukaan. Pengendaliannya terutama mencegah jamur masuk ke daerah bebas dan menanam kultivar tahan (Ploetz, 2015). Jamur ini terdiri atas beberapa ras; ras 4 tropika (TR4) mematikan pisang Cavendish dan juga menyerang banyak kultivar lain. Indonesia adalah pusat asal pisang dan jamur ini: survei di 34 lokasi di 15 provinsi menemukan sembilan garis keturunan genetik, dan lebih dari 65% isolat tergolong TR4 (Maryani dkk., 2019). Di Sumatera Utara, kejadian penyakit di lapangan berkisar 10–64% dan berkorelasi positif dengan populasi nematoda _Radopholus similis_ (Sitepu dkk., 2014). Bersama layu bakteri _Ralstonia_ (penyakit darah), layu fusarium diperkirakan telah merusak lebih dari 60% areal pertanaman pisang tradisional di Sumatera Barat (Nasir dkk., 2005).",
+  "faktor_pemicu": [
+    "Bibit anakan atau bonggol dari rumpun atau kebun yang pernah terserang",
+    "Kultivar rentan, misalnya Ambon Kuning, yang ditanam terus-menerus",
+    "Lalu lintas alat, kendaraan, dan tanah dari kebun terserang",
+    "Drainase buruk dan tanah yang sering tergenang",
+    "Luka akar oleh nematoda, terutama _Radopholus similis_"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat, sebaiknya bibit kultur jaringan bersertifikat; jangan mengambil anakan dari kebun yang pernah terserang walaupun rumpunnya tampak sehat.",
+      "Pilih kultivar yang tahan atau toleran sesuai anjuran balai penelitian buah tropika atau dinas setempat, terutama di daerah yang sudah tertular.",
+      "Jangan memindahkan tanah, bibit, atau sisa tanaman dari kebun terserang; batasi keluar-masuk orang dan kendaraan, dan siapkan tempat cuci alas kaki di pintu kebun.",
+      "Perbaiki drainase, tambahkan bahan organik, dan kendalikan nematoda karena luka akar memudahkan infeksi.",
+      "Laporkan dugaan serangan pada kebun baru atau pada pisang Cavendish kepada petugas POPT agar segera diperiksa."
+    ],
+    "hayati": [
+      "Aplikasikan _Trichoderma_ spp. bersama pupuk kandang di lubang tanam; dalam uji, _Trichoderma_ menekan pertumbuhan koloni jamur 86% di laboratorium dan menurunkan intensitas layu pada bibit di rumah kaca (Sudirman dkk., 2011).",
+      "Bakteri _Pseudomonas_ kelompok fluoresen indigenus dari perakaran pisang sehat di daerah endemis Sumatera Barat sedang dikembangkan; isolat terbaik menurunkan daun terinfeksi sekitar 67% dan kerusakan bonggol sekitar 64% pada bibit Cavendish (Sulyanti dkk., 2018).",
+      "Fungi mikoriza arbuskula juga diteliti di Sumatera Utara untuk menekan layu fusarium dan nematoda _Radopholus similis_ pada pisang Barangan."
+    ],
+    "mekanis_fisik": [
+      "Bongkar rumpun sakit beserta bonggol dan anakannya, cacah, lalu musnahkan di tempat (dibakar atau dikubur) tanpa membawanya melewati bagian kebun yang sehat.",
+      "Sterilkan pisau dan alat lain setelah dipakai pada rumpun sakit, misalnya dengan larutan pemutih.",
+      "Jangan menanam kembali kultivar rentan di bekas rumpun sakit."
+    ],
+    "kimia": {
+      "catatan": "Belum ada fungisida yang efektif mengendalikan layu fusarium pisang di lapangan. Pengendalian bertumpu pada pencegahan masuknya jamur, bibit sehat, kultivar tahan, dan sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp.", "_Pseudomonas_ kelompok fluoresen", "Fungi mikoriza arbuskula"],
+  "status": ["OPT utama pisang"],
+  "sebaran": "Tersebar luas di Indonesia. Ras 4 tropika (TR4) tercatat di Sumatera, Jawa, Kalimantan, Sulawesi, dan Papua (EPPO). Sumatera Barat termasuk provinsi yang paling berat terserang.",
+  "terkait": ["penyakit-darah-pisang", "nematoda-pelubang-akar", "penggerek-bonggol-pisang", "kerdil-pisang", "sigatoka-hitam"],
+  "halaman_terkait": ["/hortikultura/pisang/", "/budidaya/penyakit-tanaman/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "Sebagian ahli kini memisahkan jamur ini menjadi beberapa spesies _Fusarium_; misalnya TR4 disebut _Fusarium odoratissimum_ (Maryani dkk., 2019). Basis data ini tetap memakai nama _Fusarium oxysporum_ f. sp. _cubense_ yang lazim di pustaka Indonesia.",
+  "sumber": [
+    { "judul": "Fusarium Wilt of Banana", "penerbit": "R.C. Ploetz — Phytopathology 105(12): 1512–1521", "tahun": 2015, "url": "https://doi.org/10.1094/PHYTO-04-15-0101-RVW" },
+    { "judul": "Phylogeny and genetic diversity of the banana Fusarium wilt pathogen Fusarium oxysporum f. sp. cubense in the Indonesian centre of origin", "penerbit": "N. Maryani, L. Lombard, Y.S. Poerba dkk. — Studies in Mycology 92: 155–194", "tahun": 2019, "url": "https://doi.org/10.1016/j.simyco.2018.06.003" },
+    { "judul": "Fusarium oxysporum f. sp. cubense Tropical race 4 (FUSAC4): distribution", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/FUSAC4/distribution" },
+    { "judul": "Distribusi Penyakit Layu Fusarium dan Layu Bakteri Ralstonia pada Lokasi Sumber Bibit dan Sekolah Lapang Pengendalian Hama Terpadu Pisang di Sumatera Barat", "penerbit": "N. Nasir, Jumjunidang & Riska — Jurnal Hortikultura 15(3)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/184987" },
+    { "judul": "Penyakit Layu Fusarium (Fusarium oxysporum f.sp. cubense) pada Tanaman Pisang (Musa spp.) dan Hubungannya dengan Keberadaan Nematoda Radopholus similis di Lapangan", "penerbit": "F.E. Sitepu, Lisnawita & M.I. Pinem — Jurnal Agroekoteknologi 2(3), Universitas Sumatera Utara", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429336" },
+    { "judul": "Pengendalian Hayati Penyakit Layu Fusarium Pisang (Fusarium oxysporum f.sp. cubense) dengan Trichoderma sp.", "penerbit": "A. Sudirman, C. Sumardiyono & S.M. Widyastuti — Jurnal Perlindungan Tanaman Indonesia 17(1)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/406806" },
+    { "judul": "Evaluasi Isolat Pseudomonad fluoresens Indigenus dari Rizosfir Berbagai Kultivar Tanaman Pisang Sehat di Lahan Endemik Penyakit Layu Fusarium untuk Pengendalian Penyakit Layu Fusarium", "penerbit": "E. Sulyanti, T. Habazar, E.F. Husin, N. Nasir & A. Dharma — Jurnal Proteksi Tanaman 2(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5652083" },
+    { "judul": "Penggunaan Cendawan Mikoriza Arbuskula (CMA) untuk Mengendalikan Fusarium oxysporum f.sp. cubense dan Nematoda Radopholus similis pada Tanaman Pisang Barangan (Musa paradisiaca L.) di Rumah Kaca", "penerbit": "R. Ambarwulan, Lisnawita & L. Lubis — Jurnal Agroekoteknologi 2(1), Universitas Sumatera Utara", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429143" }
+  ],
+  "diperbarui": "2026-11-19"
+}

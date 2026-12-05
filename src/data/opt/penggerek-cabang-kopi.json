@@ -1,0 +1,67 @@
+{
+  "slug": "penggerek-cabang-kopi",
+  "nama": "Penggerek cabang kopi",
+  "nama_lain": ["penggerek ranting kopi", "penggerek batang (pada bibit)", "black twig borer", "shot-hole borer"],
+  "nama_ilmiah": "Xylosandrus compactus",
+  "penulis_takson": "(Eichhoff, 1875)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae (Scolytinae)",
+  "tanaman_inang": ["kopi-robusta", "kopi-arabika", "kakao", "mahoni"],
+  "inang_lain": "Sangat polifag; tercatat pada ratusan jenis tumbuhan berkayu, termasuk pohon pelindung dan tanaman hias.",
+  "bagian_diserang": ["cabang", "ranting", "batang bibit"],
+  "fase_rentan": "Bibit di persemaian serta cabang dan ranting muda yang masih hijau sampai berkayu muda. Pada mahoni, kumbang ini juga menyerang ranting dan cabang hidup pohon yang lebih tua, dan penumpukannya pada pohon yang kurang sehat perlu dipantau.",
+  "ringkas": "Kumbang ambrosia kecil yang menggerek cabang dan ranting kopi serta batang bibit kopi, kakao, dan mahoni, sehingga bagian di atas lubang gerek layu, mengering, dan mati.",
+  "gejala": [
+    "Lubang gerek bulat kecil berdiameter 1–2 mm pada permukaan ranting, cabang, atau batang bibit; pada satu bibit dapat ditemukan satu lubang atau lebih.",
+    "Di sekitar lubang terdapat serbuk bekas gerekan dan kadang miselium jamur ambrosia.",
+    "Daun pada ranting di atas lubang menguning, layu, lalu mengering; ranting dan cabang mati karena aliran makanan terputus.",
+    "Batang bibit di sekitar lubang menghitam; bibit kopi dan kakao di persemaian layu, daunnya menguning, dan dapat mati.",
+    "Di persemaian mahoni, kumbang bertelur di lorong dalam batang bibit sehingga bibit rebah.",
+    "Bila ranting dibelah, tampak lorong gerek berisi telur, larva, pupa, dan kumbang."
+  ],
+  "tanda": "Kumbang betina berwarna hitam mengilap, bertubuh silindris, dan berukuran kurang dari 2 mm; jantan lebih kecil, tidak dapat terbang, dan tetap di dalam lorong gerek. Dinding lorong ditumbuhi jamur ambrosia yang menjadi makanan larva.",
+  "bioekologi": "Seluruh siklus hidup (telur, larva, pupa, dan imago) berlangsung di dalam lorong gerekan. Betina yang sudah kawin terbang keluar untuk menggerek cabang baru, menumbuhkan jamur ambrosia yang dibawanya pada dinding lorong, lalu meletakkan telur di dalamnya. Larva tidak memakan kayu, melainkan jamur ambrosia tersebut. Jantan tidak dapat terbang sehingga perkawinan terjadi di dalam lorong. Betina dewasa terbang pada siang hari, terutama pukul 11.00–13.00, dengan jangkauan terbang sekitar 200 m.",
+  "faktor_pemicu": [
+    "Bibit atau tanaman yang lemah, kekeringan, atau kekurangan hara",
+    "Ranting dan cabang terserang tidak dipotong sehingga menjadi sumber kumbang baru",
+    "Persemaian yang kurang dirawat",
+    "Klon yang lebih rentan; di Sukabumi klon SA 237 paling banyak diserang dan RBGN 371 paling sedikit di antara empat klon robusta yang diuji"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pelihara bibit dan tanaman sesuai GAP (pemupukan, penyiraman, dan naungan yang tepat) agar tanaman sehat dan tidak tertekan.",
+      "Periksa persemaian dan kebun secara berkala untuk menemukan lubang gerek sejak dini.",
+      "Jangan memasukkan bibit atau kayu yang terserang ke kebun dan persemaian."
+    ],
+    "hayati": [
+      "Semprotkan jamur _Beauveria bassiana_ sesuai anjuran petugas.",
+      "Lestarikan musuh alami dengan menghindari insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Potong ranting atau cabang yang terserang di bawah lubang gerek, lalu bakar atau musnahkan agar kumbang di dalamnya mati.",
+      "Cabut dan musnahkan bibit yang terserang di persemaian.",
+      "Pasang perangkap beratraktan etil alkohol sekitar 0,5 m di atas daun teratas untuk memantau dan menangkap kumbang betina."
+    ],
+    "kimia": {
+      "catatan": "Insektisida kurang efektif karena kumbang dan larva terlindung di dalam lorong kayu. Utamakan pemotongan ranting terserang, sanitasi, dan perangkap. Bila petugas menganjurkan penyemprotan di persemaian, pakai insektisida yang terdaftar dan ikuti petunjuk pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Jamur _Beauveria bassiana_"],
+  "status": ["OPT penting kopi"],
+  "sebaran": "Tersebar di kebun dan persemaian kopi serta kakao di Indonesia; tingkat serangan antara lain diteliti di Sukabumi (Jawa Barat) dan Malang (Jawa Timur). Di persemaian mahoni, kerusakannya tercatat dalam sejumlah penelitian kehutanan Indonesia.",
+  "terkait": ["penggerek-buah-kopi", "penggerek-batang-merah", "kutu-hijau", "penggerek-pucuk-mahoni"],
+  "halaman_terkait": ["/perkebunan/kopi-robusta/", "/perkebunan/kopi-arabika/", "/perkebunan/kakao/", "/kehutanan/mahoni/"],
+  "catatan": "Dalam pedoman perbenihan, serangan pada batang bibit kopi dan kakao disebut penggerek batang, tetapi penyebabnya sama, yaitu _Xylosandrus compactus_. Pustaka kehutanan lama menyebut kumbang ini _Xyleborus morstatti_; di Indonesia ia merusak bibit mahoni di persemaian dan juga menyerang ranting serta cabang hidup pohon mahoni yang lebih tua (Nair & Sumardi, 2000). Kerusakan serupa pada bibit mahoni juga dilaporkan di Sri Lanka dan Thailand.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Tanaman Penyegar dan Tahunan (Kakao, Kopi, dan Jambu Mete)", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/196" },
+    { "judul": "Intensitas Serangan Penggerek Cabang Xylosandrus compactus (Coleoptera: Curculionidae) pada Empat Klon Kopi Robusta", "penerbit": "Jurnal Tanaman Industri dan Penyegar 4(2) (G. Indriati, Khaerati, I. Sobari, D. Pranowo)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/626990" },
+    { "judul": "Ecology, Biology, and Management of Xylosandrus compactus (Coleoptera: Curculionidae: Scolytinae) with Emphasis on Coffee in Hawaii", "penerbit": "Journal of Integrated Pest Management 6(1): 7 (E.B. Greco, M.G. Wright)", "tahun": 2015, "url": "https://doi.org/10.1093/jipm/pmv007" },
+    { "judul": "Xylosandrus compactus (shot-hole borer)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.57234" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" }
+  ],
+  "diperbarui": "2026-11-19"
+}

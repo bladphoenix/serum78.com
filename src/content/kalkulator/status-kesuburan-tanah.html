@@ -1,0 +1,81 @@
+<!--meta
+{
+  "title": "Kalkulator Status Kesuburan Tanah dari Hasil Uji Tanah (Metode PPT 1995)",
+  "summary": "Masukkan KTK, kejenuhan basa, P₂O₅ dan K₂O HCl 25%, serta C-organik hasil uji tanah untuk mengetahui status kesuburan lahan menurut Pusat Penelitian Tanah 1995, klaster bidang lahan A/B/C, dan saran umumnya.",
+  "group": "Pupuk & Tanah",
+  "order": 0.5,
+  "tags": ["status kesuburan tanah", "kesuburan tanah", "uji tanah", "KTK", "kejenuhan basa", "P2O5 HCl 25%", "K2O HCl 25%", "C-organik", "PPT 1995", "evaluasi kesuburan tanah", "klaster lahan"],
+  "updated": "2026-11-19",
+  "related": ["/tanah/uji-tanah/", "/tanah/membaca-hasil-uji-tanah/", "/tanah/kesuburan-tanah/", "/tanah/sifat-kimia-tanah/", "/kalkulator/kebutuhan-kapur/", "/kalkulator/dosis-pupuk/"],
+  "sources": [
+    { "title": "Petunjuk Teknis Evaluasi Kesuburan Tanah (Laporan Teknis No. 14, Versi 1.0)", "publisher": "Pusat Penelitian Tanah (CSAR), Bogor — Proyek REP II", "year": 1995, "note": "Tabel kombinasi KTK, kejenuhan basa, P₂O₅ dan K₂O HCl 25%, serta C-organik untuk menetapkan status kesuburan tanah" },
+    { "title": "Evaluasi status kesuburan tanah sawah di Subak Kerdung dan Subak Kepaon, Kecamatan Denpasar Selatan (Sumarniasih, Simanjuntak & Arthagama)", "publisher": "Agrovigor: Jurnal Agroekoteknologi 14(2): 123–130", "year": 2021, "url": "https://doi.org/10.21107/agrovigor.v14i2.10899", "note": "Tabel 2 mereproduksi tabel kombinasi PPT 1995 (30 baris) yang dipakai data Serum78 (/data/status-kesuburan-ppt.json)" },
+    { "title": "Petunjuk Teknis Analisis Kimia Tanah, Tanaman, Air, dan Pupuk. Edisi 3 (Eviati, Sulaeman, dkk.)", "publisher": "Balai Pengujian Standar Instrumen Tanah dan Pupuk, Kementerian Pertanian", "year": 2023, "url": "https://tanahpupuk.brmp.pertanian.go.id/berita/bsip-berkarya-bedah-buku-petunjuk-teknis-analisis-kimia-tanah-tanaman-air-dan-pupuk", "note": "Lampiran 3: kriteria penilaian hasil analisis tanah — batas kelas yang dipakai kalkulator (/data/kriteria-tanah.json)" }
+  ]
+}
+-->
+<p>Lembar hasil uji tanah berisi banyak angka. Pusat Penelitian Tanah (PPT, 1995) merangkum lima di antaranya — kapasitas tukar kation (KTK), kejenuhan basa (KB), P<sub>2</sub>O<sub>5</sub> dan K<sub>2</sub>O terekstrak HCl 25%, serta C-organik — menjadi satu <strong>status kesuburan tanah</strong>. Tabel kombinasinya menghasilkan empat status: tinggi, sedang, rendah, atau sangat rendah. Kalkulator ini menilai kelas tiap angka, mencari baris tabel kombinasi PPT yang cocok, lalu menerjemahkan statusnya menjadi klaster bidang lahan A, B, atau C.</p>
+
+<div data-widget="kalkulator" data-kalkulator="status-kesuburan">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan tabel kriteria dan langkah di bawah untuk menilai secara manual.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Siapkan lembar hasil uji tanah dari laboratorium. Hasil hanya sebaik contoh tanahnya, jadi ambil contoh komposit dengan benar — caranya di <a href="/tanah/uji-tanah/">uji tanah</a>.</li>
+  <li>Isi kelima angka sesuai satuannya: KTK dalam cmol(+)/kg (sama dengan me/100 g), KB dalam persen, P<sub>2</sub>O<sub>5</sub> dan K<sub>2</sub>O HCl 25% dalam mg per 100 g tanah, dan C-organik dalam persen.</li>
+  <li>pH boleh diisi sebagai keterangan. pH tidak ikut menentukan status, tetapi dipakai untuk saran pengapuran.</li>
+  <li>Hasil berubah otomatis: kelas tiap parameter, status kesuburan, baris aturan yang dipakai, klaster bidang lahan, dan saran umum. Tombol <em>Salin tautan hasil</em> menyimpan isian Anda di alamat halaman sehingga bisa dibagikan.</li>
+</ol>
+<p>Pastikan P dan K diukur dengan ekstrak <strong>HCl 25%</strong> (P dan K potensial). Angka P tersedia metode Bray-1 atau Olsen memakai kriteria lain dan tidak bisa dimasukkan langsung ke kolom P<sub>2</sub>O<sub>5</sub> HCl 25%.</p>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">1. Tentukan kelas tiap parameter dengan kriteria Balai Penelitian Tanah (tabel di bawah)
+2. Ringkas kelasnya: sangat tinggi/tinggi = T, sedang = S, rendah/sangat rendah = R
+   (KTK sangat rendah ditulis SR)
+3. Hitung berapa T, S, dan R pada tiga parameter: P₂O₅, K₂O, dan C-organik
+4. Cari baris tabel PPT 1995 untuk kelas KTK dan KB itu, dibaca dari atas ke bawah;
+   baris pertama yang syaratnya cocok menentukan status kesuburan
+5. Klaster bidang lahan: tinggi/sangat tinggi = A, sedang = B, rendah/sangat rendah = C</div>
+<p>Syarat di tabel ditulis seperti <em>≥ 2 T tanpa R</em>, artinya minimal dua dari tiga parameter (P<sub>2</sub>O<sub>5</sub>, K<sub>2</sub>O, C-organik) berkelas tinggi dan tidak satu pun yang rendah. Baris <em>kombinasi lain</em> menampung sisa kombinasi dalam kelompok KTK dan KB yang sama. Bila KTK sangat rendah, statusnya sangat rendah apa pun kelas parameter lain. Tabel aturan lengkap tampil di bawah hasil kalkulator dan tersedia sebagai data terbuka di <a href="/data/status-kesuburan-ppt.json">/data/status-kesuburan-ppt.json</a>.</p>
+
+<div data-panel="kriteria-tanah" data-parameter="ktk,kb,p2o5_hcl,k2o_hcl,c_organik"></div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Contoh 1 adalah nilai bawaan kalkulator: KTK 26 cmol(+)/kg, KB 65%, P<sub>2</sub>O<sub>5</sub> HCl 25% 45 mg/100 g, K<sub>2</sub>O HCl 25% 45 mg/100 g, C-organik 2,5%, dan pH 6,0. Contoh 2 adalah tanah <a href="/tanah/lahan-kering-masam/">lahan kering masam</a> yang miskin hara: KTK 12, KB 25%, P<sub>2</sub>O<sub>5</sub> 12, K<sub>2</sub>O 8, C-organik 1,2%, dan pH 4,8.</p>
+<table>
+  <caption>Kelas tiap parameter pada kedua contoh</caption>
+  <thead><tr><th scope="col">Parameter</th><th scope="col" class="num">Contoh 1</th><th scope="col">Kelas</th><th scope="col" class="num">Contoh 2</th><th scope="col">Kelas</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">KTK (cmol(+)/kg)</th><td class="num">26</td><td>Tinggi → T</td><td class="num">12</td><td>Rendah → R</td></tr>
+    <tr><th scope="row">Kejenuhan basa (%)</th><td class="num">65</td><td>Tinggi → T</td><td class="num">25</td><td>Rendah → R</td></tr>
+    <tr><th scope="row">P<sub>2</sub>O<sub>5</sub> HCl 25% (mg/100 g)</th><td class="num">45</td><td>Tinggi → T</td><td class="num">12</td><td>Sangat rendah → R</td></tr>
+    <tr><th scope="row">K<sub>2</sub>O HCl 25% (mg/100 g)</th><td class="num">45</td><td>Tinggi → T</td><td class="num">8</td><td>Sangat rendah → R</td></tr>
+    <tr><th scope="row">C-organik (%)</th><td class="num">2,5</td><td>Sedang → S</td><td class="num">1,2</td><td>Rendah → R</td></tr>
+  </tbody>
+</table>
+<div class="formula">Contoh 1: KTK T, KB T; P₂O₅, K₂O, C-organik = 2 T, 1 S, 0 R
+         baris "KTK T, KB T: ≥ 2 T tanpa R" → status Tinggi → Klaster A (potensi tinggi)
+
+Contoh 2: KTK R, KB R; P₂O₅, K₂O, C-organik = 0 T, 0 S, 3 R
+         baris "KTK R, KB R: semua kombinasi" → status Rendah → Klaster C (potensi rendah)</div>
+<p>Untuk contoh 2 kalkulator menyarankan pengapuran yang takarannya dihitung dari hasil uji Al dapat ditukar (pH 4,8 tergolong masam), penambahan bahan organik, pemupukan bertahap karena KTK rendah, serta pupuk P dan K sesuai rekomendasi uji tanah.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Status kesuburan ini adalah penilaian <strong>kimia</strong> satu bidang lahan dari contoh tanah lapisan olah. Sifat fisik tanah (drainase, kedalaman, tekstur), iklim, ketersediaan air, dan pengelolaan tetap menentukan hasil panen.</li>
+  <li>Kelas kesuburan per provinsi di <a href="/peta-potensi/kesuburan-tanah/">peta kesuburan tanah</a> hanya indikatif karena menggambarkan tanah dominan provinsi. Untuk satu bidang lahan, utamakan hasil uji tanah seperti di kalkulator ini.</li>
+  <li>Aplikasi pendataan petani Serum78 memakai klaster dari perhitungan yang sama bila kelima hasil uji tanah sebuah bidang lahan lengkap; bila tidak, klaster diambil dari peta potensi provinsi.</li>
+  <li>Tabel PPT 1995 aslinya disusun dengan kriteria PPT 1983 yang batas kejenuhan basanya sedikit berbeda (rendah 20–35%, sedang 36–50%, tinggi 51–70%). Dengan kriteria terbaru, KB sekitar 36–40% dan 51–60% dinilai satu kelas lebih rendah. Tabel PPT juga tidak memuat kombinasi KTK tinggi, KB tinggi, dengan ketiga parameter lain rendah; data Serum78 menambahkan satu aturan cadangan berstatus rendah untuk kombinasi itu.</li>
+  <li>Saran di kalkulator bersifat umum. Takaran pupuk dan kapur untuk lahan Anda tetap mengikuti rekomendasi uji tanah dan penyuluh setempat.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/tanah/uji-tanah/">Uji tanah</a></li>
+  <li><a class="chip" href="/tanah/membaca-hasil-uji-tanah/">Membaca hasil uji tanah</a></li>
+  <li><a class="chip" href="/tanah/kesuburan-tanah/">Kesuburan tanah</a></li>
+  <li><a class="chip" href="/peta-potensi/kesuburan-tanah/">Peta kesuburan tanah</a></li>
+  <li><a class="chip" href="/kalkulator/kebutuhan-kapur/">Kalkulator kebutuhan kapur</a></li>
+  <li><a class="chip" href="/kalkulator/dosis-pupuk/">Kalkulator dosis pupuk</a></li>
+</ul>

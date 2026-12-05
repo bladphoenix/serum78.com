@@ -1,0 +1,68 @@
+{
+  "slug": "kepik-helopeltis",
+  "nama": "Kepik Helopeltis",
+  "nama_lain": ["kepik pengisap buah kakao", "kepik pengisap pucuk teh", "kepik jambu mete", "tea mosquito bug", "mirid"],
+  "nama_ilmiah": "Helopeltis spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Miridae",
+  "tanaman_inang": ["kakao", "teh", "jambu-mete"],
+  "inang_lain": "Beberapa spesies bersifat polifag dan juga menyerang kina, jambu biji, dan tumbuhan lain.",
+  "bagian_diserang": ["buah", "pucuk", "daun muda", "tunas", "malai bunga"],
+  "fase_rentan": "Saat tanaman bertunas, berbunga, dan berbuah muda: pada kakao buah muda sampai setengah masak, pada teh pucuk petikan, pada jambu mete tunas dan malai bunga.",
+  "ringkas": "Kepik ramping pengisap cairan buah, pucuk, dan tunas: menimbulkan bercak cekung hitam pada buah kakao, pucuk teh mengering, dan malai jambu mete layu, sehingga hasil dan mutu turun.",
+  "gejala": [
+    "Kakao: bercak cekung bulat berwarna cokelat kehitaman pada kulit buah; bercak dapat menyatu sehingga kulit buah mengeras, retak, dan cacat.",
+    "Buah kakao muda yang terserang berat mengering dan mati; pucuk dan ranting muda layu lalu mati (mati pucuk).",
+    "Teh: bercak cokelat kehitaman pada pucuk dan daun muda; daun keriting dan pucuk mengering sehingga hasil petikan berkurang.",
+    "Jambu mete: bercak hitam pada pucuk, malai bunga, dan buah muda; pucuk dan malai mengering sehingga bunga gagal menjadi buah.",
+    "Bekas tusukan dapat menjadi pintu masuk jamur penyebab busuk atau mati ranting."
+  ],
+  "tanda": "Kepik ramping berkaki dan bersungut panjang dengan tonjolan tegak seperti jarum di punggung; nimfa tidak bersayap dan bergerak lincah. Kepik aktif pada pagi dan sore hari dan bersembunyi di bagian tanaman yang ternaungi.",
+  "bioekologi": "Di Indonesia dilaporkan beberapa spesies, antara lain _Helopeltis antonii_, _H. bradyi_, dan _H. theivora_, yang sulit dibedakan tanpa pemeriksaan ciri kelamin. Betina menyisipkan telur ke dalam jaringan lunak (tangkai buah, kulit buah, atau pucuk) dengan dua benang halus yang menyembul keluar. Pada _H. bradyi_ dari kakao di Yogyakarta, stadium telur 7–11 hari, nimfa 12–19 hari, imago betina hidup 9–44 hari, dan imago jantan 16–54 hari. Nimfa dan imago mengisap cairan sambil mengeluarkan air liur yang mematikan jaringan di sekitar tusukan, sehingga terbentuk bercak hitam. Populasi meningkat pada kebun yang lembap dan terlalu ternaungi serta saat banyak tunas dan buah muda.",
+  "faktor_pemicu": [
+    "Kebun lembap dengan naungan terlalu rapat dan tajuk yang tidak dipangkas",
+    "Banyak tunas dan buah muda sebagai sumber makanan",
+    "Tidak ada semut predator di kebun",
+    "Penyemprotan insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pangkas tanaman pokok dan pohon penaung secara teratur agar tajuk terbuka dan kelembapan turun.",
+      "Lakukan pengamatan rutin, terutama saat tanaman bertunas, berbunga, dan berbuah muda, agar serangan awal cepat ditangani.",
+      "Pada teh, petik habis pucuk yang terserang; pada kakao, panen buah masak secara teratur dan buang buah yang rusak.",
+      "Pupuk berimbang dan jaga sanitasi kebun agar tanaman sehat."
+    ],
+    "hayati": [
+      "Kembangkan semut hitam (_Dolichoderus thoracicus_) di kebun kakao sebagai pemangsa Helopeltis dan penggerek buah kakao, misalnya dengan menyediakan sarang dari lipatan daun kering.",
+      "Pada jambu mete, lestarikan semut rangrang (_Oecophylla smaragdina_) sebagai pemangsa.",
+      "Jamur _Beauveria bassiana_ dan _Lecanicillium lecanii_ dapat menginfeksi Helopeltis; dalam uji laboratorium pada teh, _L. lecanii_ mematikan sekitar 65% nimfa dan mengurangi aktivitas makan sekitar 83%.",
+      "Insektisida nabati juga berpotensi: minyak jarak pagar yang dipadukan dengan _B. bassiana_ mematikan 97–100% Helopeltis dalam uji pada buah kakao, dan ekstrak buah cabai jawa (_Piper retrofractum_) bersifat insektisida terhadap kepik ini."
+    ],
+    "mekanis_fisik": [
+      "Pada kakao, sarungi buah muda dengan kantong plastik yang ujung bawahnya terbuka untuk melindunginya dari tusukan kepik dan penggerek buah.",
+      "Tangkap kepik dan buang pucuk atau buah muda yang terserang berat untuk mengurangi populasi."
+    ],
+    "kimia": {
+      "catatan": "Insektisida dipakai hanya bila populasi atau serangan tinggi dan cara lain tidak cukup. Pakai insektisida terdaftar untuk Helopeltis pada tanaman tersebut, semprotkan secara terarah pada bagian yang terserang, ikuti dosis label, dan patuhi masa henti sebelum panen, terutama pada pucuk teh. Jangan menyemprot sarang semut predator.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["Semut hitam (_Dolichoderus thoracicus_)", "Semut rangrang (_Oecophylla smaragdina_)", "Jamur _Beauveria bassiana_", "Jamur _Lecanicillium lecanii_"],
+  "status": ["OPT utama kakao", "OPT utama jambu mete", "OPT penting teh"],
+  "sebaran": "Seluruh sentra kakao, teh, dan jambu mete di Indonesia, antara lain Jawa, Sumatra, Sulawesi, dan Nusa Tenggara.",
+  "terkait": ["penggerek-buah-kakao", "busuk-phytophthora-palmivora", "cacar-daun-teh", "ulat-jengkal-teh", "kepik-pengisap-buah-lada"],
+  "halaman_terkait": ["/perkebunan/kakao/", "/perkebunan/teh/", "/perkebunan/jambu-mete/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "catatan": "Pemeriksaan morfologi menunjukkan bahwa Helopeltis yang menyerang kakao di Yogyakarta adalah _H. bradyi_, bukan _H. antonii_ seperti yang lama dilaporkan, sehingga identitas spesies di setiap daerah perlu ditinjau ulang. Cara pengendaliannya pada dasarnya sama untuk semua spesies.",
+  "sumber": [
+    { "judul": "The Oriental species of Helopeltis (Heteroptera: Miridae): a review of economic literature and guide to identification", "penerbit": "G.M. Stonedahl — Bulletin of Entomological Research 81(4): 465–490", "tahun": 1991, "url": "https://doi.org/10.1017/S0007485300032041" },
+    { "judul": "Confirmation that Helopeltis species attacking cacao in Yogyakarta is Helopeltis bradyi Waterhouse, not Helopeltis antonii Signoret (Heteroptera: Miridae)", "penerbit": "S. Melina, E. Martono & Y.A. Trisyono — Jurnal Entomologi Indonesia 13(1): 9", "tahun": 2016, "url": "https://doi.org/10.5994/jei.13.1.9" },
+    { "judul": "Potensi Lecanicillium lecanii untuk Pengendalian Helopeltis antonii pada Tanaman Teh", "penerbit": "G. Indriati, Samsudin & W. Amaria — Jurnal Tanaman Industri dan Penyegar 2(2)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454482" },
+    { "judul": "Efektivitas Minyak Jarak Pagar dan Jamur Beauveria bassiana untuk Pengendalian Hama Helopeltis spp. pada Kakao", "penerbit": "E. Karmawati & Siswanto — Jurnal Penelitian Tanaman Industri 22(4)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/612369" },
+    { "judul": "Aktivitas Insektisida Ekstrak Buah Cabai Jawa (Piper retrofractum) terhadap Helopeltis antonii (Hemiptera: Miridae)", "penerbit": "G. Indriati, Dadang & D. Prijono — Jurnal Penelitian Tanaman Industri 21(1)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394679" },
+    { "judul": "The side effect of Paecilomyces fumosoroseus application on the black ant, Dolichoderus thoracicus, the predator of Helopeltis antonii and cocoa pod borer", "penerbit": "E. Sulistyowati, E. Mufrihati & B. Andayani — Pelita Perkebunan 22(2)", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/270754" },
+    { "judul": "Helopeltis antonii (HELOAN)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/HELOAN" }
+  ],
+  "diperbarui": "2026-11-19"
+}

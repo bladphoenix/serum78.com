@@ -1,0 +1,29 @@
+{
+  "slug": "sp-36",
+  "nama": "SP-36",
+  "nama_lain": ["Superfosfat 36", "Superfos"],
+  "jenis": "anorganik-tunggal",
+  "ringkas": "Pupuk fosfat berkadar 36% P₂O₅ dan 5% belerang untuk perakaran, pembungaan, dan pengisian biji; pengganti TSP sejak pertengahan 1990-an.",
+  "kandungan": { "P2O5": 36, "S": 5 },
+  "bentuk": "Butiran (granul)",
+  "warna": "Abu-abu",
+  "reaksi_tanah": "Masam di sekitar butiran saat melarut",
+  "higroskopis": false,
+  "kelarutan": "Sebagian besar larut air: minimal 30% P₂O₅ larut air dan 34% larut asam sitrat 2% dari 36% P₂O₅ total",
+  "standar": "SNI 02-3769-2005 (wajib): P₂O₅ total min. 36%, larut asam sitrat 2% min. 34%, larut air min. 30%, S min. 5%, asam bebas (H₃PO₄) maks. 6%, kadar air maks. 5%",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak disubsidi untuk sektor pertanian. Permentan 15/2025 menyediakan SP-36 bersubsidi hanya untuk pembudi daya ikan (alokasi TA 2026: 86.445 ton, Kepmentan 1397/Kpts/HK.130/M/12/2025); SP-36 dapat ditambahkan untuk pertanian hanya bila ditetapkan Menteri melalui rapat koordinasi tingkat menteri yang dipimpin Menteri Koordinator."
+  },
+  "kegunaan": "Sumber fosfor untuk perkembangan akar, pembentukan bunga, pengisian biji dan buah, serta belerang tambahan. Dipakai sebagai pupuk dasar pada tanaman pangan, hortikultura, dan perkebunan.",
+  "cara_aplikasi": "Berikan seluruhnya sebagai pupuk dasar saat tanam (paling lambat sekitar 7 HST pada tanaman semusim) karena fosfor bergerak sangat lambat di tanah. Benamkan di larikan atau lubang dekat perakaran; pada tanaman tahunan berikan di awal atau akhir musim hujan.",
+  "perhatian": "Di tanah masam fosfor cepat diikat aluminium dan besi; perbaiki pH dengan kapur/dolomit dan tambahkan bahan organik agar pupuk lebih efisien. Jangan menambah dosis bila hasil uji tanah menunjukkan status P sudah tinggi.",
+  "halaman": "/pupuk/sp-36/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Tabel 6: SNI 02-3769-2005)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "SP-36 — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/pupuk-sp-36?hl=en" },
+    { "judul": "Makalah modifikasi pabrik TSP untuk memproduksi SP-36 di PT Petrokimia Gresik (IFA Technical Conference, Marrakech)", "penerbit": "Husein — International Fertilizer Association", "tahun": 1998, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/1998_ifa_marrakech_husein.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 5 dan 6: jenis pupuk bersubsidi)", "penerbit": "Kementerian Pertanian", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Teken Kontrak 9,8 Juta Ton, Pupuk Indonesia Siap Salurkan Pupuk Subsidi Mulai 1 Januari 2026", "penerbit": "PT Pupuk Indonesia (Persero)", "tahun": 2025, "url": "https://www.pupuk-indonesia.com/media-info/detail/801/teken-kontrak-98-juta-ton-pupuk-indonesia-siap-salurkan-pupuk-subsidi-mulai-1-januari-2026" }
+  ]
+}

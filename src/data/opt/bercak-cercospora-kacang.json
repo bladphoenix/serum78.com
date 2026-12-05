@@ -1,0 +1,60 @@
+{
+  "slug": "bercak-cercospora-kacang",
+  "nama": "Bercak daun Cercospora",
+  "nama_lain": ["bercak daun kacang hijau", "Cercospora leaf spot"],
+  "nama_ilmiah": "Cercospora canescens",
+  "penulis_takson": "Ellis & G. Martin",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["kacang-hijau", "kacang-panjang"],
+  "inang_lain": "Kacang-kacangan lain dari marga _Vigna_ dan _Phaseolus_.",
+  "bagian_diserang": ["daun", "batang", "polong"],
+  "fase_rentan": "Mulai berbunga sampai pengisian polong; bercak biasanya muncul lebih dulu pada daun bawah.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak cokelat bertepi kemerahan pada daun kacang hijau dan kacang panjang hingga daun gugur dan hasil turun.",
+  "gejala": [
+    "Bercak bulat sampai tidak beraturan berwarna cokelat dengan bagian tengah kelabu pucat dan tepi cokelat kemerahan.",
+    "Bercak bertambah banyak dan menyatu sehingga daun menguning, mengering, lalu gugur sebelum waktunya.",
+    "Pada serangan berat bercak juga muncul pada batang dan polong.",
+    "Daun yang gugur saat berbunga dan mengisi polong membuat polong sedikit dan biji kecil."
+  ],
+  "tanda": "Dalam cuaca lembap permukaan bercak tampak berbulu halus kelabu, yaitu kumpulan konidiofor dan spora jamur.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman sakit dan dapat terbawa benih. Spora disebarkan angin dan percikan air hujan, lalu menginfeksi daun pada kelembapan tinggi dan suhu hangat. Di lahan endemis Mojokerto, kejadian penyakit di lahan petani mencapai 90% dengan keparahan 39,67%, dan kehilangan hasil tiga kultivar kacang hijau berkisar 24,01–34,58% (Amara, 2026).",
+  "faktor_pemicu": [
+    "Kelembapan tinggi dan hujan saat berbunga sampai pengisian polong",
+    "Varietas rentan",
+    "Kacang-kacangan ditanam terus-menerus di lahan yang sama",
+    "Sisa tanaman sakit dibiarkan di lahan",
+    "Jarak tanam terlalu rapat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pilih varietas yang lebih tahan bercak daun untuk daerah endemis; untuk kacang hijau, menurut deskripsi varietas, Merpati dan Murai tahan bercak daun, Sriti toleran bercak daun dan embun tepung, sedangkan Perkutut agak tahan.",
+      "Gunakan benih sehat dari pertanaman bebas penyakit.",
+      "Gilir tanaman dengan tanaman bukan kacang-kacangan, mis. padi atau jagung.",
+      "Atur jarak tanam dan drainase agar pertanaman tidak terlalu lembap."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan daun bawah yang bergejala awal pada pertanaman kecil.",
+      "Benamkan atau musnahkan sisa tanaman sakit setelah panen."
+    ],
+    "kimia": {
+      "catatan": "Bila bercak meluas cepat saat berbunga di daerah endemis, gunakan fungisida yang terdaftar untuk bercak daun pada kacang hijau atau kacang panjang sesuai label. Perhatikan batas waktu sebelum panen, terutama pada kacang panjang yang dipanen polong muda.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kacang hijau"],
+  "sebaran": "Tersebar di sentra kacang hijau dan kacang panjang; serangan berat dilaporkan di lahan endemis Mojokerto, Jawa Timur.",
+  "terkait": ["bercak-daun-kacang-tanah", "embun-tepung-kacang-hijau", "bercak-daun-cabai"],
+  "halaman_terkait": ["/pangan/kacang-hijau/", "/hortikultura/kacang-panjang/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pada kacang panjang, bercak daun serupa juga dapat disebabkan jamur sekerabat (_Pseudocercospora cruenta_); cara pengendaliannya sama.",
+  "sumber": [
+    { "judul": "Penilaian Penyakit dan Kehilangan Hasil Penyakit Bercak Daun pada Berbagai Kultivar Kacang Hijau", "penerbit": "Jurnal Riset Multidisiplin Agrisosco 4(1) (Amara)", "tahun": 2026, "url": "https://agrisosco.com/index.php/asc/article/view/240" },
+    { "judul": "Deskripsi Varietas Unggul Kacang Hijau 1945–2020", "penerbit": "Balai Pengujian Standar Instrumen Tanaman Aneka Kacang (dulu Balitkabi), Badan Standardisasi Instrumen Pertanian", "tahun": 2024, "url": "https://brmp.pertanian.go.id/informasi-publik/download/teknologi-teknis-pendukung/deskripsi-varietas-unggul-kacang-hijau-1945-2020" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2008 },
+    { "judul": "Cercospora canescens (CERCCN)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CERCCN" }
+  ],
+  "diperbarui": "2026-11-19"
+}

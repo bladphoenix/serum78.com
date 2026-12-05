@@ -1,0 +1,65 @@
+{
+  "slug": "virus-mosaik-kedelai",
+  "nama": "Virus mosaik kedelai",
+  "nama_lain": ["SMV", "mosaik kedelai", "soybean mosaic"],
+  "nama_ilmiah": "Potyvirus (Soybean mosaic virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Potyvirus (Potyviridae)",
+  "tanaman_inang": ["kedelai"],
+  "inang_lain": "Terutama kedelai; tanaman indikator _Chenopodium amaranticolor_ membentuk bercak lokal bila diinokulasi.",
+  "bagian_diserang": ["daun", "polong", "biji"],
+  "fase_rentan": "Tanaman muda; tanaman yang tumbuh dari benih terinfeksi atau tertular sebelum berbunga paling dirugikan.",
+  "ringkas": "Penyakit virus yang terbawa benih dan ditularkan kutu daun: daun belang hijau tua–hijau muda, berkerut atau melepuh, tanaman kerdil, polong sedikit. Di Indonesia sering bercampur dengan virus kerdil kedelai.",
+  "gejala": [
+    "Daun belang mosaik hijau tua dan hijau muda atau kekuningan, dari mosaik ringan sampai mosaik kuning.",
+    "Helai daun melepuh (blister), berkerut, atau berubah bentuk, dan tepinya dapat menggulung.",
+    "Tanaman kerdil; polong lebih sedikit dan kecil.",
+    "Kulit biji dari tanaman sakit sering belang cokelat atau hitam yang menjalar dari pusar biji (hilum).",
+    "Gejala dapat tersamar pada suhu tinggi, sehingga tanaman sakit tidak selalu tampak jelas."
+  ],
+  "tanda": "Tidak tampak tanda patogen; kepastian infeksi memerlukan uji serologi (ELISA) atau PCR.",
+  "bioekologi": "Virus terbawa benih: tanaman yang tumbuh dari benih terinfeksi menjadi sumber virus pertama di lapang. Dari tanaman itu, beberapa jenis kutu daun menularkan virus secara nonpersisten, cukup dengan mengisap sebentar, ke tanaman sehat di sekitarnya. Di sentra kedelai Indonesia, SMV hampir selalu ditemukan bersama _Soybean stunt virus_ (SSV): semua contoh daun bergejala dari DIY, Jawa Tengah, Jawa Timur, NTB, dan Sulawesi Selatan terinfeksi ganda oleh kedua virus. Penularan lewat benih telah dibuktikan pada benih dari Madiun, Ngawi, dan Magetan, serta dari Sulawesi Tenggara.",
+  "faktor_pemicu": [
+    "Benih diambil dari pertanaman yang bergejala mosaik",
+    "Populasi kutu daun tinggi pada awal pertumbuhan",
+    "Tanam tidak serempak dan berdampingan dengan pertanaman kedelai yang sakit",
+    "Varietas peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih bersertifikat atau benih dari pertanaman yang bebas gejala mosaik; jangan menyimpan benih dari tanaman sakit.",
+      "Tanam serempak dan hindari menanam di dekat pertanaman kedelai yang sakit.",
+      "Tanam varietas yang lebih tahan atau toleran bila tersedia.",
+      "Kurangi kedatangan kutu daun dengan mulsa jerami dan tanaman pembatas, misalnya jagung, di tepi lahan."
+    ],
+    "hayati": [
+      "Lestarikan predator kutu daun seperti kumbang koksi (_Cheilomenes sexmaculata_), larva lalat Syrphidae, dan tawon parasitoid.",
+      "Bakteri pelarut fosfat dari rizosfer dilaporkan meningkatkan ketahanan kedelai terhadap SMV dalam uji lapang."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala sejak awal pertumbuhan (roguing) agar tidak menjadi sumber virus.",
+      "Pasang perangkap kuning berperekat untuk memantau kedatangan kutu daun bersayap."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan. Insektisida terhadap kutu daun kurang efektif mencegah penularan nonpersisten; bila populasi kutu daun tinggi, gunakan insektisida yang terdaftar untuk kedelai dan ikuti dosis label. Andalkan benih sehat dan sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun (antara lain _Aphis glycines_, _Aphis gossypii_, _Aphis craccivora_, dan _Myzus persicae_), nonpersisten; juga terbawa benih.",
+  "status": ["OPT penting kedelai"],
+  "sebaran": "Tersebar luas di sentra kedelai Indonesia, antara lain DIY, Jawa Tengah, Jawa Timur, NTB, Sulawesi Selatan, dan Sulawesi Tenggara.",
+  "terkait": ["kutu-daun-kacang", "kutu-daun-kapas", "kutu-daun-persik", "virus-mosaik-kacang", "kutu-kebul", "karat-kedelai"],
+  "halaman_terkait": ["/pangan/kedelai/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "Gejala mosaik pada kedelai juga dapat disebabkan virus lain, misalnya _Soybean stunt virus_ dan _Cucumber mosaic virus_ strain kedelai yang juga terbawa benih, serta _Cowpea mild mottle virus_ yang ditularkan kutu kebul dan dijumpai di Jawa Timur; pastikan dengan uji laboratorium. Kehilangan hasil akibat SMV dilaporkan 25–90%. Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Potyvirus glycitessellati_.",
+  "sumber": [
+    { "judul": "Deteksi dan Sebaran Soybean Mosaic Virus (SMV) dan Soybean Stunt Virus (SSV) di Berbagai Sentra Produksi Kedelai di Indonesia", "penerbit": "S. Sulandari dkk. — Jurnal Perlindungan Tanaman Indonesia 18(2)", "tahun": 2014, "url": "https://journal.ugm.ac.id/jpti/article/view/15606" },
+    { "judul": "Diagnosis Penyakit Mosaik (Soybean Mosaic Virus) Terbawa Benih Kedelai", "penerbit": "W.R. Andayanie — Jurnal Hama dan Penyakit Tumbuhan Tropika 12(2)", "tahun": 2012, "url": "https://jhpttropika.fp.unila.ac.id/index.php/jhpttropika/article/view/109" },
+    { "judul": "Deteksi Soybean Mosaic Virus (SMV) Terbawa Benih Kedelai di Sulawesi Tenggara", "penerbit": "A. Hasan dkk. — Journal TABARO Agriculture Science 2(1)", "tahun": 2018, "url": "https://doi.org/10.35914/tabaro.v2i1.114" },
+    { "judul": "Bakteri Pelarut Fosfat Memicu Ketahanan Tanaman Kedelai (Glycine max) terhadap Penyakit Soybean Mosaic Virus", "penerbit": "N.N.A. Purwaningsih dkk. — Journal of Agricultural Science and Biotechnology 7(1)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1355412" },
+    { "judul": "Respons Varietas Kedelai Unggul terhadap Cucumber Mosaic Virus Strain Soybean (CMV-S)", "penerbit": "Y.F. Rahim, T.A. Damayanti & M. Ghulamahdi — Buletin Palawija 18(2)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2152827" },
+    { "judul": "Potyvirus glycitessellati (SMV000)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/SMV000" }
+  ],
+  "diperbarui": "2026-11-19"
+}

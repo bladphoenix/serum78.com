@@ -1,0 +1,58 @@
+{
+  "slug": "bakteri-pembuluh-kayu-cengkeh",
+  "nama": "Bakteri pembuluh kayu cengkeh",
+  "nama_lain": ["BPKC", "penyakit Sumatra", "Sumatra disease of clove"],
+  "nama_ilmiah": "Ralstonia syzygii subsp. syzygii",
+  "penulis_takson": "(Roberts et al. 1990) Safni et al. 2014",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Burkholderiaceae",
+  "tanaman_inang": ["cengkeh"],
+  "inang_lain": "Inang yang diketahui hanya cengkeh (_Syzygium aromaticum_).",
+  "bagian_diserang": ["pembuluh kayu akar, batang, dan ranting", "daun", "ranting"],
+  "fase_rentan": "Pohon yang sudah besar dan berproduksi; di lapangan bibit dan pohon muda umumnya jarang bergejala.",
+  "ringkas": "Penyakit bakteri yang menyumbat pembuluh kayu cengkeh sehingga daun gugur, ranting mati, dan pohon mati dalam 6–18 bulan; ditularkan serangga _Hindola_ dan belum ada cara penyembuhan yang efektif.",
+  "gejala": [
+    "Daun menguning lalu gugur, biasanya mulai dari tajuk bagian atas, disertai matinya ranting-ranting.",
+    "Pohon sering layu mendadak; pohon besar dapat mati dalam 6–18 bulan.",
+    "Pada potongan batang atau akar, kayu yang terserang berwarna kecokelatan; dari pembuluh yang terpotong dapat keluar lendir bakteri.",
+    "Bakteri sudah berkembang di akar dan pangkal batang sebelum gejala tampak di tajuk.",
+    "Gejala lebih parah dan menyebar lebih cepat di daerah yang lebih tinggi."
+  ],
+  "tanda": "Lendir (eksudat) bakteri dari pembuluh kayu yang terpotong. Bakteri berbentuk batang kecil, Gram-negatif, tidak bergerak, dan hidup terbatas di dalam pembuluh xilem.",
+  "bioekologi": "Bakteri hidup di dalam pembuluh kayu dan menyumbatnya, sehingga gejala timbul akibat terganggunya fungsi akar dan tersumbatnya pembuluh. Penyakit ditularkan oleh serangga pengisap cairan xilem _Hindola fulva_ (Sumatra) dan _H. striata_ (Jawa); serangga memperoleh bakteri dalam 4 jam makan pada tanaman sakit dan menularkannya secara persisten. Penyakit juga dapat terbawa melalui bibit dari daerah endemis. Semua varietas cengkeh yang dikenal tampak sama rentannya. Penyebabnya semula dinamai _Pseudomonas syzygii_ (1990), kemudian dipindahkan ke _Ralstonia syzygii_, dan sejak 2014 disebut _R. syzygii_ subsp. _syzygii_.",
+  "faktor_pemicu": [
+    "Pohon sakit dibiarkan berdiri sebagai sumber bakteri bagi serangga penular",
+    "Populasi serangga _Hindola_ di kebun",
+    "Bibit yang berasal dari daerah endemis",
+    "Kebun di daerah yang lebih tinggi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit dari daerah yang bebas BPKC; jangan memindahkan bibit dari daerah endemis.",
+      "Tebang dan musnahkan pohon yang sudah parah agar tidak menjadi sumber penularan bagi pohon lain.",
+      "Kendalikan serangga penular _Hindola_ sesuai anjuran petugas perlindungan tanaman.",
+      "Periksa kebun secara rutin dan segera laporkan pohon yang daunnya gugur mendadak kepada petugas perlindungan tanaman."
+    ],
+    "kimia": {
+      "catatan": "Sampai kini belum ada cara pengendalian yang efektif untuk menyembuhkan pohon yang sudah sakit. Jangan menyuntikkan antibiotik atau bahan kimia lain ke pohon tanpa anjuran petugas. Pengendalian kimia hanya ditujukan pada serangga penular, dengan insektisida yang terdaftar untuk cengkeh dan mengikuti petunjuk pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Serangga pengisap cairan xilem _Hindola fulva_ (Sumatra) dan _H. striata_ (Jawa); penularan persisten.",
+  "status": ["OPT utama cengkeh"],
+  "sebaran": "Sumatra dan Jawa (antara lain Ungaran di Jawa Tengah dan Wonosalam, Jombang, di Jawa Timur). Di Wonosalam, 37,5% pohon milik petani contoh terserang, dengan dugaan kehilangan hasil sekitar 39% per tahun.",
+  "terkait": ["serangga-hindola", "penyakit-darah-pisang", "layu-bakteri", "cacar-daun-cengkeh"],
+  "halaman_terkait": ["/perkebunan/cengkeh/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Penyebab penyakit darah pisang (_R. syzygii_ subsp. _celebesensis_) dan layu bakteri (_R. solanacearum_) bersekerabat dengan penyebab BPKC, tetapi penyakitnya berbeda dan cara penularannya pun berlainan.",
+  "sumber": [
+    { "judul": "Association of a xylem-limited bacterium with Sumatra disease of cloves in Indonesia", "penerbit": "Plant Pathology 34(4): 487–494 (C.P.A. Bennett, P. Hunt, A. Asman)", "tahun": 1985, "url": "https://doi.org/10.1111/j.1365-3059.1985.tb01398.x" },
+    { "judul": "Characteristics of the transmission of Sumatra disease of cloves by tube-building cercopoids, Hindola spp.", "penerbit": "Plant Pathology 41(6): 702–712 (S.J. Eden-Green, R. Balfas, T. Sutarjo, Jamalius)", "tahun": 1992, "url": "https://doi.org/10.1111/j.1365-3059.1992.tb02553.x" },
+    { "judul": "Polyphasic taxonomic revision of the Ralstonia solanacearum species complex: proposal to emend the descriptions of Ralstonia solanacearum and Ralstonia syzygii and reclassify current R. syzygii strains as Ralstonia syzygii subsp. syzygii subsp. nov. ...", "penerbit": "International Journal of Systematic and Evolutionary Microbiology 64: 3087–3103 (I. Safni dkk.)", "tahun": 2014, "url": "https://doi.org/10.1099/ijs.0.066712-0" },
+    { "judul": "Perancangan Primer Spesifik Subspesies Berbasis Gen Endoglukanase untuk Deteksi Ralstonia syzygii subsp. syzygii", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 22(2) (B. Trianom, T. Arwiyanto, T. Joko)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/826705" },
+    { "judul": "Analysis of Results on Crop Loss Cloves Wooden Vessels Due to Attack Bacteria Cloves (BPKC): Case Study in Sub-District Wonosalam District Jombang", "penerbit": "Gontor AGROTECH Science Journal 3(1) (B.W. Hariyadi)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1191855" },
+    { "judul": "Isolasi dan Karakterisasi Ralstonia syzygii", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 15(1) (Y. Danaatmadja, S. Subandiyah, T. Joko, C.U. Sari)", "tahun": 2009, "url": "https://journal.ugm.ac.id/jpti/article/view/11759" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "ulat-krop",
+  "nama": "Ulat krop",
+  "nama_lain": ["ulat krop kubis", "large cabbage-heart caterpillar", "cabbage cluster caterpillar"],
+  "nama_ilmiah": "Crocidolomia pavonana",
+  "penulis_takson": "(Fabricius, 1794)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["kubis", "sawi"],
+  "inang_lain": "Kubis-kubisan lain seperti brokoli, kubis bunga, petsai, sawi hijau, dan lobak.",
+  "bagian_diserang": ["titik tumbuh", "daun muda", "krop"],
+  "fase_rentan": "Pembentukan krop; bibit jarang diserang, tetapi serangan pada titik tumbuh tanaman muda membuat krop tidak terbentuk.",
+  "ringkas": "Ulat yang hidup bergerombol di jantung tanaman kubis-kubisan, merusak titik tumbuh dan krop dengan jaring benang dan kotoran; satu ulat pun dapat menimbulkan kerugian berarti.",
+  "gejala": [
+    "Daun muda di bagian tengah tanaman dan titik tumbuh dimakan; krop berlubang, rusak, atau tidak terbentuk.",
+    "Ulat bergerombol di jantung tanaman di bawah jaring benang sutra yang bercampur kotoran cokelat kecil.",
+    "Daun luar berlubang tidak beraturan; pada serangan berat tanaman tinggal tulang daun.",
+    "Krop yang tercemar kotoran dan ulat turun mutunya walaupun kerusakannya kecil."
+  ],
+  "tanda": "Kelompok telur pipih di permukaan bawah daun luar berisi 10 sampai lebih dari 100 butir, hijau pucat lalu kuning cerah dan cokelat menjelang menetas. Ulat sampai 20 mm, berbulu panjang, dengan garis putih atau hijau pucat memanjang. Ngengat cokelat muda, panjang hampir 20 mm, dengan dua bercak putih kecil berbentuk segitiga di setiap sayap depan.",
+  "bioekologi": "Ngengat meletakkan kelompok telur di permukaan bawah daun luar. Ulat menetas bersamaan dan makan bergerombol di jantung tanaman, terlindung jaring benang sehingga sulit dijangkau semprotan. Kepompong dibentuk di dalam tanah. Satu generasi sekitar 22 hari di dataran rendah dan 35 hari di dataran tinggi. Serangan sering datang dari pertanaman kubis-kubisan lama di dekatnya dan biasanya terjadi bersama ulat daun kubis. Tanpa pengendalian, kedua hama ini pada musim kemarau dapat menyebabkan kehilangan hasil kubis sampai 100%.",
+  "faktor_pemicu": [
+    "Pertanaman kubis-kubisan lama atau sisa tanaman di dekat pertanaman baru",
+    "Penanaman kubis-kubisan terus-menerus",
+    "Kelompok telur tidak dipungut pada awal serangan",
+    "Insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa bibit di persemaian sebelum tanam dan musnahkan daun atau bibit yang membawa kelompok telur atau ulat.",
+      "Tanam jauh dari pertanaman kubis-kubisan lama, dan musnahkan sisa tanaman setelah panen.",
+      "Tanam sawi (_Brassica juncea_) atau petsai sebagai tanaman perangkap: baris pertama sekitar 15 hari sebelum tanam kubis dan baris kedua sekitar 25 hari sesudahnya; musnahkan tanaman perangkap yang dipenuhi ulat.",
+      "Amati daun luar dan jantung tanaman setiap minggu, terutama saat krop mulai terbentuk."
+    ],
+    "hayati": [
+      "Semprot insektisida hayati _Bacillus thuringiensis_ var. _kurstaki_ atau var. _aizawai_ secara merata segera setelah kerusakan tampak; ulat kecil jauh lebih peka, dan telur tidak terpengaruh.",
+      "Lestarikan musuh alami seperti tawon braconid, lalat tachinid, parasitoid telur _Trichogramma_, kumbang koksi, dan larva lacewing.",
+      "Pestisida nabati seperti mimba atau ekstrak cabai dengan tambahan sabun dapat dipakai pada populasi rendah."
+    ],
+    "mekanis_fisik": [
+      "Pungut dan musnahkan kelompok telur serta gerombolan ulat selagi populasi rendah.",
+      "Pada skala kecil, tanam di bawah kelambu kasa atau rumah kasa."
+    ],
+    "kimia": {
+      "catatan": "Bila banyak gerombolan ulat ditemukan saat krop mulai terbentuk, gunakan insektisida yang terdaftar untuk ulat krop pada kubis, arahkan semprotan ke jantung tanaman, ikuti dosis dan batas waktu sebelum panen di label, dan rotasi kelompok cara kerja (IRAC). Hindari piretroid dan organofosfat berspektrum luas yang membunuh musuh alami.",
+      "bahan_aktif": ["spinosad", "abamektin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Tawon braconid dan lalat tachinid (parasitoid larva)",
+    "_Trichogramma chilonis_ (parasitoid telur)",
+    "Kumbang koksi dan larva lacewing (predator)",
+    "Bakteri _Bacillus thuringiensis_"
+  ],
+  "status": ["OPT utama kubis-kubisan"],
+  "sebaran": "Tersebar di daerah tropis dan subtropis Asia, Afrika, Australia, dan Pasifik; di Indonesia terdapat di sentra kubis-kubisan dataran rendah sampai dataran tinggi.",
+  "terkait": ["ulat-daun-kubis", "ulat-grayak", "kumbang-loncat"],
+  "halaman_terkait": ["/hortikultura/kubis/", "/hortikultura/sawi-dan-pakcoy/"],
+  "catatan": "Dalam pustaka lama dan sebagian basis data spesies ini disebut _Crocidolomia binotalis_ Zeller. Karena ulat bersembunyi di jantung tanaman di bawah jaring, semprotan yang tidak mengenai titik tumbuh hampir tidak berguna; pemungutan kelompok telur jauh lebih efektif.",
+  "sumber": [
+    { "judul": "Cabbage cluster caterpillar (LCM) (lembar fakta no. 078)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Tsatsia, H. dan Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/cabbage_cluster_caterpillar_lcm_078.htm" },
+    { "judul": "Crocidolomia binotalis (CROCBI), sinonim Crocidolomia pavonana", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/CROCBI" },
+    { "judul": "Monitoring resistensi populasi Plutella xylostella terhadap residu emamektin benzoat di sentra produksi tanaman kubis Provinsi Jawa Tengah", "penerbit": "Jurnal Manusia dan Lingkungan 21(2): 202–212, Universitas Gadjah Mada (Tarwotjo, U. dkk.)", "tahun": 2014, "url": "https://journal.ugm.ac.id/jml/article/view/18545" },
+    { "judul": "Pengenalan dan Pengendalian OPT Kubis", "penerbit": "Pertanian Press, Kementerian Pertanian (Khairia, W. dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/36" }
+  ],
+  "diperbarui": "2026-11-19"
+}

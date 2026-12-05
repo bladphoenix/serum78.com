@@ -1,0 +1,74 @@
+{
+  "slug": "keong-mas",
+  "nama": "Keong mas",
+  "nama_lain": ["keong emas", "keong murbai", "kalambuai (Banjar)", "golden apple snail"],
+  "nama_ilmiah": "Pomacea canaliculata",
+  "penulis_takson": "(Lamarck, 1822)",
+  "kategori": "hama",
+  "golongan": "moluska",
+  "taksonomi": "Architaenioglossa: Ampullariidae",
+  "tanaman_inang": ["padi-sawah", "kangkung"],
+  "inang_lain": "Talas air, eceng gondok, _Azolla_, dan tumbuhan air lunak lainnya; keong juga memakan sisa tumbuhan yang membusuk.",
+  "bagian_diserang": ["bibit", "pangkal batang muda", "daun muda"],
+  "fase_rentan": "Persemaian dan bibit muda: sekitar 15 hari pertama setelah tanam pindah, dan lebih lama pada padi tanam benih langsung (tabela) karena bibitnya kecil dan lunak.",
+  "ringkas": "Siput air tawar invasif yang memotong pangkal bibit padi muda sampai habis; paling merusak pada 0–15 HST tanam pindah dan pada padi tanam benih langsung. Telurnya merah muda mencolok.",
+  "gejala": [
+    "Bibit padi terpotong di pangkal batang, potongan daun mengapung di air, dan rumpun hilang sehingga petak tampak bolong-bolong.",
+    "Kerusakan terberat di bagian petak yang airnya lebih dalam.",
+    "Pada padi tabela, kecambah dan bibit kecil habis dimakan sebelum sempat tumbuh tinggi.",
+    "Tanaman yang lebih tua jarang rusak berat karena batangnya sudah keras, tetapi petak yang rusak di awal perlu disulam."
+  ],
+  "tanda": "Keong bercangkang bulat, cokelat kekuningan sampai kehijauan dengan garis-garis gelap, lebih besar daripada keong sawah lokal, dan mempunyai tutup cangkang (operkulum). Kelompok telur berwarna merah muda mencolok menempel di batang padi, pematang, ajir, atau dinding saluran di atas permukaan air.",
+  "bioekologi": "Keong mas berasal dari Amerika Selatan dan masuk ke Asia Tenggara, termasuk Indonesia, pada awal 1980-an sebagai hewan peliharaan dan bahan pangan, lalu lepas ke sawah dan menyebar lewat saluran irigasi. Telur diletakkan berkelompok di atas permukaan air, biasanya malam hari, dan menetas dalam sekitar 1–2 minggu menjadi keong kecil yang langsung makan. Keong makan di dalam air sehingga sulit memakan bibit di sawah yang hanya macak-macak. Saat sawah kering, keong membenamkan diri di lumpur dan dorman berbulan-bulan, lalu aktif kembali ketika sawah diairi. Di Asia hidup lebih dari satu jenis _Pomacea_, termasuk _P. maculata_, yang sulit dibedakan di lapangan dan dikendalikan dengan cara yang sama.",
+  "faktor_pemicu": [
+    "Air sawah tergenang dalam saat bibit masih muda",
+    "Padi tanam benih langsung atau bibit tanam pindah yang terlalu muda",
+    "Saluran air masuk tanpa saringan",
+    "Tidak ada pengendalian bersama sehingga keong terus berpindah antarpetak",
+    "Keong yang dorman di lumpur dari musim sebelumnya"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pasang saringan kawat kasa atau anyaman bambu pada pintu air masuk dan keluar.",
+      "Buat caren (parit kecil) di keliling dan di dalam petak; saat air disurutkan keong berkumpul di caren sehingga mudah dipungut.",
+      "Tanam bibit yang lebih tua dan kekar, karena batangnya lebih keras dan kurang disukai keong.",
+      "Pada minggu-minggu pertama setelah tanam, jaga sawah macak-macak atau keringkan sesaat, lalu airi kembali secara bertahap.",
+      "Olah dan lumpurkan tanah dengan baik; pelumpuran ikut menghancurkan keong dan telurnya."
+    ],
+    "hayati": [
+      "Gembalakan itik di sawah sebelum tanam atau setelah padi cukup kuat; itik memakan keong kecil dan telurnya."
+    ],
+    "mekanis_fisik": [
+      "Pungut keong dan kumpulkan kelompok telur setiap pagi dan sore, terutama sebelum tanam dan pada minggu-minggu pertama setelah tanam; hancurkan telur atau tenggelamkan ke dalam air atau lumpur.",
+      "Tancapkan ajir bambu di dalam petak sebagai tempat keong bertelur agar telur mudah dikumpulkan.",
+      "Pasang umpan daun talas, pepaya, atau kangkung di beberapa titik untuk mengumpulkan keong, lalu pungut keong yang berkumpul.",
+      "Lakukan pemungutan bersama satu hamparan agar keong tidak berpindah dari petak tetangga; keong yang terkumpul dapat dimanfaatkan sebagai pakan itik atau ikan setelah dimasak."
+    ],
+    "kimia": {
+      "catatan": "Utamakan cara nonkimia. Moluskisida nabati seperti bubuk biji teh terbukti dapat mematikan keong mas (Nurlaily dkk., 2018). Moluskisida sintetis terdaftar, misalnya golongan salisilanilida (niklosamida), hanya dipakai bila populasi tinggi, umumnya saat pengolahan tanah atau sebelum tanam pada air macak-macak dan pada titik tempat keong berkumpul, bukan disebar ke seluruh sawah. Moluskisida sangat beracun bagi ikan dan hewan air: jangan dipakai di sawah mina padi, jangan segera membuang air sawah ke kolam atau sungai setelah aplikasi, dan ikuti dosis serta petunjuk label.",
+      "bahan_aktif": ["niklosamida"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Itik yang digembalakan di sawah"],
+  "status": ["OPT penting padi sawah", "invasif"],
+  "sebaran": "Hampir seluruh sentra padi sawah di Indonesia, termasuk lahan rawa dan pasang surut; menyebar lewat saluran irigasi dan banjir.",
+  "terkait": ["bekicot", "tikus-sawah"],
+  "halaman_terkait": [
+    "/pangan/hama-penyakit-padi/",
+    "/pangan/padi/",
+    "/pangan/persemaian-padi/",
+    "/pangan/padi-lahan-rawa/",
+    "/hortikultura/kangkung/",
+    "/budidaya/pestisida-nabati/"
+  ],
+  "catatan": "Keong mas dapat membawa cacing paru tikus (_Angiostrongylus cantonensis_) yang berbahaya bagi manusia. Bila keong dimanfaatkan sebagai pangan atau pakan, masak sampai matang dan cuci tangan setelah memegang keong mentah.",
+  "sumber": [
+    { "judul": "Pomacea canaliculata (POMACA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/POMACA" },
+    { "judul": "Global Advances in Ecology and Management of Golden Apple Snails (R.C. Joshi, L.S. Sebastian, ed.)", "penerbit": "Philippine Rice Research Institute (PhilRice)", "tahun": 2006 },
+    { "judul": "Out of South America: multiple origins of non-native apple snails in Asia (K.A. Hayes dkk.)", "penerbit": "Diversity and Distributions 14: 701–712", "tahun": 2008 },
+    { "judul": "Bubuk biji teh sebagai moluskisida organik dalam mengendalikan hama utama keong mas pada tanaman padi (Nurlaily, A. Gunawan, A.N.H. Marpaung)", "penerbit": "AGRIUM: Jurnal Ilmu Pertanian 21(3)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/841521" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "belerang",
+  "nama": "Belerang (sulfur)",
+  "simbol": "S",
+  "kelompok": "makro-sekunder",
+  "ringkas": "Penyusun asam amino sistein, sistin, dan metionin sehingga mutlak untuk protein; dibutuhkan kira-kira sebanyak fosfor. Kekurangannya mirip kekurangan N tetapi muncul di daun muda.",
+  "bentuk_diserap": ["SO₄²⁻ (sulfat)", "SO₂ dari udara (sedikit, lewat daun)"],
+  "mobilitas": "Agak mobil",
+  "lokasi_gejala": "Daun muda lebih dulu",
+  "fungsi": [
+    "Penyusun asam amino sistein, sistin, dan metionin — bahan protein",
+    "Berperan dalam pembentukan klorofil dan pengaktifan enzim",
+    "Penyusun vitamin biotin dan tiamin (B1)",
+    "Membentuk minyak mustard dan senyawa pemberi aroma tajam bawang"
+  ],
+  "gejala_kekurangan": [
+    "Daun muda hijau pucat sampai kuning merata; berbeda dengan kekurangan N yang mulai di daun tua",
+    "Gejala tetap ada walaupun sudah dipupuk N",
+    "Tanaman kecil dan kurus dengan batang ramping; pemasakan serealia terlambat",
+    "Bintil akar kacang-kacangan sedikit dan penambatan N turun; biji tanaman minyak berkadar minyak rendah"
+  ],
+  "gejala_kelebihan": [
+    "Pada tanah sangat tereduksi (tergenang lama) dapat terbentuk hidrogen sulfida (H₂S) yang merusak akar",
+    "Gas SO₂ di udara di atas ±0,6 mg/m³ menimbulkan bercak nekrosis pada daun"
+  ],
+  "penyebab_kekurangan": [
+    "Pemakaian terus-menerus pupuk tanpa S (urea, DAP, KCl) dan berkurangnya pupuk organik",
+    "Bahan organik tanah rendah: sebagian besar S tanah berada dalam bahan organik",
+    "Tanah tropika lahan kering yang umumnya miskin S dan mudah tercuci",
+    "Hasil panen tinggi yang mengangkut S lebih banyak"
+  ],
+  "sumber_pupuk": ["za", "zk", "gipsum", "kieserit", "sp-36", "npk-phonska", "npk-subsidi"],
+  "kadar_cukup_jaringan": "Kisaran umum 0,1–0,4% bahan kering; jaringan vegetatif normal 0,12–0,35% dengan nisbah N/S sekitar 15 (FAO 2006); kadar kritis padi 0,15%; daun ke-17 kelapa sawit menghasilkan optimum 0,25–0,35%",
+  "halaman": "/hara/belerang/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika belerang; S tanah tropika rata-rata 106 mg/kg menurut Blair 1979; Tabel 14 kadar kritis hara tanaman)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Interpretation and Management of Oil Palm Leaf Analysis Data (Better Crops International 13(1): 48–51; Tabel 3 menurut von Uexküll & Fairhurst 1991)", "penerbit": "Fairhurst, T.H. & Mutert, E. — PPI/PPIC", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (kekurangan S pada padi dan tebu)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

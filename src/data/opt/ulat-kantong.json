@@ -1,0 +1,69 @@
+{
+  "slug": "ulat-kantong",
+  "nama": "Ulat kantong",
+  "nama_lain": ["ulat kantung", "oil palm bagworm", "bagworm"],
+  "nama_ilmiah": "Metisa plana",
+  "penulis_takson": "Walker, 1883",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Psychidae",
+  "tanaman_inang": ["kelapa-sawit", "kelapa"],
+  "inang_lain": "Ulat kantong lain, seperti _Mahasena corbetti_ dan _Pteroma pendula_, juga menyerang kelapa sawit dan kelapa dengan gejala serupa.",
+  "bagian_diserang": ["daun (anak daun)"],
+  "fase_rentan": "Tanaman muda sampai tanaman menghasilkan; serangan dimulai dari pelepah bagian bawah.",
+  "ringkas": "Ulat kecil yang hidup di dalam kantong dari potongan daun dan mengikis daun kelapa sawit; serangan berat membuat tajuk bawah kering keabu-abuan dan menurunkan produksi.",
+  "gejala": [
+    "Daun berlubang dan tidak utuh lagi; kerusakan dimulai dari lapisan epidermis daun.",
+    "Kantong-kantong kecil dari potongan daun menggantung di permukaan bawah anak daun.",
+    "Daun yang rusak mengering sehingga tajuk bagian bawah berwarna abu-abu dan hanya daun muda yang masih hijau.",
+    "Serangan berat mengurangi luas daun sehingga produksi turun pada tahun-tahun berikutnya."
+  ],
+  "tanda": "Ulat hidup di dalam kantong kecil berbentuk kerucut yang terbuat dari potongan daun yang direkat benang sutra, dan hanya menjulurkan kepala serta kaki depannya saat makan atau berpindah. Ngengat betina tidak bersayap dan tetap tinggal di dalam kantong, sedangkan ngengat jantan bersayap.",
+  "bioekologi": "Betina meletakkan telur di dalam kantongnya. Ulat yang menetas keluar dari kantong induk, menyebar dengan bantuan benang sutra dan angin, lalu segera membuat kantong sendiri dari potongan daun. Siklus hidup yang relatif pendek dengan daya berkembang biak yang tinggi membuat populasi dapat meningkat cepat bila pemantauan tidak berjalan baik. Ulat kantong sudah lama menjadi hama penting di Sumatra Utara, dan pada 2010 koloninya juga sudah berkembang di Lampung dengan kepadatan rata-rata setara Sumatra Utara tahun 2005.",
+  "faktor_pemicu": [
+    "Pemantauan dan sensus tidak rutin",
+    "Insektisida berspektrum luas yang membunuh parasitoid dan predator",
+    "Tidak ada tanaman berbunga sebagai sumber pakan musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Lakukan sensus rutin pada pelepah contoh untuk menghitung ulat hidup dan kantong berisi kepompong.",
+      "Tanam tanaman berbunga seperti _Turnera subulata_ dan _Antigonon leptopus_ di pinggir blok untuk mendukung parasitoid dan predator.",
+      "Pantau secara berkala kebun yang baru terserang karena koloni dapat berkembang cepat."
+    ],
+    "hayati": [
+      "Semprotkan _Bacillus thuringiensis_ saat ulat masih muda sesuai anjuran petugas.",
+      "Lestarikan parasitoid seperti _Brachymeria_ sp., _Tetrastichus_ sp., _Eurytoma_ sp., dan lalat Tachinidae, serta kepik predator _Sycanus_ spp."
+    ],
+    "mekanis_fisik": [
+      "Pada tanaman muda atau serangan setempat, kumpulkan kantong dari daun lalu musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila sensus menunjukkan populasi tinggi. Pada tanaman tinggi, pengabutan (fogging) karbosulfan terbukti berpotensi sama efektifnya dengan penyemprotan; injeksi batang atau infus akar dengan insektisida sistemik yang terdaftar juga dipakai. Flubendiamida selektif terhadap ulat dan tidak mengganggu kumbang penyerbuk _Elaeidobius kamerunicus_. Jangan menyemprot bunga jantan yang sedang mekar, ikuti dosis pada label, dan rotasi golongan cara kerja.",
+      "bahan_aktif": ["flubendiamida", "klorantraniliprol", "karbosulfan", "deltametrin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Parasitoid _Brachymeria_ sp.",
+    "Parasitoid _Tetrastichus_ sp.",
+    "Parasitoid _Eurytoma_ sp.",
+    "Lalat parasitoid famili Tachinidae",
+    "Kepik predator _Sycanus_ spp.",
+    "Bakteri _Bacillus thuringiensis_"
+  ],
+  "status": ["OPT utama kelapa sawit"],
+  "sebaran": "Sentra kelapa sawit di Sumatra Utara dan Lampung serta Donggala (Sulawesi Tengah); juga menyerang kelapa.",
+  "terkait": ["ulat-api", "tikus-pohon", "kumbang-badak"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/perkebunan/kelapa/"],
+  "catatan": "Di Donggala, Sulawesi Tengah, parasitoid yang ditemukan pada ulat dan kepompong belum mampu menekan populasi ulat kantong secara alami, sehingga sensus dan pengendalian tetap diperlukan.",
+  "sumber": [
+    { "judul": "Efektivitas Flubendiamida dalam Pengendalian Ulat Api Setothosea asigna Van Eecke, Ulat Kantung Metisa plana Walker, dan Penggerek Tandan Tirathaba rufivena Walker serta Pengaruhnya terhadap Aktivitas Kumbang Penyerbuk Elaeidobius kamerunicus Faust", "penerbit": "Jurnal Penelitian Kelapa Sawit 26(3): 129–140, Pusat Penelitian Kelapa Sawit (H. Priwiratama, T.A.P. Rozziansha, A.E. Prasetyo)", "tahun": 2018, "url": "https://jurnalkelapasawit.iopri.org/index.php/jpks/article/view/63" },
+    { "judul": "Population Assessment and Appropriate Spraying Technique to Control The Bagworm (Metisa plana Walker) in North Sumatra And Lampung", "penerbit": "AGRIVITA Journal of Agricultural Science 33(2) (H. Sudarsono, Purnomo, A.M. Hariri)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/310759" },
+    { "judul": "Populasi dan Serangan Hama Ulat Kantung Metisa plana Walker (Lepidoptera; Psychidae) serta Parasitoidnya di Perkebunan Kelapa Sawit Kabupaten Donggala, Sulawesi Tengah", "penerbit": "Jurnal HPT 1(2), Universitas Brawijaya (R. Pamuji, B.T. Rahardjo, H. Tarno)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2995868" },
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Kelapa", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/195" },
+    { "judul": "Metisa plana (oilpalm bagworm)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.35075" }
+  ],
+  "diperbarui": "2026-11-19"
+}

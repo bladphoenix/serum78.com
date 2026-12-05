@@ -1,0 +1,63 @@
+{
+  "slug": "monyet-ekor-panjang",
+  "nama": "Monyet ekor panjang",
+  "nama_lain": ["kera ekor panjang", "kera", "long-tailed macaque", "crab-eating macaque"],
+  "nama_ilmiah": "Macaca fascicularis",
+  "penulis_takson": "(Raffles, 1821)",
+  "kategori": "hama",
+  "golongan": "mamalia-lain",
+  "taksonomi": "Primates: Cercopithecidae",
+  "tanaman_inang": ["mangrove", "ubi-kayu", "ubi-jalar", "jagung", "pisang", "pepaya", "jambu-mete"],
+  "inang_lain": "Di Gunungkidul juga memakan jambu biji, suweg, dan garut (Fikri, 2020). Di sekitar Suaka Margasatwa Bukit Rimbang Bukit Baling, Riau, kerusakan kelapa sawit muda, karet, cabai, terung, dan kacang panjang dilaporkan akibat monyet ekor panjang bersama beruk (_Macaca nemestrina_) (Gusnaini dkk., 2021).",
+  "bagian_diserang": ["propagul", "bibit muda", "buah", "umbi", "biji jagung", "tanaman muda"],
+  "fase_rentan": "Propagul dan bibit mangrove pada minggu-minggu pertama setelah tanam; di kebun yang berbatasan dengan hutan, tanaman yang sedang berbuah, berumbi, atau bertongkol.",
+  "ringkas": "Primata berkelompok penghuni hutan pantai, mangrove, dan hutan sekunder; mencabut propagul mangrove yang baru ditanam serta merusak ubi kayu, jagung, pisang, dan pepaya di kebun dekat hutan.",
+  "gejala": [
+    "Propagul atau bibit tercabut dan tergeletak di lumpur atau hilang dari titik tanam, padahal ajir masih tegak.",
+    "Banyak titik tanam kosong sekaligus dalam satu petak, terutama di bagian yang dekat dengan tepi hutan.",
+    "Bibit patah atau rusak dan ikatannya pada ajir terlepas.",
+    "Di kebun dekat hutan, buah pisang dan pepaya dimakan, umbi ubi kayu dan ubi jalar dicabut, serta tanaman jagung muda dan bijinya dimakan (Fikri, 2020).",
+    "Rombongan monyet sering terlihat di sekitar lokasi tanam atau kebun, di mangrove terutama saat air surut dan di kebun pada pagi sampai sore hari."
+  ],
+  "tanda": "Monyet berbulu cokelat keabu-abuan dengan ekor yang panjangnya kira-kira sama atau lebih panjang dari tubuh, hidup berkelompok, dan sering mencari kepiting serta kerang di mangrove saat air surut.",
+  "bioekologi": "Monyet ekor panjang hidup berkelompok di hutan pantai, hutan tepi sungai, mangrove, dan hutan sekunder di Sumatra, Jawa, Kalimantan, Bali, Nusa Tenggara, dan banyak pulau kecil di sekitarnya. Makanannya sangat beragam, dari buah, daun, dan serangga sampai kepiting dan kerang yang dicari di mangrove saat surut. Di sebagian lokasi penanaman mangrove, monyet ekor panjang bersama kepiting _Sesarma_ disebut sebagai pengganggu propagul yang baru ditanam (PROSEA). Di Gunungkidul, rombongan monyet dari hutan sekunder di perbukitan (0–700 m dpl) masuk ke kebun di sebelahnya pada pagi sampai sore hari, dan petani menganggapnya hama yang sangat merugikan yang perlu dikendalikan secara berkelanjutan (Fikri, 2020). Monyet ini mudah terbiasa dengan kehadiran manusia sehingga sering masuk ke kebun dan permukiman di tepi hutan.",
+  "faktor_pemicu": [
+    "Lokasi tanam atau kebun berbatasan langsung dengan hutan tempat rombongan monyet tinggal",
+    "Propagul ditanam terlalu dangkal atau tidak diikat ke ajir",
+    "Lokasi jarang dikunjungi pada minggu-minggu pertama setelah tanam",
+    "Kebun tidak dijaga pada siang hari, terutama saat tanaman berbuah atau menjelang panen"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tancapkan propagul cukup dalam, sekitar sepertiga panjangnya, lalu ikat ke ajir agar tidak mudah dicabut.",
+      "Di lokasi yang banyak monyetnya, tanam bibit polybag yang akarnya sudah berkembang daripada propagul lepas.",
+      "Jaga dan kunjungi lokasi tanam secara rutin pada minggu-minggu pertama, terutama saat air surut.",
+      "Sulam segera titik yang kosong dan siapkan bibit cadangan.",
+      "Di kebun dekat hutan, jaga dan kontrol kebun pada siang hari, terutama saat tanaman berbuah atau menjelang panen; penjagaan adalah cara yang paling banyak dipakai petani (Fikri, 2020; Gusnaini dkk., 2021)."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Usir rombongan monyet dengan penjagaan dan bunyi-bunyian tanpa melukai satwa.",
+      "Pasang pagar jaring atau pagar kawat di sisi kebun yang berbatasan dengan hutan (Fikri, 2020; Gusnaini dkk., 2021).",
+      "Pada petak mangrove kecil yang sangat terganggu, pasang pagar atau jaring sementara di sisi yang berbatasan dengan hutan, lalu lepas setelah bibit kuat."
+    ],
+    "kimia": {
+      "catatan": "Jangan meracun, menjerat, atau menembak monyet. Monyet ekor panjang berstatus Genting (Endangered) dalam Daftar Merah IUCN sejak 2022 dan perdagangannya diatur dalam Apendiks II CITES. Kendalikan hanya dengan pencegahan, penjagaan, pagar, dan pengusiran; konflik yang berat dilaporkan ke dinas kehutanan atau Balai Konservasi Sumber Daya Alam (BKSDA) setempat.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting penanaman mangrove", "OPT penting kebun di tepi hutan"],
+  "sebaran": "Sumatra, Jawa, Kalimantan, Bali, Nusa Tenggara, dan banyak pulau kecil di sekitarnya; juga diintroduksi ke beberapa pulau, misalnya Pulau Tinjil dekat Jawa dan Pulau Kabaena di Sulawesi Tenggara. Konflik dengan petani tercatat antara lain di Gunungkidul (DI Yogyakarta) dan Kuantan Singingi (Riau).",
+  "terkait": ["kepiting-pemakan-propagul", "kumbang-penggerek-propagul", "teritip", "paku-laut"],
+  "halaman_terkait": ["/kehutanan/mangrove/"],
+  "catatan": "Status konservasi: Genting (Endangered) dalam Daftar Merah IUCN sejak 2022 dan tercantum dalam Apendiks II CITES. Di Indonesia, jenis ini tidak termasuk satwa yang dilindungi, tetapi pengendalian dengan membunuh tidak dianjurkan. Monyet ekor panjang juga memakan kepiting, termasuk kepiting pemakan propagul, sehingga perannya di mangrove tidak hanya merugikan. Beruk (_Macaca nemestrina_) menimbulkan kerusakan kebun yang serupa dan dikendalikan dengan cara yang sama.",
+  "sumber": [
+    { "judul": "Rhizophora apiculata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_apiculata_(PROSEA)" },
+    { "judul": "Konflik antara Monyet Ekor Panjang (Macaca fascicularis) dengan Petani di Kabupaten Gunungkidul (skripsi, A.R. Fikri)", "penerbit": "Program Studi Proteksi Tanaman, Universitas Gadjah Mada", "tahun": 2020, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/188495" },
+    { "judul": "Nilai Kerugian dan Mitigasi Konflik Monyet Ekor Panjang (Macaca fascicularis) dan Beruk (Macaca namestrina) di Sekitar Suaka Margasatwa Bukit Rimbang Bukit Baling", "penerbit": "N. Gusnaini, D. Yoza & V.V. Darlis — JOM Faperta 8(1), Universitas Riau", "tahun": 2021, "url": "https://jom.unri.ac.id/index.php/JOMFAPERTA/article/download/30995/29853" },
+    { "judul": "Crab-eating macaque (mengutip penilaian IUCN Red List dan CITES)", "penerbit": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Crab-eating_macaque" }
+  ],
+  "diperbarui": "2026-11-19"
+}

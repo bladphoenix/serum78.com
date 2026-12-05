@@ -1,0 +1,81 @@
+{
+ "slug": "kawasan-hutan-fungsi",
+ "judul": "Luas kawasan hutan Indonesia menurut fungsi",
+ "deskripsi": "Luas kawasan hutan konservasi, hutan lindung, hutan produksi terbatas, hutan produksi tetap, dan hutan produksi yang dapat dikonversi menurut Rencana Strategis Kementerian Kehutanan 2025–2029.",
+ "sumber": {
+  "nama": "Kementerian Kehutanan",
+  "judul": "Peraturan Menteri Kehutanan Nomor 18 Tahun 2025 tentang Rencana Strategis Kementerian Kehutanan Tahun 2025–2029, Lampiran subbab 1.2",
+  "url": "https://peraturan.go.id/id/permenhut-no-18-tahun-2025",
+  "diakses": "2026-11-19"
+ },
+ "tahun": 2025,
+ "catatan": "Angka dikutip dari Lampiran Permenhut No. 18 Tahun 2025, subbab 1.2, yang menyebut luas kawasan hutan Indonesia 118,2 juta ha atau 62% luas daratan Indonesia. Angkanya sudah dibulatkan ke 0,1 juta ha, dan naskah tidak menyebut tanggal acuan data. Hutan produksi (HPT + HP + HPK) berjumlah 67,1 juta ha; menurut Renstra, 29,93 juta ha di antaranya sudah diberi izin, 1,38 juta ha dikelola Perum Perhutani dan KHDPK, dan 35,79 juta ha belum dibebani izin. Total 118,2 juta ha ini lebih kecil daripada 125.541.298,80 ha kawasan hutan daratan dan perairan pada Info Statistik Kementerian Kehutanan (data sampai Desember 2024); naskah tidak menjelaskan selisihnya, jadi jangan menggabungkan kedua angka. Kawasan hutan adalah status hukum, bukan luas tutupan hutan. *Porsi dihitung Serum78 = luas ÷ 118,2 juta ha × 100.",
+ "kolom": [
+  {
+   "id": "fungsi",
+   "label": "Fungsi kawasan",
+   "tipe": "teks"
+  },
+  {
+   "id": "kelompok",
+   "label": "Kelompok fungsi",
+   "tipe": "teks"
+  },
+  {
+   "id": "luas",
+   "label": "Luas",
+   "satuan": "juta ha",
+   "tipe": "angka",
+   "desimal": 1
+  },
+  {
+   "id": "porsi",
+   "label": "Porsi*",
+   "satuan": "%",
+   "tipe": "angka",
+   "desimal": 1
+  },
+  {
+   "id": "keterangan",
+   "label": "Keterangan",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "fungsi": "Hutan lindung",
+   "kelompok": "Lindung",
+   "luas": 29.3,
+   "porsi": 24.8,
+   "keterangan": "Menurut Renstra, 2,59 juta ha sudah dibebani izin dan 26,71 juta ha belum"
+  },
+  {
+   "fungsi": "Hutan produksi tetap",
+   "kelompok": "Produksi",
+   "luas": 29.2,
+   "porsi": 24.7,
+   "keterangan": "HP"
+  },
+  {
+   "fungsi": "Hutan produksi terbatas",
+   "kelompok": "Produksi",
+   "luas": 26.8,
+   "porsi": 22.7,
+   "keterangan": "HPT"
+  },
+  {
+   "fungsi": "Hutan konservasi",
+   "kelompok": "Konservasi",
+   "luas": 21.8,
+   "porsi": 18.4,
+   "keterangan": "Kawasan suaka alam, kawasan pelestarian alam, dan taman buru (UU No. 41 Tahun 1999)"
+  },
+  {
+   "fungsi": "Hutan produksi konversi",
+   "kelompok": "Produksi",
+   "luas": 11.1,
+   "porsi": 9.4,
+   "keterangan": "HPK, hutan produksi yang dapat dikonversi"
+  }
+ ]
+}

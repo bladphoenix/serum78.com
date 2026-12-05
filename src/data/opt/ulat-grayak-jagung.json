@@ -1,0 +1,85 @@
+{
+  "slug": "ulat-grayak-jagung",
+  "nama": "Ulat grayak jagung",
+  "nama_lain": ["UGF", "fall armyworm", "FAW"],
+  "nama_ilmiah": "Spodoptera frugiperda",
+  "penulis_takson": "(J.E. Smith, 1797)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Noctuidae",
+  "tanaman_inang": ["jagung", "sorgum"],
+  "inang_lain": "Polifag dengan inang utama rumput-rumputan (Poaceae), termasuk rumput liar di sekitar pertanaman.",
+  "bagian_diserang": ["daun muda", "corong daun", "titik tumbuh", "malai jantan", "tongkol"],
+  "fase_rentan": "Fase vegetatif, terutama tanaman muda; pemantauan dimulai sejak tanaman berumur 1–2 minggu setelah tanam. Serangan pada fase generatif umumnya tidak seberat pada fase vegetatif.",
+  "ringkas": "Ulat invasif yang ditemukan di Indonesia sejak 2019; merusak daun muda dan titik tumbuh di corong jagung, meninggalkan kotoran seperti serbuk gergaji.",
+  "gejala": [
+    "Daun muda tampak berjendela: bercak tembus pandang karena larva kecil mengikis jaringan daun dari permukaan bawah.",
+    "Daun berlubang-lubang tidak beraturan yang makin besar saat daun membuka dari corong.",
+    "Corong daun berisi kotoran larva yang mengering seperti serbuk gergaji.",
+    "Titik tumbuh tanaman muda rusak sehingga tanaman tidak membentuk daun baru atau tongkol.",
+    "Pada populasi tinggi larva pindah ke malai jantan dan menggerek tongkol dari samping."
+  ],
+  "tanda": "Larva hijau pucat sampai cokelat gelap dengan garis kuning memanjang di punggung; kepala gelap dengan tanda huruf Y terbalik berwarna pucat, dan pada ruas perut kedua dari belakang terdapat empat bintik hitam membentuk persegi. Kelompok telur tertutup sisik bulu di permukaan daun. Biasanya hanya 1–2 larva besar per corong karena larva saling memangsa.",
+  "bioekologi": "Telur diletakkan berkelompok; satu kelompok dapat berisi 100–200 butir, biasanya pada daun ke-1 sampai ke-3 dari pucuk, dan menetas setelah 2–3 hari (BBPOPT, 2026). Larva melewati enam instar, lalu berkepompong di dalam tanah. Pada pengujian di Bogor dengan pakan tongkol jagung muda, stadium larva sekitar 15 hari dan pupa sekitar 9–10 hari; siklus hidup sekitar 38 hari, ngengat hidup sekitar 11–12 hari, dan rata-rata seekor betina bertelur sekitar 1.366 butir (Sumaryati dkk., 2023). Ngengat aktif pada malam hari dan mampu terbang jauh. Larva muda dapat berpindah antartanaman dengan benang sutra yang terbawa angin, sedangkan hujan lebat dapat menghanyutkan larva muda dari corong. Hama ini juga ditemukan di pertanaman padi, tetapi populasinya jauh lebih rendah daripada di jagung dan dalam penelitian itu tidak ditemukan kerusakan pada padi (Nurkomar dkk., 2026).",
+  "faktor_pemicu": [
+    "Tanam tidak serempak sehingga selalu tersedia tanaman muda di hamparan",
+    "Petak yang ditanam paling akhir di suatu hamparan menarik banyak ngengat untuk bertelur",
+    "Monokultur jagung yang luas dan ditanam terus-menerus",
+    "Penyemprotan insektisida berspektrum luas yang membunuh musuh alami",
+    "Periode kering tanpa hujan lebat"
+  ],
+  "ambang": {
+    "teks": "Lakukan pengendalian bila ditemukan ≥2 larva per m² atau intensitas serangan ≥12,5% per tanaman.",
+    "sumber": "BBPOPT, Ditjen Tanaman Pangan, Kementerian Pertanian (2026)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dan hindari menjadi petak yang ditanam paling akhir.",
+      "Pantau sejak tanaman berumur 1–2 minggu: periksa daun ke-1 sampai ke-3 dari pucuk, tempat kelompok telur biasa diletakkan, dan kenali gejala awalnya karena larva instar 1–2 panjangnya kurang dari 5 mm sehingga sulit dilihat.",
+      "Olah tanah dengan baik sebelum tanam untuk membunuh pupa di dalam tanah.",
+      "Gunakan benih bermutu dan pupuk berimbang agar tanaman tumbuh sehat dan lebih mampu pulih dari kerusakan daun.",
+      "Tumpang sari atau rotasi dengan tanaman bukan rumput-rumputan, mis. kacang-kacangan, agar ngengat tidak mudah menemukan jagung."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami: parasitoid telur _Telenomus remus_ dan _Trichogramma_, lalat parasitoid larva _Exorista_ sp., serta predator seperti cocopet, semut, dan laba-laba.",
+      "Kelompok telur yang banyak terparasit dapat dimasukkan ke bumbung konservasi agar parasitoidnya tetap berkembang dan kembali ke lahan.",
+      "Saat serangan masih ringan, manfaatkan jamur entomopatogen _Metarhizium rileyi_ (juga _M. anisopliae_ atau _Beauveria bassiana_) yang diarahkan ke corong; larva yang mati karena jamur tampak kaku dan diselimuti spora putih atau hijau muda.",
+      "Insektisida hayati berbahan _Bacillus thuringiensis_ efektif terhadap larva muda; virus SfNPV juga menginfeksi ulat ini (larva mati lembek dan menggantung di daun). Pestisida nabati mimba (_Azadirachta indica_) juga dapat dipakai."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan kelompok telur serta larva muda dengan tangan saat pemantauan.",
+      "Pasang perangkap feromon dan lampu perangkap untuk memantau kedatangan ngengat.",
+      "Praktik petani di beberapa negara: menaburkan abu, pasir, atau tanah ke dalam corong untuk mengeringkan larva muda (belum banyak diuji secara ilmiah)."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida bila populasi atau kerusakan melampaui ambang dan cara lain tidak cukup, terutama selagi tanaman masih muda. Pakai insektisida yang terdaftar untuk ulat grayak pada jagung, arahkan semprotan ke corong pada pagi atau sore hari, ikuti dosis label, amati hasilnya 1–2 hari setelah aplikasi, dan rotasi kelompok cara kerja (IRAC) agar tidak cepat resisten. Penyemprotan insektisida tidak dianjurkan setelah tanaman berbunga atau bertongkol; pada fase itu gunakan agens hayati yang aman.",
+      "bahan_aktif": ["emamektin benzoat", "klorantraniliprol", "spinetoram"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Telenomus remus_ (parasitoid telur; parasitisasi 23,54–61,22% di Sumbawa)",
+    "_Trichogramma_ nr. _pretiosum_ (parasitoid telur)",
+    "_Exorista_ sp. (lalat parasitoid larva; parasitisasi hingga 50% di lahan tanpa insektisida di Sumbawa Barat)",
+    "_Metarhizium rileyi_ (jamur entomopatogen)",
+    "SfNPV (virus patogen ulat)",
+    "Cocopet, semut, dan laba-laba (predator)"
+  ],
+  "status": ["OPT utama jagung", "invasif"],
+  "sebaran": "Pertama kali tercatat di Indonesia pada 26 Maret 2019 di Sumatera Barat, lalu dalam beberapa bulan ditemukan di Lampung, Banten, dan Jawa Barat. Kini tersebar di sentra jagung berbagai provinsi, termasuk jagung lahan kering di Pulau Sumbawa.",
+  "terkait": ["ulat-grayak", "ulat-bawang", "penggerek-batang-jagung", "ulat-buah"],
+  "halaman_terkait": ["/pangan/jagung/", "/pangan/sorgum/", "/opt/pengamatan-dan-ambang-ekonomi/"],
+  "catatan": "Larva ulat grayak jagung mudah tertukar dengan ulat grayak _Spodoptera litura_ dan penggerek batang _Ostrinia furnacalis_; tanda kunci _S. frugiperda_ adalah huruf Y terbalik di kepala dan empat bintik membentuk persegi pada ruas perut kedua dari belakang.",
+  "sumber": [
+    { "judul": "First record of fall armyworm (Spodoptera frugiperda) in Indonesia and its occurence in three provinces", "penerbit": "IOP Conference Series: Earth and Environmental Science 468: 012021 (Sartiami dkk., IPB University)", "tahun": 2020, "url": "https://doi.org/10.1088/1755-1315/468/1/012021" },
+    { "judul": "Occurrence of Heavy Infestation by the Fall Armyworm Spodoptera frugiperda, a New Alien Invasive Pest, in Corn Lampung Indonesia", "penerbit": "Jurnal Perlindungan Tanaman Indonesia 23(1), Universitas Gadjah Mada (Trisyono dkk.)", "tahun": 2019, "url": "https://doi.org/10.22146/jpti.46455" },
+    { "judul": "Biologi dan neraca kehidupan ulat grayak jagung, Spodoptera frugiperda Smith (Lepidoptera: Noctuidae) pada tongkol jagung muda sebagai pakan alternatif", "penerbit": "Jurnal Entomologi Indonesia 20(2) (Sumaryati, Sartiami, Santoso)", "tahun": 2023, "url": "https://jurnal.pei-pusat.org/index.php/jei/article/view/721" },
+    { "judul": "Keanekaragaman dan potensi parasitoid sebagai pengendali alami ulat grayak Spodoptera frugiperda (Smith) pada pertanaman jagung lahan kering", "penerbit": "Jurnal Entomologi Indonesia 21(3) (Mursyidin dkk.)", "tahun": 2024, "url": "https://jurnal.pei-pusat.org/index.php/jei/article/view/878" },
+    { "judul": "Pemantauan populasi ulat grayak jagung Spodoptera frugiperda Smith pada pertanaman jagung dan padi menggunakan berbagai jenis perangkap", "penerbit": "Jurnal Entomologi Indonesia 23(1) (Nurkomar dkk.)", "tahun": 2026, "url": "https://jurnal.pei-pusat.org/index.php/jei/article/view/980" },
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "Integrated management of the fall armyworm on maize: a guide for Farmer Field Schools in Africa", "penerbit": "FAO", "tahun": 2018, "url": "https://www.fao.org/3/i8665en/I8665EN.pdf" },
+    { "judul": "Pengenalan Fall Armyworm (Spodoptera frugiperda J.E. Smith) Hama Baru pada Tanaman Jagung di Indonesia", "penerbit": "Balai Penelitian Tanaman Serealia, Kementerian Pertanian", "tahun": 2019 },
+    { "judul": "Spodoptera frugiperda (LAPHFR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/LAPHFR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

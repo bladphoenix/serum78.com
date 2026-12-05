@@ -1,0 +1,59 @@
+{
+  "slug": "embun-tepung-rambutan",
+  "nama": "Embun tepung rambutan",
+  "nama_lain": ["powdery mildew rambutan", "rambutan powdery mildew"],
+  "nama_ilmiah": "Pseudoidium nephelii",
+  "penulis_takson": "(Hadiw. ex U. Braun) U. Braun & R.T.A. Cook, 2012",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Erysiphaceae",
+  "tanaman_inang": ["rambutan"],
+  "bagian_diserang": ["bunga", "buah muda", "tunas muda", "daun muda"],
+  "fase_rentan": "Masa bertunas dan berbunga sampai buah muda; daun tua dan buah tua tidak rentan.",
+  "ringkas": "Penyakit jamur yang melapisi bunga, buah muda, dan tunas rambutan dengan tepung putih; bunga dan buah muda rontok, rambut buah memendek, dan buah cacat. Tanpa pengendalian, serangannya bisa sangat berat.",
+  "gejala": [
+    "Lapisan putih seperti tepung pada bunga, tunas, daun muda, dan buah muda; bunga dan buah muda yang terserang mengering lalu rontok.",
+    "Buah yang terinfeksi sejak awal lambat berkembang, berubah bentuk, sebagian jaringannya mati, dan rambutnya pendek.",
+    "Serangan pada buah yang lebih besar menimbulkan warna cokelat pada kulit sehingga buah tidak laku dijual.",
+    "Daun tua dan buah tua tidak terserang."
+  ],
+  "tanda": "Lapisan tepung putih berupa miselium dan konidia jamur di permukaan jaringan muda.",
+  "bioekologi": "Jamur parasit obligat yang hanya tumbuh pada jaringan hidup. Konidia terbawa angin dan menginfeksi bagian tanaman yang sedang tumbuh aktif, yaitu tunas, bunga, dan buah muda. Di Filipina, penyakit dijumpai sepanjang tahun di persemaian yang agak ternaungi dengan kelembapan udara 71–81%, dan konidia yang matang masih mampu berkecambah tinggi setelah disimpan kering 1–3 hari; buah dari klon manis lebih rentan daripada klon masam (Garcia, 1983). Keparahan dan penyebaran penyakit sangat bergantung pada cuaca saat berbunga. Dalam percobaan lapang di Thailand, keparahan infeksi pada pohon tanpa perlakuan mencapai sekitar 61% (Preecha dkk., 2017).",
+  "faktor_pemicu": [
+    "Masa bertunas dan berbunga yang bertepatan dengan cuaca lembap",
+    "Tajuk rimbun dan ternaungi",
+    "Klon rambutan manis yang lebih rentan",
+    "Bunga dan tunas sakit yang tertinggal di pohon"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pangkas tajuk agar terbuka dan terkena sinar matahari, terutama menjelang masa bertunas dan berbunga.",
+      "Pantau tunas dan malai bunga sejak muncul, dan tangani sejak gejala pertama.",
+      "Kurangi naungan di persemaian bibit rambutan, karena di persemaian yang ternaungi penyakit dapat muncul sepanjang tahun."
+    ],
+    "hayati": [
+      "Ekstrak kasar kunyit (_Curcuma longa_) dan cuka kayu (asap cair) menekan embun tepung rambutan di lapang dalam percobaan di Thailand; ekstrak kunyit juga meningkatkan jumlah buah bermutu baik (Preecha dkk., 2017)."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan malai atau tunas yang sudah tertutup tepung pada awal serangan."
+    ],
+    "kimia": {
+      "catatan": "Semprot fungisida yang terdaftar untuk embun tepung rambutan pada awal pembungaan bila cuaca lembap, lalu ulangi sesuai label. Dalam percobaan lapang, karbendazim dan cuka kayu paling menekan penyakit, disusul tembaga oksiklorida dan ekstrak kunyit; di laboratorium, belerang juga menghambat penuh perkecambahan spora (Preecha dkk., 2017). Gilir kelompok cara kerja (FRAC) agar jamur tidak kebal, dan patuhi masa tunggu sebelum panen.",
+      "bahan_aktif": ["belerang", "karbendazim", "tembaga oksiklorida"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting rambutan"],
+  "sebaran": "Dilaporkan di negara penghasil rambutan di Asia Tenggara, antara lain Filipina dan Thailand; di Indonesia dikenal sebagai penyakit penting saat rambutan berbunga.",
+  "terkait": ["embun-tepung-mangga", "embun-tepung-labu", "embun-tepung-kacang-hijau", "antraknosa-buah"],
+  "halaman_terkait": ["/hortikultura/rambutan/", "/budidaya/pestisida-nabati/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lamanya _Oidium nephelii_ Hadiw. ex U. Braun: nama ini diusulkan oleh Hadiwidjaja, baru disahkan oleh Braun pada 1986, lalu dipindahkan ke marga _Pseudoidium_ pada 2012. Gejala serupa dapat disebabkan jamur lain: di Vietnam, lapisan putih seperti kapur pada rambut dan kulit buah muda yang kemudian menghitam dan rontok ternyata disebabkan _Trichothecium roseum_ (embun tepung semu), yang ditekan oleh fungisida berbahan belerang atau propineb (Đạt dkk., 2025). Untuk memastikan penyebabnya, periksa contoh di bawah mikroskop.",
+  "sumber": [
+    { "judul": "The powdery mildew disease of rambutan and its etiology", "penerbit": "A.S. Garcia — Philippine Phytopathology 19(1–2): 15–16", "tahun": 1983, "url": "https://agris.fao.org/search/en/records/6471bd1b77fd37171a6e0063" },
+    { "judul": "Sustainable control of powdery mildew (Pseudoidium nephelii) of rambutan (Nephelium lappaceum Linn.) using medicinal plant crude extracts", "penerbit": "C. Preecha, V. Visuthipath & P. Sripiak — Acta Horticulturae 1178: 179–184", "tahun": 2017, "url": "https://ishs.org/ishs-article/1178_31/" },
+    { "judul": "Xác định tác nhân gây bệnh giả phấn trắng trên cây chôm chôm tại tỉnh Bến Tre (Identification of the cause of pseudo-powdery mildew disease on rambutan in Ben Tre province)", "penerbit": "Đ.X. Đạt dkk. — Tạp chí Khoa học Đại học Cần Thơ 61(1): 131–141", "tahun": 2025, "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/6403" },
+    { "judul": "Pseudoidium nephelii (Hadiw. ex U. Braun) U. Braun & R.T.A. Cook", "penerbit": "GBIF Backbone Taxonomy (mengacu pada U. Braun & R.T.A. Cook 2012, Taxonomic Manual of the Erysiphales: 613)", "url": "https://www.gbif.org/species/7678228", "catatan": "Nama sah dan penulis takson; basionim Oidium nephelii Hadiw. ex U. Braun, Mycotaxon 25: 267 (1986)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "kacang-tanah",
+  "nama": "Kacang tanah",
+  "nama_latin": "Arachis hypogaea L.",
+  "famili": "Fabaceae",
+  "kelompok": "pangan",
+  "kategori": "Kacang-kacangan",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/kacang-tanah/",
+  "ringkas": "Kacang-kacangan yang polongnya terbentuk di dalam tanah; butuh tanah gembur dan cukup kalsium.",
+  "umur_panen": { "min": 85, "max": 100, "satuan": "hari", "keterangan": "setelah tanam (HST), menurut varietas" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [25, 30],
+    "ph": [5.5, 7.0],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tanah gembur atau lempung berpasir agar ginofor mudah masuk dan polong mudah dicabut",
+    "tanah_cocok": ["regosol", "latosol", "aluvial", "andosol", "mediteran"],
+    "catatan": "Terbaik di dataran rendah (di bawah ±500 m dpl). Tanah liat berat yang keras saat kering menghambat ginofor dan menyulitkan panen. Kalsium di lapisan atas tanah menentukan pengisian polong."
+  },
+  "pola_tanam": [
+    { "id": "baris-40x10", "nama": "Baris 40 × 10 cm (1 biji/lubang)", "tipe": "persegi", "jarak_cm": [40, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "lubang", "default": true, "keterangan": "Anjuran Balitkabi: baris tunggal 35–40 × 10–15 cm, 1 biji/lubang, populasi sekitar 250.000 tanaman/ha" },
+    { "id": "baris-40x15", "nama": "Baris 40 × 15 cm (1 biji/lubang)", "tipe": "persegi", "jarak_cm": [40, 15], "isi_per_lubang": [1, 1], "satuan_tanam": "lubang", "keterangan": "Batas renggang anjuran Balitkabi; 166.667 tanaman/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih (biji kupas)",
+    "kebutuhan_kg_ha": [90, 100],
+    "bobot_1000_butir_g": [350, 500],
+    "daya_tumbuh_min_persen": 85,
+    "keterangan": "Balitkabi: 90–100 kg biji/ha untuk populasi ±250.000 tanaman; bobot 100 biji varietas unggul umumnya ±35–50 g (Takar 1 ±65 g). Biji yang baru dipanen sangat baik untuk benih. Kupas polong menjelang tanam dan pilih biji bernas yang kulit arinya utuh."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Balitkabi (Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar, cetakan 2015): urea 50 kg/ha (atau ZA 100 kg/ha); SP-36 80–100 kg/ha bila P-Bray I < 12 ppm P; KCl 25–38 kg/ha (60% K2O) bila K tersedia < 0,3 me/100 g; dolomit 300–500 kg/ha bila Ca-dd < 1 me/100 g",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [50, 50], "satuan": "kg/ha", "waktu": "Saat tanam atau umur 7–15 hari, dilarik atau ditugal (dapat diganti ZA 100 kg/ha)" },
+      { "pupuk": "sp-36", "dosis": [80, 100], "satuan": "kg/ha", "waktu": "Saat tanam, hanya bila P tanah rendah (P-Bray I < 12 ppm P); bila lebih tinggi tidak perlu" },
+      { "pupuk": "kcl", "dosis": [25, 38], "satuan": "kg/ha", "waktu": "Saat tanam, disebar, bila K tersedia < 0,3 me/100 g tanah" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [0.3, 0.5], "satuan": "t/ha", "syarat": "bila Ca-dd < 1 me/100 g tanah: disebar saat tanam atau dilarik pada fase pembentukan polong; pada tanah masam sangat membantu pembentukan dan pengisian polong" },
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Urea (atau paling lambat umur 15 hari), SP-36 bila P rendah, dan KCl bila K rendah, dilarik 5–7 cm dari barisan lalu ditutup tanah; dolomit dapat disebar bersamaan tanam." },
+      { "waktu": "Fase pembentukan polong", "rincian": "Bila dolomit belum diberikan saat tanam, larikkan di sepanjang barisan sehingga kalsium berada di zona masuknya ginofor." }
+    ],
+    "keterangan": "Seperti kedelai, kacang tanah membentuk bintil akar sehingga kebutuhan urea kecil. Pada tanah ber-pH tinggi (> 7,4) yang sering klorosis, Balitkabi menganjurkan belerang 300–400 kg/ha atau pupuk kandang 2,5–5 t/ha. Jangan menyiang atau mengganggu tanah di sekitar tanaman setelah ginofor masuk ke tanah."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap tetapi tidak tergenang; di lahan sawah musim kemarau, airi lewat saluran secukupnya.",
+    "kritis": "Menurut Balitkabi: pertumbuhan awal (sampai umur 15 hari), awal berbunga (±25 hari), pembentukan dan pengisian polong (±50 hari), dan pemasakan (±75 hari). Kekeringan menyebabkan polong hampa, sedangkan tanah terlalu basah menjelang panen membuat polong busuk dan berkecambah."
+  },
+  "hasil": { "potensi": [3, 4], "satuan": "t/ha", "bentuk": "polong kering" },
+  "opt_utama": {
+    "hama": ["Uret", "Penggulung dan penggerek daun", "Ulat grayak", "Kutu daun"],
+    "penyakit": ["Layu bakteri", "Karat daun", "Bercak daun", "Busuk polong dan jamur Aspergillus (aflatoksin)"]
+  },
+  "varietas": [
+    { "nama": "Talam 1", "keterangan": "Biji 2; potensi 3,2 t polong kering/ha; 90–95 hari; adaptif lahan kering masam, toleran jamur A. flavus, agak tahan layu" },
+    { "nama": "Hypoma 1 dan Hypoma 2", "keterangan": "Biji 2; potensi 3,7 dan 3,5 t/ha; ±90 hari; Hypoma 1 tahan layu, Hypoma 2 toleran kekeringan fase generatif" },
+    { "nama": "Kancil dan Gajah", "keterangan": "Varietas lama yang masih banyak ditanam; Kancil potensi 3,5 t/ha, tahan layu bakteri, toleran klorosis" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar (cetakan kesembilan)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Balitbangtan", "tahun": 2015, "url": "https://kikp-pertanian.id/brmptanpangan/uploaded_files/temporary/DigitalCollection/MmE0MTAwNmYzMjYyMmViYWQxZWQ5MDk4NmQ4YWMwYWIwMzMxMmQ4Mw==.pdf" },
+    { "judul": "Petunjuk teknis budidaya kacang tanah dan deskripsi varietas unggul kacang tanah", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" },
+    { "judul": "Teknologi produksi kacang tanah", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Kementerian Pertanian" }
+  ]
+}

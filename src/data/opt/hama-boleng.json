@@ -1,0 +1,68 @@
+{
+  "slug": "hama-boleng",
+  "nama": "Hama boleng",
+  "nama_lain": ["hama lanas", "kumbang ubi jalar", "sweet potato weevil"],
+  "nama_ilmiah": "Cylas formicarius",
+  "penulis_takson": "(Fabricius, 1798)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Brentidae",
+  "tanaman_inang": ["ubi-jalar"],
+  "inang_lain": "Kerabat ubi jalar dari suku kangkung-kangkungan (Convolvulaceae), terutama _Ipomoea_ liar seperti tapak kambing (_Ipomoea pes-caprae_) di pantai.",
+  "bagian_diserang": ["umbi", "pangkal batang", "batang"],
+  "fase_rentan": "Pembentukan dan pembesaran umbi sampai panen, terutama pada musim kemarau saat tanah guludan retak; serangan berlanjut di penyimpanan.",
+  "ringkas": "Kumbang kecil mirip semut yang larvanya menggerek umbi dan pangkal batang ubi jalar; umbi berlubang, berbau, dan pahit sehingga tak layak makan. Kehilangan hasil dapat mencapai 100%.",
+  "gejala": [
+    "Umbi berlubang-lubang kecil dengan lorong gerekan berisi kotoran dan larva; bagian yang digerek berwarna cokelat kehitaman.",
+    "Umbi yang terserang, bahkan ringan, berbau tidak sedap dan terasa pahit sehingga tidak layak dimakan manusia maupun ternak.",
+    "Pangkal batang membengkak, retak, dan berlubang gerekan; batang mudah patah dan pertumbuhan tanaman merana.",
+    "Lubang kecil pada permukaan umbi, terutama pada umbi yang tersembul atau dekat retakan tanah.",
+    "Kerusakan bertambah selama penyimpanan dan umbi menjadi busuk."
+  ],
+  "tanda": "Kumbang dewasa kecil (kurang dari 1 cm), ramping seperti semut; kepala dan sayap depan biru kehitaman mengilap, sedangkan bagian dada dan kaki merah jingga. Larva putih kekuningan tanpa kaki dengan kepala cokelat, berada di dalam lorong gerekan umbi atau batang.",
+  "bioekologi": "Kumbang betina meletakkan telur satu per satu dalam lubang kecil yang digigitnya pada umbi atau pangkal batang, lalu menutupnya dengan kotoran. Larva menggerek dan berkembang di dalam umbi atau batang, kemudian berkepompong di dalam lorong gerekan; seluruh perkembangan berlangsung di dalam tanaman sehingga sulit dijangkau insektisida. Kumbang aktif terutama malam hari dan lebih sering berjalan daripada terbang; untuk mencapai umbi, kumbang masuk lewat retakan tanah. Hama terbawa ke lahan baru melalui setek dan umbi yang terinfestasi. Populasi tinggi pada musim kemarau dan pada lahan yang ditanami ubi jalar terus-menerus.",
+  "faktor_pemicu": [
+    "Musim kemarau dan tanah guludan retak sehingga umbi terbuka",
+    "Setek berasal dari pertanaman yang terserang",
+    "Ubi jalar ditanam terus-menerus di lahan yang sama atau berdekatan dengan pertanaman lama",
+    "Panen terlambat",
+    "Sisa umbi dan batang terserang dibiarkan di lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek pucuk dari tanaman sehat; bagian pucuk lebih jarang mengandung telur dan larva dibanding pangkal batang.",
+      "Gilir dengan tanaman yang bukan suku kangkung-kangkungan, misalnya padi, jagung, atau kacang-kacangan, dan jauhkan pertanaman baru dari bekas pertanaman lama.",
+      "Lakukan pembumbunan dan tutup retakan tanah pada guludan; airi secukupnya saat kemarau agar tanah tidak retak.",
+      "Panen tepat waktu, karena panen yang ditunda meningkatkan serangan.",
+      "Musnahkan sisa umbi, batang, dan ubi jalar liar setelah panen; sortir dan pisahkan umbi terserang sebelum disimpan."
+    ],
+    "hayati": [
+      "Jamur entomopatogen _Beauveria bassiana_: di Muneng (Probolinggo), aplikasi suspensi konidia ke tanah sebanyak enam kali pada umur 2–12 minggu menekan kerusakan umbi menjadi 6% dan menurunkan kerusakan hingga 48% (Bayu dan Prayogo, 2016).",
+      "Perendaman setek dalam suspensi konidia _B. bassiana_ sebelum tanam juga diuji sebagai perlindungan awal."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap feromon seks untuk memantau dan menangkap kumbang jantan.",
+      "Kumpulkan dan musnahkan umbi dan batang yang terserang.",
+      "Simpan umbi di tempat bersih, terpisah dari umbi yang terserang."
+    ],
+    "kimia": {
+      "catatan": "Insektisida kurang efektif karena larva hidup di dalam umbi dan batang. Bila serangan berat dan cara lain tidak cukup, gunakan insektisida terdaftar untuk hama boleng pada ubi jalar sesuai label, misalnya untuk perlakuan setek atau pangkal tanaman, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Jamur _Beauveria bassiana_"],
+  "status": ["OPT utama ubi jalar"],
+  "sebaran": "Seluruh sentra ubi jalar Indonesia dari dataran rendah sampai dataran tinggi, antara lain Jawa, Sumatra Barat, dan Nusa Tenggara Timur; paling merusak di lahan kering pada musim kemarau.",
+  "terkait": ["kudis-ubi-jalar", "virus-belang-ubi-jalar"],
+  "halaman_terkait": ["/pangan/ubi-jalar/"],
+  "catatan": "Penggolongan famili _Cylas_ berbeda antarpustaka: banyak jurnal Indonesia memasukkannya ke Curculionidae, EPPO ke Apionidae, dan klasifikasi terbaru ke Brentidae.",
+  "sumber": [
+    { "judul": "Pengendalian hama penggerek ubi jalar Cylas formicarius (Fabricius) (Coleoptera: Curculionidae) menggunakan cendawan entomopatogen Beauveria bassiana (M.S.Y.I. Bayu, Y. Prayogo)", "penerbit": "Jurnal Entomologi Indonesia 13(1)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944653" },
+    { "judul": "Tingkat ketahanan klon potensial ubi jalar lokal asal NTT terhadap hama lanas (Cylas formicarius Fab.) (Y.S. Mau, A.S.S. Ndiwa, I.G.B.A. Arsa)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 11(2)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482105" },
+    { "judul": "Cylas formicarius (CYLAFO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CYLAFO" },
+    { "judul": "The Pests of Crops in Indonesia (L.G.E. Kalshoven, direvisi P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

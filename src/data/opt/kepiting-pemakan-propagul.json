@@ -1,0 +1,68 @@
+{
+  "slug": "kepiting-pemakan-propagul",
+  "nama": "Kepiting pemakan propagul",
+  "nama_lain": ["ketam Sesarma", "kepiting Sesarma", "sesarmid crab"],
+  "nama_ilmiah": "Sesarmidae",
+  "penulis_takson": "Dana, 1851",
+  "kategori": "hama",
+  "golongan": "lainnya",
+  "taksonomi": "Decapoda: Sesarmidae",
+  "tanaman_inang": ["mangrove"],
+  "inang_lain": "Merusak propagul dan semai mangrove yang baru ditanam, terutama bakau (_Rhizophora_ spp.); di hutan mangrove alami kepiting ini memakan serasah daun dan buah yang jatuh.",
+  "bagian_diserang": ["propagul", "pucuk semai", "pangkal batang bibit"],
+  "fase_rentan": "Propagul dan bibit yang baru ditanam, baik di persemaian zona pasang surut maupun di lapangan, sampai bibit cukup besar dan batangnya mengeras.",
+  "ringkas": "Kepiting kecil famili Sesarmidae yang memotong pucuk serta mengerat propagul dan bibit mangrove yang baru ditanam; di lokasi yang banyak kepitingnya, kematian bibit dapat tinggi.",
+  "gejala": [
+    "Pucuk semai atau ujung propagul terpotong, terutama di persemaian dan pada tanaman yang baru ditanam.",
+    "Propagul dan pangkal batang bibit muda tampak dikerat atau digerogoti, kadang sampai putus.",
+    "Propagul yang baru ditanam rebah, hilang, atau tinggal sisa dalam waktu singkat setelah tanam.",
+    "Di sekitar titik tanam banyak lubang kepiting dan jejak kepiting di permukaan lumpur."
+  ],
+  "tanda": "Kepiting berukuran kecil sampai sedang dengan karapas hampir persegi, bersembunyi di lubang lumpur atau di antara akar mangrove dan keluar saat air surut. Kepiting ini berbeda dengan kepiting bakau (_Scylla_) yang besar dan ditangkap nelayan.",
+  "bioekologi": "Kepiting famili Sesarmidae (dulu digolongkan ke Grapsidae) adalah penghuni utama lantai hutan mangrove. Dalam keadaan alami, kepiting ini berperan penting memakan dan mengurai serasah daun serta menggemburkan lumpur. Di sebagian lokasi penanaman, kepiting _Sesarma_ dilaporkan menjadi hama utama propagul yang baru ditanam (PROSEA). Di Pamanukan, Jawa Barat, ketam _Sesarma_ sp. memotong pucuk semai di persemaian dan tanaman baru sehingga kematian bibit cukup tinggi (Intari, 1988 dalam Nair & Sumardi, 2000). Di lokasi rehabilitasi pascatsunami di Aceh, _Sesarma_ sp. termasuk hama yang ditemukan bersama teritip dan kelomang (Dewiyanti & Yunita, 2013). Kerusakan paling berat terjadi di lokasi yang banyak lubang kepiting dan pada propagul atau bibit kecil yang baru ditanam.",
+  "faktor_pemicu": [
+    "Populasi kepiting yang tinggi di lokasi tanam (banyak lubang dan gundukan lumpur)",
+    "Penanaman propagul langsung atau bibit yang masih terlalu kecil",
+    "Persemaian di zona pasang surut tanpa pelindung",
+    "Pemeriksaan dan penyulaman yang terlambat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Survei lokasi sebelum tanam dan catat kepadatan lubang kepiting; di lokasi yang banyak kepitingnya, jangan menanam propagul langsung.",
+      "Semai propagul lebih dulu di polybag, lalu tanam bibit yang sudah lebih besar dan berbatang lebih keras.",
+      "Untuk bakau hitam (_Rhizophora mucronata_), bibit dapat dikeringanginkan beberapa hari di tempat teduh sebelum ditanam agar tidak diserang kepiting, seperti dilaporkan di Filipina (PROSEA).",
+      "Siapkan bibit cadangan untuk penyulaman dan periksa lokasi secara rutin saat surut pada bulan-bulan pertama."
+    ],
+    "hayati": [
+      "Biarkan pemangsa alami kepiting, seperti burung air, biawak, dan monyet ekor panjang, tetap hidup di sekitar lokasi; jangan memburu atau meracun pemangsa tersebut."
+    ],
+    "mekanis_fisik": [
+      "Pasang pelindung pangkal sementara di sekeliling propagul atau bibit, misalnya potongan bambu atau pipa, dan lepas setelah bibit cukup kuat; bawa pulang bahan plastiknya agar tidak mencemari pantai.",
+      "Tegakkan kembali dan sulam segera propagul atau bibit yang rusak."
+    ],
+    "kimia": {
+      "catatan": "Jangan memakai insektisida atau racun untuk membasmi kepiting di mangrove. Uji insektisida terhadap _Sesarma_ pernah dilakukan pada 1980-an (Intari, 1988), tetapi racun di perairan pasang surut juga membunuh udang, ikan, kepiting bakau, dan biota lain yang bernilai bagi nelayan. Kepiting juga bagian penting ekosistem mangrove; cukup lindungi bibit sampai kuat.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Burung air pemakan kepiting (mis. kuntul dan bangau)",
+    "Biawak",
+    "Monyet ekor panjang (_Macaca fascicularis_)"
+  ],
+  "status": ["OPT penting penanaman mangrove"],
+  "sebaran": "Seluruh pesisir bermangrove Indonesia; kerusakan bibit tercatat antara lain di Pamanukan (Jawa Barat) dan di lokasi rehabilitasi mangrove di Aceh.",
+  "terkait": ["kumbang-penggerek-propagul", "monyet-ekor-panjang", "teritip", "paku-laut"],
+  "halaman_terkait": ["/kehutanan/mangrove/", "/kehutanan/rehabilitasi-hutan-dan-lahan/"],
+  "catatan": "Banyak jenis yang dulu disebut _Sesarma_ kini dipisah ke marga lain dalam famili Sesarmidae, misalnya _Episesarma_, _Perisesarma_, dan _Parasesarma_, sehingga di lapangan cukup dikenali sebagai kepiting kecil berkarapas persegi di lantai mangrove.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Percobaan efikasi insektisida terhadap ketam Sesarma sp. pada bibit mangrove di Pamanukan, Jawa Barat", "penerbit": "S.E. Intari — Buletin Penelitian Hutan 500: 27–33", "tahun": 1988 },
+    { "judul": "Rhizophora apiculata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_apiculata_(PROSEA)" },
+    { "judul": "Rhizophora mucronata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_mucronata_(PROSEA)" },
+    { "judul": "Identifikasi dan Kelimpahan Hama Penyebab Ketidakberhasilan Rehabilitasi Ekosistem Mangrove", "penerbit": "I. Dewiyanti & Yunita — Ilmu Kelautan: Indonesian Journal of Marine Sciences 18(3), Universitas Diponegoro", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1385958" }
+  ],
+  "diperbarui": "2026-11-19"
+}

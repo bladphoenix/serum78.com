@@ -1,0 +1,56 @@
+{
+  "slug": "kumbang-moncong-hijau",
+  "nama": "Kumbang moncong hijau",
+  "nama_lain": ["kumbang kuning", "gold-dust weevil", "green weevil", "Hypomeces squamosus"],
+  "nama_ilmiah": "Hypomeces pulviger",
+  "penulis_takson": "(Herbst, 1795)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae",
+  "tanaman_inang": ["cendana"],
+  "inang_lain": "Sangat polifag. Inang yang tercatat antara lain jeruk, kapas, bunga matahari, ubi jalar, tembakau, padi, alpukat, tebu, dan jagung (NBAIR). Larvanya memakan akar berbagai jenis tumbuhan (CABI).",
+  "bagian_diserang": ["daun muda", "daun setengah tua"],
+  "fase_rentan": "Daun muda sampai setengah tua; tercatat pada tegakan cendana umur 12 tahun.",
+  "ringkas": "Kumbang moncong bersisik hijau mengilap yang memakan daun cendana muda sampai setengah tua hingga habis. Hama polifag yang tersebar luas di Asia; di Kupang tercatat merusak tegakan cendana.",
+  "gejala": [
+    "Daun cendana muda sampai setengah tua digigit atau dimakan hingga habis.",
+    "Pada daun tampak bekas gigitan dan kotoran kumbang berwarna hitam, sehingga serangan mudah dikenali.",
+    "Bila dibiarkan, populasi kumbang meningkat dan kerusakan daun bertambah."
+  ],
+  "tanda": "Kumbang moncong berwarna dasar hitam yang tertutup rapat sisik hijau atau hijau kebiruan mengilap, sering berlapis serbuk jingga (NBAIR). Bila didekati, kumbang bersembunyi di balik daun atau menjatuhkan diri ke tanah (Sakan dkk., 2022).",
+  "bioekologi": "Kumbang dewasa memakan daun berbagai tanaman, sedangkan larvanya hidup di dalam tanah dan memakan akar (CABI). Spesies ini tersebar di India, Pakistan, Myanmar, Tiongkok, Taiwan, Jepang, Filipina, dan Indonesia (NBAIR). Pada petak cendana umur 12 tahun seluas 3 ha di Hutan Pendidikan dan Pelatihan Sisimeni Sanam, Kabupaten Kupang, kumbang ini termasuk tiga hama yang merusak dalam jangka pendek, bersama kutu putih _Ferrisia virgata_ dan ulat bulu. Dari 185 pohon yang diamati, 133 pohon (72%) terserang keempat hama yang ditemukan (termasuk walang sangit pada biji), tetapi intensitas kerusakannya 41,5% (kategori sedang) (Sakan dkk., 2022).",
+  "faktor_pemicu": [
+    "Populasi yang dibiarkan tanpa pemantauan",
+    "Banyaknya tumbuhan inang lain di sekitar tegakan, karena kumbang ini polifag"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Amati tajuk cendana secara rutin, terutama daun muda, untuk menemukan bekas gigitan dan kotoran hitam.",
+      "Bersihkan semak dan gulma di sekitar persemaian dan tegakan muda yang dapat menjadi tempat hidup kumbang.",
+      "Bila intensitas kerusakan masih sedang, pengendalian belum perlu dilakukan; cukup pantau perkembangan populasinya (Sakan dkk., 2022)."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami serangga di sekitar tegakan dengan tidak menyemprot insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Pada bibit dan pohon muda, kumpulkan kumbang dengan tangan atau goyangkan cabang di atas kain atau terpal, lalu musnahkan; dekati perlahan karena kumbang mudah menjatuhkan diri ke tanah."
+    ],
+    "kimia": {
+      "catatan": "Sumber yang dirujuk tidak memuat anjuran insektisida untuk hama ini pada cendana. Pada serangan berat di persemaian, mintalah saran petugas kehutanan dan pakai insektisida yang terdaftar sesuai dosis pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "sebaran": "Asia Selatan, Asia Timur, dan Asia Tenggara, termasuk Indonesia (NBAIR). Pada cendana tercatat di Hutan Pendidikan dan Pelatihan Sisimeni Sanam, Kabupaten Kupang, NTT (Sakan dkk., 2022).",
+  "terkait": ["kutu-sisik-cendana", "kumbang-biji-meranti"],
+  "halaman_terkait": ["/kehutanan/cendana/"],
+  "catatan": "Sebagian besar pustaka, termasuk Sakan dkk. (2022), NBAIR, dan CABI, memakai nama _Hypomeces squamosus_ (Fabricius, 1792); dalam GBIF nama itu menjadi sinonim _Hypomeces pulviger_ (Herbst, 1795). Nama Indonesia yang baku belum ditemukan; nama kumbang moncong hijau diterjemahkan dari nama Inggrisnya, green weevil (weevil = kumbang moncong), sedangkan Sakan dkk. menyebutnya kumbang kuning. Catatan serangannya pada cendana baru berasal dari satu penelitian di Kupang.",
+  "sumber": [
+    { "judul": "Identifikasi Hama pada Kayu Cendana (Santalum album Linn) di Hutan Pendidikan dan Pelatihan Sisimeni Sanam Kabupaten Kupang", "penerbit": "R. Sakan, W. Seran & A.E. Mau — Jurnal Wana Lestari 4(1): 65–71, Universitas Nusa Cendana", "tahun": 2022, "url": "https://doi.org/10.35508/wanalestari.v6i01.8028" },
+    { "judul": "Hypomeces squamosus (Fabricius, 1792) — factsheet", "penerbit": "ICAR-National Bureau of Agricultural Insect Resources (NBAIR), India", "url": "https://databases.nbair.res.in/weevils_new/factsheet_details.php?id=56" },
+    { "judul": "Hypomeces squamosus (green weevil)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.27783" },
+    { "judul": "Hypomeces pulviger (Herbst, 1795)", "penerbit": "GBIF Backbone Taxonomy", "url": "https://www.gbif.org/species/1243743" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "bayam",
+  "nama": "Bayam",
+  "nama_latin": "Amaranthus tricolor L. (bayam cabut) dan Amaranthus hybridus L. (bayam kakap/petik)",
+  "famili": "Amaranthaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran daun",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/bayam/",
+  "ringkas": "Sayuran daun berumur sangat pendek yang ditabur dalam larikan di bedengan dan dicabut 23–35 hari setelah tanam; bayam kakap dipetik berulang.",
+  "umur_panen": { "min": 23, "max": 35, "satuan": "hari", "keterangan": "setelah tanam/tabur (bayam cabut); bayam kakap dipetik pucuknya berulang" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1400],
+    "ph": [6.0, 7.0],
+    "kelembapan_persen": [40, 60],
+    "penyinaran": "Penuh; kebutuhan cahaya besar",
+    "drainase": "Baik; tidak tahan tergenang, tetapi butuh air cukup",
+    "tanah_cocok": ["aluvial", "latosol", "andosol", "regosol"],
+    "catatan": "Tumbuh di dataran rendah sampai 1.400 m dpl pada tempat terbuka dengan tanah subur dan gembur. Pada pH di atas 7 pucuk memucat (klorosis); di bawah 6 pertumbuhan terganggu karena kekurangan beberapa unsur. Kekurangan air membuat tanaman layu dan terhambat (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-5larikan-20x5", "nama": "Bedengan 100 cm + parit 30 cm, 5 larikan 20 cm, tanaman ±5 cm (bayam cabut)", "tipe": "baris-ganda", "jarak_cm": [20, 5], "lorong_cm": 50, "baris_per_unit": 5, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Benih ditabur dalam lima larikan melintang bedengan berjarak 20 cm; tanaman yang terlalu rapat dijarangkan atau dicabut lebih dulu sampai jarak ±5 cm. Unit bedengan + parit 130 cm, populasi efektif ±769.000 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-100-4baris-25x25", "nama": "Bedengan 100 cm + parit 30 cm, 4 baris 25 × 25 cm (bayam kakap/petik)", "tipe": "baris-ganda", "jarak_cm": [25, 25], "lorong_cm": 55, "baris_per_unit": 4, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Bayam yang dipetik pucuknya berulang memerlukan jarak lebih lebar; ±123.100 tanaman/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "persemaian": "Bayam cabut ditabur langsung dalam larikan; bayam kakap dapat disemai dulu lalu dipindah umur ±2 minggu.",
+    "keterangan": "Benih bayam sangat kecil; campur dengan pasir halus atau abu agar taburan merata, lalu tutup tipis dengan tanah halus atau kompos."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 25 (sayuran daun) — rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "Setengah sebagai pupuk dasar, setengah pada ±10–14 HST (dilarutkan/dikocor atau ditabur di antara larikan)" },
+      { "pupuk": "sp-36", "dosis": [38, 63], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 38, sedang 50, rendah 63 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (K tinggi 75, sedang 100, rendah 125 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea untuk status P dan K sedang (Tabel 25)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [325, 325], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [100, 100], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Matang; dicampur ke bedengan ±1 minggu sebelum tabur" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 6 (bayam menghendaki pH 6–7); takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "±1 minggu sebelum tabur", "rincian": "Pupuk kandang + seluruh SP-36 + seluruh KCl + 1/2 urea diaduk ke bedengan." },
+      { "waktu": "10–14 HST", "rincian": "Sisa urea dilarutkan lalu dikocorkan di antara larikan; jangan mengenai daun berlebihan." }
+    ],
+    "keterangan": "Umur bayam cabut hanya 3–5 minggu, jadi pupuk susulan cukup sekali. Contoh status sedang per ha: urea 200 + SP-36 50 + KCl 100 kg, atau NPK 15-10-12 325 + urea 100 kg. Pupuk kandang sapi memperbaiki porositas tanah dan kehidupan jasad renik. Bayam bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Siram 1–2 kali sehari bila tidak hujan; tanah lembap tetapi tidak tergenang.",
+    "kritis": "Sepanjang umur; kekurangan air membuat tanaman layu dan cepat berbunga."
+  },
+  "hasil": { "potensi": [8, 15], "satuan": "t/ha", "bentuk": "tanaman segar", "rata_nasional": { "nilai": 3.65, "satuan": "t/ha", "bentuk": "tanaman segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Ulat daun (Hymenia recurvalis, Spodoptera litura)", "Kutu daun", "Belalang"],
+    "penyakit": ["Karat putih (Albugo)", "Bercak daun", "Rebah kecambah dan busuk pangkal batang"]
+  },
+  "varietas": [
+    { "nama": "Bayam cabut hijau (Amaranthus tricolor)", "keterangan": "Paling umum; dicabut 23–35 hari" },
+    { "nama": "Bayam cabut merah (Amaranthus tricolor)", "keterangan": "Daun ungu kemerahan" },
+    { "nama": "Bayam kakap/petik (Amaranthus hybridus)", "keterangan": "Daun lebar, tanaman tinggi; dipetik pucuknya berulang" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab bayam dan Tabel 25)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas bayam 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

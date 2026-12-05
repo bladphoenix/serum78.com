@@ -1,0 +1,60 @@
+{
+  "slug": "inger-inger",
+  "nama": "Inger-inger",
+  "nama_lain": ["rayap batang jati", "teak termite"],
+  "nama_ilmiah": "Neotermes tectonae",
+  "penulis_takson": "(Dammerman, 1916)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Blattodea (Isoptera): Kalotermitidae",
+  "tanaman_inang": ["jati"],
+  "inang_lain": "Hanya dikenal pada jati dan dianggap hama khas jati di Indonesia; kerabatnya (_Neotermes_ spp.) menimbulkan kerusakan serupa pada mahoni di Fiji (Nair & Sumardi, 2000).",
+  "bagian_diserang": ["batang", "cabang", "kayu teras"],
+  "fase_rentan": "Pohon jati berumur lebih dari 3 tahun; gejala luarnya baru terlihat 3–5 tahun setelah serangan dimulai.",
+  "ringkas": "Rayap yang bersarang di dalam batang dan cabang jati hidup; kayu menjadi berongga dan batang menggembung sehingga kayu pertukangan turun menjadi kayu bakar. Masalah khas jati di Jawa Tengah dan Jawa Timur.",
+  "gejala": [
+    "Batang atau cabang menggembung (berbenjol) di satu atau beberapa tempat; gejala luar ini baru tampak 3–5 tahun setelah serangan dimulai.",
+    "Di dalam bagian yang menggembung terdapat rongga dan lorong-lorong tempat koloni rayap hidup.",
+    "Kayu dari batang yang terserang berlubang dan cacat sehingga turun kelas dari kayu pertukangan menjadi kayu bakar.",
+    "Pohon umumnya tidak mati dan tajuknya tampak normal, sehingga serangan sering baru diketahui saat pohon ditebang."
+  ],
+  "tanda": "Koloni rayap berwarna pucat dengan prajurit berkepala besar kecokelatan di dalam rongga batang atau cabang. Seluruh koloni hidup di dalam kayu dan tidak membuat lorong tanah di permukaan batang.",
+  "bioekologi": "Inger-inger termasuk rayap kayu (famili Kalotermitidae) yang seluruh koloninya hidup di dalam kayu pohon jati yang masih hidup. Rayap memakan bagian dalam batang dan cabang sampai berongga. Pohon yang diserang biasanya berumur lebih dari 3 tahun, tetapi pembengkakan baru tampak 3–5 tahun kemudian. Di beberapa kesatuan pemangkuan hutan (KPH) di Jawa Tengah, 10–72% pohon terserang dan kerugian produksi, berupa kayu pertukangan yang turun menjadi kayu bakar, diperkirakan 9–21% (Subyanto, 1992; Subyanto dkk., 1992 dalam Nair & Sumardi, 2000). Serangan terpusat di petak-petak endemik, terutama di Jawa Tengah. Bertahannya koloni di dalam batang jati yang sudah diteres atau ditebang pernah diteliti khusus (Kalshoven, 1953 dalam Nair, 2000); karena itu batang terserang perlu segera dikeluarkan dan diolah.",
+  "faktor_pemicu": [
+    "Petak endemik inger-inger yang tidak dijarangkan secara sanitasi",
+    "Pohon terserang dibiarkan tumbuh sampai akhir daur",
+    "Bibit dari asal-usul (provenans) yang peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih atau bibit dari asal-usul (provenans) dan klon yang terbukti tahan; banyak provenans jati menunjukkan ketahanan tinggi terhadap rayap ini (PROSEA).",
+      "Di petak endemik, periksa batang dan cabang saat inventarisasi atau sebelum penjarangan untuk menemukan bagian yang menggembung.",
+      "Jadikan penjarangan sebagai tindakan sanitasi dengan menebang lebih dahulu pohon yang menggembung atau berongga; ini satu-satunya cara praktis yang terbukti menekan serangan (Nair & Sumardi, 2000).",
+      "Segera keluarkan dan olah batang terserang dari petak agar koloni di dalamnya tidak bertahan dan berkembang."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Potong dan musnahkan cabang yang terserang beserta koloni di dalamnya.",
+      "Tandai pohon yang menggembung pada saat inventarisasi agar diprioritaskan dalam penjarangan berikutnya."
+    ],
+    "kimia": {
+      "catatan": "Fumigasi rongga batang pernah dicoba pada 1970-an (Intari & Amir, 1975), tetapi fumigan sangat beracun, hanya boleh ditangani petugas terlatih, dan tidak praktis untuk tegakan. Penjarangan sanitasi tetap menjadi cara utama. Insektisida hanya dipakai atas anjuran petugas, dengan produk yang terdaftar untuk sasaran ini dan sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama jati di Jawa"],
+  "sebaran": "Jawa, terutama Jawa Tengah dan Jawa Timur, antara lain di KPH Kebonharjo dan KPH Mantingan; terpusat di petak-petak endemik.",
+  "terkait": ["rayap-coptotermes", "rayap-macrotermes", "ulat-jati", "oleng-oleng", "penggerek-batang-jati"],
+  "halaman_terkait": ["/kehutanan/jati/", "/kehutanan/pemeliharaan-tegakan/"],
+  "catatan": "Benjolan pada batang jati juga dapat disebabkan luka atau kanker batang. Untuk memastikan inger-inger, periksa ada tidaknya rongga berisi rayap di dalam benjolan, misalnya pada pohon yang ditebang saat penjarangan.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pest Outbreaks in Tropical Forest Plantations: Is There a Greater Risk for Exotic Tree Species? (K.S.S. Nair)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2001, "url": "https://doi.org/10.17528/cifor/000984" },
+    { "judul": "Pengaruh serangan inger-inger (Neotermes tectonae Damm) terhadap kualitas kayu jati di KPH Kebonharjo, Jawa Tengah", "penerbit": "S.E. Intari — Buletin Penelitian Hutan 530: 25–35", "tahun": 1990 },
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

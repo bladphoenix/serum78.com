@@ -1,0 +1,21 @@
+{
+  "slug": "bokashi",
+  "nama": "Bokashi",
+  "nama_lain": ["Pupuk bokashi", "Bahan organik terfermentasi", "Bokashi pupuk kandang"],
+  "jenis": "organik",
+  "ringkas": "Pupuk organik hasil fermentasi singkat campuran bahan organik, pupuk kandang, dan dedak dengan mikroorganisme efektif (EM4) atau MOL; siap pakai dalam 1–2 minggu.",
+  "kandungan": { "N": [0.8, 2.8], "P2O5": [0.6, 0.7], "K2O": [0.8, 1.9], "C_organik": [24, 27], "CN": [10, 30] },
+  "bentuk": "Remah, agak kering",
+  "warna": "Cokelat sampai cokelat kehitaman",
+  "reaksi_tanah": "pH bokashi umumnya 6,3–7,3",
+  "standar": "Belum ada SNI khusus; produk yang diedarkan mengikuti Kepmentan 261/KPTS/SR.310/M/4/2019 (pupuk organik padat)",
+  "kegunaan": "Menambah bahan organik dan mikroba bermanfaat, memperbaiki struktur tanah, dan menyediakan hara lebih cepat daripada kompos biasa karena bahan sudah terfermentasi.",
+  "cara_aplikasi": "Sebar dan campurkan ke tanah atau bedengan beberapa hari sebelum tanam, atau sebagai pupuk susulan di sekitar tanaman lalu ditutup tanah. Dosis setara pupuk organik lain: padi 2–5 t/ha (0,2–0,5 kg/m²), sayuran sekitar 20 t/ha (±2 kg/m²).",
+  "perhatian": "Jaga suhu fermentasi di bawah ±50 °C; suhu lebih tinggi mematikan mikroba dan menurunkan mutu. Bokashi yang berbau busuk menandakan terlalu basah. Simpan di tempat kering dan teduh.",
+  "halaman": "/pupuk/bokashi/",
+  "sumber": [
+    { "judul": "Membuat Kompos dengan Aktivator EM4 (takaran 1 ton bokashi)", "penerbit": "Dinas Lingkungan Hidup dan Kehutanan Provinsi Banten", "tahun": 2020, "url": "https://dlhk.bantenprov.go.id/storage/dlhk/upload/article/2020/Membuat_Kompos_Dengan_Aktivator_Em4.pdf" },
+    { "judul": "Analisis Kandungan Pupuk Bokashi dari Limbah Ampas Teh dan Kotoran Sapi (7 dan 14 hari: N 2,19–2,76%, P₂O₅ 0,58–0,68%, K₂O 0,77–0,97%, C-organik 24–27%, C/N 10–11, pH 6,26–7,32)", "penerbit": "Jurnal Saintis, Universitas Bosowa", "tahun": 2021, "url": "https://journal.ft.unibos.ac.id/index.php/saintis/article/download/98/31" },
+    { "judul": "Pembuatan Bokashi dari Berbagai Limbah Kotoran Ternak di Desa Bujel, Kecamatan Mojoroto, Kota Kediri (kadar air 40%, ditutup karung goni)", "penerbit": "Prosiding National Conference of Applied Animal Science, Politeknik Negeri Jember", "tahun": 2022, "url": "https://proceedings.polije.ac.id/index.php/animal-science/article/download/355/341" }
+  ]
+}

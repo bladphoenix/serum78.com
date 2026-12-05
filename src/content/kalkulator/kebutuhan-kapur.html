@@ -1,0 +1,73 @@
+<!--meta
+{
+  "title": "Kalkulator Kebutuhan Kapur: Dosis Dolomit atau Kaptan dari Al-dd",
+  "summary": "Hitung kebutuhan kapur (t/ha, kg per luas lahan, dan g/m²) dari Al dapat ditukar hasil uji tanah dengan metode Kamprath, untuk kaptan, dolomit, kapur mati, atau kapur tohor.",
+  "group": "Pupuk & Tanah",
+  "order": 2,
+  "tags": ["kebutuhan kapur", "dosis dolomit", "kaptan", "Al-dd", "tanah masam", "pengapuran", "kapur pertanian"],
+  "updated": "2026-11-19",
+  "related": ["/tanah/ph-tanah-dan-pengapuran/", "/pupuk/dolomit/", "/pupuk/kapur-pertanian/", "/tanah/lahan-kering-masam/", "/tanah/membaca-hasil-uji-tanah/"],
+  "sources": [
+    { "title": "Exchangeable aluminum as a criterion for liming leached mineral soils (Kamprath, E.J.)", "publisher": "Soil Science Society of America Proceedings 34: 252–254", "year": 1970 },
+    { "title": "Liming Materials and Management", "publisher": "University of Delaware Cooperative Extension", "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/liming-materials-and-management/", "note": "Nilai setara CaCO₃ bahan murni: CaCO₃ 100, CaMg(CO₃)₂ 109, Ca(OH)₂ 136, CaO 179" },
+    { "title": "Materi kuliah Pengapuran", "publisher": "Fakultas Pertanian Universitas Riau", "url": "https://mip.faperta.unri.ac.id/berkas/bahanajar/81115-KULIAH---PENGAPURAN.pdf", "note": "Kapur setara 1 dan 1,5 × Al-dd (Kamprath 1970)" },
+    { "title": "16A1 Calculated lime rate – from exchangeable Al3+", "publisher": "Definisi metode kimia tanah Australasia (repositori ANZSoilData)", "url": "https://raw.githack.com/ANZSoilData/def-au-scma/master/html/16-lime-requirement/16A.html", "note": "Takaran kapur setara 1,5 × Al dapat ditukar menetralkan sebagian besar Al yang meracuni (Mendez & Kamprath 1978); 1 cmol(+)/kg Al setara ±500 kg CaCO₃/ha per lapisan 10 cm pada BD 1,0 g/cm³; faktor lain kadang diperlukan (Cochrane dkk. 1980)" }
+  ]
+}
+-->
+<p>Tanah masam yang kaya aluminium (Al) meracuni akar dan menghambat serapan fosfor. Pengapuran menetralkan Al dapat ditukar (Al-dd) sehingga akar tumbuh baik. Kalkulator ini menghitung dosis kapur dari nilai Al-dd hasil uji tanah dengan metode Kamprath, lalu menyesuaikannya dengan jenis kapur yang Anda pakai.</p>
+
+<div data-widget="kalkulator" data-kalkulator="kebutuhan-kapur">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Isi <strong>Al-dd</strong> dari hasil laboratorium (satuan cmol(+)/kg, sama dengan me/100 g).</li>
+  <li>Pilih faktor pengali. Faktor 1,5 adalah anjuran Kamprath yang umum dipakai dan menetralkan sebagian besar Al yang meracuni; faktor 1 setara tepat dengan Al-dd. Faktor lain dapat diisi sendiri bila dianjurkan laboratorium atau penyuluh setempat.</li>
+  <li>Isi kedalaman lapisan olah dan berat isi (BD) tanah. Bila tidak ada data BD, nilai 1,0 g/cm³ dengan kedalaman 20 cm setara 2.000 ton tanah per hektare.</li>
+  <li>Pilih jenis kapur. Nilai setara CaCO<sub>3</sub> terisi otomatis; ganti dengan angka di label produk bila ada.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Kebutuhan kapur (me/100 g) = faktor × Al-dd
+Bobot tanah (t/ha)         = kedalaman (cm) × BD (g/cm³) × 100
+CaCO₃ (t/ha)               = kebutuhan (me/100 g) × 0,0005 × bobot tanah (t/ha)
+                             (1 me CaCO₃/100 g = 50 mg/100 g = 0,05% bobot tanah)
+Kapur yang dipakai (t/ha)  = CaCO₃ (t/ha) × 100 ÷ nilai setara CaCO₃ bahan (%)
+Per m² (g)                 = t/ha × 100</div>
+<p>Pada kedalaman 20 cm dan BD 1,0 g/cm³, rumus ini sama dengan aturan praktis: <strong>kapur (t CaCO<sub>3</sub>/ha) = faktor × Al-dd</strong>.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: Al-dd 2 cmol(+)/kg, faktor 1,5, kedalaman 20 cm, BD 1,0 g/cm³, kaptan (kalsit murni, setara CaCO<sub>3</sub> 100%), lahan 1 ha.</p>
+<div class="formula">Kebutuhan  = 1,5 × 2 = 3 me/100 g
+Bobot tanah = 20 × 1,0 × 100 = 2.000 t/ha
+CaCO₃      = 3 × 0,0005 × 2.000 = 3 t/ha
+Kaptan     = 3 t/ha = 3.000 kg untuk 1 ha = 60 karung 50 kg = 300 g/m²</div>
+<table>
+  <caption>Kebutuhan berbagai jenis kapur untuk contoh di atas (bahan murni)</caption>
+  <thead><tr><th scope="col">Jenis kapur</th><th scope="col" class="num">Setara CaCO<sub>3</sub></th><th scope="col" class="num">t/ha</th><th scope="col" class="num">g/m²</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kaptan / kalsit (CaCO<sub>3</sub>)</th><td class="num">100%</td><td class="num">3</td><td class="num">300</td></tr>
+    <tr><th scope="row">Dolomit (CaMg(CO<sub>3</sub>)<sub>2</sub>)</th><td class="num">109%</td><td class="num">2,75</td><td class="num">275</td></tr>
+    <tr><th scope="row">Kapur mati (Ca(OH)<sub>2</sub>)</th><td class="num">136%</td><td class="num">2,21</td><td class="num">221</td></tr>
+    <tr><th scope="row">Kapur tohor (CaO)</th><td class="num">179%</td><td class="num">1,68</td><td class="num">168</td></tr>
+  </tbody>
+</table>
+<p>Produk di pasaran jarang murni. Untuk produk yang hanya mencantumkan kadar CaO dan MgO, kalkulator menghitung nilai setaranya dengan rumus CaO × 1,785 + MgO × 2,484 (perbandingan bobot molekul CaCO<sub>3</sub> terhadap CaO dan MgO).</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Bila hasil lebih dari 4 t/ha, kalkulator memberi peringatan. Dosis setinggi itu sebaiknya diberikan bertahap dan dicampur merata dengan tanah lapisan olah.</li>
+  <li>Sebagai anjuran umum, taburkan kapur sekitar 1–2 minggu sebelum tanam (sebagian panduan menganjurkan 2–4 minggu) lalu campur dengan tanah. Butiran yang lebih halus bereaksi lebih cepat; kalkulator belum memperhitungkan kehalusan.</li>
+  <li>Kapur tohor dan kapur mati bersifat kaustik. Gunakan sarung tangan, masker, dan kacamata saat menabur.</li>
+  <li>Metode Al-dd cocok untuk tanah mineral masam. Untuk tanah gambut atau tanah yang Al-dd-nya rendah tetapi pH-nya masam, ikuti rekomendasi laboratorium.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/tanah/ph-tanah-dan-pengapuran/">pH tanah dan pengapuran</a></li>
+  <li><a class="chip" href="/pupuk/dolomit/">Dolomit</a></li>
+  <li><a class="chip" href="/pupuk/kapur-pertanian/">Kapur pertanian</a></li>
+  <li><a class="chip" href="/tanah/membaca-hasil-uji-tanah/">Membaca hasil uji tanah</a></li>
+</ul>

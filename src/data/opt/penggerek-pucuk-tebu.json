@@ -1,0 +1,72 @@
+{
+  "slug": "penggerek-pucuk-tebu",
+  "nama": "Penggerek pucuk tebu",
+  "nama_lain": ["penggerek pucuk", "white top borer", "top shoot borer"],
+  "nama_ilmiah": "Scirpophaga excerptalis",
+  "penulis_takson": "(Walker, 1863)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["tebu"],
+  "bagian_diserang": ["pucuk", "daun muda", "titik tumbuh", "ruas muda batang"],
+  "fase_rentan": "Tanaman muda sampai mulai beruas; pelepasan parasitoid telur dianjurkan sejak tebu berumur 2–4 bulan.",
+  "ringkas": "Ulat menggerek ibu tulang daun menuju titik tumbuh tebu: daun berderet lubang, pucuk mati (mati puser), dan pertumbuhan terhambat; produktivitas tebu dapat turun hingga 34%.",
+  "gejala": [
+    "Deretan lubang melintang berwarna cokelat pada helai daun yang membuka, akibat ulat menggerek gulungan daun muda.",
+    "Lorong gerek memanjang pada ibu tulang daun.",
+    "Daun muda yang masih menggulung kering dan mati (mati puser) karena titik tumbuh rusak.",
+    "Bila batang dibelah membujur, tampak lorong gerek dari titik tumbuh ke bawah yang mendekati permukaan batang, bahkan kadang menembusnya.",
+    "Pertumbuhan terhambat; hasil tebu dan hablur gula turun, dengan penurunan produktivitas hingga 34%."
+  ],
+  "tanda": "Kelompok telur di permukaan bawah daun tertutup rambut cokelat kekuningan. Ngengat berwarna putih mengilap pada sayap dan dadanya; ujung perut betina berjambul merah. Ulat berwarna putih keabuan sampai kuning kecokelatan, panjang 2–4 cm, hidup di dalam pucuk dan ruas muda.",
+  "bioekologi": "Telur lonjong putih kekuningan berukuran 1–1,5 mm tersusun seperti sisik ikan dalam 2–3 lapis, diletakkan berkelompok (6–80 butir per kelompok) di permukaan bawah daun dan ditutup rambut cokelat kekuningan; stadium telur 8–9 hari. Ulat instar 1–2 berwarna putih keabuan, instar 3–4 kuning kecokelatan, dan menjadi kuning keputihan menjelang berkepompong; stadium ulat sekitar 35 hari. Kepompong berada di dalam ruas muda selama 8–12 hari; ngengat keluar melalui lubang yang sudah dibuat ulat instar akhir dan ditutup selaput putih tipis. Siklus hidup berlangsung 48–58 hari pada betina dan 50–56 hari pada jantan, sehingga dalam satu musim tanam dapat terjadi beberapa generasi.",
+  "faktor_pemicu": [
+    "Selisih waktu tanam antarblok yang berdekatan lebih dari satu bulan sehingga ngengat berpindah dari tebu tua ke tebu muda",
+    "Sisa tanaman tebu yang terserang dibiarkan di lahan",
+    "Varietas yang rentan",
+    "Kurangnya unsur silika; pupuk silika, termasuk kompos jerami padi, meningkatkan ketahanan tebu terhadap penggerek pucuk"
+  ],
+  "ambang": {
+    "teks": "Insektisida hanya diaplikasikan bila tingkat serangan penggerek mencapai 5% dan memenuhi prinsip 5T: tepat jenis, tepat dosis, tepat waktu, tepat cara, dan tepat sasaran.",
+    "sumber": "Direktorat Pelindungan Perkebunan, Buku Saku Pengelolaan OPT Tanaman Tebu (Pertanian Press, 2025)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas yang toleran terhadap penggerek, misalnya PS 851, PSJT 941, dan PS 881.",
+      "Atur masa tanam antarblok yang berdekatan agar selisihnya tidak lebih dari satu bulan (sistem blok).",
+      "Musnahkan (eradikasi) sisa-sisa tanaman tebu dari lahan yang terserang.",
+      "Gunakan bibit sehat dan berikan pupuk silika atau kompos jerami padi untuk meningkatkan ketahanan tanaman."
+    ],
+    "hayati": [
+      "Lepaskan parasitoid telur _Trichogramma japonicum_ dan _T. chilonis_ sebanyak 20 pias per hektare, mulai tebu berumur 2–4 bulan, setiap minggu hingga 12 kali pemasangan.",
+      "Lepaskan lalat Jatiroto (_Diatraeophaga striatalis_) sebanyak 15–30 pasang per hektare pada tebu berumur 4–6 bulan, terutama untuk menekan penggerek batang yang sering menyerang bersama penggerek pucuk.",
+      "Lestarikan musuh alami dengan tidak menyemprot insektisida secara rutin."
+    ],
+    "mekanis_fisik": [
+      "Rogesan: potong pucuk tebu yang bergejala seawal mungkin dengan mengerat pucuk beberapa kali memakai pisau sampai posisi ulat ditemukan, agar ulat tidak sampai ke titik tumbuh.",
+      "Pasang perangkap feromon untuk menangkap ngengat.",
+      "Kumpulkan dan musnahkan kelompok telur yang ditemukan di permukaan bawah daun."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila tingkat serangan mencapai 5% (lihat ambang) dan memenuhi prinsip 5T. Pakai insektisida yang terdaftar untuk penggerek tebu, ikuti dosis dan cara aplikasi pada label, rotasi golongan cara kerja, dan atur waktunya agar tidak mematikan _Trichogramma_ yang dilepas.",
+      "bahan_aktif": ["klorantraniliprol", "fipronil", "kartap hidroklorida"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Parasitoid telur _Trichogramma japonicum_",
+    "Parasitoid telur _Trichogramma chilonis_"
+  ],
+  "status": ["OPT utama tebu"],
+  "sebaran": "Tersebar di pertanaman tebu Indonesia; penelitian tercatat antara lain di Kebun Percobaan Muktiharjo, Pati (Jawa Tengah), dan di Pusat Penelitian Perkebunan Gula Indonesia, Pasuruan (Jawa Timur).",
+  "terkait": ["penggerek-batang-tebu", "penggerek-batang-padi-kuning", "kutu-bulu-putih", "luka-api", "penyakit-pembuluh-tebu"],
+  "halaman_terkait": ["/perkebunan/tebu/"],
+  "catatan": "Sistem tanam juga memengaruhi serangan penggerek pucuk: pada percobaan di Pati, pola juring ganda lebar dianjurkan karena menaikkan populasi tanaman tanpa mengurangi intensitas cahaya.",
+  "sumber": [
+    { "judul": "Buku Saku Pengelolaan OPT Tanaman Tebu", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Novianto dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/193" },
+    { "judul": "Silica Fertilizer (Si) Enhances Sugarcane Resistance to The Sugarcane Top Borer Scirpophaga excerptalis Walker", "penerbit": "AGRIVITA Journal of Agricultural Science 43(1) (B.T. Rahardjo, E.M. Achadian, A.F. Taufiqurrahman, M.R. Hidayat)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1999414" },
+    { "judul": "Shoot Borers Scirpophaga excerptalis Walker Attack on Sugarcane at Three Planting Systems", "penerbit": "Jurnal Penelitian Tanaman Industri 21(4) (A.M. Amir, E. Karmawati)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454227" },
+    { "judul": "Scirpophaga excerptalis (white top borer)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.49051" }
+  ],
+  "diperbarui": "2026-11-19"
+}

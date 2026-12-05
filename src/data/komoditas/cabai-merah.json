@@ -1,0 +1,90 @@
+{
+  "slug": "cabai-merah",
+  "nama": "Cabai merah",
+  "nama_latin": "Capsicum annuum L.",
+  "famili": "Solanaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran buah",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/cabai-merah/",
+  "ringkas": "Cabai besar dan cabai keriting yang ditanam dari bibit semaian di bedengan bermulsa plastik, dipanen berulang mulai sekitar 2,5–3 bulan setelah tanam.",
+  "umur_panen": { "min": 75, "max": 90, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai panen pertama; panen berulang 2–3 bulan, di dataran tinggi lebih lambat" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1400],
+    "suhu_c": [24, 28],
+    "ph": [5.5, 6.8],
+    "penyinaran": "Penuh sepanjang hari",
+    "drainase": "Baik; tidak tahan genangan — akar busuk, bunga dan buah rontok",
+    "tanah_cocok": ["andosol", "latosol", "regosol", "aluvial"],
+    "catatan": "Kisaran umum: cabai tumbuh dari dataran rendah sampai dataran tinggi; suhu yang disebut di sini adalah kisaran optimum, tanaman masih tumbuh pada suhu lebih rendah atau lebih tinggi dengan pembungaan terganggu. Musim hujan meningkatkan risiko antraknosa dan busuk Phytophthora. Bila pH di bawah 5,5 perlu pengapuran."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-110-2baris-60x60", "nama": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 60 cm (zigzag)", "tipe": "baris-ganda", "jarak_cm": [60, 60], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Dua baris per bedengan berjarak 60 cm, lubang mulsa 60 cm dalam baris disusun zigzag. Unit bedengan + parit 160 cm sehingga populasi efektif ±20.800 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-110-2baris-60x50", "nama": "Bedengan 110 cm + parit 50 cm, 2 baris 60 × 50 cm", "tipe": "baris-ganda", "jarak_cm": [60, 50], "lorong_cm": 100, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Lebih rapat untuk cabai keriting bertajuk kecil atau musim kemarau; 25.000 tanaman/ha." },
+    { "id": "rata-70x60", "nama": "Tanpa parit 70 × 60 cm (tumpang gilir di bedengan bawang merah, lahan kering)", "tipe": "persegi", "jarak_cm": [70, 60], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Dihitung langsung tanpa parit: ±23.800 tanaman/ha; pada tumpang gilir, populasi nyata mengikuti lebar bedengan bawang." }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [0.15, 0.3],
+    "sulam_persen": 10,
+    "persemaian": "Semai di baki semai atau bedeng beratap dengan media tanah halus + pupuk kandang/kompos matang; bibit dipindah setelah berdaun 4–5 helai (±4–5 minggu setelah semai). Persemaian sebaiknya ditutup kain kasa untuk mencegah kutu kebul dan thrips pembawa virus.",
+    "keterangan": "Benih dari buah tanaman hibrida F1 tidak dianjurkan ditanam ulang karena keturunannya tidak seragam. Siapkan cadangan bibit ±10% untuk sulaman."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan 2021 (Balai Penelitian Tanah), Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Lampiran 35–68 (cabai merah, tanah non-Andisol) — rentang = status hara tinggi s.d. rendah; sesuaikan dengan uji tanah dan anjuran penyuluh",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [150, 150], "satuan": "kg/ha", "waktu": "1/2 sebagai pupuk dasar, 1/2 pada 3–4 minggu setelah tanam" },
+      { "pupuk": "urea", "dosis": [150, 150], "satuan": "kg/ha", "waktu": "Dibagi 4 kali: pupuk dasar, 3–4 minggu, awal berbunga, dan saat panen berjalan" },
+      { "pupuk": "sp-36", "dosis": [150, 185], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar di bedengan sebelum mulsa dipasang (P tinggi 150, sedang 165, rendah 185 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [150, 225], "satuan": "kg/ha", "waktu": "Setengah pupuk dasar, setengah saat awal berbunga (K tinggi 150, sedang 185, rendah 225 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + ZA (Kementan 2021, non-Andisol; NPK 350, 400, atau 450 kg untuk status P tinggi, sedang, atau rendah)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [350, 450], "satuan": "kg/ha" },
+        { "pupuk": "za", "dosis": [150, 150], "satuan": "kg/ha" }
+      ] },
+      { "nama": "Tanah Andisol/dataran tinggi (Kementan 2021, Lampiran 1–34)", "anorganik": [
+        { "pupuk": "za", "dosis": [150, 150], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [130, 130], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [130, 165], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [150, 185], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [15, 20], "satuan": "t/ha", "waktu": "Matang; dicampur ke bedengan 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; sebar dan aduk 2–4 minggu sebelum tanam, takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Dolomit bila tanah masam, diaduk ke lapisan olah." },
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + 1/2 KCl + 1/2 ZA + 1/4 urea dicampur ke bedengan, siram, lalu pasang mulsa plastik hitam perak." },
+      { "waktu": "3–4 minggu setelah tanam", "rincian": "1/2 ZA + 1/4 urea di lubang tugal 7–10 cm dari batang atau dikocor." },
+      { "waktu": "Awal berbunga (±6–8 minggu)", "rincian": "1/4 urea + sisa KCl." },
+      { "waktu": "Selama panen", "rincian": "Sisa urea agar pembungaan baru tetap berjalan." }
+    ],
+    "keterangan": "Status P dan K diukur dengan uji tanah atau PUTK. Contoh status sedang di tanah non-Andisol: ZA 150 + urea 150 + SP-36 165 + KCl 185 kg/ha, atau NPK 15-10-12 400 + ZA 150 kg/ha. Jadwal pembagian adalah anjuran umum. Cabai merah termasuk komoditas hortikultura sasaran pupuk bersubsidi bersama bawang merah dan bawang putih (Permentan 15/2025 Pasal 3 ayat 3; pasal ini tidak diubah Permentan 3/2026). Kementan menyarankan porsi pupuk bersubsidi hortikultura 75% dari dosis rekomendasi, sisanya nonsubsidi."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata; leb parit atau siram 2–4 hari sekali saat kemarau, irigasi tetes lebih hemat.",
+    "kritis": "Pembungaan dan pembentukan buah; kekeringan maupun genangan membuat bunga dan buah muda rontok."
+  },
+  "hasil": { "potensi": [10, 20], "satuan": "t/ha", "bentuk": "buah segar", "rata_nasional": { "nilai": 10.71, "satuan": "t/ha", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, cabai besar (keriting + TW), Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Thrips", "Kutu kebul (Bemisia tabaci)", "Tungau kuning", "Kutu daun", "Lalat buah (Bactrocera spp.)", "Ulat buah dan ulat grayak"],
+    "penyakit": ["Antraknosa atau patek (Colletotrichum spp.)", "Penyakit kuning keriting (begomovirus)", "Busuk Phytophthora", "Layu bakteri", "Layu fusarium", "Bercak daun Cercospora"]
+  },
+  "varietas": [
+    { "nama": "Cabai besar", "keterangan": "Buah besar, panjang, permukaan licin; tersedia varietas unggul nasional (BRMP Sayuran, dulu Balitsa) dan banyak hibrida swasta" },
+    { "nama": "Cabai keriting", "keterangan": "Buah ramping berkerut, lebih pedas; tersedia varietas unggul nasional dan banyak hibrida swasta" },
+    { "nama": "Hibrida F1", "keterangan": "Seragam dan berproduksi tinggi; pilih yang tahan virus kuning dan antraknosa" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura (per Kabupaten), Lampiran 1–68 (cabai merah, tanah Andisol dan non-Andisol)", "penerbit": "Balai Penelitian Tanah, Badan Litbang Pertanian, Kementerian Pertanian (Husnain, Widowati dkk.)", "tahun": 2021, "url": "https://kikp-pertanian.id/polbangtanmalang/uploaded_files/temporary/DigitalCollection/YTliMDRiMmE4NGM3NDY0ZjY1YWMxOGJmYjUxNjg5Yjg1MzYwNDYwNw==.pdf" },
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (BAB VI: anjuran porsi pupuk bersubsidi 75%)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (produktivitas cabai besar 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Budi Daya Cabai di Dataran Tinggi: Standar Operasional Prosedur (SOP)", "penerbit": "Pertanian Press, Kementerian Pertanian (Rahmawati dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/55" },
+    { "judul": "Budidaya Tanaman Cabai Merah (Panduan Teknis PTT Cabai Merah)", "penerbit": "Balai Penelitian Tanaman Sayuran (Sumarni dan Muharam)", "tahun": 2005 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" }
+  ]
+}

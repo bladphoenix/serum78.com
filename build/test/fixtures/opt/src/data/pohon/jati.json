@@ -1,0 +1,10 @@
+{
+  "slug": "jati",
+  "nama": "Jati",
+  "nama_latin": "Tectona grandis L.f.",
+  "halaman": "/kehutanan/jati/",
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true }
+  ],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "padi-gogo",
+  "nama": "Padi gogo",
+  "nama_latin": "Oryza sativa L.",
+  "kelompok": "pangan",
+  "kategori": "Serealia",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/padi-gogo/",
+  "pola_tanam": [
+    { "id": "tugal-30x20", "nama": "Tugal 30 × 20 cm", "tipe": "persegi", "jarak_cm": [30, 20], "isi_per_lubang": [3, 5], "satuan_tanam": "lubang", "default": true }
+  ],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }]
+}

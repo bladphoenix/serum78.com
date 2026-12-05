@@ -1,0 +1,70 @@
+{
+  "slug": "sorgum",
+  "nama": "Sorgum",
+  "nama_latin": "Sorghum bicolor (L.) Moench",
+  "famili": "Poaceae",
+  "kelompok": "pangan",
+  "kategori": "Serealia",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/sorgum/",
+  "ringkas": "Serealia tahan kering untuk pangan, pakan, dan bioetanol; cocok untuk lahan kering beriklim kering dan dapat dikepras (ratun).",
+  "umur_panen": { "min": 90, "max": 110, "satuan": "hari", "keterangan": "setelah tanam (HST); varietas anjuran Balitsereal umumnya 100–105 HST" },
+  "syarat_tumbuh": {
+    "suhu_c": [21, 35],
+    "ph": [5.5, 7.5],
+    "penyinaran": "Penuh; tanaman C4",
+    "drainase": "Baik; lebih tahan kekeringan dan genangan sesaat daripada jagung",
+    "tanah_cocok": ["mediteran", "latosol", "regosol", "grumusol", "aluvial"],
+    "catatan": "Perakaran dalam sehingga tahan kekeringan; berpeluang dikembangkan di wilayah beriklim kering dengan hujan tidak menentu (NTT, NTB, Sulawesi). Dapat ditanam dari dataran rendah sampai tinggi dengan varietas yang sesuai; di dataran tinggi pertumbuhan lebih lambat."
+  },
+  "pola_tanam": [
+    { "id": "baris-75x25", "nama": "Baris 75 × 25 cm (3–4 benih/lubang, dijarangkan menjadi 2 tanaman)", "tipe": "persegi", "jarak_cm": [75, 25], "isi_per_lubang": [3, 4], "satuan_tanam": "lubang", "default": true, "keterangan": "Anjuran panduan Balitsereal; tanam 3–4 benih per lubang lalu dijarangkan menjadi 2 tanaman (106.667 tanaman/ha)" },
+    { "id": "baris-75x20", "nama": "Baris 75 × 20 cm (1–2 tanaman/lubang)", "tipe": "persegi", "jarak_cm": [75, 20], "isi_per_lubang": [1, 2], "satuan_tanam": "lubang", "keterangan": "Banyak dipakai pada penelitian" },
+    { "id": "baris-60x20", "nama": "Baris 60 × 20 cm (1 tanaman/lubang)", "tipe": "persegi", "jarak_cm": [60, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "lubang", "keterangan": "Lebih rapat; untuk varietas berbatang kecil atau tujuan hijauan" }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [6, 10],
+    "daya_tumbuh_min_persen": 90,
+    "keterangan": "Benih bebas hama penyakit, bentuk dan warnanya seragam. Tugal sedalam ±5 cm, tanam 3–4 benih per lubang, tutup dengan abu sekam atau tanah, lalu jarangkan menjadi 2 tanaman pada 2–3 minggu setelah tanam."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Dosis rekomendasi acuan 120 kg N + 36 kg P2O5 + 90 kg K2O per ha (setara ±260 kg urea, 100 kg SP-36, 150 kg KCl) yang dipakai penelitian IPB (Suminar dkk., 2017); dosis paling ekonomis pada latosol dalam penelitian itu 160–44–125 kg N–P2O5–K2O/ha — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [260, 260], "satuan": "kg/ha", "waktu": "2 kali: ±1/3 pada 7–14 HST, sisanya ±30 HST" },
+      { "pupuk": "sp-36", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "Seluruhnya pada 7–14 HST" },
+      { "pupuk": "kcl", "dosis": [150, 150], "satuan": "kg/ha", "waktu": "Seluruhnya pada 7–14 HST" }
+    ],
+    "jadwal": [
+      { "waktu": "7–14 HST", "rincian": "±1/3 urea + seluruh SP-36 + seluruh KCl, ditugal 5–7 cm di samping lubang tanam lalu ditutup." },
+      { "waktu": "±30 HST", "rincian": "Sisa urea, setelah penjarangan dan penyiangan, lalu dibumbun." }
+    ],
+    "keterangan": "Tambahkan pupuk organik atau kompos bila tersedia. Untuk ratun (keprasan), berikan urea lagi setelah batang dipangkas."
+  },
+  "air": {
+    "kebutuhan": "Lebih hemat air daripada jagung; cukup dari hujan pada musim tanam di lahan kering.",
+    "kritis": "Fase bunting sampai pengisian biji; kekeringan berat pada fase ini menurunkan bobot biji."
+  },
+  "hasil": { "potensi": [3, 4], "satuan": "t/ha", "bentuk": "biji kering" },
+  "opt_utama": {
+    "hama": ["Burung pemakan biji", "Lalat bibit", "Kutu daun", "Penggerek batang", "Ulat grayak"],
+    "penyakit": ["Antraknosa", "Bercak daun", "Karat daun", "Jamur biji"]
+  },
+  "varietas": [
+    { "nama": "Numbu", "keterangan": "Varietas anjuran Balitsereal; hasil tertinggi pada beberapa uji lahan sawah dan tadah hujan" },
+    { "nama": "Kawali", "keterangan": "Varietas anjuran Balitsereal" },
+    { "nama": "Super 1 dan Super 2", "keterangan": "Sorgum manis untuk biomassa/nira; Super 1 unggul produksi biomassa" },
+    { "nama": "Suri 4 Agritan", "keterangan": "Memberi hasil terbaik pada uji tadah hujan di Langsa" },
+    { "nama": "Bioguma 2 Agritan", "keterangan": "Varietas Balitbangtan seri Bioguma" },
+    { "nama": "Samurai 1, Samurai 2, Pahat", "keterangan": "Hasil pemuliaan mutasi BATAN" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi Budidaya Tanaman Sorgum (tanam akhir musim hujan/awal kemarau; varietas Numbu, Kawali, Super 1, Super 2; benih 6–10 kg/ha, daya tumbuh min. 90%; tugal ±5 cm, jarak 75 × 25 cm, 2 tanaman/lubang; panen 100–105 hari)", "penerbit": "Balai Penelitian Tanaman Serealia, Kementerian Pertanian", "tahun": 2013 },
+    { "judul": "Deskripsi Varietas Tanaman Serealia: Jagung, Sorgum, Gandum (berkas unduhan BRMP hanya memuat sampul)", "penerbit": "Balai Penelitian Tanaman Serealia, Balitbangtan", "tahun": 2020, "url": "https://brmp.pertanian.go.id/informasi-publik/download/varietas/varietas-unggul-jagung-sorgum-dan-gandum" },
+    { "judul": "Penentuan Dosis Optimum Pemupukan N, P, dan K pada Sorgum (Sorghum bicolor [L.] Moench)", "penerbit": "Jurnal Ilmu Pertanian Indonesia, IPB (Suminar, Suwarto, dan Purnamawati)", "tahun": 2017, "url": "https://journal.ipb.ac.id/index.php/JIPI/article/view/16223" },
+    { "judul": "Kajian pertumbuhan dan syarat tumbuh sorgum (suhu optimal 21–35 °C, pH 5,5–7,5)", "penerbit": "Jurnal Agrivet, Universitas Janabadra", "url": "https://e-journal.janabadra.ac.id/index.php/JA/article/download/4041/2477" },
+    { "judul": "Uji daya adaptasi delapan varietas sorgum di lahan sawah tadah hujan Langsa (Numbu, Kawali, dan Suri 4 terbaik; Pahat, Samurai 1, Samurai 2 dari BATAN)", "penerbit": "AGROSAMUDRA, Jurnal Penelitian, Universitas Samudra", "tahun": 2018, "url": "https://ejurnalunsam.id/index.php/jagrs/article/download/953/747/" }
+  ]
+}

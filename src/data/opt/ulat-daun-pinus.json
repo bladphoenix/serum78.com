@@ -1,0 +1,60 @@
+{
+  "slug": "ulat-daun-pinus",
+  "nama": "Ulat daun pinus",
+  "nama_lain": ["ulat jengkal pinus", "ulat daun tusam", "pine looper"],
+  "nama_ilmiah": "Milionia basalis",
+  "penulis_takson": "Walker, 1854",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Geometridae",
+  "tanaman_inang": ["pinus"],
+  "inang_lain": "Tusam (_Pinus merkusii_) di hutan tanaman maupun tegakan alam Sumatra bagian utara.",
+  "bagian_diserang": ["daun jarum", "pucuk"],
+  "fase_rentan": "Hutan tanaman tusam muda; ledakan populasi juga pernah terjadi di tegakan tusam alam.",
+  "ringkas": "Ulat jengkal pemakan daun jarum tusam yang sesekali meledak di Sumatra bagian utara dan membuat tajuk tegakan muda menipis atau gundul. Belum dilaporkan dari hutan tusam di Jawa.",
+  "gejala": [
+    "Daun jarum dimakan sehingga tajuk menipis, tampak kecokelatan, atau gundul sebagian.",
+    "Kerusakan paling berat terjadi pada hutan tanaman muda.",
+    "Saat terjadi ledakan, banyak ulat terlihat berjalan menjengkal di tajuk dan batang.",
+    "Pohon yang berulang kali kehilangan daun tumbuh lebih lambat."
+  ],
+  "tanda": "Ulat jengkal (famili Geometridae) yang berjalan dengan melengkungkan tubuh seperti mengukur jengkal.",
+  "bioekologi": "Ulat memakan daun jarum tusam, dan kerusakan terbesar terjadi pada hutan tanaman muda. Ledakan yang sering tetapi singkat terjadi pada 1950-an di hutan tanaman tusam Sumatera Utara; saat itu parasitoid telur _Trichogramma minutus_ dilepas untuk pengendalian. Ledakan sporadis berlanjut pada 1970-an dan 1980-an, dan hama ini juga tercatat di Aceh (Supriana & Natawiria, 1987; Husaeni, 1993 dalam Nair & Sumardi, 2000). Ledakan juga pernah terjadi di tegakan tusam alam Sumatra. Hama ini terbatas di Sumatra bagian utara dan belum dilaporkan dari hutan tusam di Jawa (Nair & Sumardi, 2000). Tiga strain tusam Sumatra, yaitu Aceh, Tapanuli, dan Kerinci, berbeda kepekaannya terhadap serangan ulat ini (PROSEA).",
+  "faktor_pemicu": [
+    "Hamparan hutan tanaman tusam muda yang luas dan seragam",
+    "Lokasi di Sumatra bagian utara, daerah sebaran hama ini",
+    "Asal benih (strain) tusam yang peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih dari strain tusam yang lebih tahan; kepekaan strain Aceh, Tapanuli, dan Kerinci berbeda (PROSEA).",
+      "Pantau hutan tanaman muda secara berkala agar awal ledakan populasi cepat diketahui.",
+      "Hindari hamparan tusam muda monokultur yang sangat luas; selingi dengan jenis lain bila memungkinkan."
+    ],
+    "hayati": [
+      "Pelepasan parasitoid telur _Trichogramma minutus_ pernah dilakukan saat ledakan pada 1950-an di Sumatera Utara (Nair & Sumardi, 2000).",
+      "Lestarikan burung pemakan ulat dan musuh alami lain dengan tidak memakai insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Pada tanaman muda yang luasnya terbatas, kumpulkan dan musnahkan ulat."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya pada ledakan berat di tegakan muda, atas anjuran petugas perlindungan hutan. Pakai produk yang terdaftar untuk ulat pemakan daun pada tanaman kehutanan, ikuti label, dan pertimbangkan dampaknya terhadap musuh alami dan perairan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichogramma minutus_ (parasitoid telur)"],
+  "status": ["OPT utama pinus di Sumatra bagian utara"],
+  "sebaran": "Sumatera Utara dan Aceh; belum dilaporkan dari Jawa.",
+  "terkait": ["ulat-jengkal-teh"],
+  "halaman_terkait": ["/kehutanan/pinus/"],
+  "catatan": "Pada tusam di Sumatra, hama penting lain adalah penggerek pucuk dan batang _Dioryctria_ (Pyralidae) dan tawon gergaji _Nesodiprion biremis_, yang juga terbatas di Sumatra bagian utara (Nair & Sumardi, 2000). Pengaruh serangan ulat ini terhadap produksi getah tusam pernah diteliti di Harangan Ganjang, Sumatera Utara (Intari, 1986).",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pinus (PROSEA Timbers)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Pinus_(PROSEA_Timbers)" },
+    { "judul": "Pengaruh serangan Milionia basalis terhadap produksi getah Pinus merkusii di Harangan Ganjang, Sumatera Utara", "penerbit": "S.E. Intari — Buletin Penelitian Hutan 474: 53–58", "tahun": 1986 }
+  ],
+  "diperbarui": "2026-11-19"
+}

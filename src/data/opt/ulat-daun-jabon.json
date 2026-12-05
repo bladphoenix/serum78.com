@@ -1,0 +1,67 @@
+{
+  "slug": "ulat-daun-jabon",
+  "nama": "Ulat daun jabon",
+  "nama_lain": ["ulat penggulung daun jabon", "Margaronia hilaralis"],
+  "nama_ilmiah": "Arthroschista hilaralis",
+  "penulis_takson": "(Walker, 1859)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["jabon"],
+  "inang_lain": "Jabon putih (_Neolamarckia cadamba_, sinonim _Anthocephalus cadamba_); di India ulat ini tercatat menggerogoti daun kadam (Beeson, 1941 dalam Nair & Sumardi, 2000).",
+  "bagian_diserang": ["daun muda", "pucuk"],
+  "fase_rentan": "Bibit dan tegakan muda, terutama tegakan umur sekitar 2 tahun pada musim hujan.",
+  "ringkas": "Ulat ngengat yang melipat atau menggulung daun jabon lalu memakannya sehingga tanaman muda gundul; hama paling merusak jabon di Sumatera Selatan, terutama di tegakan muda pada musim hujan.",
+  "gejala": [
+    "Daun muda dilipat atau digulung dan direkat dengan benang sutra; ulat makan dan bersembunyi di dalamnya.",
+    "Jaringan daun dimakan sehingga daun berlubang atau tinggal tulang daun.",
+    "Pada serangan berat, banyak daun habis sehingga bibit dan tanaman muda gundul dan pertumbuhannya terhambat.",
+    "Di dalam lipatan atau gulungan daun terdapat kotoran ulat."
+  ],
+  "tanda": "Ulat ditemukan di dalam lipatan atau gulungan daun yang direkat benang sutra; pada tegakan yang terserang berat, banyak daun terlipat sekaligus pada satu pohon.",
+  "bioekologi": "Ngengat bertelur pada daun, lalu ulatnya makan dari dalam lipatan atau gulungan daun. Perkembangannya cepat: tabel kehidupan hasil pemeliharaan menunjukkan lama satu generasi rata-rata 23,5 hari, laju reproduksi bersih 70 individu per induk per generasi, dan laju pertambahan intrinsik 0,18 per hari, sehingga populasinya dapat naik cepat (Susanty dkk., 2014). Di Sumatera Selatan, rata-rata kejadian serangan mencapai 74,45% dan intensitasnya 55,21%; serangan lebih tinggi pada tegakan umur 2 tahun di musim hujan daripada tegakan umur 4 tahun, meningkat dengan kelembapan udara, dan menurun dengan naiknya suhu (Utami dkk., 2018a). Kepadatan ulat tertinggi di tegakan monokultur pada musim hujan, sedangkan di pola agroforestri parasitoidnya lebih beragam dan tingkat parasitismenya lebih tinggi (Utami dkk., 2018b).",
+  "faktor_pemicu": [
+    "Tegakan jabon monokultur",
+    "Musim hujan dengan kelembapan udara tinggi",
+    "Bibit dan tegakan muda (sekitar 2 tahun)",
+    "Insektisida berspektrum luas yang membunuh parasitoid"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam jabon dalam pola agroforestri atau campuran, bukan monokultur yang luas, karena populasi ulat lebih rendah dan parasitoidnya lebih beragam (Utami dkk., 2018b).",
+      "Pantau bibit dan tegakan muda secara rutin, terutama pada musim hujan.",
+      "Pelihara tanaman dengan penyiangan dan pemupukan agar cepat pulih setelah terserang."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid ulat seperti _Apanteles_ sp., _Phanerotoma_ sp., dan _Brachymeria_ sp. dengan menghindari insektisida berspektrum luas (Utami dkk., 2018b).",
+      "Pada persemaian dan tanaman muda, dapat dipakai insektisida hayati _Bacillus thuringiensis_ yang terdaftar untuk ulat pemakan daun."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan lipatan atau gulungan daun yang berisi ulat pada bibit dan tanaman muda."
+    ],
+    "kimia": {
+      "catatan": "Insektisida kimia hanya bila serangan berat di persemaian atau tanaman muda dan cara lain tidak cukup. Pakai insektisida yang terdaftar untuk ulat pemakan daun pada tanaman sasaran, ikuti label, dan hindari penyemprotan berulang yang membunuh parasitoid.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Apanteles_ sp. (parasitoid ulat)",
+    "_Phanerotoma_ sp. (parasitoid)",
+    "_Brachymeria_ sp. (parasitoid)"
+  ],
+  "status": ["OPT utama jabon"],
+  "sebaran": "Tercatat di tegakan jabon di Sumatera Selatan (Utami dkk., 2018a). Ulat _Margaronia_ sp. sudah disebut sebagai pemakan daun jabon di Indonesia sejak 1980-an (Suratmo, 1987 dalam Nair & Sumardi, 2000); di luar negeri tercatat di India.",
+  "terkait": ["ulat-tanduk-jabon", "ulat-daun-gaharu"],
+  "halaman_terkait": ["/kehutanan/jabon/"],
+  "catatan": "Pustaka lama menyebutnya _Margaronia hilaralis_ dan menggolongkannya ke famili Pyralidae; kini dimasukkan ke Crambidae. Menurut PROSEA, daun jabon yang berlubang-lubang karena berbagai serangga pemakan daun umumnya pulih kembali, tetapi serangan ulat ini pada bibit dan tegakan muda perlu dikendalikan.",
+  "sumber": [
+    { "judul": "Serangan Arthroschista hilaralis Walk. (Lepidoptera: Pyralidae) pada tegakan jabon (Neolamarckia cadamba [Roxb.] Bosser) di Sumatera Selatan", "penerbit": "S. Utami, H. Triwidodo, Pudjianto, A. Rauf & N.F. Haneda — Jurnal Entomologi Indonesia 15(1)", "tahun": 2018, "url": "https://doi.org/10.5994/jei.15.1.1" },
+    { "judul": "Population dynamics of Arthroschista hilaralis pest and its parasitoid diversity in various jabon (Anthocephalus cadamba) cropping patterns in South Sumatra, Indonesia", "penerbit": "S. Utami, H. Triwidodo, Pudjianto, A. Rauf & N.F. Haneda — Biodiversitas 19(1): 239–245", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6530875" },
+    { "judul": "Neraca Kehidupan Arthroschista hilaralis pada Tanaman Jabon (Anthocephalus cadamba Miq)", "penerbit": "S.C. Susanty, N.F. Haneda & I. Mansur — Jurnal Penelitian Hutan Tanaman 11(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/573016" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Anthocephalus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Anthocephalus_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

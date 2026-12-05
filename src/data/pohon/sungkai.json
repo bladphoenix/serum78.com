@@ -1,0 +1,52 @@
+{
+  "slug": "sungkai",
+  "nama": "Sungkai",
+  "nama_latin": "Peronema canescens Jack",
+  "famili": "Lamiaceae",
+  "nama_lain": ["jati sabrang", "jati londo (Jawa)", "kurus (Kalimantan)", "sukai (Malaysia)"],
+  "ringkas": "Pohon kayu bercorak mirip jati yang mudah diperbanyak dengan stek batang; tumbuh di dataran rendah pada tanah lembap sampai tanah miskin.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 600],
+    "tanah_cocok": ["podsolik-merah-kuning", "aluvial", "latosol"],
+    "catatan": "Tumbuh dari dataran rendah sampai 600(–900) m dpl. Paling baik di tempat lembap sampai basah, termasuk yang tergenang musiman, dan dapat tumbuh di tanah yang sangat miskin. Menggugurkan daun di tempat kering, tetap hijau di tempat basah."
+  },
+  "jarak_tanam": [
+    { "id": "3x1", "nama": "3 × 1 m", "tipe": "persegi", "jarak_m": [3, 1], "default": true, "keterangan": "Jarak yang lazim di Indonesia; tajuk menutup setelah sekitar 8 tahun" },
+    { "id": "3x2", "nama": "3 × 2 m", "tipe": "persegi", "jarak_m": [3, 2] },
+    { "id": "4x2", "nama": "4 × 2 m", "tipe": "persegi", "jarak_m": [4, 2] }
+  ],
+  "riap": {
+    "nilai": [10, 10],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Riap volume ±10 m³/ha/tahun pada tegakan umur 15 tahun berjarak 3 × 1 m di Gadungan. Di petak uji hutan bekas tebangan Kalimantan Timur, riap tinggi 114–120 cm/tahun dan riap diameter 0,8–1,5 cm/tahun; pohon umur 7 tahun di Jawa Timur rata-rata setinggi 9,5 m dengan diameter 10,3 cm."
+  },
+  "kayu": {
+    "berat_jenis": [0.52, 0.73],
+    "kelas_awet": "III",
+    "kelas_kuat": "II–III",
+    "keterangan": "Kerapatan (360–)520–730 kg/m³ pada kadar air 15%. Agak awet: umur pakai di tanah ±3 tahun; agak tahan rayap kayu kering dan tahan kumbang bubuk, tetapi mudah diserang penggerek lubang jarum.",
+    "kegunaan": ["tiang dan rangka atap", "kusen dan finishing interior", "mebel dan kabinet", "vinir dekoratif", "gerobak dan jembatan ringan"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [3.5, 4],
+    "butir_per_kg": [250000, 285000],
+    "keterangan": "Benih berkecambah cepat di bawah cahaya penuh, tetapi benih yang dikumpulkan umumnya berkecambah buruk, sehingga perbanyakan lebih andal dengan stek."
+  },
+  "kegunaan": [
+    "Kayu pertukangan bercorak mirip jati",
+    "Hutan tanaman dan pengayaan di lahan miskin atau lembap",
+    "Daun dan kulit dipakai dalam pengobatan tradisional"
+  ],
+  "perbanyakan": "Stek batang berdiameter 1,5–2 cm dan panjang 20–25 cm; dengan zat pengatur tumbuh, stek dari bahan muda dapat berakar 100% dalam 8 hari. Benih juga dapat dipakai, tetapi daya kecambahnya sering rendah.",
+  "hama_penyakit": [
+    "Karat daun pada bibit yang ternaungi",
+    "Penggerek pucuk yang dapat membuat batang cacat (umumnya tidak serius)",
+    "Penggerek lubang jarum pada kayu"
+  ],
+  "halaman": "/kehutanan/sungkai/",
+  "sumber": [
+    { "judul": "Peronema canescens (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Peronema_canescens_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan" },
+    { "judul": "Daftar Kayu di Indonesia (lampiran skripsi Y. Indrafandi, mengutip PKKI 1961)", "penerbit": "Repositori Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://repository.ummat.ac.id/3652/3/BAB%20V-LAMPIRAN.pdf" }
+  ]
+}

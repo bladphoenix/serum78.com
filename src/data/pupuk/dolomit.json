@@ -1,0 +1,27 @@
+{
+  "slug": "dolomit",
+  "nama": "Dolomit",
+  "nama_lain": ["Kapur dolomit", "Kapur magnesium", "Batu dolomit", "Kalsium magnesium karbonat"],
+  "jenis": "kapur",
+  "rumus": "CaMg(CO₃)₂",
+  "ringkas": "Kapur pertanian yang mengandung kalsium dan magnesium (CaO min. 29%, MgO min. 18%); menaikkan pH tanah masam sekaligus memasok Ca dan Mg.",
+  "kandungan": { "CaO": 29, "MgO": 18 },
+  "setara_caco3_persen": 100,
+  "bentuk": "Tepung (serbuk) halus",
+  "reaksi_tanah": "Basa: menetralkan kemasaman dan mengendapkan aluminium (Al³⁺ → Al(OH)₃)",
+  "higroskopis": false,
+  "kelarutan": "Sukar larut air; bereaksi perlahan dengan asam tanah, makin halus makin cepat",
+  "standar": "SNI 02-2804-2005: MgO min. 18%, CaO min. 29%, Al₂O₃+Fe₂O₃ maks. 3%, SiO₂ maks. 3%, kadar air maks. 3%, lolos 25 mesh 100% dan 80 mesh min. 50%, daya netralisasi (setara CaCO₃) min. 100%",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Menaikkan pH tanah masam, menurunkan keracunan Al dan Fe, meningkatkan kejenuhan basa, dan memasok Ca serta Mg. Dipilih bila tanah masam juga kahat magnesium, misalnya lahan kering masam seperti tanah Podsolik Merah Kuning.",
+  "cara_aplikasi": "Sebar merata lalu aduk dengan lapisan olah setelah pengolahan tanah, sebelum tanam. Takaran berdasarkan Al-dd atau kejenuhan Al hasil uji tanah; sebagai gambaran, 2–4 t/ha dolomit dapat menaikkan pH 1–2 unit. Pada tanaman tahunan, sebar di piringan tanaman.",
+  "perhatian": "Jangan dicampur langsung dengan urea, ZA, atau pupuk amonium lain karena amonia lebih mudah menguap. Pengapuran berlebihan dapat menurunkan ketersediaan unsur mikro. Pilih produk halus bertanda SNI.",
+  "halaman": "/pupuk/dolomit/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Bab dolomit, Tabel 8: SNI 02-2804-2005)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "Exchangeable aluminum as a criterion for liming leached mineral soils", "penerbit": "Kamprath, E.J. — Soil Science Society of America Proceedings 34: 252–254", "tahun": 1970 }
+  ]
+}

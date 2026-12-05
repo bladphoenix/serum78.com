@@ -1,0 +1,56 @@
+{
+  "slug": "embun-tepung-kacang-hijau",
+  "nama": "Embun tepung kacang hijau",
+  "nama_lain": ["penyakit tepung", "powdery mildew"],
+  "nama_ilmiah": "Erysiphe polygoni",
+  "penulis_takson": "DC.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Erysiphaceae",
+  "tanaman_inang": ["kacang-hijau"],
+  "bagian_diserang": ["daun", "batang", "polong"],
+  "fase_rentan": "Menjelang berbunga sampai pengisian polong, terutama pada musim kemarau.",
+  "ringkas": "Penyakit jamur yang menutupi daun kacang hijau dengan lapisan tepung putih; berat pada musim kemarau dan dapat menurunkan hasil hingga 26%.",
+  "gejala": [
+    "Bercak putih seperti taburan tepung muncul di permukaan atas daun, mula-mula kecil lalu meluas menutupi seluruh daun.",
+    "Lapisan tepung dapat menjalar ke tangkai, batang, dan polong.",
+    "Daun yang tertutup tepung menguning, mengering, lalu gugur sebelum waktunya.",
+    "Fotosintesis dan penguapan daun terganggu sehingga polong sedikit dan biji kecil."
+  ],
+  "tanda": "Lapisan tepung putih berupa miselium dan spora jamur di permukaan daun yang mudah terhapus bila diusap jari.",
+  "bioekologi": "Jamur hidup sebagai parasit obligat di permukaan daun dan menyerap hara tanaman melalui haustorium yang masuk ke sel daun. Spora (konidia) mudah terbawa angin ke tanaman lain. Intensitas penyakit biasanya tinggi pada musim kemarau, terutama bila pagi hari dingin dan banyak embun di sekitar tanaman. Kehilangan hasil kacang hijau dapat mencapai 26% (Sumartini & Rahayu, 2017).",
+  "faktor_pemicu": [
+    "Musim kemarau dengan pagi yang dingin dan banyak embun",
+    "Varietas rentan",
+    "Penanaman kacang hijau bertahap di dekat pertanaman yang sudah sakit",
+    "Pertanaman rapat dengan sirkulasi udara buruk"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan embun tepung, mis. Vima 1, Kutilang, Perkutut, atau Merpati; Sriti tergolong toleran.",
+      "Tanam serempak dan hindari menanam bertahap di dekat pertanaman yang sudah sakit.",
+      "Atur jarak tanam agar sirkulasi udara baik.",
+      "Bersihkan sisa tanaman sakit dan kacang hijau yang tumbuh sendiri setelah panen."
+    ],
+    "hayati": [
+      "Semprotan bahan nabati seperti ekstrak biji mimba, teh kompos, susu sapi segar, atau minyak atsiri (serai wangi, serai dapur, kayu putih, kayu manis) dilaporkan menekan embun tepung pada kedelai dan dapat dicoba sebelum memakai fungisida."
+    ],
+    "kimia": {
+      "catatan": "Bila serangan berat dan meluas sebelum pengisian polong, gunakan fungisida yang terdaftar untuk embun tepung pada kacang hijau sesuai label, dan rotasi kelompok cara kerja (FRAC) agar jamur tidak kebal.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kacang hijau"],
+  "sebaran": "Sentra kacang hijau di Indonesia; penyakit ini juga tersebar di Asia, Amerika Serikat, dan Brasil.",
+  "terkait": ["bercak-cercospora-kacang", "embun-tepung-labu"],
+  "halaman_terkait": ["/pangan/kacang-hijau/", "/budidaya/pestisida-nabati/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Embun tepung pada kedelai disebabkan spesies lain, _Erysiphe diffusa_. Sebagian penelitian di negara lain mengidentifikasi embun tepung kacang hijau sebagai _Podosphaera xanthii_; gejala dan cara pengendaliannya serupa.",
+  "sumber": [
+    { "judul": "Penyakit Embun Tepung dan Cara Pengendaliannya pada Tanaman Kedelai dan Kacang Hijau", "penerbit": "Jurnal Penelitian dan Pengembangan Pertanian 36(2), Kementerian Pertanian (Sumartini & Rahayu)", "tahun": 2017 },
+    { "judul": "Deskripsi Varietas Unggul Kacang Hijau 1945–2020", "penerbit": "Balai Pengujian Standar Instrumen Tanaman Aneka Kacang (dulu Balitkabi), Badan Standardisasi Instrumen Pertanian", "tahun": 2024, "url": "https://brmp.pertanian.go.id/informasi-publik/download/teknologi-teknis-pendukung/deskripsi-varietas-unggul-kacang-hijau-1945-2020" },
+    { "judul": "Erysiphe polygoni (ERYSPO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ERYSPO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

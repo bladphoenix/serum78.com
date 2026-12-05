@@ -1,0 +1,62 @@
+{
+  "slug": "thrips-kacang",
+  "nama": "Thrips kacang",
+  "nama_lain": ["trips bunga kacang", "bean flower thrips"],
+  "nama_ilmiah": "Megalurothrips usitatus",
+  "penulis_takson": "(Bagnall, 1913)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Thysanoptera: Thripidae",
+  "tanaman_inang": ["kacang-hijau", "kacang-panjang"],
+  "inang_lain": "Kacang-kacangan lain dan kacang-kacangan liar.",
+  "bagian_diserang": ["daun muda", "pucuk", "bunga", "polong muda"],
+  "fase_rentan": "Sejak awal pertumbuhan sampai berbunga; pada kacang hijau gejala mulai tampak sekitar 21 HST, dan pengendalian pada fase awal dan vegetatif paling menentukan hasil (Indiati dan Bayu, 2020).",
+  "ringkas": "Serangga sangat kecil yang mengisap pucuk, bunga, dan polong muda kacang hijau dan kacang panjang; daun keriting, bunga gugur, polong bengkok. Tanpa pengendalian, hasil kacang hijau dapat turun hingga 90%.",
+  "gejala": [
+    "Daun trifoliat muda mengeriting dan pucuk tumbuh tidak normal; pada kacang hijau gejala awal tampak sekitar 21 HST.",
+    "Bercak keperakan lalu kecokelatan bekas isapan pada daun muda dan polong.",
+    "Kuncup bunga dan bunga cokelat, layu, lalu gugur sebelum membentuk polong.",
+    "Polong muda bengkok, keriting, berbintik, dan pendek; jumlah polong berkurang.",
+    "Pada serangan berat tanaman gagal berpolong."
+  ],
+  "tanda": "Serangga sangat kecil (sekitar 1–2 mm) dan ramping; imago cokelat kehitaman, nimfa kuning sampai jingga, bersembunyi di pucuk dan di dalam bunga. Thrips mudah terlihat bila pucuk atau bunga dikebutkan di atas kertas putih.",
+  "bioekologi": "Telur diselipkan ke dalam jaringan tanaman; nimfa dan imago mengisap cairan sel dengan alat mulut penusuk-pengisap. Prapupa dan pupa umumnya berada di tanah atau di bunga. Daur hidupnya singkat sehingga populasi cepat naik pada cuaca panas dan kering. Di Muneng (Probolinggo), populasi tertinggi mencapai 17,8 ekor per tanaman pada pertanaman akhir Mei tanpa pengendalian, dan kehilangan hasil tertinggi terjadi pada tanam 20 Mei (90,2%) dan 30 Mei (85,6%) (Indiati dan Bayu, 2020). Thrips cepat menjadi kebal bila disemprot insektisida yang sama berulang-ulang.",
+  "faktor_pemicu": [
+    "Musim kemarau, terutama tanam bulan Mei di Jawa Timur yang terbukti menjadi periode kritis kacang hijau",
+    "Tanam tidak serempak dan kacang-kacangan ditanam beruntun",
+    "Gulma dan kacang-kacangan liar berbunga di sekitar lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Atur waktu tanam: di daerah endemis seperti Jawa Timur, hindari tanam kacang hijau pada bulan Mei yang terbukti menjadi periode kritis serangan thrips (Indiati dan Bayu, 2020).",
+      "Tanam serempak dan gilir dengan tanaman bukan kacang-kacangan.",
+      "Bersihkan gulma dan kacang-kacangan liar di sekitar lahan.",
+      "Jaga tanaman cukup air pada musim kemarau."
+    ],
+    "hayati": [
+      "Lestarikan predator thrips seperti kepik bunga _Orius_ spp., kumbang kubah, dan laba-laba.",
+      "Jamur entomopatogen seperti _Beauveria bassiana_ dan _Lecanicillium lecanii_ dapat dipakai sebagai bioinsektisida."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap lekat berwarna biru atau kuning untuk memantau dan menangkap thrips.",
+      "Kebutkan pucuk dan bunga di atas kertas putih seminggu sekali untuk memantau populasi."
+    ],
+    "kimia": {
+      "catatan": "Di daerah endemis, pengendalian sejak awal pertumbuhan dan fase vegetatif paling menentukan hasil kacang hijau. Gunakan insektisida terdaftar untuk thrips, semprot pucuk dan bunga pada sore hari, dan gilir kelompok cara kerja (IRAC) karena thrips cepat kebal. Ikuti dosis label dan batas waktu sebelum panen, terutama pada kacang panjang yang dipanen berkali-kali.",
+      "bahan_aktif": ["fipronil"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Kepik bunga _Orius_ spp.", "Kumbang kubah (Coccinellidae)", "Laba-laba"],
+  "status": ["OPT utama kacang hijau", "OPT penting kacang panjang"],
+  "sebaran": "Sentra kacang hijau dan kacang panjang di Indonesia, terutama lahan kering pada musim kemarau; endemis antara lain di Jawa Timur.",
+  "terkait": ["thrips-bawang", "thrips-cabai", "thrips-melon", "kutu-daun-kacang"],
+  "halaman_terkait": ["/pangan/kacang-hijau/", "/hortikultura/kacang-panjang/"],
+  "catatan": "Musim bediding, yaitu malam yang dingin dan kering pada puncak kemarau, dapat dijadikan peringatan dini bagi petani untuk segera memulai pengamatan dan pengendalian thrips (Indiati dan Bayu, 2020).",
+  "sumber": [
+    { "judul": "Pengendalian trips, Megalurothrips usitatus (Bagnall) pada tanaman kacang hijau (Vigna radiata): pengaruh waktu tanam dan periode pengendalian (S.W. Indiati, M.S.Y.I. Bayu)", "penerbit": "Jurnal Entomologi Indonesia 17(3)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2097977" },
+    { "judul": "Thysanoptera: An Identification Guide, edisi kedua (L.A. Mound, G. Kibby)", "penerbit": "CAB International", "tahun": 1998 }
+  ],
+  "diperbarui": "2026-11-19"
+}

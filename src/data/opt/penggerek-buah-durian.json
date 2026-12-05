@@ -1,0 +1,64 @@
+{
+  "slug": "penggerek-buah-durian",
+  "nama": "Penggerek buah durian",
+  "nama_lain": ["ulat penggerek kulit durian", "durian fruit borer", "yellow peach moth"],
+  "nama_ilmiah": "Conogethes punctiferalis",
+  "penulis_takson": "(Guenée, 1854)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["durian", "kelengkeng"],
+  "inang_lain": "Polifag: jarak kepyar, jagung, sorgum, persik, jambu biji, kakao, dan tanaman lain. Dalam EPPO Global Database tercatat dengan nama _Dichocrocis punctiferalis_.",
+  "bagian_diserang": ["buah", "kulit buah", "kuncup bunga", "bunga"],
+  "fase_rentan": "Sejak 1–2 minggu setelah pembentukan buah sampai panen; buah yang saling bersentuhan paling sering terserang. Pada kelengkeng, serangan ditemukan pada fase berbuah.",
+  "ringkas": "Ulat ngengat yang menggerek kulit buah durian sejak buah sebesar kelereng dan juga merusak buah kelengkeng; pada durian, kotorannya terselip di sela duri dan buah yang saling bersentuhan paling sering diserang.",
+  "gejala": [
+    "Kotoran ulat berwarna cokelat terselip di antara duri buah, sering di bagian buah yang bersentuhan dengan buah lain atau ranting.",
+    "Lubang dan alur gerekan pada kulit buah; kerusakan umumnya di kulit dan jarang sampai ke daging buah atau biji.",
+    "Luka gerekan menjadi jalan masuk jamur dan bakteri sehingga buah busuk.",
+    "Buah muda yang terserang berat dapat rontok; ulat juga merusak kuncup bunga dan bunga.",
+    "Pada kelengkeng, ulat merusak buah sehingga mutu dan hasil panen turun."
+  ],
+  "tanda": "Ulat berwarna kemerahan sampai cokelat kekuningan dengan bintik-bintik gelap di dalam gerekan; ngengat kuning dengan bintik-bintik hitam pada sayap dan tubuh.",
+  "bioekologi": "Ulat memakan kuncup bunga, bunga, buah muda, dan buah tua. Di Filipina, serangan dapat dimulai 1–2 minggu setelah pembentukan buah, saat buah masih sebesar kelereng, dan tampak sebagai kotoran yang tersangkut di sela duri. Kerusakan kebanyakan di bagian luar dan paling sering di tempat buah saling bersentuhan; ulat jarang memakan daging buah atau biji. Siklus hidupnya 31–40 hari dengan 2–3 generasi dalam satu musim berbuah, dan puncak populasinya bertepatan dengan puncak panen. Di Filipina hama ini sering menyerang bersama penggerek buah lain, _Tonica lagaropis_.",
+  "faktor_pemicu": [
+    "Buah bergerombol dan saling bersentuhan",
+    "Buah terserang dan buah rontok yang dibiarkan di kebun",
+    "Tanaman inang lain (jarak, jagung, kakao) di sekitar kebun",
+    "Musim berbuah yang panjang"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jarangkan buah dan pisahkan buah yang saling bersentuhan, misalnya diberi sekat atau diikat menjauh.",
+      "Bungkus buah sekitar satu bulan setelah pembentukan buah; di Filipina cara ini sama efektifnya dengan penyemprotan insektisida.",
+      "Sanitasi: kumpulkan dan musnahkan buah terserang dan buah rontok.",
+      "Periksa buah sejak 1–2 minggu setelah pembentukan buah, terutama sela buah yang bersentuhan."
+    ],
+    "hayati": [
+      "Lestarikan tawon parasitoid _Suallonius_ sp. (Braconidae) yang menyerang larva-pupa dan cecopet _Euborellia annulata_ yang memangsa larva."
+    ],
+    "mekanis_fisik": [
+      "Bersihkan kotoran dan ambil ulat dari kulit buah yang baru terserang ringan.",
+      "Pasang lampu perangkap untuk memantau ngengat."
+    ],
+    "kimia": {
+      "catatan": "Di Filipina, penyemprotan lambda-sihalotrin atau deltametrin mulai 3 minggu setelah pembentukan buah selama dua bulan menekan serangan dan menaikkan hasil, tetapi pembungkusan buah sama efektifnya. Bila perlu, pilih insektisida yang terdaftar untuk penggerek buah pada tanaman yang bersangkutan (durian atau kelengkeng), ikuti dosis label, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": ["lambda-sihalotrin", "deltametrin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Suallonius_ sp. (parasitoid larva-pupa, Braconidae)", "_Euborellia annulata_ (cecopet pemangsa larva)"],
+  "status": ["OPT utama buah durian"],
+  "sebaran": "Tersebar luas di Asia dan Australia. Di Indonesia menyerang di daerah penanaman durian, dan juga ditemukan merusak buah kelengkeng dalam survei lapangan serangga kelengkeng untuk skripsi di Universitas Gadjah Mada (Pramudita, 2025).",
+  "terkait": ["penggerek-biji-durian"],
+  "halaman_terkait": ["/hortikultura/durian/", "/hortikultura/kelengkeng/"],
+  "catatan": "Pada kelengkeng, survei serangga dari fase vegetatif sampai panen (16 kali pengamatan) menemukan ulat _C. punctiferalis_ merusak buah sehingga mutu dan hasil panen turun (Pramudita, 2025). EPPO juga mencatat kelengkeng (_Dimocarpus longan_) sebagai inang. Cara pengendalian di atas sebagian besar berasal dari penelitian pada durian.",
+  "sumber": [
+    { "judul": "Biology, ecology, and control of durian fruit borers, Tonica lagaropis Meyrick (Oecophoridae: Lepidoptera) and Conogethes punctiferalis (Guenee) (Pyralidae: Lepidoptera) (Evangelista)", "penerbit": "Tesis, University of the Philippines Los Baños", "tahun": 1995, "url": "https://agris.fao.org/search/en/records/6471fa3377fd37171a72607e", "catatan": "Gejala, siklus hidup 31–40 hari, musuh alami, efektivitas penyemprotan dan pembungkusan buah" },
+    { "judul": "Dichocrocis punctiferalis (DICHPU)", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/DICHPU", "catatan": "Sinonim Conogethes punctiferalis; daftar inangnya memuat Dimocarpus longan; diakses 19 November 2026" },
+    { "judul": "Durio: A Bibliographic Review (Brown)", "penerbit": "IPGRI, New Delhi", "tahun": 1997 },
+    { "judul": "Jenis Serangga yang Berasosiasi dengan Tanaman Kelengkeng (Dimocarpus longan) pada Berbagai Fase Pertumbuhan", "penerbit": "D.S. Pramudita — Skripsi, Program Studi Ilmu Hama dan Penyakit Tumbuhan, Universitas Gadjah Mada", "tahun": 2025, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/249578" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "kayu-putih",
+  "nama": "Kayu putih",
+  "nama_latin": "Melaleuca cajuputi Powell",
+  "famili": "Myrtaceae",
+  "nama_lain": ["gelam (Jawa, Madura)", "cajuput (Inggris)"],
+  "ringkas": "Pohon penghasil minyak kayu putih yang disuling dari daunnya; tahan tanah miskin dan genangan musiman, dan dipanen daunnya setiap tahun dengan sistem pangkas.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [30, 400],
+    "curah_hujan_mm_th": [1300, 1750],
+    "tanah_cocok": ["aluvial", "podsolik-merah-kuning"],
+    "catatan": "Di Maluku tumbuh pada 30–400 m dpl (Buru) dan 30–150 m dpl (Seram dan sekitarnya) dengan curah hujan 1.300–1.750 mm/tahun berpola muson kuat. Sebagian besar tegakan alam berada di tanah liat aluvial kaya bahan organik yang drainasenya buruk dan sangat miskin hara; dapat tergenang lebih dari 1 m pada musim hujan, tetapi tidak tahan genangan air asin. Tahan api: setelah terbakar beregenerasi dari biji, trubusan, dan tunas akar."
+  },
+  "jarak_tanam": [
+    { "id": "2x1", "nama": "2 × 1 m (±5.000 batang/ha)", "tipe": "persegi", "jarak_m": [2, 1], "default": true, "keterangan": "Setara kerapatan awal sekitar 5.000 batang/ha di hutan tanaman Jawa" },
+    { "id": "3x1", "nama": "3 × 1 m", "tipe": "persegi", "jarak_m": [3, 1], "keterangan": "Contoh jarak lebih lebar untuk perbandingan, bukan anjuran baku; ikuti anjuran pengelola setempat" }
+  ],
+  "riap": {
+    "nilai": [7.5, 7.5],
+    "satuan": "t daun/ha/tahun",
+    "keterangan": "Hasil daun di tapak paling produktif di Jawa Tengah; minyak sekitar 60–65 kg/ha/tahun (rendemen ±0,85%). Panen pertama pada umur 4 tahun, lalu setiap tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.75, 0.75],
+    "kelas_kuat": "II",
+    "keterangan": "Kayu keras dan cukup berat: kerapatan segar ±1.070 kg/m³, kering udara ±750 kg/m³; kelas kuat diturunkan dari berat jenis. Awet bila tertanam di tanah atau di air. Kadar silika 0,2–0,95% sehingga menumpulkan gergaji.",
+    "kegunaan": ["kayu bakar", "tiang, pancang, dan cerucuk", "konstruksi umum dan lantai bila dikeringkan dengan hati-hati"]
+  },
+  "benih": {
+    "butir_per_kg": [2700000, 2700000],
+    "keterangan": "Sekitar 2,7 juta benih hidup per kg; ditabur ±7.000 butir/m² di bedeng; bibit siap tanam setelah 3(–6) bulan; penyiraman dari atas dapat dimulai setelah ±4 minggu."
+  },
+  "kegunaan": [
+    "Minyak kayu putih dari daun",
+    "Tiang, pancang, dan cerucuk",
+    "Kayu bakar",
+    "Rehabilitasi lahan miskin dan tergenang musiman"
+  ],
+  "perbanyakan": "Benih sangat halus ditabur di bedeng; bibit dipindah ke lapangan pada umur 3(–6) bulan. Tegakan alam beregenerasi dari biji, trubusan, dan tunas akar.",
+  "hama_penyakit": [
+    "Rayap tanah Macrotermes gilvus, M. insperatus, dan Odontotermes grandiceps pada tanaman muda (di Jawa sampai 50% tanaman rusak sebelum umur 2 tahun)"
+  ],
+  "halaman": "/kehutanan/kayu-putih/",
+  "sumber": [
+    { "judul": "Melaleuca cajuputi (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Melaleuca_cajuputi_(PROSEA)" },
+    { "judul": "Peraturan Konstruksi Kayu Indonesia NI-5 (PKKI 1961)", "penerbit": "Departemen Pekerjaan Umum", "tahun": 1961 }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "antraknosa-sorgum",
+  "nama": "Antraknosa sorgum",
+  "nama_lain": ["sorghum anthracnose", "busuk merah batang sorgum"],
+  "nama_ilmiah": "Colletotrichum sublineola",
+  "penulis_takson": "Henn. ex Sacc. & Trotter",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["sorgum"],
+  "inang_lain": "Sorgum liar dan rumput sekerabat, mis. _Sorghum halepense_, dapat menjadi sumber penularan.",
+  "bagian_diserang": ["daun", "tulang daun", "batang", "malai", "biji"],
+  "fase_rentan": "Sejak fase vegetatif sampai pengisian biji; serangan berat saat cuaca hangat dan lembap berkepanjangan.",
+  "ringkas": "Penyakit jamur yang membuat bercak merah-cokelat pada daun sorgum dan dapat meluas ke tulang daun, batang, dan malai sehingga hasil serta mutu biji turun.",
+  "gejala": [
+    "Bercak kecil bulat sampai lonjong pada daun dengan bagian tengah berwarna jerami dan tepi merah, ungu, atau cokelat sesuai warna pigmen varietas.",
+    "Di tengah bercak tua tampak titik-titik hitam kecil (aservulus) berisi spora dan rambut hitam halus.",
+    "Bercak menyatu sehingga daun mengering lebih awal; pada tulang daun terbentuk bercak memanjang merah keunguan.",
+    "Batang yang terinfeksi membusuk; bila dibelah, jaringan dalamnya berwarna merah (busuk merah).",
+    "Malai dan biji dapat terinfeksi sehingga biji kecil, berubah warna, dan mutunya turun."
+  ],
+  "tanda": "Aservulus hitam dengan seta (rambut hitam kaku) di permukaan bercak; pada cuaca lembap tampak massa spora berwarna merah muda sampai jingga.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman sorgum yang terinfeksi, pada benih, serta pada sorgum liar dan rumput sekerabat. Spora disebarkan oleh percikan air hujan dan angin yang membawa hujan, lalu menginfeksi daun yang lama basah. Penyakit berkembang cepat pada cuaca hangat dan lembap, terutama bila sorgum ditanam terus-menerus di lahan yang sama. Di Lampung, intensitas antraknosa lebih rendah pada sorgum yang ditumpangsarikan dengan ubi kayu dibanding monokultur, dan tingkat serangan berbeda nyata antargenotipe (Ratnasari dkk., 2019).",
+  "faktor_pemicu": [
+    "Hujan dan kelembapan tinggi berkepanjangan",
+    "Varietas atau genotipe rentan",
+    "Sisa tanaman sakit dibiarkan di lahan",
+    "Sorgum ditanam terus-menerus tanpa pergiliran",
+    "Benih dari pertanaman sakit"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas yang lebih tahan; di Lampung, Numbu, Super 1, GH3, Talaga Bodas, dan Mandau menunjukkan intensitas antraknosa terendah di antara 15 genotipe yang diuji.",
+      "Gunakan benih sehat dari pertanaman bebas penyakit.",
+      "Gilir sorgum dengan tanaman bukan rumput-rumputan, mis. kacang-kacangan, dan jangan menanam sorgum terus-menerus.",
+      "Pertimbangkan tumpang sari sorgum dengan ubi kayu, yang terbukti menekan intensitas antraknosa.",
+      "Atur jarak tanam agar tajuk tidak terlalu lembap."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan atau benamkan sisa tanaman sakit setelah panen.",
+      "Bersihkan sorgum liar dan rumput sekerabat di sekitar lahan."
+    ],
+    "kimia": {
+      "catatan": "Fungisida jarang ekonomis untuk sorgum pangan; utamakan varietas tahan, pergiliran, dan sanitasi. Bila serangan berat pada pertanaman benih atau bernilai tinggi, pakai fungisida yang terdaftar untuk antraknosa pada sorgum sesuai label dan konsultasikan dengan petugas POPT.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting sorgum"],
+  "sebaran": "Ditemukan di pertanaman sorgum Indonesia, antara lain di Lampung; tersebar luas di daerah tropis yang hangat dan lembap.",
+  "terkait": ["hawar-daun-jagung"],
+  "halaman_terkait": ["/pangan/sorgum/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pustaka lama, termasuk sebagian penelitian di Indonesia, menyebut penyebabnya _Colletotrichum graminicola_; kini antraknosa sorgum dikaitkan dengan _C. sublineola_ (dulu juga ditulis _C. sublineolum_), sedangkan _C. graminicola_ dipakai untuk antraknosa jagung.",
+  "sumber": [
+    { "judul": "Ketahanan Beberapa Genotipe Sorgum (Sorghum bicolor [L.] Moench) terhadap Penyakit Antraknosa (Colletotrichum graminicola) pada Dua Sistem Pola Tanam Berbeda", "penerbit": "Jurnal Agrotek Tropika 7(2), Universitas Lampung (Ratnasari dkk.)", "tahun": 2019, "url": "https://doi.org/10.23960/jat.v7i2.3258" },
+    { "judul": "Colletotrichum sublineolum (sorghum anthracnose)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.14929" },
+    { "judul": "Colletotrichum sublineola (COLLSU)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/COLLSU" }
+  ],
+  "diperbarui": "2026-11-19"
+}

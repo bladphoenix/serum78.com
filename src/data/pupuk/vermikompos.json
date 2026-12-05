@@ -1,0 +1,19 @@
+{
+  "slug": "vermikompos",
+  "nama": "Vermikompos (kascing)",
+  "nama_lain": ["Kascing", "Bekas cacing", "Pupuk cacing", "Vermicast"],
+  "jenis": "organik",
+  "ringkas": "Kompos hasil olahan cacing tanah (antara lain Lumbricus rubellus dan Eisenia fetida) dari kotoran ternak dan sisa tanaman; berbutir halus, gelap, dan kaya mikroba.",
+  "bentuk": "Butiran halus remah, ringan",
+  "warna": "Hitam kecokelatan",
+  "reaksi_tanah": "Umumnya mendekati netral; kadar hara sangat bergantung pada bahan pakan cacing",
+  "standar": "Produk yang diedarkan mengikuti Kepmentan 261/KPTS/SR.310/M/4/2019 (pupuk organik padat)",
+  "kegunaan": "Bahan organik bermutu tinggi untuk media semai, polybag, lubang tanam, dan sayuran bernilai tinggi; kaya mikroba (aktinomisetes dalam kascing lebih dari enam kali tanah asalnya) serta nitrat dan P, K, Ca, Mg yang tersedia.",
+  "cara_aplikasi": "Campurkan ke media semai dan polybag atau ke lubang tanam; di lahan dipakai seperti kompos. Karena produksinya lebih mahal, kascing biasanya diutamakan untuk persemaian dan tanaman bernilai tinggi.",
+  "perhatian": "Pisahkan cacing sebelum dipakai atau dijual. Simpan lembap-kering di tempat teduh; jangan dijemur lama di bawah terik matahari.",
+  "halaman": "/pupuk/vermikompos/",
+  "sumber": [
+    { "judul": "On-farm composting methods: Vermicomposting", "penerbit": "FAO", "tahun": 2003, "url": "https://www.fao.org/4/y5104e/y5104e08.htm" },
+    { "judul": "Vermicomposting (brosur penyuluhan)", "penerbit": "Ministry of Agriculture, Ethiopia", "url": "https://www.moa.gov.et/wp-content/uploads/2025/01/20171020_Brochure-Vermicomposting_English.pdf" }
+  ]
+}

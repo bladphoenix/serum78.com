@@ -1,0 +1,61 @@
+{
+  "slug": "virus-belang-ubi-jalar",
+  "nama": "Virus belang ubi jalar",
+  "nama_lain": ["SPFMV", "sweet potato feathery mottle virus", "bercak cincin ungu ubi jalar"],
+  "nama_ilmiah": "Potyvirus (Sweet potato feathery mottle virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Potyvirus (Potyviridae)",
+  "tanaman_inang": ["ubi-jalar"],
+  "inang_lain": "Ubi jalar dan kerabat _Ipomoea_ liar; _Ipomoea setosa_ dipakai sebagai tanaman indikator untuk mendeteksi virus ini.",
+  "bagian_diserang": ["daun", "umbi"],
+  "fase_rentan": "Sejak setek ditanam; virus terbawa dari tanaman induk yang sakit dan menumpuk dari musim ke musim.",
+  "ringkas": "Penyakit virus yang terbawa setek dan ditularkan kutu daun: daun bergejala bercak cincin ungu atau belang samar, umbi bisa cacat. Di Bali, tanaman bergejala kehilangan hasil sekitar 51%.",
+  "gejala": [
+    "Bercak cincin ungu (purple ring spot) pada daun muda maupun tua; pada beberapa kultivar muncul pola belang seperti bulu di sepanjang tulang daun atau bercak klorotik samar.",
+    "Pada banyak kultivar gejala daun ringan atau tidak tampak, sehingga tanaman sakit sering tidak disadari dan setek terus dipakai.",
+    "Umbi dari tanaman sakit dapat cacat bentuk, berubah warna, atau berongga.",
+    "Bila tanaman juga tertular virus kerdil klorotik ubi jalar yang ditularkan kutu kebul, timbul penyakit gabungan yang jauh lebih parah: tanaman kerdil, daun mengecil, berkerut, dan belang."
+  ],
+  "tanda": "Tidak tampak tanda patogen; kepastian infeksi memerlukan uji laboratorium (ELISA atau PCR) atau tanaman indikator.",
+  "bioekologi": "Virus menyebar terutama melalui setek yang diambil dari tanaman sakit; pemakaian setek dari pertanaman sebelumnya secara terus-menerus membuat infeksi menumpuk. Di lapang, virus ditularkan beberapa jenis kutu daun, antara lain _Myzus persicae_ dan _Aphis gossypii_, secara nonpersisten: kutu cukup mengisap sebentar untuk memperoleh dan menularkan virus. Virus tidak menular melalui tanah. Di Gianyar, Bali, insidensi tetap selama lima minggu pengamatan, tetapi keparahan terus meningkat setiap minggu.",
+  "faktor_pemicu": [
+    "Setek diambil terus-menerus dari pertanaman sendiri atau pertanaman lain yang sakit",
+    "Populasi kutu daun tinggi",
+    "Pertanaman baru berdampingan dengan pertanaman tua yang sakit",
+    "Kultivar peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek dari tanaman induk sehat tanpa gejala; bila tersedia, pakai bibit bebas virus hasil kultur meristem, yang terbukti dapat membersihkan SPFMV dari kultivar lokal Papua.",
+      "Pisahkan kebun bibit sumber setek dari pertanaman produksi dan pertanaman tua.",
+      "Ganti setek secara berkala dengan bibit sehat; jangan terus memakai setek dari pertanaman sebelumnya.",
+      "Tanam kultivar yang toleran atau tahan bila tersedia."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu daun seperti kumbang koksi, larva lalat Syrphidae, dan tawon parasitoid, walaupun musuh alami tidak cukup cepat untuk mencegah penularan virus nonpersisten."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala sedini mungkin (roguing), terutama di kebun sumber setek.",
+      "Bersihkan gulma dan tanaman _Ipomoea_ liar di sekitar lahan."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan dengan pestisida. Insektisida terhadap kutu daun umumnya tidak mampu mencegah penularan nonpersisten karena virus sudah berpindah sebelum kutu mati; utamakan setek sehat. Bila populasi kutu daun sangat tinggi, pakai insektisida yang terdaftar dan ikuti dosis label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun (antara lain _Myzus persicae_ dan _Aphis gossypii_), nonpersisten; juga terbawa setek dari tanaman sakit.",
+  "status": ["OPT penting ubi jalar"],
+  "sebaran": "Ditemukan di kelima kabupaten di Bali yang disurvei, dengan insidensi tertinggi 86% di Bangli, serta pada kultivar lokal ubi jalar Papua.",
+  "terkait": ["kutu-daun-persik", "kutu-daun-kapas", "kutu-kebul", "kudis-ubi-jalar", "hama-boleng"],
+  "halaman_terkait": ["/pangan/ubi-jalar/", "/budidaya/penyakit-tanaman/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "Pada lahan dengan keparahan 53% di Bali, kehilangan hasil mencapai sekitar 29,5%. Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Potyvirus batataplumei_.",
+  "sumber": [
+    { "judul": "Molecular Characterization of Sweet Potato Feathery Mottle Virus and Sweet Potato Yield Loss due to Its Infection", "penerbit": "G.N.A.S. Wirya dkk. — Biodiversitas 25(6)", "tahun": 2024, "url": "https://doi.org/10.13057/biodiv/d250604" },
+    { "judul": "Diseases Incidence and Severity of Sweet Potato Feathery Mottle Virus in Sweetpotato in Gianyar Regency, Bali", "penerbit": "N.K.S. Putri dkk. — Agrovigor 16(2): 64–69", "tahun": 2023, "url": "https://doi.org/10.21107/agrovigor.v16i2.19968" },
+    { "judul": "Eliminasi Sweet Potato Feathery Mottle Virus (SPFMV) pada Empat Kultivar Ubijalar Unggul Lokal Asal Papua melalui Teknik Kultur Meristem", "penerbit": "Barahima & W. Purnomo — Jurnal Agronomi Indonesia 31(3)", "tahun": 2003, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1310052" },
+    { "judul": "Potyvirus batataplumei (SPFMV0)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/SPFMV0" }
+  ],
+  "diperbarui": "2026-11-19"
+}

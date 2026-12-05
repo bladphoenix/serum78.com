@@ -1,0 +1,63 @@
+{
+  "slug": "penggerek-buah-terung",
+  "nama": "Penggerek buah terung",
+  "nama_lain": ["penggerek buah dan pucuk terung", "ulat buah terung", "eggplant fruit and shoot borer", "brinjal fruit borer"],
+  "nama_ilmiah": "Leucinodes orbonalis",
+  "penulis_takson": "Guenée, 1854",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["terung"],
+  "inang_lain": "Terutama terung; kadang tanaman Solanaceae lain seperti kentang, tomat, dan takokak (_Solanum torvum_).",
+  "bagian_diserang": ["pucuk", "tangkai daun", "kuncup bunga", "buah"],
+  "fase_rentan": "Sejak tanaman muda (serangan pucuk) sampai seluruh masa panen buah yang berlangsung berulang.",
+  "ringkas": "Ulat ngengat yang menggerek pucuk dan buah terung; pucuk layu terkulai dan buah berlubang berisi ulat serta kotoran sehingga tidak laku dijual.",
+  "gejala": [
+    "Pucuk muda layu dan terkulai karena ulat menggerek ke dalam batang pucuk; lama-kelamaan pucuk mengering.",
+    "Lubang kecil pada buah, sering di dekat kelopak, tertutup kotoran ulat; di dalam buah ada lorong gerekan dan ulat.",
+    "Lubang keluar yang lebih besar dan bulat pada buah setelah ulat tua keluar untuk berkepompong.",
+    "Kuncup bunga dan bunga yang terserang rontok.",
+    "Buah terserang busuk sebagian, bentuknya tidak normal, dan tidak laku dijual."
+  ],
+  "tanda": "Ulat merah muda kecokelatan di dalam pucuk atau buah; ngengat putih dengan bercak cokelat dan merah muda pada sayap, aktif malam hari.",
+  "bioekologi": "Ngengat aktif malam hari dan meletakkan telur satu per satu pada daun muda, pucuk, kuncup bunga, atau buah. Ulat yang menetas segera menggerek masuk ke pucuk atau buah sehingga terlindung dari insektisida dan musuh alami. Ulat tua keluar dari buah atau pucuk lalu berkepompong dalam kokon sutra di sisa tanaman, daun kering, atau permukaan tanah. Karena terung dipanen berulang dan berada lama di lahan, generasi hama bertumpang tindih sepanjang musim. Program PHT di Asia Selatan menunjukkan gabungan varietas tahan, perangkap feromon seks, pemusnahan pucuk dan buah terserang secepatnya, serta penahanan penyemprotan agar parasitoid berkembang mampu menekan hama ini dan menaikkan keuntungan petani.",
+  "faktor_pemicu": [
+    "Pucuk layu dan buah terserang yang tidak segera dipetik dan dimusnahkan",
+    "Penanaman terung bersambung atau tumpang tindih di satu hamparan",
+    "Penyemprotan insektisida berlebihan yang membunuh parasitoid",
+    "Sisa tanaman terung yang dibiarkan setelah panen"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Petik pucuk layu dan buah berlubang setiap kali panen, lalu musnahkan (benam atau masukkan ke karung tertutup) agar ulat tidak menjadi ngengat.",
+      "Gunakan varietas atau hibrida yang lebih tahan bila tersedia.",
+      "Bersihkan dan musnahkan sisa tanaman terung setelah panen; rotasi dengan tanaman bukan Solanaceae.",
+      "Gunakan bibit sehat dan buat pertanaman baru jauh dari pertanaman terung lama yang terserang."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid _Trathala flavo-orbitalis_ (Ichneumonidae) dengan menahan penyemprotan insektisida; cara ini terbukti menekan hama dalam program PHT di Asia Selatan."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap feromon seks untuk menangkap ngengat jantan secara terus-menerus (tangkap massal) dan untuk memantau populasi.",
+      "Musnahkan pucuk dan buah terserang dengan cara dibenam atau dimasukkan ke wadah tertutup, bukan dibuang di pinggir lahan."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan rutin kurang efektif karena ulat berada di dalam pucuk dan buah, dan justru membunuh parasitoid. Utamakan sanitasi pucuk dan buah terserang serta perangkap feromon. Bila serangan tetap tinggi, gunakan insektisida terdaftar untuk penggerek buah terung, ikuti dosis label, dan patuhi batas waktu sebelum panen karena terung dipanen berulang.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trathala flavo-orbitalis_ (parasitoid larva, Ichneumonidae)"],
+  "status": ["OPT utama terung"],
+  "sebaran": "Asia Selatan, Asia Tenggara, Asia Timur, dan Australia bagian utara. Di Indonesia umum pada pertanaman terung. Hama ini termasuk daftar A1 EPPO (hama karantina yang belum ada di kawasan Eropa-Mediterania).",
+  "terkait": [],
+  "halaman_terkait": ["/hortikultura/terung/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Integrated pest management for eggplant fruit and shoot borer (Leucinodes orbonalis) in South and Southeast Asia: past, present and future (Srinivasan)", "penerbit": "Journal of Biopesticides 1(2): 105–112", "tahun": 2008, "url": "https://doi.org/10.57182/jbiopestic.1.2.105-112", "catatan": "Komponen PHT: varietas tahan, perangkap feromon, pemusnahan pucuk dan buah terserang, konservasi Trathala flavo-orbitalis" },
+    { "judul": "Leucinodes orbonalis (LEUIOR)", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/LEUIOR", "catatan": "Nama sah, famili Crambidae, kategori daftar A1 EPPO, sebaran; diakses 19 November 2026" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

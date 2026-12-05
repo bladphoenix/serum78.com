@@ -1,0 +1,65 @@
+{
+  "slug": "mosaik-tembakau",
+  "nama": "Mosaik tembakau",
+  "nama_lain": ["TMV", "penyakit mosaik", "tobacco mosaic"],
+  "nama_ilmiah": "Tobamovirus (Tobacco mosaic virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Tobamovirus (Virgaviridae)",
+  "tanaman_inang": ["tembakau"],
+  "inang_lain": "Banyak tanaman famili terung-terungan (Solanaceae) dan tanaman hias, termasuk anggrek.",
+  "bagian_diserang": ["daun", "pucuk", "seluruh tanaman"],
+  "fase_rentan": "Bibit dan tanaman muda; infeksi dini paling merugikan. Penularan banyak terjadi saat pencabutan bibit, penanaman, pemangkasan pucuk, dan wiwil.",
+  "ringkas": "Penyakit virus tembakau yang menular lewat sentuhan tangan, alat, dan sisa tanaman: daun belang hijau tua dan muda, berkerut, dan tanaman kerdil sehingga hasil dan mutu daun turun.",
+  "gejala": [
+    "Daun muda belang (mosaik) dengan bagian hijau tua dan hijau muda atau kekuningan yang berselang-seling.",
+    "Bagian hijau tua sering menggembung sehingga daun berkerut atau melepuh dan berubah bentuk.",
+    "Daun menjadi lebih kecil dan sempit; tanaman yang terinfeksi sejak muda tumbuh kerdil.",
+    "Pada cuaca panas dan terik, bagian daun yang belang dapat mengering cokelat.",
+    "Warna daun kering tidak merata sehingga mutunya turun."
+  ],
+  "tanda": "Tidak ada tanda yang terlihat; virus dipastikan dengan uji serologi atau RT-PCR.",
+  "bioekologi": "Virus berbentuk batang yang sangat stabil ini dapat bertahan lama di sisa tanaman dan daun tembakau kering. Penularan terjadi secara mekanis: getah tanaman sakit terbawa tangan, alat, pakaian, dan gesekan antardaun, terutama saat pencabutan bibit, penanaman, pemangkasan pucuk, dan wiwil. Virus ini tidak ditularkan serangga. Di Jawa Tengah dan DI Yogyakarta, gejala mosaik pada tembakau juga disebabkan tobamovirus lain, _Rehmannia mosaic virus_, yang di beberapa lokasi bercampur dengan _Potato virus Y_ (Wardani dkk., 2021), sehingga uji laboratorium diperlukan untuk memastikan penyebabnya.",
+  "faktor_pemicu": [
+    "Pekerja merokok atau memegang produk tembakau saat bekerja di persemaian dan kebun",
+    "Tangan dan alat tidak dicuci setelah memegang tanaman sakit",
+    "Bibit sakit di persemaian tidak segera dicabut",
+    "Sisa tanaman sakit tertinggal di lahan",
+    "Tembakau atau tanaman sefamili ditanam terus-menerus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat; cabut dan musnahkan bibit bergejala di persemaian sebelum pindah tanam.",
+      "Cuci tangan dengan sabun sebelum bekerja dan setelah memegang tanaman sakit, dan bersihkan alat secara berkala.",
+      "Larang merokok di persemaian dan kebun tembakau.",
+      "Tanam varietas tahan bila tersedia, dan lakukan pergiliran dengan tanaman di luar famili terung-terungan.",
+      "Bersihkan sisa tanaman dan gulma di sekitar persemaian dan kebun."
+    ],
+    "hayati": [
+      "Perlakuan akar bibit dengan _Bacillus_ spp., _Streptomyces_ spp., atau mikoriza menunda munculnya gejala mosaik dan menurunkan intensitas penyakit 10–26% pada tembakau cerutu di rumah kaca (Putri dkk., 2018)."
+    ],
+    "mekanis_fisik": [
+      "Saat memangkas pucuk dan mewiwil, kerjakan tanaman sehat lebih dulu dan tanaman yang dicurigai sakit belakangan.",
+      "Cabut tanaman sakit di kebun pada awal pertumbuhan dan bawa keluar lahan dalam kantong."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada pestisida yang dapat menyembuhkan tanaman yang terinfeksi virus, dan insektisida tidak berguna karena virus ini tidak ditularkan serangga. Pengendalian bertumpu pada kebersihan kerja, bibit sehat, dan pencabutan tanaman sakit.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting tembakau"],
+  "sebaran": "Tobamovirus penyebab mosaik ditemukan di sentra tembakau Jawa Tengah dan DI Yogyakarta, antara lain Temanggung, Klaten, Bantul, dan Kalasan (Wardani dkk., 2021).",
+  "terkait": ["virus-mosaik-mentimun", "kutu-daun-persik", "lanas", "patik-tembakau", "layu-bakteri"],
+  "halaman_terkait": ["/perkebunan/tembakau/", "/budidaya/penyakit-tanaman/", "/opt/gejala-dan-diagnosis-opt/"],
+  "catatan": "Gejala mosaik pada tembakau juga dapat disebabkan virus lain yang ditularkan kutu daun, seperti _Cucumber mosaic virus_ dan _Potato virus Y_; untuk virus tersebut pengendalian kutu daun diperlukan. Dalam tata nama virus terbaru (ICTV), spesies ini bernama _Tobamovirus tabaci_.",
+  "sumber": [
+    { "judul": "Respons Ketahanan Tembakau terhadap Tobamovirus dengan Agens Hayati sebagai Induser", "penerbit": "R.A. Putri, S. Sulandari, C. Sumardiyono & T. Arwiyanto — Jurnal Perlindungan Tanaman Indonesia 22(2)", "tahun": 2018, "url": "https://journal.ugm.ac.id/jpti/article/view/31241" },
+    { "judul": "Double Infections of Rehmannia mosaic virus and Potato virus Y on Tobacco Plants in Central Java and Special Region of Yogyakarta", "penerbit": "T.P. Wardani, S. Hartono, S. Sulandari & S. Somowiyarjo — Jurnal Perlindungan Tanaman Indonesia 25(2)", "tahun": 2021, "url": "https://journal.ugm.ac.id/jpti/article/view/67468" },
+    { "judul": "Identifikasi Molekuler Tobacco mosaic virus pada Anggrek di Sleman, Yogyakarta", "penerbit": "S. Somowiyarjo, S. Hartono, S. Sulandari & S.U. Putri — Jurnal Fitopatologi Indonesia 12(2)", "tahun": 2016, "url": "https://journal.ipb.ac.id/jfiti/article/view/12046" },
+    { "judul": "Compendium of Tobacco Diseases", "penerbit": "APS Press (H.D. Shew & G.B. Lucas, ed.)", "tahun": 1991 },
+    { "judul": "Tobamovirus tabaci (TMV000)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/TMV000" }
+  ],
+  "diperbarui": "2026-11-19"
+}

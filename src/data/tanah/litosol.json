@@ -1,0 +1,49 @@
+{
+  "slug": "litosol",
+  "nama": "Litosol",
+  "nama_lain": ["Tanah dangkal berbatu", "Tanah batu", "Leptosol"],
+  "klasifikasi": {
+    "usda": "Entisols subgrup Lithic (mis. Lithic Udorthents, Lithic Ustorthents)",
+    "fao_wrb": "Leptosols (dahulu Lithosols)",
+    "nasional": "Litosol (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah mineral yang sangat dangkal, sekitar 20 cm atau kurang di atas batuan keras, tanpa perkembangan profil; umum di lereng curam, punggung bukit, dan bekas aliran lava.",
+  "bahan_induk": "Batuan keras apa saja: batuan beku (andesit, basalt, granit), batu kapur, batuan sedimen padu",
+  "warna": "Beragam mengikuti batuan; umumnya cokelat sampai kelabu",
+  "tekstur": "Beragam; banyak kerikil, batu, dan singkapan batuan",
+  "kesuburan": "Rendah karena volume tanah sangat kecil; pH dan kejenuhan basa mengikuti batuan di bawahnya",
+  "bahan_organik": "Rendah sampai sedang",
+  "ktk": "Beragam mengikuti batuan",
+  "kejenuhan_basa": "Beragam; tinggi di atas batu kapur dan batuan basa",
+  "drainase": "Cepat; air hujan mengalir di permukaan atau lewat rekahan batu",
+  "ciri": [
+    "Ketebalan tanah sekitar 20 cm atau kurang di atas batuan keras yang padu",
+    "Belum ada horizon penciri; tanah langsung di atas batuan",
+    "Banyak batu, kerikil, dan singkapan batuan",
+    "Biasanya pada lereng curam atau punggung bukit yang terus tererosi"
+  ],
+  "kendala": [
+    "Ruang akar dan simpanan air sangat kecil",
+    "Lereng curam dan sangat peka erosi",
+    "Tidak dapat diolah dengan alat; banyak batu",
+    "Cepat kering pada musim kemarau"
+  ],
+  "pengelolaan": [
+    "Pertahankan sebagai hutan, hutan lindung, atau padang rumput",
+    "Agroforestri dengan pohon berakar kuat yang mampu masuk ke rekahan batu",
+    "Lubang tanam besar diisi tanah lapisan atas dan pupuk kandang untuk pohon",
+    "Teras batu dan tanaman penutup tanah untuk menahan erosi"
+  ],
+  "cocok_untuk": ["jambu-mete", "sorgum", "ubi-kayu"],
+  "sebaran": ["Lereng curam dan punggung bukit di seluruh Indonesia", "Nusa Tenggara Timur", "Pegunungan Sewu dan perbukitan kapur Jawa", "Pegunungan Sulawesi dan Papua", "Bekas aliran lava gunung api"],
+  "halaman": "/tanah/litosol/",
+  "sumber": [
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Litosol)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition (Leptosols)", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Reference Soil Groups (daftar 32 kelompok tanah WRB)", "penerbit": "ISRIC – World Soil Information", "url": "https://wrb.isric.org/soilgroups/index.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Leptosols — batuan padu dalam 25 cm, padanan Lithosols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e07.htm" }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "virus-mosaik-kacang",
+  "nama": "Virus mosaik kacang",
+  "nama_lain": ["BCMV", "mosaik kacang panjang", "mosaik buncis", "virus belang kacang tanah (PStV)", "bean common mosaic"],
+  "nama_ilmiah": "Potyvirus (Bean common mosaic virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Potyvirus (Potyviridae)",
+  "tanaman_inang": ["kacang-panjang", "buncis", "kacang-tanah"],
+  "inang_lain": "Kacang tunggak dan kacang-kacangan lain. Strain Peanut stripe (PStV) juga menginfeksi kedelai dan ditemukan pada nilam bergejala belang di Jawa. Tanaman uji _Chenopodium amaranticolor_ dan _Gomphrena globosa_ membentuk bercak lokal bila diinokulasi.",
+  "bagian_diserang": ["daun", "polong", "biji"],
+  "fase_rentan": "Sejak kecambah; tanaman yang tumbuh dari benih terinfeksi atau tertular sebelum berbunga paling dirugikan.",
+  "ringkas": "Virus terbawa benih yang ditularkan kutu daun: daun belang mosaik hijau tua–muda atau kuning, berkerut, tanaman kerdil, dan polong sedikit serta bengkok. Salah satu virus terpenting kacang panjang.",
+  "gejala": [
+    "Daun muda belang mosaik hijau tua dan hijau muda; pada sebagian isolat muncul mosaik kuning atau daun menguning.",
+    "Jaringan di sepanjang tulang daun berwarna lebih tua seperti jala (vein banding); helai daun berkerut, melepuh, atau berubah bentuk.",
+    "Tanaman kerdil dengan ruas pendek, terutama bila tumbuh dari benih terinfeksi.",
+    "Polong sedikit, pendek, bengkok, atau belang; biji kecil.",
+    "Pada kacang tanah (strain PStV), anak daun muda bergaris atau berbercak hijau tua di sepanjang tulang daun dan dapat disertai belang."
+  ],
+  "tanda": "Tidak tampak tanda patogen. Kepastian infeksi memerlukan uji serologi (ELISA) atau RT-PCR; di bawah mikroskop elektron tampak partikel virus berbentuk benang lentur sepanjang sekitar 750 nm.",
+  "bioekologi": "Virus terbawa benih dan berada di dalam lembaga (embrio) biji, sehingga tanaman yang tumbuh dari benih terinfeksi menjadi sumber virus pertama di lapangan. Uji benih komersial kacang panjang yang dipakai petani di Bali menunjukkan 22,7–48,4% bibit tertular dari benih, bergantung pada varietas. Dari tanaman sakit, kutu daun bersayap, terutama _Aphis craccivora_, menularkan virus secara nonpersisten: virus terambil dan berpindah hanya dalam waktu singkat saat kutu mencoba mengisap, sehingga penyakit dapat menyebar cepat walaupun kutu tidak menetap. Virus juga menular secara mekanis melalui cairan tanaman. Di Indonesia dikenal beberapa strain, antara lain strain Blackeye cowpea mosaic (BCMV-BlC) pada kacang panjang dan strain Peanut stripe (PStV) pada kacang tanah dan nilam.",
+  "faktor_pemicu": [
+    "Benih diambil dari pertanaman yang bergejala mosaik",
+    "Populasi kutu daun tinggi pada awal pertumbuhan",
+    "Pertanaman berdekatan dengan kacang-kacangan yang sakit atau ditanam tidak serempak",
+    "Varietas peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih bersertifikat atau benih dari tanaman yang bebas gejala mosaik; jangan menyimpan benih dari tanaman sakit karena virus berada di dalam lembaga biji.",
+      "Pilih varietas yang tahan atau toleran virus mosaik bila tersedia.",
+      "Tanam jagung sebagai tanaman penghalang di sekeliling petak sekitar 4 minggu sebelum menanam kacang panjang untuk menahan kutu daun bersayap.",
+      "Jauhkan pertanaman baru dari kacang-kacangan yang sakit, tanam serempak dalam satu hamparan, dan gilir dengan tanaman bukan kacang-kacangan.",
+      "Bersihkan gulma di sekitar lahan yang menjadi tempat berkembangnya kutu daun."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu daun seperti kumbang koksi, larva lalat Syrphidae, dan tawon parasitoid dengan menghindari insektisida berspektrum luas.",
+      "Penyemprotan ekstrak daun pagoda sehari sebelum terjadi penularan, dipadukan dengan tanaman penghalang jagung, menekan infeksi BCMV sekitar 68% dalam uji lapangan pada kacang panjang.",
+      "Kitosan sedang diteliti sebagai penghambat makan _Aphis craccivora_ untuk menekan penularan BCMV, tetapi belum menjadi anjuran lapangan."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala sejak awal pertumbuhan (roguing) agar tidak menjadi sumber virus.",
+      "Pasang perangkap kuning berperekat untuk memantau kedatangan kutu daun bersayap.",
+      "Mulsa plastik perak dapat mengurangi hinggapnya kutu daun pada tanaman muda."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan. Insektisida kurang efektif mencegah penularan nonpersisten karena virus sudah berpindah sebelum kutu daun mati. Semprotkan insektisida terdaftar hanya bila populasi kutu daun tinggi, ikuti dosis label, dan andalkan benih sehat serta sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun, terutama _Aphis craccivora_, juga _Aphis gossypii_ dan _Myzus persicae_; nonpersisten. Juga terbawa benih dan menular secara mekanis.",
+  "status": ["OPT penting kacang panjang dan buncis"],
+  "sebaran": "Tersebar di sentra kacang panjang dan buncis, antara lain Jawa Barat, Jawa Tengah, DI Yogyakarta (termasuk Gunungkidul), dan Bali; strain PStV sudah lama dilaporkan pada kacang tanah di Indonesia dan kini juga ditemukan pada nilam di Jawa.",
+  "terkait": ["kutu-daun-kacang", "kutu-daun-kapas", "kutu-daun-persik", "virus-mosaik-kedelai", "virus-mosaik-mentimun"],
+  "halaman_terkait": ["/hortikultura/kacang-panjang/", "/hortikultura/buncis/", "/pangan/kacang-tanah/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "Gejala mosaik pada kacang-kacangan juga dapat disebabkan virus lain atau infeksi campuran; pastikan dengan uji laboratorium. Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Potyvirus phaseovulgaris_; EPPO memasukkan Blackeye cowpea mosaic virus dan Peanut stripe virus sebagai sinonim BCMV.",
+  "sumber": [
+    { "judul": "Tanaman Penghalang dan Ekstrak Daun Pagoda untuk Mengendalikan Bean Common Mosaic Virus pada Kacang Panjang di Lapangan", "penerbit": "T.A. Damayanti & L. Pebriyeni — Jurnal Hortikultura 25(3)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/453317" },
+    { "judul": "The percentage of Bean Common Mosaic Virus (BCMV) carried by seeds and detection of virus position inside long beans (Vigna sinensis L.) seeds in Bali", "penerbit": "N.L.P.C. Innosensia, I.G.R.M. Temaja & I.D.N. Nyana — E-Jurnal Agroekoteknologi Tropika 10(3)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2291438" },
+    { "judul": "Identifikasi Molekuler Bean Common Mosaic Virus yang Berasosiasi dengan Penyakit Mosaik Kuning Kacang Panjang", "penerbit": "Melinda, T.A. Damayanti & S.H. Hidayat — Jurnal Hama dan Penyakit Tumbuhan Tropika 15(2)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482039" },
+    { "judul": "Pengendalian Aphis craccivora Koch. dengan kitosan dan pengaruhnya terhadap penularan Bean common mosaic virus strain Black eye cowpea (BCMV-BlC) pada kacang panjang", "penerbit": "D. Megasari, T.A. Damayanti & S. Santoso — Jurnal Entomologi Indonesia 11(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944655" },
+    { "judul": "Molecular characterization of a Bean common mosaic virus isolate inciting severe symptoms on yardlong bean in Gunungkidul Regency, Indonesia", "penerbit": "R. Wulandari dkk. — Agrovigor 19(2)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6845090" },
+    { "judul": "Characterization of Bean Common Mosaic Virus (BCMV) strain Peanut Stripe Virus (PStV) associated with patchouli mottle disease in Indonesia", "penerbit": "S. Hartono & A. Kandito — Biodiversitas 25(10): 3860–3867", "tahun": 2024, "url": "https://doi.org/10.13057/biodiv/d251046" },
+    { "judul": "Peanut stripe virus in Indonesia", "penerbit": "N. Saleh, N.M. Horn, D.V.R. Reddy & K.J. Middleton — Netherlands Journal of Plant Pathology 95(2): 123–127", "tahun": 1989, "url": "https://doi.org/10.1007/BF01997480" },
+    { "judul": "Potyvirus phaseovulgaris (BCMV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/BCMV00" }
+  ],
+  "diperbarui": "2026-11-19"
+}

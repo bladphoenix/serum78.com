@@ -1,0 +1,71 @@
+<!--meta
+{
+  "title": "Kalkulator Kebutuhan Bibit Pohon: Lubang Tanam, Sulaman, dan Cadangan",
+  "summary": "Hitung jumlah lubang tanam, bibit yang ditanam, bibit sulaman, cadangan persemaian, dan volume galian lubang untuk penanaman pohon hutan, kebun, atau rehabilitasi lahan dari jarak tanam dan luas.",
+  "group": "Kehutanan",
+  "order": 1,
+  "tags": ["kebutuhan bibit pohon", "jarak tanam 3x3", "bibit per hektar", "penyulaman", "lubang tanam", "rehabilitasi hutan", "jumlah pohon per hektar"],
+  "updated": "2026-11-19",
+  "related": ["/kehutanan/penanaman-pohon/", "/kehutanan/persemaian-dan-pembibitan/", "/kehutanan/rehabilitasi-hutan-dan-lahan/", "/kalkulator/volume-kayu/", "/kalkulator/populasi-tanaman/"],
+  "sources": [
+    { "title": "Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 23 Tahun 2021 tentang Pelaksanaan Rehabilitasi Hutan dan Lahan", "publisher": "Kementerian LHK", "year": 2021, "url": "https://pasal.id/peraturan/permen/permen-lhk-no-23-tahun-2021", "note": "Pasal 15: bibit penyulaman paling banyak 10% (pemeliharaan tahun berjalan), 20% (pemeliharaan I), dan 10% (pemeliharaan II) dari jumlah yang ditanam" }
+  ]
+}
+-->
+<p>Sebelum menanam pohon, kita perlu tahu berapa lubang yang harus digali dan berapa bibit yang harus disiapkan, termasuk cadangan untuk mengganti bibit yang mati. Kalkulator ini menghitungnya dari jarak tanam dan luas lahan, untuk jenis pohon kehutanan, tanaman perkebunan dan buah, atau jarak kustom.</p>
+
+<div data-widget="kalkulator" data-kalkulator="bibit-pohon">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih jenis pohon atau tanaman tahunan dari basis data, atau pilih <em>Kustom</em>.</li>
+  <li>Pilih jarak tanam dari data, atau isi sendiri pola (persegi atau segitiga) dan jaraknya dalam meter.</li>
+  <li>Isi luas tanam, persentase bibit sulaman, dan cadangan persemaian bila ada.</li>
+  <li>Bila ingin tahu volume galian, isi ukuran lubang tanam (panjang, lebar, dalam) dalam cm.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Pohon per hektare = 10.000 ÷ (a × b)               pola persegi, a dan b dalam meter
+                  = 10.000 ÷ (s² × 0,866)           pola segitiga sama sisi
+Lubang tanam      = pohon per m² × luas (m²), dibulatkan
+Bibit sulaman     = lubang × % sulaman, dibulatkan ke atas
+Cadangan persemaian = (lubang + sulaman) × % cadangan, dibulatkan ke atas
+Total bibit       = lubang + sulaman + cadangan
+Volume galian (m³) = p × l × d (cm) ÷ 1.000.000 × jumlah lubang</div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: jarak kustom <strong>3 × 3 m</strong> (persegi) pada lahan <strong>1 ha</strong>, bibit sulaman 10%, tanpa cadangan persemaian.</p>
+<div class="formula">Pohon per hektare = 10.000 ÷ (3 × 3) = 1.111 pohon (ruang tumbuh 9 m² per pohon)
+Lubang tanam      = 1.111
+Bibit sulaman 10% = 1.111 × 10% = 111,1 → 112 bibit
+Total bibit       = 1.111 + 112 = 1.223 bibit</div>
+<p>Bila lubang berukuran 30 × 30 × 30 cm, volume galian per lubang 0,027 m³ dan seluruhnya 1.111 × 0,027 = 30 m³.</p>
+<table>
+  <caption>Jumlah pohon per hektare untuk beberapa jarak tanam</caption>
+  <thead><tr><th scope="col">Jarak tanam</th><th scope="col" class="num">Pohon per ha</th><th scope="col" class="num">Dengan sulaman 10%</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">2 × 2 m</th><td class="num">2.500</td><td class="num">2.750</td></tr>
+    <tr><th scope="row">3 × 2 m</th><td class="num">1.667</td><td class="num">1.834</td></tr>
+    <tr><th scope="row">3 × 3 m</th><td class="num">1.111</td><td class="num">1.223</td></tr>
+    <tr><th scope="row">4 × 4 m</th><td class="num">625</td><td class="num">688</td></tr>
+    <tr><th scope="row">5 × 5 m</th><td class="num">400</td><td class="num">440</td></tr>
+    <tr><th scope="row">Segitiga 9 m</th><td class="num">143</td><td class="num">158</td></tr>
+  </tbody>
+</table>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Dalam rehabilitasi hutan dan lahan, Permen LHK No. 23 Tahun 2021 membatasi bibit penyulaman tahun berjalan paling banyak 10% dari jumlah yang ditanam, lalu paling banyak 20% pada pemeliharaan tahun pertama dan 10% pada pemeliharaan tahun kedua.</li>
+  <li>Jumlah lubang dihitung dari luas. Di lapangan jumlahnya bisa berbeda karena bentuk petak, batas, jalan, dan sempadan sungai; hitung ulang dari jumlah baris × jumlah lubang per baris bila petak berbentuk teratur.</li>
+  <li>Ukuran lubang yang tepat berbeda menurut jenis dan kondisi tanah. Ikuti petunjuk teknis untuk jenis pohon Anda.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/kehutanan/penanaman-pohon/">Penanaman pohon</a></li>
+  <li><a class="chip" href="/kehutanan/persemaian-dan-pembibitan/">Persemaian dan pembibitan</a></li>
+  <li><a class="chip" href="/kehutanan/rehabilitasi-hutan-dan-lahan/">Rehabilitasi hutan dan lahan</a></li>
+  <li><a class="chip" href="/kalkulator/volume-kayu/">Volume kayu</a></li>
+</ul>

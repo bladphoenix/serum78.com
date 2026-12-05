@@ -1,0 +1,89 @@
+{
+  "slug": "kubis",
+  "nama": "Kubis",
+  "nama_latin": "Brassica oleracea L. var. capitata L.",
+  "famili": "Brassicaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran daun",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/kubis/",
+  "ringkas": "Sayuran daun pembentuk krop (kol) dari dataran tinggi yang disemai lalu ditanam berjarak ±60 × 50 cm, dipanen kropnya sekitar 2,5–3,5 bulan setelah tanam.",
+  "umur_panen": { "min": 70, "max": 100, "satuan": "hari", "keterangan": "setelah pindah tanam; varietas genjah lebih cepat" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [1000, 2000],
+    "suhu_c": [15, 20],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tanah gembur dan tidak tergenang",
+    "tanah_cocok": ["andosol", "latosol", "regosol"],
+    "catatan": "Kisaran umum: kubis berkrop baik di dataran tinggi berhawa sejuk; tersedia varietas hibrida tahan panas untuk dataran menengah–rendah. Tanah gembur kaya bahan organik. Tanah masam dan lembap memicu akar gada, sehingga pH perlu dijaga mendekati netral."
+  },
+  "pola_tanam": [
+    { "id": "baris-60x50", "nama": "Jarak 60 × 50 cm (guludan/bedengan berjarak 60 cm)", "tipe": "persegi", "jarak_cm": [60, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak antarbaris 60 cm sudah mencakup alur di antara guludan, sehingga rumus persegi berlaku langsung: 33.333 tanaman/ha." },
+    { "id": "baris-70x50", "nama": "Jarak 70 × 50 cm (varietas krop besar)", "tipe": "persegi", "jarak_cm": [70, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "±28.600 tanaman/ha." },
+    { "id": "baris-50x50", "nama": "Jarak 50 × 50 cm (varietas krop kecil/genjah)", "tipe": "persegi", "jarak_cm": [50, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "40.000 tanaman/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [0.15, 0.3],
+    "sulam_persen": 10,
+    "persemaian": "Semai di bedeng persemaian beratap atau baki semai; bibit dipindah setelah berdaun 4–5 helai (±3–4 minggu setelah semai).",
+    "keterangan": "Siapkan cadangan bibit ±10%. Pilih bibit kokoh, tidak memanjang, dan akarnya bebas bengkak akar gada."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan 2021 (Balai Penelitian Tanah), Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Lampiran 171–204 (kubis, tanah Andisol) — rentang = status hara tinggi s.d. rendah; sesuaikan dengan uji tanah dan penyuluh",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "Bersama urea pada pupuk dasar dan susulan 2–3 minggu setelah tanam" },
+      { "pupuk": "urea", "dosis": [150, 150], "satuan": "kg/ha", "waktu": "Dibagi 3 kali: pupuk dasar, 2–3 minggu, dan 5–6 minggu setelah tanam (saat krop mulai terbentuk)" },
+      { "pupuk": "sp-36", "dosis": [150, 225], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 150, sedang 185, rendah 225 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [75, 150], "satuan": "kg/ha", "waktu": "Setengah pupuk dasar, setengah pada 5–6 minggu (K tinggi 75, sedang 100, rendah 150 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + ZA (Kementan 2021, Andisol; NPK 350, 450, atau 525 kg untuk status P tinggi, sedang, atau rendah)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [350, 525], "satuan": "kg/ha" },
+        { "pupuk": "za", "dosis": [100, 100], "satuan": "kg/ha" }
+      ] },
+      { "nama": "Tanah non-Andisol (Kementan 2021, Lampiran 205–238)", "anorganik": [
+        { "pupuk": "za", "dosis": [100, 100], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [150, 150], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [50, 225], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [60, 165], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [15, 25], "satuan": "t/ha", "waktu": "Matang; dimasukkan ke lubang tanam atau dicampur ke guludan 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; menaikkan pH juga menekan akar gada — takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Dolomit bila tanah masam, diaduk ke lapisan olah." },
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + 1/2 KCl + 1/2 ZA + 1/3 urea ke lubang tanam atau guludan." },
+      { "waktu": "2–3 minggu setelah tanam", "rincian": "1/2 ZA + 1/3 urea ditugal 7–10 cm dari tanaman, lalu dibumbun." },
+      { "waktu": "5–6 minggu (awal pembentukan krop)", "rincian": "Sisa urea + 1/2 KCl." }
+    ],
+    "keterangan": "Kubis-kubisan peka kekurangan boron (batang krop berongga dan pecah); pada tanah yang pernah menunjukkan gejala, beri pupuk mikro boron sesuai anjuran. Contoh status sedang di tanah Andisol per ha: ZA 100 + urea 150 + SP-36 185 + KCl 100 kg, atau NPK 15-10-12 450 + ZA 100 kg. Jadwal pembagian adalah anjuran umum. Kubis bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata; siram atau airi alur bila tidak hujan beberapa hari.",
+    "kritis": "Pembentukan dan pembesaran krop; air tidak teratur membuat krop pecah."
+  },
+  "hasil": { "potensi": [25, 40], "satuan": "t/ha", "bentuk": "krop segar", "rata_nasional": { "nilai": 22.59, "satuan": "t/ha", "bentuk": "krop segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Ulat daun kubis (Plutella xylostella)", "Ulat krop (Crocidolomia pavonana)", "Ulat grayak (Spodoptera litura)", "Kutu daun", "Ulat tanah (Agrotis ipsilon)"],
+    "penyakit": ["Akar gada (Plasmodiophora brassicae)", "Busuk hitam (Xanthomonas campestris)", "Busuk lunak bakteri", "Bercak daun Alternaria", "Rebah kecambah di persemaian"]
+  },
+  "varietas": [
+    { "nama": "Kubis krop bulat", "keterangan": "Paling umum di dataran tinggi" },
+    { "nama": "Kubis krop gepeng", "keterangan": "Krop pipih besar, banyak untuk pasar tradisional" },
+    { "nama": "Hibrida tahan panas", "keterangan": "Untuk dataran menengah–rendah" },
+    { "nama": "Kubis merah", "keterangan": "Daun ungu; pasar khusus" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura (per Kabupaten), Lampiran 171–238 (kubis, tanah Andisol dan non-Andisol)", "penerbit": "Balai Penelitian Tanah, Badan Litbang Pertanian, Kementerian Pertanian (Husnain, Widowati dkk.)", "tahun": 2021, "url": "https://kikp-pertanian.id/polbangtanmalang/uploaded_files/temporary/DigitalCollection/YTliMDRiMmE4NGM3NDY0ZjY1YWMxOGJmYjUxNjg5Yjg1MzYwNDYwNw==.pdf" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (produktivitas kubis 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Pengenalan dan Pengendalian OPT Kubis", "penerbit": "Pertanian Press, Kementerian Pertanian (Khairia dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/36" },
+    { "judul": "Kubis", "penerbit": "Balai Penelitian Hortikultura Lembang (Permadi dan Sastrosiswojo)", "tahun": 1993 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" }
+  ]
+}

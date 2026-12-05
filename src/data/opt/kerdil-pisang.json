@@ -1,0 +1,68 @@
+{
+  "slug": "kerdil-pisang",
+  "nama": "Kerdil pisang",
+  "nama_lain": ["bunchy top", "BBTV", "BBTD", "banana bunchy top"],
+  "nama_ilmiah": "Babuvirus (Banana bunchy top virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Babuvirus (Nanoviridae)",
+  "tanaman_inang": ["pisang"],
+  "inang_lain": "Pisang abaka (_Musa textilis_) dan kerabat pisang lain; di Bali juga dilaporkan pada heliconia (_Heliconia_ spp.). Kutu daun pisang terutama hidup pada pisang, sedangkan kerabatnya, _Pentalonia caladii_, terutama hidup pada jahe, talas, dan heliconia; dalam percobaan _P. caladii_ juga mampu menularkan virus ini (Watanabe dkk., 2013).",
+  "bagian_diserang": ["seluruh tanaman", "daun", "tandan"],
+  "fase_rentan": "Semua umur; tanaman yang tertular saat muda tidak berbuah. Anakan dari rumpun sakit selalu membawa virus.",
+  "ringkas": "Penyakit virus terpenting pada pisang: daun menyempit, tegak, dan bergerombol di pucuk dengan garis hijau tua putus-putus; tanaman kerdil dan tidak berbuah. Ditularkan kutu daun pisang dan anakan sakit.",
+  "gejala": [
+    "Garis-garis hijau tua putus-putus seperti kode Morse pada tulang daun kecil, ibu tulang daun, dan tangkai daun; paling mudah dilihat dari sisi bawah daun dengan cahaya tembus.",
+    "Daun baru makin sempit dan pendek, tegak, kaku, dan rapuh, dengan tepi menguning dan bergelombang; daun-daun ini bergerombol di pucuk seperti roset.",
+    "Tanaman kerdil. Yang tertular saat muda tidak membentuk tandan, sedangkan yang tertular menjelang berbunga menghasilkan tandan kecil dengan buah cacat.",
+    "Semua anakan dari rumpun sakit ikut sakit; dalam satu rumpun dapat dijumpai lebih dari empat batang bergejala."
+  ],
+  "tanda": "Tidak ada tanda patogen yang terlihat. Pada pangkal pelepah dan pucuk sering dijumpai koloni kutu daun pisang berwarna cokelat kehitaman yang kadang dikerumuni semut.",
+  "bioekologi": "_Banana bunchy top virus_ (BBTV) adalah virus DNA beruntai tunggal yang hidup di jaringan floem pisang. Virus ditularkan oleh kutu daun pisang _Pentalonia nigronervosa_ secara persisten-sirkulatif: kutu memperoleh virus saat mengisap tanaman sakit, virus beredar di dalam tubuhnya dan tetap terbawa walaupun kutu berganti kulit sehingga kutu dapat menularkannya selama berhari-hari, tetapi virus tidak diturunkan kepada keturunannya (Watanabe dkk., 2013). Virus tidak menular lewat alat potong, tanah, atau sentuhan. Penyebaran jarak jauh terutama melalui anakan dan bibit dari rumpun yang sakit. Kutu daun pisang paling cocok hidup pada pisang kepok: di sana populasinya tumbuh paling cepat dan paling banyak membentuk kutu bersayap (Suparman dkk., 2011). Di Indonesia, kerdil pisang pertama kali dilaporkan pada 1979 di Kabupaten Bandung lalu menyebar ke banyak sentra pisang. Survei di Jawa Barat dan Banten mencatat kejadian 0–38,6%; sebagian besar petani membiarkan tanaman sakit atau hanya memotong batang semunya tanpa membongkar rumpun, sehingga penyakit terbawa ke pertanaman berikutnya (Nurhayati, 2003).",
+  "faktor_pemicu": [
+    "Anakan atau bibit dari rumpun yang sakit",
+    "Rumpun sakit yang dibiarkan atau hanya dipotong tanpa dibongkar",
+    "Populasi kutu daun pisang tinggi, terutama bila dijaga semut",
+    "Kebun pisang yang tidak terawat dan rumpun pisang liar di sekitarnya",
+    "Jenis pisang yang peka, seperti janten, muli, dan kepok"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit bebas virus, misalnya bibit kultur jaringan bersertifikat, atau anakan dari kebun yang terbukti bebas kerdil pisang.",
+      "Periksa kebun secara rutin dan kenali gejala awal berupa garis putus-putus hijau tua pada daun termuda, agar tanaman sakit segera ditangani.",
+      "Di daerah endemis, pertimbangkan jenis pisang yang tidak terserang dalam survei di Lampung, seperti tanduk, rejang, dan susu, walaupun ketahanannya masih perlu dipastikan (Prasetyo & Sudiono, 2004).",
+      "Jangan memindahkan anakan dari kebun yang terserang ke kebun atau daerah lain."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami kutu daun pisang, antara lain kumbang koksi _Scymnus_ sp., cocopet _Forficula auricularia_, larva lalat Syrphidae, laba-laba, parasitoid _Lipolexis bengalensis_, serta jamur entomopatogen _Beauveria_ dan _Aspergillus_ (Tricahyati dkk., 2022)."
+    ],
+    "mekanis_fisik": [
+      "Matikan dulu kutu daun pada rumpun sakit, lalu bongkar seluruh rumpun beserta bonggol dan anakannya, cacah, dan musnahkan. Memotong batang semu saja tidak cukup.",
+      "Jangan menanam pisang kembali di bekas rumpun sakit sebelum sisa bonggol dan anakan yang tumbuh kembali benar-benar bersih."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat dimatikan dengan pestisida. Insektisida hanya dipakai untuk mematikan kutu daun pada rumpun sakit sesaat sebelum dibongkar, agar kutu tidak berpindah ke tanaman sehat; di beberapa negara rumpun sakit juga dimatikan dengan herbisida sistemik yang disuntikkan ke batang semu. Gunakan produk yang terdaftar, ikuti petunjuk label, dan minta arahan petugas perlindungan tanaman.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun pisang (_Pentalonia nigronervosa_), persisten-sirkulatif: virus tetap terbawa setelah kutu berganti kulit sehingga kutu dapat menularkannya selama berhari-hari. Kerabatnya, _P. caladii_, juga dapat menularkan virus ini. Tidak menular melalui alat potong, tanah, atau sentuhan; penyebaran jarak jauh melalui anakan dan bibit dari rumpun sakit.",
+  "musuh_alami": ["Kumbang koksi _Scymnus_ sp. (predator kutu daun)", "Cocopet _Forficula auricularia_ (predator)", "Larva lalat Syrphidae (predator)", "Laba-laba", "_Lipolexis bengalensis_ (parasitoid kutu daun)", "_Beauveria_ sp. (jamur entomopatogen)"],
+  "status": ["OPT utama pisang"],
+  "sebaran": "Tersebar di banyak sentra pisang Indonesia, antara lain Jawa Barat, Banten, Lampung, Sumatera Selatan, Kalimantan Timur, dan Bali. Di Bali kejadiannya 8–44% dengan keparahan 2,6–30% (Wirya dkk., 2020), dan di Lampung penyakit ditemukan di semua kabupaten yang disurvei, dengan kejadian tertinggi pada pisang janten (55%), muli (39%), dan kepok (30%) (Prasetyo & Sudiono, 2004).",
+  "terkait": ["layu-fusarium-pisang", "penyakit-darah-pisang", "sigatoka-hitam", "penggerek-bonggol-pisang", "ulat-penggulung-daun-pisang", "nematoda-pelubang-akar"],
+  "halaman_terkait": ["/hortikultura/pisang/", "/budidaya/perbanyakan-vegetatif/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama spesies virus menurut EPPO adalah _Babuvirus musae_. Kerdil pisang berbeda dari layu fusarium dan penyakit darah: daunnya tetap tegak bergerombol di pucuk tanpa layu, dan pembuluh batang semu tidak berubah warna.",
+  "sumber": [
+    { "judul": "Incidence of Banana Bunchy Top Disease in West Java, Indonesia", "penerbit": "E. Nurhayati — Jurnal Perlindungan Tanaman Indonesia 9(2)", "tahun": 2003, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515424" },
+    { "judul": "Pemetaan Persebaran Penyakit Bunchy Top pada Tanaman Pisang di Provinsi Lampung", "penerbit": "J. Prasetyo & Sudiono — Jurnal Hama dan Penyakit Tumbuhan Tropika 4(2)", "tahun": 2004, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/481994" },
+    { "judul": "Disease Severity and Molecular Identification of Banana bunchy top virus, Infecting Local Banana in Bali Island", "penerbit": "G.N.A.S. Wirya, I.P. Sudiarta & D.G.W. Selangga — Jurnal Perlindungan Tanaman Indonesia 24(1)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1714928" },
+    { "judul": "Identifikasi Karakteristik Gejala Serangan Banana Bunchy Top Virus (BBTV) dan Intensitasnya pada Tanaman Pisang di Beberapa Kecamatan di Kabupaten Kutai Kartanegara", "penerbit": "Irwansyah, Sofian & N. Akhsan — Jurnal Agroekoteknologi Tropika Lembab 2(1), Universitas Mulawarman", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1273912" },
+    { "judul": "Preferensi dan Kecocokan Inang Pentalonia nigronervosa Coquerel (Hemiptera: Aphididae) terhadap Berbagai Varietas Pisang", "penerbit": "Suparman, Nurhayati & A. Setyawaty — Jurnal Entomologi Indonesia 8(2)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944633" },
+    { "judul": "Natural enemies of Pentalonia nigronervosa, vector of Banana Bunchy Top Virus", "penerbit": "T. Tricahyati, Suparman & C. Irsan — Biodiversitas 23(7): 3675–3684", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6534071" },
+    { "judul": "First report of Banana bunchy top virus on heliconia (Heliconia spp.) in Bali, Indonesia", "penerbit": "I.M. Arimbawa, G.N.A.S. Wirya & I.P. Sudiarta — Jurnal Hama dan Penyakit Tumbuhan Tropika 22(1)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2626827" },
+    { "judul": "Localization, Concentration, and Transmission Efficiency of Banana bunchy top virus in Four Asexual Lineages of Pentalonia aphids", "penerbit": "S. Watanabe, A.M. Greenwell & A. Bressan — Viruses 5(2): 758–776", "tahun": 2013, "url": "https://doi.org/10.3390/v5020758", "catatan": "Virus tetap terbawa setelah kutu berganti kulit, tidak diturunkan ke keturunan; P. caladii (jahe, talas, heliconia) juga vektor" },
+    { "judul": "Babuvirus musae (BBTV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/BBTV00" }
+  ],
+  "diperbarui": "2026-11-19"
+}

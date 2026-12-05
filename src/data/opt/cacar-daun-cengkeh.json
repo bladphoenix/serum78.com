@@ -1,0 +1,59 @@
+{
+  "slug": "cacar-daun-cengkeh",
+  "nama": "Cacar daun cengkeh",
+  "nama_lain": ["CDC", "penyakit daun Phyllosticta"],
+  "nama_ilmiah": "Phyllosticta syzygii",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Phyllostictaceae",
+  "tanaman_inang": ["cengkeh"],
+  "bagian_diserang": ["daun", "pucuk", "bunga", "buah"],
+  "fase_rentan": "Semua fase, dari pembibitan sampai tanaman produksi; daun muda paling peka.",
+  "ringkas": "Penyakit jamur pada daun muda cengkeh: bercak seperti tetesan minyak yang kemudian cembung seperti cacar, lalu daun gugur bertahap; berat di pembibitan dan pada musim hujan.",
+  "gejala": [
+    "Pada permukaan atas daun muda timbul bercak tembus pandang seperti tetesan minyak.",
+    "Bercak membesar, menjadi cembung di permukaan atas dan cekung di permukaan bawah daun sehingga tampak seperti cacar.",
+    "Pada gejala lanjut kadang tampak bintil-bintil hitam kecil, yaitu badan buah jamur.",
+    "Daun yang terserang berubah bentuk dan gugur secara bertahap; serangan berat dapat membuat pohon meranggas, bahkan mati.",
+    "Gejala kadang juga terlihat pada bunga dan buah."
+  ],
+  "tanda": "Bintil hitam kecil (piknidium) berisi konidium pada bercak yang sudah lama.",
+  "bioekologi": "Jamur berkembang di jaringan di bawah epidermis daun, lalu membentuk piknidium yang menembus permukaan daun dan berisi konidium untuk infeksi berikutnya (Suharyati, 1983). Spora disebarkan oleh angin dan air hujan, serta terbawa benih yang terinfeksi. Penyakit menyerang mulai dari pembibitan sampai tanaman produksi dan lebih berat pada musim hujan serta di kebun yang lembap. Di lapangan, varietas Sikotok cenderung lebih toleran daripada Zanzibar, sedangkan Siputih lebih rentan daripada keduanya (Tjokrosoedarmo, 1986, dalam Ditjenbun, 2021). Penyakit daun Phyllosticta pernah menyebabkan gugur daun berat dan kematian pohon cengkeh di Lampung (Sastraatmadja dkk., 1979).",
+  "faktor_pemicu": [
+    "Musim hujan dan kelembapan udara tinggi",
+    "Pembibitan dibuat di bawah pohon cengkeh yang terserang",
+    "Jarak tanam rapat",
+    "Varietas rentan seperti Siputih",
+    "Daun dan buah sakit yang gugur dibiarkan di kebun",
+    "Tanaman kurang pupuk"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jangan membuat pembibitan cengkeh di bawah tanaman cengkeh yang terserang, dan gunakan benih dari pohon yang sehat.",
+      "Atur jarak tanam dan kurangi kelembapan udara di kebun.",
+      "Tingkatkan ketahanan tanaman dengan pemupukan sesuai jenis dan dosis anjuran.",
+      "Pilih varietas yang lebih toleran (Sikotok) dan hindari menanam Siputih bila menerapkan pengendalian terpadu cacar daun."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan lalu musnahkan daun dan buah terserang yang gugur untuk mengurangi sumber penyakit.",
+      "Lakukan sanitasi ini secara rutin, terutama menjelang musim hujan."
+    ],
+    "kimia": {
+      "catatan": "Semprot fungisida yang terdaftar, terutama pada musim hujan dan di pembibitan atau tanaman muda, dengan selang waktu sesuai label. Gunakan bergantian bahan aktif dari kelompok cara kerja yang berbeda.",
+      "bahan_aktif": ["mankozeb", "karbendazim"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting cengkeh"],
+  "sebaran": "Aceh, Lampung, Banten, Jawa Barat, Jawa Tengah, DI Yogyakarta, Jawa Timur, Bali, Sulawesi Tengah, Sulawesi Selatan, Sulawesi Tenggara, dan Maluku Utara (Ditjenbun, 2021); juga pernah dilaporkan di Bengkulu dan Bogor (Sastraatmadja dkk., 1979).",
+  "terkait": ["bakteri-pembuluh-kayu-cengkeh", "jamur-akar-putih", "penggerek-batang-cengkeh"],
+  "halaman_terkait": ["/perkebunan/cengkeh/", "/budidaya/penyakit-tanaman/", "/budidaya/pembibitan-dan-persemaian/"],
+  "sumber": [
+    { "judul": "Buku Saku Pengenalan dan Pengendalian OPT pada Tanaman Cengkeh", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-Saku-Cengkeh-2021-REVISI-I-FIX.pdf" },
+    { "judul": "Penyakit Daun Phyllosticta dan Penyakit Layu pada Cengkeh di Daerah Lampung", "penerbit": "A.H. Sastraatmadja, S. Sastrosuwignyo & R.A. Toerngadi — Repositori IPB University", "tahun": 1979, "url": "https://repository.ipb.ac.id/handle/123456789/24561" },
+    { "judul": "Study Histologi Tanaman Cengkeh (Eugenia aromatica O.K.) yang Terserang Phyllosticta sp., Penyebab Penyakit Cacar Daun Cengkeh", "penerbit": "Suharyati (skripsi) — Repositori IPB University", "tahun": 1983, "url": "https://repository.ipb.ac.id/handle/123456789/150983" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

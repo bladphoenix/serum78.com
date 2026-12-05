@@ -1,0 +1,65 @@
+{
+  "slug": "jati",
+  "nama": "Jati",
+  "nama_latin": "Tectona grandis L.f.",
+  "famili": "Lamiaceae",
+  "nama_lain": ["teak (Inggris)", "sagwan (India)"],
+  "ringkas": "Pohon penghasil kayu mewah yang awet dan kuat; tumbuh paling baik di daerah bermusim kemarau tegas pada tanah dalam yang kaya kalsium.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "curah_hujan_mm_th": [1200, 2500],
+    "ph": [6.5, 8.0],
+    "tanah_cocok": ["mediteran", "renzina", "grumusol", "aluvial"],
+    "catatan": "Butuh musim kemarau yang tegas; sekitar 75% hujan jatuh pada musim hujan dan pohon meranggas saat kemarau. Tumbuh terbaik pada tanah dalam, berdrainase baik, subur, serta relatif kaya kalsium dan fosfor. Tidak tahan genangan dan tumbuh buruk di tanah laterit yang miskin. Tegakan alami mencapai batas ketinggian sekitar 1.000 m dpl."
+  },
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true, "keterangan": "Jarak lebar; cocok untuk hutan rakyat dan tanaman campuran" },
+    { "id": "3x1", "nama": "3 × 1 m (tumpangsari Jawa)", "tipe": "persegi", "jarak_m": [3, 1], "keterangan": "Jarak awal hutan tanaman jati di Jawa menurut PROSEA; lorong ditanami tanaman pangan sekitar 2 tahun pertama" },
+    { "id": "2x2", "nama": "2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2] },
+    { "id": "4x2", "nama": "4 × 2 m", "tipe": "persegi", "jarak_m": [4, 2] },
+    { "id": "4x4", "nama": "4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4] }
+  ],
+  "daur_tahun": [50, 80],
+  "riap": {
+    "nilai": [3, 6],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Riap volume rata-rata hutan tanaman, kisaran ekstrem 1–15 m³/ha/tahun. Hutan tanaman jati di Jawa rata-rata menghasilkan 60–100 m³/ha termasuk hasil penjarangan; tebang akhir umur 80 tahun dapat mencapai 390 m³/ha."
+  },
+  "kayu": {
+    "berat_jenis": [0.62, 0.75],
+    "kelas_awet": "I–II",
+    "kelas_kuat": "II",
+    "keterangan": "Kerapatan (480–)610–750(–850) kg/m³ pada kadar air 12%. Kayu teras awet sampai sangat awet; kayu dari pohon muda jauh kurang awet daripada kayu pohon tua.",
+    "kegunaan": ["mebel dan kusen", "konstruksi rumah dan jembatan", "lantai dan panel", "kapal", "vinir dan ukiran"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [500, 1250],
+    "butir_per_kg": [800, 2000],
+    "perlakuan": "Rendam dalam air 2 hari, jemur 1 hari, ulangi 4 kali",
+    "keterangan": "Daya berkecambah umumnya di bawah 50%, kadang sampai 80%; kecambah muncul mulai ±10 hari dan dapat berlanjut 2–3 bulan."
+  },
+  "kegunaan": [
+    "Kayu pertukangan bernilai tinggi",
+    "Hutan tanaman dan hutan rakyat di tanah kapur",
+    "Tumpangsari tanaman pangan pada tahun-tahun awal",
+    "Daun untuk pembungkus makanan tradisional"
+  ],
+  "perbanyakan": "Benih (buah berkulit keras) dengan perlakuan rendam–jemur berulang, disemai di bedeng atau polybag; bibit dipindah sebagai bibit polybag atau stump. Klon unggul diperbanyak dengan stek pucuk dan kultur jaringan.",
+  "hama_penyakit": [
+    "Ulat jati Hyblaea puera (pemakan daun)",
+    "Ulat Eutectona (Pyrausta) machaeralis (perangka daun)",
+    "Rayap kayu basah atau inger-inger Neotermes tectonae",
+    "Penggerek batang Xyleborus destruens",
+    "Layu bakteri Ralstonia (Pseudomonas) solanacearum",
+    "Jamur upas Corticium salmonicolor",
+    "Benalu Loranthus spp."
+  ],
+  "halaman": "/kehutanan/jati/",
+  "sumber": [
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)" },
+    { "judul": "Tectona grandis (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_grandis_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia, Jilid I (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan", "tahun": 1981 },
+    { "judul": "Peraturan Konstruksi Kayu Indonesia NI-5 (PKKI 1961)", "penerbit": "Departemen Pekerjaan Umum", "tahun": 1961 },
+    { "judul": "Daftar Kayu di Indonesia (lampiran skripsi Y. Indrafandi, mengutip PKKI 1961)", "penerbit": "Repositori Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://repository.ummat.ac.id/3652/3/BAB%20V-LAMPIRAN.pdf" }
+  ]
+}

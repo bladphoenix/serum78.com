@@ -1,0 +1,64 @@
+{
+  "slug": "embun-bulu-bawang",
+  "nama": "Embun bulu bawang",
+  "nama_lain": ["downy mildew bawang", "onion downy mildew"],
+  "nama_ilmiah": "Peronospora destructor",
+  "penulis_takson": "(Berk.) Casp.",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["bawang-merah"],
+  "inang_lain": "Hanya tumbuhan marga _Allium_: bawang bombay, bawang daun, bawang prei, kucai, dan bawang putih.",
+  "bagian_diserang": ["daun", "tangkai bunga", "umbi"],
+  "fase_rentan": "Fase vegetatif sampai pembentukan umbi, terutama saat cuaca sejuk dan lembap pada musim hujan.",
+  "ringkas": "Penyakit oomisetes pada daun bawang merah: bercak pucat memanjang yang pada pagi lembap tertutup bulu halus kelabu keunguan; daun layu, rebah, dan mengering. Berat saat cuaca sejuk dan lembap.",
+  "gejala": [
+    "Bercak lonjong atau memanjang berwarna hijau pucat sampai kekuningan pada daun dan tangkai bunga, biasanya mulai dari daun tua.",
+    "Pada pagi hari yang lembap, bercak tertutup lapisan seperti bulu halus berwarna kelabu sampai keunguan berisi spora; lapisan ini dapat berubah gelap karena ditumpangi jamur lain.",
+    "Daun berubah cokelat kekuningan, layu, lalu patah atau rebah. Di lahan, serangan sering tampak sebagai kelompok tanaman menguning yang meluas searah angin.",
+    "Tanaman dari umbi bibit yang terinfeksi sistemik tumbuh kerdil dan pucat dengan umbi kecil; umbi sakit dapat menjadi lunak dan berair di penyimpanan.",
+    "Bercak embun bulu sering menjadi pintu masuk jamur lain, misalnya penyebab bercak ungu."
+  ],
+  "tanda": "Lapisan bulu halus kelabu keunguan (sporangiofor dan sporangium) di permukaan bercak, paling jelas dini hari saat embun masih ada.",
+  "bioekologi": "_Peronospora destructor_ adalah oomisetes parasit obligat yang hanya tumbuh pada tanaman _Allium_ yang hidup, tetapi dapat bertahan di sisa tanaman dan tanah. Sumber infeksi awal adalah umbi bibit, biji, dan sisa tanaman yang terinfeksi, serta bawang yang tumbuh sendiri. Spora dibentuk pada malam hari bila kelembapan di sekitar tajuk 95% atau lebih dan suhunya sejuk; pembentukan spora menurun di atas sekitar 24 °C dan dapat terhenti bila suhu bertahan di atas 28 °C selama beberapa jam. Spora diterbangkan angin pada pagi hari dan menginfeksi daun yang basah: sekitar 2–3 jam daun basah sudah cukup pada suhu 6–16 °C, dan sekitar 5 jam pada 16–20 °C. Dari infeksi sampai terbentuk spora baru diperlukan 8–16 hari, sehingga pada cuaca sejuk dan lembap epidemi dapat berkembang cepat. Karena itu penyakit ini umumnya lebih berat di dataran tinggi dan pada musim hujan, tetapi juga dapat muncul di dataran rendah: di Pulau Lakor (Maluku Barat Daya) penyakit ini pernah ditemukan dengan kejadian 100% di satu desa (Kaary dkk., 2022).",
+  "faktor_pemicu": [
+    "Umbi bibit dari pertanaman yang sakit",
+    "Cuaca sejuk dengan kelembapan tinggi, kabut, dan embun panjang",
+    "Daun lama basah akibat hujan atau penyiraman sore hari",
+    "Pertanaman rapat dan lahan dengan sirkulasi udara buruk",
+    "Sisa tanaman dan bawang yang tumbuh sendiri di sekitar lahan",
+    "Menanam bawang terus-menerus di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit sehat dari pertanaman yang bebas embun bulu. Dalam penelitian di dataran tinggi Karo, lama penyimpanan umbi bibit berpengaruh nyata terhadap serangan embun bulu, dan umbi bibit yang disimpan 2 bulan sebelum tanam menunjukkan serangan yang tergolong rendah (Tarigan dkk., 2019).",
+      "Atur jarak tanam lebih renggang pada musim hujan, pilih lahan terbuka dengan aliran udara yang baik, dan buat bedengan searah arah angin.",
+      "Hindari menyiram dengan percikan pada sore hari; atur waktu penyiraman agar daun cepat kering.",
+      "Atur waktu tanam agar tajuk yang penuh tidak bertepatan dengan periode cuaca paling sejuk dan lembap.",
+      "Gilir lahan dengan tanaman bukan bawang-bawangan (di lahan terserang berat sebaiknya sampai 3 tahun), dan musnahkan sisa tanaman, umbi afkir, serta bawang yang tumbuh sendiri."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan sejak awal tanaman yang tumbuh kerdil dan pucat, karena kemungkinan berasal dari umbi bibit yang terinfeksi sistemik.",
+      "Jangan masuk ke pertanaman saat daun masih basah agar spora tidak terbawa ke tanaman lain.",
+      "Sortir umbi hasil panen dan buang umbi yang lunak atau busuk sebelum disimpan."
+    ],
+    "kimia": {
+      "catatan": "Semprot fungisida yang terdaftar untuk embun bulu bawang merah pada gejala pertama, atau lebih awal bila cuaca sejuk dan lembap berlangsung lama, lalu ulangi sesuai label. Karena penyebabnya oomisetes, pilih bahan aktif yang memang bekerja terhadap oomisetes, pastikan semprotan menutup seluruh daun, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": ["mankozeb", "dimetomorf", "metalaksil-M + mankozeb", "klorotalonil"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting bawang merah"],
+  "sebaran": "Tersebar di daerah penanaman bawang di seluruh dunia. Di Indonesia dilaporkan antara lain di dataran tinggi Karo (Sumatera Utara) dan Pulau Lakor (Maluku Barat Daya).",
+  "terkait": ["bercak-ungu", "layu-fusarium-bawang", "antraknosa-bawang", "thrips-bawang", "ulat-bawang", "virus-kerdil-kuning-bawang"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Embun bulu disebabkan oomisetes, bukan jamur sejati, dan berbeda dari embun tepung. Gejala awalnya dapat tertukar dengan bercak ungu (_Alternaria porri_); bedanya, bercak embun bulu tidak membentuk lingkaran konsentris dan pada pagi lembap tertutup bulu halus kelabu keunguan.",
+  "sumber": [
+    { "judul": "Onion and Garlic Pest Management Guidelines: Downy Mildew", "penerbit": "UC Statewide IPM Program, University of California Agriculture and Natural Resources (UC ANR Publication 3453)", "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/downy-mildew/", "catatan": "Gejala, syarat suhu dan kelembapan untuk sporulasi dan infeksi, masa 8–16 hari dari infeksi ke sporulasi, budi daya, dan fungisida" },
+    { "judul": "The Effect of Shallot Bulbs Storage Duration and Paclobutrazol Treatments to Disease Attacks on Shallot Plant in Karo Highlands", "penerbit": "R. Tarigan, F. Manik & S. Barus — JERAMI: Indonesian Journal of Crop Science 1(2)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/924073" },
+    { "judul": "Kejadian Penyakit pada Tanaman Bawang Merah (Allium cepa) di Pulau Lakor Kabupaten Maluku Barat Daya", "penerbit": "K. Kaary, W. Rumahlewang & G.N.C. Tuhumury — Kalwedo Sains 3(1), Universitas Pattimura", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4112155" },
+    { "judul": "Peronospora destructor (PERODE)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PERODE" }
+  ],
+  "diperbarui": "2026-11-19"
+}

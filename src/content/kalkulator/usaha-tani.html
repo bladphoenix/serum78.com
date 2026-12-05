@@ -1,0 +1,80 @@
+<!--meta
+{
+  "title": "Kalkulator Analisis Usaha Tani: Biaya, Pendapatan, R/C, B/C, dan BEP",
+  "summary": "Susun rincian biaya produksi satu musim (benih, pupuk, pestisida, tenaga kerja, sewa, alat), lalu hitung penerimaan, pendapatan, R/C, B/C, titik impas harga dan produksi, serta nilai per hektare. Hasil bisa diunduh sebagai CSV.",
+  "group": "Usaha Tani",
+  "order": 1,
+  "tags": ["analisis usaha tani", "R/C ratio", "B/C ratio", "BEP", "biaya produksi padi", "keuntungan bertani", "HOK"],
+  "updated": "2026-11-19",
+  "related": ["/budidaya/analisis-usaha-tani/", "/pupuk/pupuk-bersubsidi/", "/budidaya/pemasaran-hasil-pertanian/", "/kalkulator/ubinan/"],
+  "sources": [
+    { "title": "Harga Pupuk Subsidi Turun 20%, Ini Daftarnya", "publisher": "detikFinance", "year": 2025, "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8173611/harga-pupuk-subsidi-turun-20-ini-daftarnya", "note": "Kepmentan No. 1117/Kpts./SR.310/M/10/2025: HET urea Rp1.800/kg, NPK Rp1.840/kg, organik Rp640/kg" },
+    { "title": "Tata Kelola Pupuk Dirombak, Alokasi Subsidi Naik Dua Kali Lipat", "publisher": "Kontan", "year": 2026, "url": "https://industri.kontan.co.id/news/tata-kelola-pupuk-dirombak-alokasi-subsidi-naik-dua-kali-lipat", "note": "16 November 2026: HET hasil pemangkasan 20% sejak 22 Oktober 2025 (urea Rp1.800/kg, NPK Phonska Rp1.840/kg, organik Rp640/kg) masih menjadi acuan" },
+    { "title": "Rincian HPP Gabah dan Beras yang Berlaku Mulai 15 Januari 2025", "publisher": "Kompas TV", "year": 2025, "url": "https://www.kompas.tv/ekonomi/566751/rincian-hpp-gabah-dan-beras-yang-berlaku-mulai-15-januari-2025", "note": "HPP GKP di petani Rp6.500/kg (Kepbadan No. 2/2025)" },
+    { "title": "Tok! Pemerintah revisi aturan harga pembelian gabah petani (Kepbadan No. 14 Tahun 2025)", "publisher": "CNBC Indonesia", "year": 2025, "url": "https://www.cnbcindonesia.com/news/20250130090109-4-606576/tok-pemerintah-revisi-aturan-harga-pembelian-gabah-petani/amp", "note": "24 Januari 2025: HPP GKP di petani tetap Rp6.500/kg; ketentuan kualitas dan rafaksi dicabut" },
+    { "title": "Mentan jamin Bulog siap serap 4 juta ton gabah petani Rp6.500 per kg pada 2026", "publisher": "Kumparan", "year": 2026, "url": "https://kumparan.com/kumparanbisnis/mentan-jamin-bulog-siap-serap-4-juta-ton-gabah-petani-rp-6-500-per-kg-pada-2026-26cOoKAFqEV", "note": "12 Januari 2026: HPP GKP tetap Rp6.500/kg untuk semua kualitas" }
+  ]
+}
+-->
+<p>Hasil panen yang tinggi belum tentu menguntungkan bila biayanya juga tinggi. Analisis usaha tani menghitung seluruh biaya satu musim tanam, membandingkannya dengan nilai hasil panen, lalu menunjukkan apakah usaha itu layak: berapa keuntungannya, berapa nilai R/C dan B/C, serta pada harga dan hasil berapa usaha itu impas.</p>
+
+<div data-widget="kalkulator" data-kalkulator="usaha-tani">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Isi luas lahan, perkiraan produksi (kg), bentuk hasil, dan harga jual per kg.</li>
+  <li>Ganti baris biaya contoh dengan biaya Anda. Setiap baris: kategori, uraian, jumlah, satuan, dan harga satuan. Untuk tenaga kerja, isi jumlah HOK (hari orang kerja) dan upah per HOK.</li>
+  <li>Tambah atau hapus baris sesuai kebutuhan. Hasil dihitung otomatis dan juga dinormalkan per hektare.</li>
+  <li>Unduh hasilnya sebagai CSV untuk diolah di spreadsheet. Pilih <em>CSV untuk Excel</em> bila Excel Anda berbahasa Indonesia.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Total biaya   = Σ (jumlah × harga satuan)
+Penerimaan    = produksi (kg) × harga jual (Rp/kg)
+Pendapatan    = penerimaan − total biaya
+R/C           = penerimaan ÷ total biaya        (> 1 berarti untung)
+B/C           = pendapatan ÷ total biaya
+BEP harga     = total biaya ÷ produksi           (Rp/kg)
+BEP produksi  = total biaya ÷ harga jual         (kg)
+Per hektare   = nilai ÷ luas (ha)</div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator adalah <strong>contoh</strong> padi sawah 1 ha satu musim. Harga pupuk bersubsidi memakai HET (Kepmentan No. 1117/2025, masih menjadi acuan per November 2026) dan harga gabah memakai HPP GKP Rp6.500/kg (berlaku untuk semua kualitas dan tetap dipakai pada 2026); harga lain hanya ilustrasi. Harga gabah di pasar bisa lebih tinggi dari HPP.</p>
+<table>
+  <caption>Contoh biaya padi sawah 1 ha</caption>
+  <thead><tr><th scope="col">Uraian</th><th scope="col" class="num">Jumlah</th><th scope="col" class="num">Harga satuan</th><th scope="col" class="num">Nilai</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Benih padi bersertifikat</th><td class="num">25 kg</td><td class="num">Rp15.000</td><td class="num">Rp375.000</td></tr>
+    <tr><th scope="row">Urea bersubsidi (HET)</th><td class="num">200 kg</td><td class="num">Rp1.800</td><td class="num">Rp360.000</td></tr>
+    <tr><th scope="row">NPK bersubsidi (HET)</th><td class="num">300 kg</td><td class="num">Rp1.840</td><td class="num">Rp552.000</td></tr>
+    <tr><th scope="row">Pupuk organik bersubsidi (HET)</th><td class="num">500 kg</td><td class="num">Rp640</td><td class="num">Rp320.000</td></tr>
+    <tr><th scope="row">Pestisida terdaftar sesuai label</th><td class="num">1 paket</td><td class="num">Rp600.000</td><td class="num">Rp600.000</td></tr>
+    <tr><th scope="row">Tenaga kerja (semai, tanam, pemeliharaan, panen)</th><td class="num">60 HOK</td><td class="num">Rp100.000</td><td class="num">Rp6.000.000</td></tr>
+    <tr><th scope="row">Sewa traktor olah tanah</th><td class="num">1 ha</td><td class="num">Rp1.200.000</td><td class="num">Rp1.200.000</td></tr>
+    <tr><th scope="row">Sewa lahan satu musim</th><td class="num">1 musim</td><td class="num">Rp4.000.000</td><td class="num">Rp4.000.000</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Total biaya</th><td class="num"></td><td class="num"></td><td class="num">Rp13.407.000</td></tr></tfoot>
+</table>
+<div class="formula">Penerimaan   = 6.000 kg GKP × Rp6.500 = Rp39.000.000
+Pendapatan   = Rp39.000.000 − Rp13.407.000 = Rp25.593.000
+R/C          = 39.000.000 ÷ 13.407.000 = 2,91
+B/C          = 25.593.000 ÷ 13.407.000 = 1,91
+BEP harga    = 13.407.000 ÷ 6.000 = Rp2.235 per kg
+BEP produksi = 13.407.000 ÷ 6.500 = 2.063 kg</div>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Masukkan juga biaya yang sering terlupa: tenaga kerja keluarga (bila ingin menghitung keuntungan "bersih"), angkut hasil, iuran air, bunga pinjaman, dan penyusutan alat.</li>
+  <li>HET pupuk bersubsidi dan HPP gabah dapat berubah. Periksa ketentuan terbaru Kementerian Pertanian dan Badan Pangan Nasional.</li>
+  <li>R/C di atas 1 berarti penerimaan menutup biaya. Bandingkan R/C antarmusim atau antarkomoditas untuk memilih usaha yang paling menguntungkan.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/budidaya/analisis-usaha-tani/">Analisis usaha tani</a></li>
+  <li><a class="chip" href="/pupuk/pupuk-bersubsidi/">Pupuk bersubsidi</a></li>
+  <li><a class="chip" href="/kalkulator/ubinan/">Taksiran hasil dari ubinan</a></li>
+  <li><a class="chip" href="/budidaya/pemasaran-hasil-pertanian/">Pemasaran hasil</a></li>
+</ul>

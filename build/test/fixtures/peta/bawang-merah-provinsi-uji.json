@@ -1,0 +1,195 @@
+{
+  "slug": "bawang-merah-provinsi",
+  "judul": "FIXTURE UJI — produksi bawang merah rekaan",
+  "deskripsi": "Data rekaan untuk build/test/peta.test.mjs (memakai nama alias provinsi gaya BPS), bukan data sebenarnya.",
+  "kategori": "hortikultura",
+  "sumber": {
+    "nama": "Sumber uji",
+    "judul": "Tabel uji",
+    "diakses": "2026-11-19"
+  },
+  "tahun": [
+    2023,
+    2024,
+    2025
+  ],
+  "kolom": [
+    {
+      "id": "provinsi",
+      "label": "Provinsi",
+      "tipe": "teks"
+    },
+    {
+      "id": "luas_panen",
+      "label": "Luas panen 2025",
+      "satuan": "ha",
+      "tipe": "angka",
+      "desimal": 0
+    },
+    {
+      "id": "produksi",
+      "label": "Produksi 2025",
+      "satuan": "ton",
+      "tipe": "angka",
+      "desimal": 0
+    },
+    {
+      "id": "produktivitas",
+      "label": "Produktivitas 2025",
+      "satuan": "t/ha",
+      "tipe": "angka",
+      "desimal": 2
+    },
+    {
+      "id": "produksi_sebelumnya",
+      "label": "Produksi 2024",
+      "satuan": "ton",
+      "tipe": "angka",
+      "desimal": 0
+    },
+    {
+      "id": "luas_panen_sebelumnya",
+      "label": "Luas panen 2024",
+      "satuan": "ha",
+      "tipe": "angka",
+      "desimal": 0
+    },
+    {
+      "id": "produksi_2023",
+      "label": "Produksi 2023",
+      "satuan": "ton",
+      "tipe": "angka",
+      "desimal": 0
+    },
+    {
+      "id": "luas_panen_2023",
+      "label": "Luas panen 2023",
+      "satuan": "ha",
+      "tipe": "angka",
+      "desimal": 0
+    }
+  ],
+  "baris": [
+    {
+      "provinsi": "Jawa Tengah",
+      "luas_panen": 48000,
+      "produksi": 580000,
+      "produktivitas": 12.08,
+      "produksi_sebelumnya": 600000,
+      "luas_panen_sebelumnya": 48960,
+      "produksi_2023": 556800,
+      "luas_panen_2023": 47520
+    },
+    {
+      "provinsi": "Jawa Timur",
+      "luas_panen": 53000,
+      "produksi": 500000,
+      "produktivitas": 9.43,
+      "produksi_sebelumnya": 470000,
+      "luas_panen_sebelumnya": 54060,
+      "produksi_2023": 480000,
+      "luas_panen_2023": 52470
+    },
+    {
+      "provinsi": "Sulawesi Selatan",
+      "luas_panen": 24000,
+      "produksi": 320000,
+      "produktivitas": 13.33,
+      "produksi_sebelumnya": 230000,
+      "luas_panen_sebelumnya": 24480,
+      "produksi_2023": 307200,
+      "luas_panen_2023": 23760
+    },
+    {
+      "provinsi": "Sumatera Barat",
+      "luas_panen": 15000,
+      "produksi": 230000,
+      "produktivitas": 15.33,
+      "produksi_sebelumnya": 230000,
+      "luas_panen_sebelumnya": 15300,
+      "produksi_2023": 220800,
+      "luas_panen_2023": 14850
+    },
+    {
+      "provinsi": "Jawa Barat",
+      "luas_panen": 16700,
+      "produksi": 200000,
+      "produktivitas": 11.98,
+      "produksi_sebelumnya": 199000,
+      "luas_panen_sebelumnya": 17034,
+      "produksi_2023": 192000,
+      "luas_panen_2023": 16533
+    },
+    {
+      "provinsi": "Nusa Tenggara Barat",
+      "luas_panen": 16700,
+      "produksi": 170000,
+      "produktivitas": 10.18,
+      "produksi_sebelumnya": 160000,
+      "luas_panen_sebelumnya": 17034,
+      "produksi_2023": 163200,
+      "luas_panen_2023": 16533
+    },
+    {
+      "provinsi": "D.I. Yogyakarta",
+      "luas_panen": 1500,
+      "produksi": 14000,
+      "produktivitas": 9.33,
+      "produksi_sebelumnya": 13000,
+      "luas_panen_sebelumnya": 1530,
+      "produksi_2023": 13440,
+      "luas_panen_2023": 1485
+    },
+    {
+      "provinsi": "Bali",
+      "luas_panen": 900,
+      "produksi": 25000,
+      "produktivitas": 27.78,
+      "produksi_sebelumnya": 24000,
+      "luas_panen_sebelumnya": 918,
+      "produksi_2023": 24000,
+      "luas_panen_2023": 891
+    },
+    {
+      "provinsi": "Kep. Bangka Belitung",
+      "luas_panen": 10,
+      "produksi": 80,
+      "produktivitas": 8,
+      "produksi_sebelumnya": 70,
+      "luas_panen_sebelumnya": 10.2,
+      "produksi_2023": 76.8,
+      "luas_panen_2023": 9.9
+    },
+    {
+      "provinsi": "Kep. Riau",
+      "luas_panen": 2,
+      "produksi": 15,
+      "produktivitas": 7.5,
+      "produksi_sebelumnya": 10,
+      "luas_panen_sebelumnya": 2.04,
+      "produksi_2023": 14.4,
+      "luas_panen_2023": 1.98
+    },
+    {
+      "provinsi": "Daerah Khusus Jakarta",
+      "luas_panen": 0,
+      "produksi": 0,
+      "produktivitas": null,
+      "produksi_sebelumnya": 0,
+      "luas_panen_sebelumnya": 0,
+      "produksi_2023": 0,
+      "luas_panen_2023": 0
+    },
+    {
+      "provinsi": "Papua Pegunungan",
+      "luas_panen": null,
+      "produksi": null,
+      "produktivitas": null,
+      "produksi_sebelumnya": null,
+      "luas_panen_sebelumnya": null,
+      "produksi_2023": null,
+      "luas_panen_2023": null
+    }
+  ],
+  "catatan": "Rekaan: provinsi yang tidak tercantum dianggap tanpa data."
+}

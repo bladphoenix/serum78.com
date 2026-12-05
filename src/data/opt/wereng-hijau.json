@@ -1,0 +1,76 @@
+{
+  "slug": "wereng-hijau",
+  "nama": "Wereng hijau",
+  "nama_lain": ["wereng daun hijau", "WDH", "green leafhopper", "GLH"],
+  "nama_ilmiah": "Nephotettix virescens",
+  "penulis_takson": "(Distant, 1908)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Cicadellidae",
+  "tanaman_inang": ["padi-sawah"],
+  "inang_lain": "Padi liar dan rumput-rumputan di sekitar sawah; singgang (tunas dari tunggul padi) menjadi tempat bertahan wereng dan sumber virus tungro.",
+  "bagian_diserang": ["daun", "pelepah daun"],
+  "fase_rentan": "Persemaian dan tanaman muda (fase vegetatif awal), saat penularan tungro paling merugikan.",
+  "ringkas": "Wereng kecil berwarna hijau yang kerusakan langsungnya ringan, tetapi menjadi vektor paling efisien virus tungro pada padi.",
+  "gejala": [
+    "Pada populasi tinggi daun menguning dan pertumbuhan terhambat karena cairan tanaman diisap.",
+    "Kerusakan langsung umumnya ringan; bahaya utamanya adalah penularan tungro.",
+    "Tanaman yang tertular tungro menjadi kerdil dengan anakan sedikit, dan daunnya berwarna kuning sampai jingga, dimulai dari daun bagian bawah dan dari ujung daun.",
+    "Tanaman bergejala tungro biasanya mengelompok di sekitar titik awal penularan, lalu meluas cepat bila populasi wereng hijau tinggi."
+  ],
+  "tanda": "Wereng dewasa berwarna hijau terang, kecil, serta meloncat atau terbang bila tanaman disentuh; wereng jantan memiliki bercak hitam pada sayap depan. Nimfa berwarna hijau kekuningan dan banyak ditemukan di permukaan daun.",
+  "bioekologi": "Wereng hijau menularkan virus tungro secara semi-persisten: virus diperoleh saat mengisap tanaman sakit dan dapat segera ditularkan ke tanaman sehat, tetapi tidak terbawa lama dan tidak diturunkan melalui telur. Penularan hanya terjadi bila ada sumber virus, misalnya singgang dan tanaman sakit dari musim sebelumnya, serta populasi wereng hijau yang cukup. Koloni wereng hijau dari Jawa, Bali, Nusa Tenggara Barat, dan Sulawesi Selatan berbeda kemampuannya menularkan tungro ke varietas yang membawa gen ketahanan wereng hijau berbeda; koloni asal NTB dan Bali paling mudah menularkan, sehingga ketahanan varietas dapat patah (Widiarta dkk., 2004). Pola puncak populasi juga berbeda antardaerah; pengamatan di Pinrang, Sidrap, Gowa, dan Maros pada 2019–2020 mencatat populasi wereng hijau dan insiden tungro yang rendah, dengan puncak populasi pada waktu yang berbeda di tiap kabupaten (Rosida dkk., 2023).",
+  "faktor_pemicu": [
+    "Tanam tidak serempak sehingga selalu ada tanaman muda yang rentan",
+    "Singgang dan tanaman bergejala tungro dibiarkan di sawah",
+    "Varietas yang sama ditanam terus-menerus sehingga ketahanannya patah",
+    "Persemaian dibuat sebelum lahan bersih dari singgang"
+  ],
+  "ambang": {
+    "teks": "Dalam pengendalian tungro, insektisida dianjurkan bila populasi wereng hijau di persemaian melampaui 20 ekor per 25 ayunan jaring, atau bila di pertanaman berumur lebih dari 40 HST melebihi 5 ekor per rumpun.",
+    "sumber": "BBPOPT, Ditjen Tanaman Pangan (2026); Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (2026)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam hamparan luas agar umur tanaman seragam dan masa rawan penularan tungro terbatas.",
+      "Bersihkan singgang dan tanaman bergejala tungro; buat persemaian paling cepat lima hari setelah pengolahan tanah selesai.",
+      "Tanam varietas tahan tungro yang sesuai untuk daerah setempat, mis. Inpari 36, Inpari 37, Tukad Unda, atau Kalimas, dan pergilirkan varietas.",
+      "Gunakan jajar legowo 2:1 atau 4:1 agar kelembapan di sekitar rumpun lebih rendah.",
+      "Gilir padi dengan palawija selama satu musim tanam untuk memutus siklus tungro.",
+      "Pantau populasi dengan jaring ayun sejak persemaian di daerah endemis tungro."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti laba-laba, kepik _Cyrtorhinus lividipennis_, dan kumbang _Paederus_ dengan membatasi insektisida berspektrum luas.",
+      "Semprotkan jamur entomopatogen _Beauveria bassiana_, _Metarhizium_ spp., atau _Hirsutella citriformis_ di persemaian dan pertanaman pada sore hari; _Metarhizium_ spp. menyebabkan kematian wereng hijau yang tinggi dalam uji rumah kaca di Sidenreng Rappang (Hadriansyah dkk., 2025)."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan benamkan tanaman bergejala tungro sedini mungkin.",
+      "Gunakan lampu perangkap untuk memantau kedatangan wereng hijau."
+    ],
+    "kimia": {
+      "catatan": "Di daerah endemis tungro, aplikasi insektisida dianjurkan sehari sebelum sebar benih, dan di pertanaman bila populasi mencapai ambang. Pakai insektisida yang terdaftar untuk wereng hijau pada padi, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC). Di luar daerah endemis tungro, wereng hijau jarang perlu disemprot.",
+      "bahan_aktif": ["BPMC (fenobukarb)", "MIPC (isoprokarb)", "imidakloprid"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Laba-laba pemangsa di sawah",
+    "_Cyrtorhinus lividipennis_ (kepik predator)",
+    "_Paederus fuscipes_ (kumbang predator)",
+    "_Metarhizium_ spp., _Beauveria bassiana_, dan _Hirsutella citriformis_ (jamur entomopatogen)"
+  ],
+  "status": ["OPT penting padi (vektor tungro)"],
+  "sebaran": "Seluruh sentra padi Indonesia. Daerah endemis tungro antara lain di Jawa, Bali, Nusa Tenggara Barat, dan Sulawesi Selatan; koloni wereng hijau dari daerah-daerah ini berbeda kemampuannya menularkan tungro.",
+  "terkait": ["tungro", "wereng-batang-cokelat"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/opt/pengamatan-dan-ambang-ekonomi/"],
+  "catatan": "Di daerah endemis, pengendalian wereng hijau adalah bagian dari pengendalian tungro; lihat juga halaman tungro.",
+  "sumber": [
+    { "judul": "Prakiraan Serangan OPT Utama Padi, Jagung, Kedelai, dan Akabi di Indonesia MT 2026 serta Evaluasi Prakiraan Serangan MT 2025/2026", "penerbit": "Balai Besar Peramalan Organisme Pengganggu Tumbuhan (BBPOPT), Ditjen Tanaman Pangan, Kementerian Pertanian", "tahun": 2026, "url": "https://bbpopt.tanamanpangan.pertanian.go.id/storage/master/file/xCnumhxm_9._BUKU_PERAMALAN_MT_2026.pdf" },
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian (Rachman)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Pola Fluktuasi Populasi Wereng Hijau (Nephotettix virescens Distant) dan Keberadaan Penyakit Tungro di Sulawesi Selatan", "penerbit": "Jurnal Agrotek Tropika, Universitas Lampung (Rosida, Kuswinanti, Nasruddin)", "tahun": 2023, "url": "https://doi.org/10.23960/jat.v12i1.7211" },
+    { "judul": "Varian efikasi penularan tungro oleh koloni-koloni wereng hijau Nephotettix virescens Distant", "penerbit": "Jurnal Entomologi Indonesia 1(1) (Widiarta, Kusdiaman, Siwi, Hasanuddin)", "tahun": 2004, "url": "https://jurnal.pei-pusat.org/index.php/jei/article/view/312" },
+    { "judul": "Aplikasi Metarhizium spp. dan Ekstrak Serai terhadap Mortalitas Wereng Hijau (Nephotettix virescens) Penyebab Penyakit Tungro pada Tanaman Padi", "penerbit": "Perbal: Jurnal Pertanian Berkelanjutan 13(3) (Hadriansyah dkk.)", "tahun": 2025, "url": "https://e-journal.my.id/perbal/article/view/6453" },
+    { "judul": "Nephotettix virescens (NEPHIM)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/NEPHIM" }
+  ],
+  "diperbarui": "2026-11-19"
+}

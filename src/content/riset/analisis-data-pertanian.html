@@ -1,0 +1,202 @@
+<!--meta
+{
+  "title": "Analisis Data Pertanian: Sidik Ragam, Uji Lanjut, Regresi, dan Perangkat Lunak",
+  "summary": "Langkah menganalisis data percobaan dan survei pertanian: memeriksa data, uji asumsi, sidik ragam (ANOVA), uji lanjut BNT, BNJ, dan Duncan, regresi dosis–respons untuk dosis optimum, serta pilihan perangkat lunak, dengan contoh hitungan lengkap.",
+  "group": "Analisis Data",
+  "order": 1,
+  "tags": ["analisis data pertanian", "ANOVA", "sidik ragam", "uji F", "BNT", "BNJ", "DMRT", "uji Duncan", "uji Tukey", "regresi kuadratik", "dosis optimum", "koefisien keragaman", "agricolae", "transformasi data"],
+  "updated": "2026-11-19",
+  "related": ["/riset/rancangan-percobaan/", "/riset/metode-penelitian-pertanian/", "/riset/survei-dan-kuesioner-pertanian/", "/riset/statistik-pertanian-indonesia/", "/pupuk/cara-menghitung-dosis-pupuk/", "/budidaya/analisis-usaha-tani/"],
+  "sources": [
+    { "title": "Statistical Procedures for Agricultural Research, 2nd edition", "publisher": "K.A. Gomez & A.A. Gomez, John Wiley & Sons (IRRI)", "year": 1984, "note": "Sidik ragam, uji lanjut, transformasi data, regresi, dan kisaran koefisien keragaman" },
+    { "title": "Principles and Procedures of Statistics: A Biometrical Approach, 2nd edition", "publisher": "R.G.D. Steel & J.H. Torrie, McGraw-Hill", "year": 1980 },
+    { "title": "Multiple range and multiple F tests", "publisher": "D.B. Duncan, Biometrics 11(1): 1–42", "year": 1955 },
+    { "title": "Comparing individual means in the analysis of variance", "publisher": "J.W. Tukey, Biometrics 5(2): 99–114", "year": 1949 },
+    { "title": "An analysis of variance test for normality (complete samples)", "publisher": "S.S. Shapiro & M.B. Wilk, Biometrika 52: 591–611", "year": 1965 },
+    { "title": "agricolae: Statistical Procedures for Agricultural Research (paket R)", "publisher": "F. de Mendiburu, CRAN", "year": 2026, "url": "https://cran.r-project.org/package=agricolae" }
+  ]
+}
+-->
+<p>Data percobaan dan survei baru bernilai setelah dianalisis dengan cara yang sesuai rancangannya. Halaman ini membahas alur analisis yang lazim di penelitian pertanian: memeriksa data, menghitung statistik deskriptif, menguji asumsi, sidik ragam (<em>analysis of variance</em>, ANOVA), uji lanjut, dan regresi untuk mencari dosis optimum. Contoh hitungannya memakai percobaan dosis nitrogen pada padi sehingga setiap langkah dapat diikuti dengan kalkulator biasa.</p>
+
+<h2 id="alur">Alur analisis</h2>
+<ol class="steps">
+  <li><h3>Entri dan periksa data</h3><p>Masukkan data persis dari lembar lapang, lalu periksa angka yang mustahil (misalnya hasil 60 t/ha karena salah koma), data kosong, dan pencilan. Telusuri ke catatan lapang sebelum menghapus atau mengoreksi apa pun.</p></li>
+  <li><h3>Statistik deskriptif</h3><p>Hitung rata-rata, simpangan baku, dan nilai minimum–maksimum setiap perlakuan. Gambarkan grafik sederhana untuk melihat pola.</p></li>
+  <li><h3>Uji asumsi</h3><p>Sidik ragam mengandaikan galat menyebar normal, ragam antarperlakuan homogen, dan pengaruh perlakuan serta kelompok bersifat aditif.</p></li>
+  <li><h3>Sidik ragam sesuai rancangan</h3><p>Model analisis harus sama dengan rancangan di lapang: RAL, RAK, faktorial, atau petak terbagi.</p></li>
+  <li><h3>Uji lanjut, kontras, atau regresi</h3><p>Pilih sesuai jenis perlakuan: perbandingan berganda untuk perlakuan kualitatif (varietas), regresi untuk perlakuan kuantitatif (dosis).</p></li>
+  <li><h3>Sajikan dan tafsirkan</h3><p>Laporkan rata-rata, ukuran keragaman, hasil uji, dan arti praktisnya dalam satuan yang dipahami petani.</p></li>
+</ol>
+
+<h2 id="data">Menyiapkan tabel data</h2>
+<p>Simpan data dalam format "satu baris satu petak": setiap baris memuat identitas petak dan semua peubah yang diukur. Format ini dapat langsung dibaca hampir semua perangkat lunak statistik. Data dari <a href="/aplikasi/">aplikasi pendataan</a> Serum78 dapat diekspor ke CSV dengan susunan serupa.</p>
+<table>
+  <caption>Contoh tabel data percobaan (sebagian)</caption>
+  <thead><tr><th scope="col">Petak</th><th scope="col">Kelompok</th><th scope="col">Perlakuan</th><th scope="col" class="num">Dosis N (kg/ha)</th><th scope="col" class="num">Tinggi 42 HST (cm)</th><th scope="col" class="num">Hasil GKG (t/ha)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">101</th><td>I</td><td>N0</td><td class="num">0</td><td class="num">68,4</td><td class="num">4,1</td></tr>
+    <tr><th scope="row">102</th><td>I</td><td>N120</td><td class="num">120</td><td class="num">81,2</td><td class="num">6,4</td></tr>
+    <tr><th scope="row">103</th><td>I</td><td>N60</td><td class="num">60</td><td class="num">75,0</td><td class="num">5,2</td></tr>
+  </tbody>
+</table>
+
+<h2 id="deskriptif">Statistik deskriptif dan koefisien keragaman</h2>
+<div class="formula">Rata-rata      x̄ = Σx ÷ n
+Simpangan baku s = √[Σ(x − x̄)² ÷ (n − 1)]
+Koefisien keragaman (KK) = √KT galat ÷ rata-rata umum × 100%</div>
+<p>KK menunjukkan ketelitian percobaan: makin kecil, makin teliti. Nilai yang wajar bergantung pada peubah dan jenis percobaan. Sebagai gambaran, Gomez dan Gomez (1984) memberi contoh dari pengalaman percobaan lapang padi sawah: KK hasil gabah yang dapat diterima sekitar 6–8% untuk uji varietas, 10–12% untuk percobaan pemupukan, dan 13–15% untuk percobaan insektisida dan herbisida. Peubah seperti jumlah hama atau intensitas penyakit wajar memiliki KK jauh lebih besar.</p>
+
+<h2 id="asumsi">Uji asumsi dan transformasi</h2>
+<p>Normalitas galat dapat diperiksa dengan uji Shapiro–Wilk atau plot kuantil-normal, dan homogenitas ragam dengan uji Bartlett atau Levene. Bila asumsi tidak terpenuhi, data sering dapat ditransformasi sebelum dianalisis:</p>
+<table>
+  <caption>Transformasi yang umum untuk data pertanian</caption>
+  <thead><tr><th scope="col">Jenis data</th><th scope="col">Contoh</th><th scope="col">Transformasi</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Data hitung bernilai kecil, ada nol</th><td>Jumlah wereng per rumpun, jumlah gulma</td><td>√(x + 0,5)</td></tr>
+    <tr><th scope="row">Persentase dengan banyak nilai dekat 0% atau 100%</th><td>Persentase serangan, daya kecambah</td><td>arcsin √p</td></tr>
+    <tr><th scope="row">Simpangan baku membesar sebanding rata-rata (pengaruh bersifat perkalian)</th><td>Populasi hama, bobot biomassa berkisar lebar</td><td>log (x + 1)</td></tr>
+  </tbody>
+</table>
+<p>Uji dilakukan pada data hasil transformasi, tetapi rata-rata sebaiknya disajikan dalam satuan asli agar mudah dipahami.</p>
+
+<h2 id="anova">Sidik ragam: contoh hitungan RAK</h2>
+<p>Percobaan rekaan: empat dosis nitrogen (0, 60, 120, dan 180 kg N/ha) pada padi sawah, rancangan acak kelompok dengan 3 kelompok. Hasil gabah (t/ha GKG) sebagai berikut.</p>
+<table>
+  <caption>Data hasil gabah (t/ha) — data rekaan untuk latihan</caption>
+  <thead><tr><th scope="col">Perlakuan</th><th scope="col" class="num">Kelompok I</th><th scope="col" class="num">Kelompok II</th><th scope="col" class="num">Kelompok III</th><th scope="col" class="num">Total</th><th scope="col" class="num">Rata-rata</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">N0</th><td class="num">4,1</td><td class="num">4,6</td><td class="num">4,3</td><td class="num">13,0</td><td class="num">4,33</td></tr>
+    <tr><th scope="row">N60</th><td class="num">5,2</td><td class="num">5,9</td><td class="num">5,0</td><td class="num">16,1</td><td class="num">5,37</td></tr>
+    <tr><th scope="row">N120</th><td class="num">6,4</td><td class="num">6,2</td><td class="num">5,8</td><td class="num">18,4</td><td class="num">6,13</td></tr>
+    <tr><th scope="row">N180</th><td class="num">6,3</td><td class="num">7,0</td><td class="num">6,1</td><td class="num">19,4</td><td class="num">6,47</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Total kelompok</th><td class="num">22,0</td><td class="num">23,7</td><td class="num">21,2</td><td class="num">66,9</td><td class="num">5,575</td></tr></tfoot>
+</table>
+<div class="formula">Faktor koreksi  FK = (total)² ÷ (t × r) = 66,9² ÷ 12 = 372,9675
+JK total        = Σy² − FK = 382,2500 − 372,9675 = 9,2825
+JK perlakuan    = Σ(total perlakuan²) ÷ r − FK = 1.143,13 ÷ 3 − FK = 8,0758
+JK kelompok     = Σ(total kelompok²) ÷ t − FK = 1.495,13 ÷ 4 − FK = 0,8150
+JK galat        = 9,2825 − 8,0758 − 0,8150 = 0,3917</div>
+<table>
+  <caption>Tabel sidik ragam</caption>
+  <thead><tr><th scope="col">Sumber keragaman</th><th scope="col" class="num">db</th><th scope="col" class="num">JK</th><th scope="col" class="num">KT</th><th scope="col" class="num">F hitung</th><th scope="col" class="num">F tabel 5%</th><th scope="col" class="num">F tabel 1%</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kelompok</th><td class="num">2</td><td class="num">0,8150</td><td class="num">0,4075</td><td class="num">6,24*</td><td class="num">5,14</td><td class="num">10,92</td></tr>
+    <tr><th scope="row">Perlakuan</th><td class="num">3</td><td class="num">8,0758</td><td class="num">2,6919</td><td class="num">41,24**</td><td class="num">4,76</td><td class="num">9,78</td></tr>
+    <tr><th scope="row">Galat</th><td class="num">6</td><td class="num">0,3917</td><td class="num">0,0653</td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+    <tr><th scope="row">Total</th><td class="num">11</td><td class="num">9,2825</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+  </tbody>
+</table>
+<p>F hitung perlakuan (41,24) lebih besar daripada F tabel 1% (9,78), jadi dosis nitrogen berpengaruh sangat nyata (**) terhadap hasil. Pengaruh kelompok juga nyata (*), menandakan pengelompokan memang berguna. KK = √0,0653 ÷ 5,575 × 100% = 4,58%, tergolong teliti. Contoh ini memakai 3 kelompok agar ringkas; untuk 4 perlakuan, rumus Federer di halaman <a href="/riset/rancangan-percobaan/">rancangan percobaan</a> menyarankan lebih banyak ulangan.</p>
+
+<h2 id="uji-lanjut">Uji lanjut</h2>
+<p>Sidik ragam hanya mengatakan "ada perbedaan". Untuk mengetahui perlakuan mana yang berbeda, dipakai uji lanjut:</p>
+<ul>
+  <li><strong>BNT (beda nyata terkecil, LSD)</strong> — sederhana dan peka; cocok untuk perbandingan yang direncanakan sebelumnya.</li>
+  <li><strong>BNJ (beda nyata jujur, Tukey HSD)</strong> — lebih ketat, mengendalikan peluang salah pada semua pasangan perbandingan.</li>
+  <li><strong>DMRT (uji jarak berganda Duncan)</strong> — banyak dipakai di Indonesia; nilai pembandingnya bertambah sesuai jarak peringkat rata-rata.</li>
+  <li><strong>Dunnett</strong> — membandingkan setiap perlakuan hanya dengan kontrol.</li>
+  <li><strong>Kontras ortogonal dan polinomial</strong> — untuk pertanyaan terencana, misalnya "pupuk organik vs anorganik" atau tren linear–kuadratik dosis.</li>
+</ul>
+<div class="formula">BNT 5% = t(0,025; db galat) × √(2 × KTG ÷ r)
+       = 2,447 × √(2 × 0,0653 ÷ 3) = 0,51 t/ha
+BNJ 5% = q(0,05; t; db galat) × √(KTG ÷ r)
+       = 4,90 × √(0,0653 ÷ 3) = 0,72 t/ha</div>
+<table>
+  <caption>Rata-rata hasil dan notasi uji lanjut</caption>
+  <thead><tr><th scope="col">Perlakuan</th><th scope="col" class="num">Rata-rata (t/ha)</th><th scope="col" class="num">Per m² (kg)</th><th scope="col">Notasi BNT 5%</th><th scope="col">Notasi BNJ 5%</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">N0</th><td class="num">4,33</td><td class="num">0,43</td><td>a</td><td>a</td></tr>
+    <tr><th scope="row">N60</th><td class="num">5,37</td><td class="num">0,54</td><td>b</td><td>b</td></tr>
+    <tr><th scope="row">N120</th><td class="num">6,13</td><td class="num">0,61</td><td>c</td><td>c</td></tr>
+    <tr><th scope="row">N180</th><td class="num">6,47</td><td class="num">0,65</td><td>c</td><td>c</td></tr>
+  </tbody>
+</table>
+<p>Rata-rata yang diikuti huruf sama tidak berbeda nyata. N180 tidak lebih tinggi nyata daripada N120 (selisih 0,33 t/ha lebih kecil daripada BNT 0,51). Namun, karena dosis adalah perlakuan kuantitatif, Gomez dan Gomez (1984) menganjurkan analisis regresi atau polinomial ortogonal, bukan perbandingan berganda, agar dosis di antara taraf yang diuji juga dapat diduga.</p>
+
+<h2 id="regresi">Regresi dosis–respons dan dosis optimum</h2>
+<p>Respons hasil terhadap pupuk biasanya naik lalu melandai, sehingga sering didekati dengan regresi kuadratik. Dari rata-rata keempat perlakuan di atas:</p>
+<div class="formula">Hasil (t/ha) = 4,325 + 0,02069 N − 0,0000486 N²
+R² = 0,999 (pada rata-rata perlakuan)
+
+Dosis hasil maksimum:
+  N maks = −b ÷ (2c) = 0,02069 ÷ (2 × 0,0000486)
+         ≈ 213 kg N/ha → hasil ±6,53 t/ha
+
+Dosis optimum ekonomi:
+  N ekon = (Px ÷ Py − b) ÷ (2c)
+  contoh harga: Px = Rp10.000 per kg N
+                Py = Rp6.500 per kg gabah = Rp6.500.000 per ton
+  Px ÷ Py = 0,00154 t gabah per kg N
+  N ekon = (0,00154 − 0,02069) ÷ (2 × −0,0000486)
+         ≈ 197 kg N/ha → hasil ±6,52 t/ha</div>
+<div class="callout warn">
+  <p class="callout-title">Data latihan, bukan anjuran dosis</p>
+  <p>Angka di atas berasal dari data rekaan dan harga contoh. Pakai harga gabah dalam bentuk yang sama dengan data hasilnya—di sini GKG, bukan GKP—karena harga per kg keduanya berbeda. Dosis optimum yang sebenarnya bergantung pada status hara tanah, varietas, musim, dan harga setempat. Anjuran dosis padi untuk petani ada di <a href="/pangan/padi/">padi sawah</a> dan <a href="/pupuk/rekomendasi-pupuk-spesifik-lokasi/">rekomendasi pupuk spesifik lokasi</a>.</p>
+</div>
+<p>Dosis optimum ekonomi selalu sedikit di bawah dosis hasil maksimum, karena tambahan pupuk terakhir menghasilkan tambahan gabah yang nilainya lebih kecil daripada harga pupuk itu. Untuk menerjemahkan kg N ke pupuk: 1 kg N setara ±2,2 kg urea (46% N).</p>
+
+<h2 id="survei">Analisis data survei</h2>
+<p>Data <a href="/riset/survei-dan-kuesioner-pertanian/">survei petani</a> tidak berasal dari perlakuan yang diacak, sehingga analisisnya berbeda:</p>
+<ul>
+  <li><strong>Tabulasi dan statistik deskriptif</strong> — rata-rata luas garapan, penggunaan pupuk per hektare, produktivitas; sajikan dengan galat baku atau selang kepercayaan, dan pakai bobot sampel bila sampel bertingkat.</li>
+  <li><strong>Korelasi dan regresi linear berganda</strong> — misalnya hubungan hasil dengan dosis pupuk, umur bibit, dan pengairan. Fungsi produksi Cobb–Douglas (ln Y = ln a + b₁ ln X₁ + b₂ ln X₂ + …) lazim dipakai dalam ekonomi pertanian karena koefisiennya langsung berupa elastisitas.</li>
+  <li><strong>Regresi logistik</strong> — untuk peubah ya/tidak, misalnya faktor yang memengaruhi petani mengadopsi jajar legowo.</li>
+  <li><strong>Uji khi-kuadrat</strong> — hubungan dua peubah kategori, misalnya keanggotaan kelompok tani dan penggunaan benih bersertifikat.</li>
+</ul>
+<p>Ingat bahwa hubungan dalam data survei belum tentu sebab-akibat; petani yang memupuk lebih banyak bisa jadi juga memiliki sawah dan air yang lebih baik.</p>
+
+<h2 id="perangkat-lunak">Perangkat lunak</h2>
+<table>
+  <caption>Pilihan perangkat lunak analisis</caption>
+  <thead><tr><th scope="col">Perangkat</th><th scope="col">Biaya</th><th scope="col">Kelebihan dan catatan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">R + paket agricolae</th><td>Gratis</td><td>Lengkap untuk rancangan percobaan: membuat denah acak, sidik ragam, BNT, BNJ, Duncan; perlu belajar perintah.</td></tr>
+    <tr><th scope="row">SAS</th><td>Berbayar</td><td>Standar lama di lembaga riset; prosedur GLM dan MIXED untuk rancangan kompleks.</td></tr>
+    <tr><th scope="row">SPSS</th><td>Berbayar</td><td>Antarmuka menu; populer untuk data survei dan sosial ekonomi.</td></tr>
+    <tr><th scope="row">Minitab</th><td>Berbayar</td><td>Mudah untuk ANOVA dan regresi; banyak dipakai di perkuliahan.</td></tr>
+    <tr><th scope="row">jamovi, JASP</th><td>Gratis</td><td>Antarmuka menu, cocok untuk pemula.</td></tr>
+    <tr><th scope="row">Lembar kerja (Excel, LibreOffice)</th><td>Beragam</td><td>Cukup untuk deskriptif dan ANOVA sederhana; tidak menangani petak terbagi dengan benar tanpa rumus manual.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="penyajian">Menyajikan hasil</h2>
+<ul class="checklist">
+  <li>Sebutkan rancangan, jumlah ulangan, ukuran petak, dan perangkat lunak yang dipakai.</li>
+  <li>Sajikan rata-rata beserta galat baku atau notasi uji lanjut, KK, dan db galat.</li>
+  <li>Tulis satuan dengan jelas (t/ha GKG, kg/m², cm) dan terjemahkan ke ukuran praktis bila hasilnya untuk petani.</li>
+  <li>Bedakan "tidak berbeda nyata" dari "tidak berpengaruh"; dengan ulangan sedikit, perbedaan nyata bisa tak terdeteksi.</li>
+</ul>
+
+<h2 id="kesalahan">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Melakukan uji t berulang-ulang untuk semua pasangan perlakuan tanpa sidik ragam.</li>
+  <li>Menganalisis dengan model yang tidak sesuai rancangan, misalnya petak terbagi dianalisis sebagai RAK faktorial.</li>
+  <li>Memperlakukan tanaman contoh dalam satu petak sebagai ulangan, sehingga db galat membengkak.</li>
+  <li>Memakai uji Duncan untuk taraf dosis, padahal regresi memberi informasi lebih banyak.</li>
+  <li>Membuang data pencilan tanpa alasan dari catatan lapang.</li>
+  <li>Melaporkan angka statistik tanpa makna praktis, misalnya selisih 0,1 t/ha yang nyata tetapi tidak menutup biaya.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Apa arti tanda * dan ** pada tabel sidik ragam?</summary>
+  <p>Tanda * berarti F hitung lebih besar daripada F tabel taraf 5% (berbeda nyata), dan ** berarti lebih besar daripada F tabel taraf 1% (berbeda sangat nyata). "tn" berarti tidak nyata.</p>
+</details>
+<details class="faq">
+  <summary>Uji lanjut mana yang sebaiknya dipakai: BNT, BNJ, atau Duncan?</summary>
+  <p>BNT cocok untuk sedikit perbandingan yang direncanakan, BNJ untuk membandingkan semua pasangan secara ketat, dan Duncan berada di antaranya. Untuk perlakuan dosis, gunakan regresi atau polinomial ortogonal.</p>
+</details>
+<details class="faq">
+  <summary>Berapa nilai koefisien keragaman yang baik?</summary>
+  <p>Tidak ada batas tunggal. Untuk hasil padi, Gomez dan Gomez (1984) memberi contoh kisaran 6–8% pada uji varietas dan 10–12% pada percobaan pemupukan. Peubah hama dan penyakit wajar memiliki KK lebih tinggi.</p>
+</details>
+<details class="faq">
+  <summary>Apakah data persentase harus ditransformasi?</summary>
+  <p>Bila banyak nilainya dekat 0% atau 100%, transformasi arcsin √p biasanya dianjurkan. Bila nilainya berada di tengah (misalnya 30–70%), data sering dapat dianalisis langsung. Periksa sebaran galatnya terlebih dahulu.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana mencari dosis pupuk optimum dari percobaan?</summary>
+  <p>Gunakan regresi dosis–respons, biasanya kuadratik. Dosis hasil maksimum = −b ÷ 2c; dosis optimum ekonomi memperhitungkan perbandingan harga pupuk dan harga hasil, sehingga sedikit lebih rendah.</p>
+</details>

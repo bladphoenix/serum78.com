@@ -1,0 +1,64 @@
+{
+  "slug": "ulat-tanduk-jabon",
+  "nama": "Ulat tanduk jabon",
+  "nama_lain": ["ulat bertanduk jabon", "ulat ngengat elang", "jade hawkmoth", "Sphinx hypothous (nama asal)"],
+  "nama_ilmiah": "Daphnis hypothous",
+  "penulis_takson": "(Cramer, 1780)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Sphingidae",
+  "tanaman_inang": ["jabon"],
+  "inang_lain": "Terutama tumbuhan berkayu suku kopi-kopian (Rubiaceae), antara lain kina (_Cinchona_), gambir (_Uncaria_), _Nauclea_, soka (_Ixora_), _Pavetta_, _Wendlandia_, dan _Breonia_, serta pulai (_Alstonia_, Apocynaceae).",
+  "bagian_diserang": ["daun", "pucuk"],
+  "fase_rentan": "Bibit di persemaian dan tanaman muda; kehilangan daun pada tanaman kecil lebih cepat menghambat pertumbuhan daripada pada pohon besar.",
+  "ringkas": "Ulat besar, umumnya hijau, dengan tanduk di ujung belakang tubuh yang memakan daun jabon dan kerabatnya dari suku kopi-kopian; dapat menggunduli bibit dan tanaman muda.",
+  "gejala": [
+    "Daun dimakan dari tepi sampai tinggal tulang daun utama dan tangkainya; karena ulatnya besar, beberapa helai daun bibit dapat habis dalam waktu singkat.",
+    "Butiran kotoran ulat yang besar dan beralur, berwarna hijau tua sampai kehitaman, berserakan di daun bagian bawah atau di tanah di bawah tanaman; kotoran ini sering lebih mudah terlihat daripada ulatnya.",
+    "Ulat sulit dilihat karena warnanya menyerupai daun dan biasanya diam di permukaan bawah daun atau pada tangkai.",
+    "Pada serangan berat, bibit dan tanaman muda kehilangan sebagian besar atau seluruh daunnya sehingga pertumbuhan terhambat; pohon yang lebih besar umumnya pulih dengan membentuk daun baru."
+  ],
+  "tanda": "Ulat dewasa panjangnya 60–100 mm. Bentuk yang paling umum berwarna hijau dengan bintik-bintik kuning di sisi tubuh, garis gelap di punggung, pita ungu kemerahan bertepi kuning pada ruas dada, bintik mata kebiruan pada ruas ketiga, dan tanduk ungu kecokelatan berbintil putih di ujung belakang tubuh; ada pula ulat berwarna kuning kecokelatan atau kemerahan. Menjelang berkepompong ulat berubah berbercak merah gelap. Ngengatnya besar dengan rentang sayap 86–120 mm, kepala ungu kecokelatan gelap, dada hijau tua, dan bercak putih di ujung sayap depan; ngengat tertarik pada cahaya dan bunga yang harum.",
+  "bioekologi": "_Daphnis hypothous_ adalah ngengat elang (famili Sphingidae) yang terutama aktif pada malam hari dan berkembang biak dalam beberapa generasi setiap tahun di Asia tropis. Ulatnya terutama memakan tumbuhan berkayu suku kopi-kopian (Rubiaceae), termasuk jabon (_Neolamarckia cadamba_, sinonim _Anthocephalus cadamba_ dan _A. chinensis_). Di Indonesia ulatnya pernah ditemukan pada jabon di Sulawesi, dan di dekat Darwin, Australia, ulat ini menggunduli sebagian tanaman jabon di kebun percobaan. Ulat hidup menyendiri, tidak bergerombol, dan menghabiskan banyak daun selama perkembangannya. Menjelang berkepompong ulat turun dari tanaman lalu berkepompong dalam kokon longgar di antara serasah di permukaan tanah. Ngengat dewasa terbang sangat cepat dan jauh, bahkan sesekali ditemukan sebagai pengembara di Timur Tengah. Lama siklus hidupnya pada jabon di Indonesia belum dilaporkan.",
+  "faktor_pemicu": [
+    "Bibit dan tanaman muda yang jarang diperiksa sehingga ulat besar terlambat ditemukan",
+    "Insektisida berspektrum luas yang mematikan musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa bibit dan tanaman muda secara rutin; butiran kotoran besar di tanah atau di daun bagian bawah menandakan ada ulat di atasnya.",
+      "Pelihara bibit agar tumbuh sehat sehingga cepat membentuk daun baru setelah terserang.",
+      "Gunakan bibit sehat dan periksa bibit sebelum diangkut ke lapangan agar ulat tidak ikut terbawa."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami seperti burung pemakan ulat dengan tidak menyemprotkan insektisida berspektrum luas; parasitoid khusus untuk ulat ini belum tercatat.",
+      "Insektisida hayati berbahan _Bacillus thuringiensis_ paling efektif bila disemprotkan pada ulat yang masih kecil."
+    ],
+    "mekanis_fisik": [
+      "Pungut ulat dengan tangan lalu musnahkan; ulat ini tidak berbulu dan tanduknya tidak menyengat sehingga aman dipegang.",
+      "Periksa serasah dan permukaan tanah di bawah tanaman yang pernah terserang untuk menemukan dan memusnahkan kepompong.",
+      "Lampu perangkap di sekitar persemaian dapat dipakai untuk memantau kedatangan ngengat."
+    ],
+    "kimia": {
+      "catatan": "Jarang diperlukan karena ulat mudah dipungut. Bila serangan meluas di persemaian, gunakan insektisida yang terdaftar untuk ulat pemakan daun, ikuti dosis dan cara pakai pada label, dan semprot hanya bibit yang terserang.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Burung pemakan ulat"],
+  "status": ["Hama sekunder jabon"],
+  "sebaran": "Asia tropis dari Sri Lanka, India, Nepal, dan Bhutan melalui Myanmar, Cina selatan, Taiwan, Thailand, Malaysia, dan Filipina sampai Indonesia, Australia utara, dan Vanuatu. Di Indonesia, ulatnya pernah ditemukan pada jabon di Sulawesi.",
+  "terkait": ["ulat-daun-jabon"],
+  "halaman_terkait": ["/kehutanan/jabon/", "/kehutanan/persemaian-dan-pembibitan/", "/budidaya/pengendalian-hama-terpadu/"],
+  "catatan": "Laporan tentang besarnya kerugian akibat ulat ini pada jabon di Indonesia masih sedikit, sehingga pengendalian di atas mengikuti prinsip umum untuk ulat pemakan daun. PROSEA mencatat ulat bertanduk (hornworm) sebagai hama jabon di Filipina. Hama pemakan daun jabon yang lebih sering dilaporkan di Indonesia adalah ulat daun _Arthroschista hilaralis_; di sebuah persemaian di Banyuasin, Sumatra Selatan, intensitas serangannya pada bibit jabon mencapai 100% pada minggu keempat (Utami dan Ismanto, 2016).",
+  "sumber": [
+    { "judul": "New larval food plants for Australian hawk moths (Lepidoptera: Sphingidae)", "penerbit": "The Australian Entomologist 25: 13–22 (Moulds, M.S.)", "tahun": 1998, "url": "https://archive.org/details/biostor-274112", "catatan": "Ulat menggunduli sebagian tanaman Anthocephalus chinensis (jabon) di kebun percobaan dekat Darwin; inang lain Nauclea dan Alstonia" },
+    { "judul": "Daphnis hypothous crameri, jade hawkmoth", "penerbit": "Sphingidae of the Eastern Palaearctic (Pittaway, A.R. & Kitching, I.J.)", "url": "https://tpittaway.neocities.org/china/d_hyp.htm", "catatan": "Ulat pada Neolamarckia cadamba di Sulawesi; ukuran dan warna ulat, kepompong di serasah, perilaku ngengat; parasitoid belum tercatat" },
+    { "judul": "The Moths of Borneo, Part 3: Daphnis hypothous", "penerbit": "Holloway, J.D., versi daring mothsofborneo.com", "tahun": 1987, "url": "https://www.mothsofborneo.com/part-3/sphingidae/sphingidae_19_1.php", "catatan": "Tanaman inang Anthocephalus, Uncaria, Cinchona, Ixora, Pavetta, Wendlandia, dan Alstonia; sebaran sampai Vanuatu" },
+    { "judul": "Daphnis hypothous", "penerbit": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Daphnis_hypothous", "catatan": "Ciri ulat dan ngengat, sebaran, dan tanaman inang (mengutip Hampson 1892)" },
+    { "judul": "Serangan Hama Defoliator pada Bibit Tanaman Kehutanan", "penerbit": "Jurnal Hutan Pulau-Pulau Kecil 1(2): 97–104 (Utami, S., Ismanto, A.)", "tahun": 2016, "url": "https://doi.org/10.30598/jhppk.2016.1.2.97", "catatan": "Arthroschista hilaralis pada bibit jabon di persemaian Banyuasin, Sumatra Selatan" },
+    { "judul": "Anthocephalus (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Anthocephalus_(PROSEA)", "catatan": "Daun jabon sering dimakan berbagai serangga tetapi pohon biasanya pulih; ulat bertanduk tercatat sebagai hama di Filipina" }
+  ],
+  "diperbarui": "2026-11-19"
+}

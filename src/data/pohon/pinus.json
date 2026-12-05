@@ -1,0 +1,63 @@
+{
+  "slug": "pinus",
+  "nama": "Pinus",
+  "nama_latin": "Pinus merkusii Jungh. & de Vriese",
+  "famili": "Pinaceae",
+  "nama_lain": ["tusam", "pinus Sumatra", "Merkus pine (Inggris)"],
+  "ringkas": "Satu-satunya pinus asli Indonesia, tumbuh alami di Sumatra; ditanam luas di pegunungan Jawa untuk kayu dan getah bahan gondorukem dan terpentin.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [400, 1500],
+    "curah_hujan_mm_th": [1000, 2800],
+    "suhu_c": [21, 28],
+    "ph": [5.0, 6.0],
+    "tanah_cocok": ["andosol", "latosol", "regosol", "podsolik-merah-kuning"],
+    "catatan": "Curah hujan 1.000–2.800(–3.500) mm/tahun pada iklim bermusim; suhu rata-rata tahunan 21–28 °C. Umumnya tumbuh pada 400–1.500 m dpl, kadang serendah 90 m; di Sumatra bagian utara tumbuh alami sampai 2.000 m dpl. Pinus yang ditanam butuh tanah bertekstur ringan sampai sedang, berdrainase baik, netral sampai masam dengan pH optimum 5–6, serta mutlak memerlukan jamur mikoriza."
+  },
+  "jarak_tanam": [
+    { "id": "3x2", "nama": "3 × 2 m (kayu)", "tipe": "persegi", "jarak_m": [3, 2], "default": true, "keterangan": "Produksi kayu: 3 × 1–2 m" },
+    { "id": "3x1", "nama": "3 × 1 m (kayu)", "tipe": "persegi", "jarak_m": [3, 1] },
+    { "id": "4x4", "nama": "4 × 4 m (getah)", "tipe": "persegi", "jarak_m": [4, 4], "keterangan": "Produksi getah" }
+  ],
+  "daur_tahun": [15, 30],
+  "riap": {
+    "nilai": [22.4, 30],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "22,4 m³/ha/tahun pada bonita 4 dengan daur 25 tahun, sampai 30 m³/ha/tahun pada bonita 6 dengan daur 20 tahun. Tegakan umur 30 tahun di Sumatra (diameter rata-rata 58,5 cm) bervolume 397 m³/ha dengan hasil total 814 m³/ha. Menurut PROSEA, daur sekitar 30 tahun diperlukan untuk produksi kayu optimal dan pernah ditetapkan oleh otoritas kehutanan Indonesia, sedangkan kayu pulp biasanya ditebang pada umur 15 tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.4, 0.75],
+    "kelas_awet": "IV",
+    "kelas_kuat": "III",
+    "keterangan": "Kerapatan kayu teras asal Sumatra 565–750 kg/m³ pada kadar air 15%. Hanya agak awet dan sering diserang rayap; umur pakai uji kubur di Indonesia 1–4,5 tahun. Daftar kayu PKKI 1961 mencantumkan BJ 0,49–0,69 (rata-rata 0,59), kelas awet IV, dan kelas kuat II.",
+    "kegunaan": ["konstruksi ringan dan berat", "kusen, pintu, dan papan dinding", "peti dan kotak", "tiang dan bantalan yang diawetkan", "pensil, mebel, kayu lapis, dan papan partikel", "pulp"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [17, 17],
+    "butir_per_kg": [58800, 58800],
+    "perlakuan": "Tidak perlu perlakuan khusus; biasanya direndam air dingin semalam",
+    "keterangan": "Benih asal Sumatra; benih asal daratan Asia 25–33 g per 1.000 butir. Berkecambah 8–12(–21) hari dengan daya berkecambah 40–60%."
+  },
+  "kegunaan": [
+    "Getah bahan gondorukem dan terpentin",
+    "Kayu pertukangan",
+    "Menaungi dan menekan alang-alang",
+    "Hutan lindung dan wisata pegunungan",
+    "Agroforestri kopi di bawah tegakan"
+  ],
+  "perbanyakan": "Benih disemai tanpa perlakuan khusus; semai wajib diberi jamur mikoriza (tanah dari tegakan pinus, pohon induk bermikoriza di bedeng, atau inokulan spora/tablet). Bibit siap tanam setelah sekitar 8 bulan dengan tinggi 20–25 cm.",
+  "hama_penyakit": [
+    "Ulat pemakan daun Milionia basalis (Sumatra bagian utara)",
+    "Penggerek pucuk dan batang dari suku Pyralidae",
+    "Tupai perusak bibit dan pucuk",
+    "Rebah semai di persemaian",
+    "Kebakaran pada tegakan dengan serasah menumpuk"
+  ],
+  "halaman": "/kehutanan/pinus/",
+  "sumber": [
+    { "judul": "Pinus (PROSEA Timbers)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Pinus_(PROSEA_Timbers)" },
+    { "judul": "Pinus merkusii (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Pinus_merkusii_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia, Jilid II (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan", "tahun": 1989 },
+    { "judul": "Pinus merkusii", "penerbit": "Wikipedia (mengutip Critchfield & Little 1966, Geographic Distribution of the Pines of the World)", "url": "https://en.wikipedia.org/wiki/Pinus_merkusii" },
+    { "judul": "Daftar Kayu di Indonesia (lampiran skripsi Y. Indrafandi, mengutip PKKI 1961)", "penerbit": "Repositori Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://repository.ummat.ac.id/3652/3/BAB%20V-LAMPIRAN.pdf" }
+  ]
+}

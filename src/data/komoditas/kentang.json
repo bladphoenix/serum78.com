@@ -1,0 +1,91 @@
+{
+  "slug": "kentang",
+  "nama": "Kentang",
+  "nama_latin": "Solanum tuberosum L.",
+  "famili": "Solanaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran umbi",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/kentang/",
+  "ringkas": "Sayuran umbi dataran tinggi yang ditanam dari umbi bibit bersertifikat (kelas G0–G3) di guludan, dipanen 3–4 bulan setelah tanam.",
+  "umur_panen": { "min": 90, "max": 120, "satuan": "hari", "keterangan": "setelah tanam (HST), tergantung varietas" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [1000, 2000],
+    "suhu_c": [15, 20],
+    "ph": [5.0, 6.5],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tanah gembur dan tidak tergenang agar umbi tidak busuk",
+    "tanah_cocok": ["andosol", "latosol", "regosol"],
+    "catatan": "Agroekologi yang dianjurkan dalam bimtek Ditjen Hortikultura 2021 (peneliti Balitsa): dataran tinggi tropis 1.000–2.000 m dpl, tanah geluh (lempung berdebu–berpasir seimbang) yang gembur, rapuh, dan porous. Suhu dan pH di atas adalah kisaran umum. Sentra antara lain Dieng, Pangalengan, Kerinci, Karo, dan Bromo; suhu malam yang rendah memacu pembentukan umbi, sedangkan suhu tinggi menghambatnya. Tanah berat membuat umbi cacat."
+  },
+  "pola_tanam": [
+    { "id": "guludan-80x30", "nama": "Guludan 80 cm (puncak ke puncak) × 30 cm", "tipe": "persegi", "jarak_cm": [80, 30], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak anjuran umum: satu umbi bibit per lubang di puncak guludan setiap 30 cm; jarak antarguludan sudah mencakup alur, jadi rumus persegi berlaku langsung: 41.667 tanaman/ha." },
+    { "id": "guludan-70x30", "nama": "Guludan 70 cm × 30 cm", "tipe": "persegi", "jarak_cm": [70, 30], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Salah satu jarak dalam bimtek Ditjen Hortikultura 2021 (30 × 70 cm); ±47.600 tanaman/ha. Kebutuhan umbi bibit naik sebanding." },
+    { "id": "guludan-70x25", "nama": "Guludan 70 cm × 25 cm (umbi bibit kecil)", "tipe": "persegi", "jarak_cm": [70, 25], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Juga tercantum dalam bimtek Ditjen Hortikultura 2021 (25 × 70 cm); ±57.100 tanaman/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "umbi bibit",
+    "satuan_benih": "umbi bibit",
+    "kebutuhan_kg_ha": [1500, 2000],
+    "sulam_persen": 5,
+    "persemaian": "Tidak disemai: umbi bibit bersertifikat disimpan di gudang beratap dengan cahaya tidak langsung sampai bertunas pendek dan kokoh (±1–2 cm), lalu ditanam utuh.",
+    "keterangan": "Kebutuhan 1,5–2 t/ha untuk umbi bibit ±35–50 g dengan populasi ±41.700 tanaman/ha (anjuran umum). Kelas benih kentang menurut Permentan 23/2021 Pasal 7: benih penjenis (BS) berupa planlet, setek dari planlet, atau umbi mikro; G0 hasil perbanyakan BS = benih dasar (BD, label putih); G1 = benih pokok (BP, label ungu); G2 = benih sebar (BR, label biru); dan G3 hasil perbanyakan G2 = benih sebar BR1. G4 tidak lagi menjadi kelas benih bersertifikat. Petani kentang konsumsi memakai benih sebar berlabel (G2 atau G3)."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan 2021 (Balai Penelitian Tanah), Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Lampiran 239–272 (kentang, tanah Andisol) — rentang = status hara tinggi s.d. rendah; sesuaikan dengan uji tanah dan penyuluh",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [185, 185], "satuan": "kg/ha", "waktu": "1/2 saat tanam, 1/2 saat pembumbunan I (±25–30 HST)" },
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "1/2 saat tanam, 1/2 saat pembumbunan I (±25–30 HST)" },
+      { "pupuk": "sp-36", "dosis": [400, 525], "satuan": "kg/ha", "waktu": "Seluruhnya saat tanam di alur tanam (P tinggi 400, sedang 450, rendah 525 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [185, 300], "satuan": "kg/ha", "waktu": "1/2 saat tanam, 1/2 saat pembumbunan I (K tinggi 185, sedang 250, rendah 300 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + ZA (Kementan 2021, Andisol; NPK 750, 975, atau 1.200 kg untuk status K tinggi, sedang, atau rendah)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [750, 1200], "satuan": "kg/ha" },
+        { "pupuk": "za", "dosis": [185, 185], "satuan": "kg/ha" }
+      ] },
+      { "nama": "Tanah non-Andisol (Kementan 2021, Lampiran 272–306)", "anorganik": [
+        { "pupuk": "za", "dosis": [200, 200], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [225, 225], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [450, 580], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [225, 335], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [20, 30], "satuan": "t/ha", "waktu": "Matang; dihamparkan di alur tanam ±1 minggu sebelum tanam (bimtek Ditjen Hortikultura 2021 mencontohkan kotoran ayam 20 t/ha)" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,0; jangan berlebihan karena pH tinggi memicu kudis umbi — takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "±1 minggu sebelum tanam", "rincian": "Pupuk kandang matang dihamparkan di alur tanam." },
+      { "waktu": "Saat tanam", "rincian": "Seluruh SP-36 + 1/2 urea + 1/2 ZA + 1/2 KCl ditabur di alur dan dicampur tanah agar tidak langsung mengenai umbi bibit." },
+      { "waktu": "±25–30 HST (pembumbunan I)", "rincian": "Sisa urea, ZA, dan KCl ditabur di samping tanaman lalu ditimbun tanah guludan." },
+      { "waktu": "±40–50 HST (pembumbunan II)", "rincian": "Hanya penimbunan; tidak perlu pupuk N tambahan agar umbi matang sempurna." }
+    ],
+    "keterangan": "Status P dan K diukur dengan uji tanah atau PUTK. Contoh status sedang di tanah Andisol: ZA 185 + urea 200 + SP-36 450 + KCl 250 kg/ha, atau NPK 15-10-12 975 + ZA 185 kg/ha. Sebagian N diberikan sebagai ZA karena kentang juga membutuhkan belerang. Kalium menentukan mutu umbi dan daya simpan; pada umbi untuk keripik, kalium dari ZK (kalium sulfat) kadang dipilih menggantikan KCl. Kentang bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap tetapi tidak becek; di dataran tinggi umumnya tadah hujan, airi bila kering lebih dari seminggu.",
+    "kritis": "Pembentukan stolon dan umbi (±30–60 HST); kekeringan lalu basah tiba-tiba membuat umbi retak."
+  },
+  "hasil": { "potensi": [20, 30], "satuan": "t/ha", "bentuk": "umbi segar", "rata_nasional": { "nilai": 19.63, "satuan": "t/ha", "bentuk": "umbi segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Penggerek umbi (Phthorimaea operculella)", "Kutu daun (Myzus persicae)", "Lalat pengorok daun (Liriomyza huidobrensis)", "Thrips", "Ulat tanah (Agrotis ipsilon)"],
+    "penyakit": ["Busuk daun (Phytophthora infestans)", "Layu bakteri (Ralstonia solanacearum)", "Nematoda sista kentang (Globodera rostochiensis)", "Virus daun menggulung (PLRV) dan virus Y (PVY)", "Busuk lunak"]
+  },
+  "varietas": [
+    { "nama": "Granola", "keterangan": "Kentang sayur yang banyak ditanam; BRMP Sayuran memproduksi benih G0 Granola L di rumah kasa" },
+    { "nama": "Atlantik", "keterangan": "Kentang olahan (keripik); antara lain ditanam lewat kemitraan dengan industri keripik" },
+    { "nama": "Varietas unggul nasional lain", "keterangan": "Balitsa telah melepas 25 varietas (2000–2015), termasuk turunan Granola dan Atlantik; pilih yang tahan busuk daun" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura (per Kabupaten), Lampiran 239–306 (kentang, tanah Andisol dan non-Andisol)", "penerbit": "Balai Penelitian Tanah, Badan Litbang Pertanian, Kementerian Pertanian (Husnain, Widowati dkk.)", "tahun": 2021, "url": "https://kikp-pertanian.id/polbangtanmalang/uploaded_files/temporary/DigitalCollection/YTliMDRiMmE4NGM3NDY0ZjY1YWMxOGJmYjUxNjg5Yjg1MzYwNDYwNw==.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 23 Tahun 2021 tentang Pembenihan Hortikultura (Pasal 7: kelas benih kentang BS, G0–G3)", "penerbit": "Kementerian Pertanian, Berita Negara RI 2021 No. 700", "tahun": 2021, "url": "https://peraturan.go.id/files/bn700-2021.pdf" },
+    { "judul": "Mekanisme Sertifikasi Benih Kentang Bermutu (bahan bimtek; alur BS–G0–G1–G2 dan warna label)", "penerbit": "BPSBTPH Provinsi Jawa Barat (Sri Mukti Rahayu), bimtek Ditjen Hortikultura", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/135/Sri_Mukti_Mekanisme_Sertifikasi__Benih_Kentang_Bermutu.pdf" },
+    { "judul": "Penerapan Teknologi Produksi Kentang Bermutu (bahan bimtek: agroekologi, pemupukan dasar, jarak tanam, pembumbunan, umur panen)", "penerbit": "Balitsa (Tri Handayani), bimtek Ditjen Hortikultura 16 Agustus 2021", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/134/Tri_Handayani_PENERAPAN_TEKNOLOGI_BENIH_KENTANG.pdf" },
+    { "judul": "Policy Brief Kebijakan Pengembangan Perbenihan Sayuran Nasional (perubahan benih sebar kentang dari G4 ke G2 sejak 2014)", "penerbit": "Pusat Sosial Ekonomi dan Kebijakan Pertanian, Kementerian Pertanian (Sayaka dkk.)", "tahun": 2019, "url": "https://psekp.setjen.pertanian.go.id/web/wp-content/uploads/2022/12/2019-PB-BSY.pdf" },
+    { "judul": "Mengapa Kentang G0 Harus Disortasi? (panen G0 Granola L di rumah kasa; sortasi calon benih kelas dasar G0)", "penerbit": "BRMP Sayuran, Kementerian Pertanian (Raya Virgiawan)", "tahun": 2026, "url": "https://sayuran.brmp.pertanian.go.id/berita/mengapa-kentang-g0-harus-disortasi" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (produktivitas kentang 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan 48/2009 tentang GAP buah dan sayur)", "penerbit": "Kementerian Pertanian, Berita Negara RI 2021 No. 699", "tahun": 2021, "url": "https://peraturan.go.id/files/bn699-2021.pdf" }
+  ]
+}

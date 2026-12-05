@@ -1,0 +1,86 @@
+{
+  "slug": "alpukat",
+  "nama": "Alpukat",
+  "nama_latin": "Persea americana Mill.",
+  "famili": "Lauraceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/alpukat/",
+  "ringkas": "Pohon buah asal Amerika Tengah yang menuntut drainase sangat baik; diperbanyak dengan sambung pucuk dan memerlukan campuran varietas bertipe bunga A dan B agar penyerbukan berhasil.",
+  "umur_panen": { "min": 3, "max": 5, "satuan": "tahun", "keterangan": "setelah tanam bibit sambung untuk mulai berbuah; buah dipetik ±6–8 bulan setelah bunga mekar" },
+  "umur_ekonomis_tahun": [20, 30],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "suhu_c": [15, 30],
+    "curah_hujan_mm_th": [1000, 3000],
+    "ph": [5.5, 7.0],
+    "penyinaran": "Penuh; angin kencang merontokkan bunga dan buah muda",
+    "drainase": "Sangat baik; permukaan air tanah sebaiknya lebih dalam dari ±1 m karena akar sangat peka genangan",
+    "tanah_cocok": ["latosol", "andosol", "regosol", "aluvial"],
+    "catatan": "Alpukat tipe Hindia Barat cocok untuk dataran rendah–menengah, sedangkan tipe Guatemala, Meksiko, dan hibridanya (mis. Hass) lebih cocok di dataran tinggi yang sejuk. Lahan bekas genangan atau berlapisan kedap air dangkal tidak cocok. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-8x8", "nama": "8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum kebun dengan pemangkasan bentuk; 156 pohon/ha" },
+    { "id": "persegi-6x6", "nama": "6 × 6 m", "tipe": "persegi", "jarak_m": [6, 6], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Kebun intensif dengan pemangkasan rutin; 278 pohon/ha" },
+    { "id": "persegi-10x10", "nama": "10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Varietas bertajuk lebar di tanah subur; 100 pohon/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit sambung",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Biji dari buah tua disemai dalam polibag sebagai batang bawah, lalu disambung pucuk dengan entres varietas unggul setelah batang cukup besar. Bibit siap tanam beberapa bulan setelah penyambungan, ketika tunas sambungan sudah tumbuh dan daunnya menua.",
+    "keterangan": "Bibit asal biji lambat berbuah dan mutunya tidak seragam. Tanam minimal dua varietas dengan tipe bunga berbeda (A dan B) dalam satu kebun."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Buku Lapang Budidaya Alpukat (Direktorat Buah dan Florikultura, Ditjen Hortikultura, 2021): tanaman menghasilkan diberi N 1.020–1.630 g, P₂O₅ 1.150–1.250 g, dan K₂O 2.400–2.500 g per pohon per tahun dalam tiga kali pemberian; di sini dikonversi ke urea, SP-36, dan KCl — sesuaikan dengan uji tanah, besar tajuk, dan beban buah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [2.2, 3.5], "satuan": "kg/pohon/tahun", "waktu": "Dibagi tiga kali setahun: setelah panen dan pemangkasan, menjelang berbunga, dan saat buah sebesar telur" },
+      { "pupuk": "sp-36", "dosis": [3.2, 3.5], "satuan": "kg/pohon/tahun", "waktu": "Dibagi tiga kali bersama urea" },
+      { "pupuk": "kcl", "dosis": [4.0, 4.2], "satuan": "kg/pohon/tahun", "waktu": "Dibagi tiga kali bersama urea" }
+    ],
+    "alternatif": [
+      { "nama": "Berbasis NPK 15-15-15 + KCl dengan hara setara anjuran Buku Lapang", "anorganik": [
+        { "pupuk": "npk-phonska", "dosis": [7.7, 8.3], "satuan": "kg/pohon/tahun" },
+        { "pupuk": "kcl", "dosis": [1.9, 2.3], "satuan": "kg/pohon/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [30, 40], "satuan": "kg/pohon/tahun", "waktu": "Awal musim hujan, dibenamkan di bawah tepi tajuk; ditambah mulsa organik" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "kg/pohon", "syarat": "bila pH tanah < 5,5; ditabur merata di bawah tajuk" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 60 × 60 × 60 cm diisi tanah atas + 20 kg pupuk kandang (+ dolomit bila masam). Di tanah berat, tanam di atas gundukan agar akar tidak tergenang." },
+      { "waktu": "TBM, tiap 3–4 bulan", "rincian": "NPK menurut umur (lihat tabel di artikel) dibagi 3–4 kali, ditabur di bawah tepi tajuk." },
+      { "waktu": "TM, setelah panen", "rincian": "Pupuk kandang + 1/3 urea, SP-36, dan KCl bersamaan dengan pemangkasan." },
+      { "waktu": "TM, menjelang berbunga", "rincian": "1/3 urea, SP-36, dan KCl." },
+      { "waktu": "TM, buah sebesar telur", "rincian": "1/3 urea, SP-36, dan KCl; jaga tanah tetap lembap." }
+    ],
+    "keterangan": "Dosis per pohon per tahun untuk tanaman menghasilkan (pohon dewasa bertajuk penuh); pohon yang baru mulai berbuah memakai bagian bawah kisaran atau dosis menurut umur. Menurut Buku Lapang, tanaman belum menghasilkan memerlukan lebih banyak N daripada P dan K: NPK majemuk mulai 150 g per pohon dan dinaikkan 50 g setiap 6 bulan, atau pupuk tunggal 4 kali setahun dengan selang 2–3 bulan, ditambah dolomit 100–200 g per m² pada awal musim hujan. Alpukat peka kekurangan boron dan seng: buah cacat, daun muda kecil dan belang perlu dipastikan dengan analisis daun sebelum diberi pupuk mikro."
+  },
+  "air": {
+    "kebutuhan": "Air merata sepanjang tahun; tanah lembap tetapi tidak pernah tergenang. Pohon muda disiram rutin pada kemarau.",
+    "kritis": "Pembungaan sampai buah muda; kekeringan maupun genangan menyebabkan buah rontok."
+  },
+  "hasil": { "potensi": [40, 200], "satuan": "kg/pohon/tahun", "bentuk": "buah segar (pohon sambung umur 6 tahun ke atas; makin tua dan besar pohon, makin tinggi hasilnya)", "rata_nasional": { "nilai": 168.23, "satuan": "kg/pohon/tahun", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 874.046 ton dari 5,20 juta pohon menghasilkan" } },
+  "opt_utama": {
+    "hama": ["Ulat kipat (Cricula trifenestrata)", "Lalat buah (Bactrocera spp.)", "Kutu putih dan kutu sisik", "Thrips", "Penggerek batang dan ranting"],
+    "penyakit": ["Busuk akar (Phytophthora cinnamomi)", "Antraknosa (Colletotrichum gloeosporioides)", "Bercak daun dan buah", "Kanker batang"]
+  },
+  "varietas": [
+    { "nama": "Hijau Panjang", "keterangan": "Varietas lama yang telah dilepas Kementerian Pertanian; buah lonjong, kulit hijau" },
+    { "nama": "Hijau Bundar", "keterangan": "Varietas lama yang telah dilepas; buah bulat, daging tebal" },
+    { "nama": "Mega Murapi dan Mega Paninggahan", "keterangan": "Varietas unggul asal Sumatera Barat" },
+    { "nama": "Alpukat mentega lokal", "keterangan": "Sebutan pasar untuk alpukat berdaging kuning pulen; asal pohon induk beragam" },
+    { "nama": "Hass dan tipe subtropis lain", "keterangan": "Hanya cocok di dataran tinggi yang sejuk" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Buku Lapang Budidaya Alpukat (bagian pemupukan tanaman belum menghasilkan dan tanaman menghasilkan)", "penerbit": "Direktorat Buah dan Florikultura, Direktorat Jenderal Hortikultura, Kementerian Pertanian", "tahun": 2021, "url": "https://hortikultura.pertanian.go.id/wp-content/uploads/2024/10/Buku-Lapang-Budidaya-Alpukat_watermark.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.3 dan Tabel 3.9 (produktivitas alpukat per pohon, nasional dan provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Minor fruits: avocado — spacing and manuring (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_minorfruits.html" },
+    { "judul": "Tropical Fruits, 2nd edition (Paull, R.E. & Duarte, O.)", "penerbit": "CAB International", "tahun": 2011 }
+  ]
+}

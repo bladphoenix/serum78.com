@@ -1,0 +1,58 @@
+{
+  "slug": "mahoni",
+  "nama": "Mahoni",
+  "nama_latin": "Swietenia macrophylla King",
+  "famili": "Meliaceae",
+  "nama_lain": ["mahoni daun lebar", "mahoni daun kecil (Swietenia mahagoni (L.) Jacq.)", "mahogany (Inggris)"],
+  "ringkas": "Pohon kayu mebel bernilai tinggi asal Amerika tropis; tidak memilih tanah asal tidak tergenang, banyak ditanam di Jawa sebagai hutan tanaman, hutan rakyat, dan peneduh jalan.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "curah_hujan_mm_th": [1400, 2500],
+    "suhu_c": [20, 28],
+    "ph": [6.5, 7.5],
+    "tanah_cocok": ["latosol", "mediteran", "aluvial", "regosol"],
+    "catatan": "Curah hujan optimum 1.400–2.500(–3.500) mm/tahun dengan 0–4 bulan kering; suhu rata-rata tahunan 20–28 °C. Tidak memilih jenis tanah; di hutan tanaman Jawa pertumbuhan terbaik pada tanah ber-pH 6,5–7,5. Tidak tahan genangan."
+  },
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true },
+    { "id": "2.5x2.5", "nama": "2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5] }
+  ],
+  "daur_tahun": [40, 60],
+  "riap": {
+    "nilai": [15, 20],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Mahoni daun lebar pada daur 50–60 tahun; di tapak miskin 7–11 m³/ha/tahun. Mahoni daun kecil tumbuh lebih lambat."
+  },
+  "kayu": {
+    "berat_jenis": [0.5, 0.8],
+    "kelas_awet": "III",
+    "kelas_kuat": "II–III",
+    "keterangan": "Kerapatan 500–800(–850) kg/m³ pada kadar air 15%. Kayu hutan tanaman tidak cocok untuk pemakaian yang bersentuhan dengan tanah; umur pakai uji kubur 2,7 tahun (daun lebar) dan 3,3 tahun (daun kecil).",
+    "kegunaan": ["mebel dan kabinet kelas tinggi", "panel dan vinir dekoratif", "pembuatan kapal", "kerajinan kayu presisi"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [400, 500],
+    "butir_per_kg": [2000, 2500],
+    "keterangan": "Data untuk mahoni daun lebar. Daya berkecambah benih segar 60–90%; dapat disimpan sampai 2 bulan, atau sampai 1 tahun pada suhu 2–5 °C dalam wadah tertutup dengan kelembapan ±45%."
+  },
+  "kegunaan": [
+    "Kayu mebel bernilai tinggi",
+    "Pohon peneduh jalan dan taman",
+    "Minyak dari inti biji",
+    "Kulit kayu untuk pewarna dan penyamak kulit",
+    "Penaung tanaman muda jenis dipterokarpa"
+  ],
+  "perbanyakan": "Benih bersayap yang masih segar disemai di bedeng atau polybag; bibit dapat ditanam sebagai stump dengan panjang batang 20 cm, akar 20–40 cm, dan diameter leher akar 0,5–2,5 cm.",
+  "hama_penyakit": [
+    "Penggerek pucuk Hypsipyla robusta (paling merusak; di Jawa terutama pada pohon umur 3–6 tahun setinggi 2–8 m)",
+    "Busuk batang Botryodiplodia theobromae",
+    "Mahoni daun kecil lebih rentan hama dan penyakit daripada mahoni daun lebar"
+  ],
+  "halaman": "/kehutanan/mahoni/",
+  "sumber": [
+    { "judul": "Swietenia (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Swietenia_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan" },
+    { "judul": "Daftar Kayu di Indonesia (lampiran skripsi Y. Indrafandi, mengutip PKKI 1961)", "penerbit": "Repositori Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://repository.ummat.ac.id/3652/3/BAB%20V-LAMPIRAN.pdf" },
+    { "judul": "Species+: Swietenia macrophylla (CITES Apendiks II, hanya populasi Neotropis)", "penerbit": "UNEP-WCMC dan Sekretariat CITES", "url": "https://speciesplus.net/api/v1/taxon_concepts/25938.json" }
+  ]
+}

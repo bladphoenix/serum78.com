@@ -1,0 +1,242 @@
+<!--meta
+{
+  "title": "Pengukuran Pohon dan Inventarisasi: DBH, Tinggi, Volume, Plot, dan Tabel Isi Kayu",
+  "summary": "Cara mengukur diameter setinggi dada (1,3 m) dan tinggi pohon, menghitung luas bidang dasar dan volume pohon berdiri maupun kayu bulat (rumus Brereton), membuat plot inventarisasi, dan mengubah hasil plot menjadi per hektare.",
+  "group": "Pengelolaan & Pengukuran",
+  "order": 1,
+  "tags": ["inventarisasi hutan", "diameter setinggi dada", "DBH", "keliling pohon", "tinggi pohon", "klinometer", "hagameter", "luas bidang dasar", "LBDS", "angka bentuk", "volume pohon", "rumus Brereton", "kubikasi kayu", "tabel isi kayu", "plot ukur", "intensitas sampling"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/volume-kayu/", "/kehutanan/hutan-rakyat/", "/kehutanan/kawasan-hutan-dan-perizinan/", "/kehutanan/pemeliharaan-tegakan/", "/riset/rancangan-percobaan/", "/riset/analisis-data-pertanian/"],
+  "sources": [
+    { "title": "Peraturan Direktur Jenderal Bina Produksi Kehutanan Nomor P.14/VI-BIKPHH/2009 tentang Metoda Pengukuran dan Tabel Isi Kayu Bulat Rimba Indonesia", "publisher": "Departemen Kehutanan (salinan di FAOLEX)", "year": 2009, "url": "https://faolex.fao.org/docs/pdf/ins213452.pdf", "note": "Ditetapkan 10 November 2009. Kayu bulat rimba = semua jenis selain jati; definisi KB/KBS/KBK, cara ukur panjang dan diameter, pembulatan, rumus Brereton metrik, koefisien Tabel B hutan tanaman 1–5 m, isi cacat, pengukuran di air (×1,04), stapel meter, toleransi 5% dan 10%" },
+    { "title": "Permen LHK Nomor 8 Tahun 2021, naskah lengkap: Pasal 292 (pengukuran dan pengujian hasil hutan negara oleh tenaga teknis; hasil hutan hak oleh pemiliknya), Pasal 295 (metode sesuai SNI atau ditetapkan Menteri), Lampiran X (ITSP intensitas 100%, peta sebaran pohon skala 1:1.000)", "publisher": "Kementerian Lingkungan Hidup dan Kehutanan (salinan di portal SIPNBP Ditjen PHL)", "year": 2021, "url": "https://sipnbp.phl.kehutanan.go.id/v2/peraturan/2021pmlhk008_menlhk_06102021121117.pdf" },
+    { "title": "Forest Mensuration (B. Husch, T.W. Beers, J.A. Kershaw)", "publisher": "John Wiley & Sons", "note": "Buku ajar baku: diameter setinggi dada, hipsometer trigonometri, luas bidang dasar, angka bentuk, rancangan sampling" },
+    { "title": "Ekologi Hutan Indonesia (I. Soerianegara dan A. Indrawan)", "publisher": "Fakultas Kehutanan IPB", "note": "Tingkat pertumbuhan semai, pancang, tiang, pohon dan petak contoh bersarang dalam analisis vegetasi" },
+    { "title": "SNI 7724:2011 Pengukuran dan penghitungan cadangan karbon — Pengukuran lapangan untuk penaksiran cadangan karbon hutan", "publisher": "Badan Standardisasi Nasional", "year": 2011, "note": "Rujukan lanjutan untuk pengukuran plot karbon" },
+    { "title": "Kalkulator volume kayu dan rumus bersama Serum78 (volumePohon, volumeKayuBulat)", "publisher": "Serum78", "year": 2026, "note": "Rumus di halaman ini sama dengan yang dipakai kalkulator" }
+  ]
+}
+-->
+<p>Berapa kubik kayu dalam satu pohon? Berapa pohon dan berapa meter kubik kayu dalam satu hektare hutan rakyat? Pertanyaan itu dijawab dengan <strong>pengukuran pohon</strong> dan <strong>inventarisasi hutan</strong>. Hasilnya dipakai untuk menaksir harga jual, merencanakan penjarangan dan tebangan, mengurus dokumen kayu, sampai menghitung cadangan karbon untuk penelitian. Halaman ini menjelaskan cara mengukur dengan alat sederhana, rumus yang dipakai, dan cara mengubah hasil beberapa petak contoh menjadi angka per hektare.</p>
+
+<h2 id="alat">Alat yang diperlukan</h2>
+<table>
+  <caption>Alat pengukuran pohon dan kegunaannya</caption>
+  <thead><tr><th scope="col">Alat</th><th scope="col">Untuk mengukur</th><th scope="col">Catatan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Pita diameter (pita phi)</th><td>Diameter batang secara langsung</td><td>Sisi skala diameter sudah dibagi π; paling praktis untuk inventarisasi</td></tr>
+    <tr><th scope="row">Meteran kain/pita keliling</th><td>Keliling batang</td><td>Diameter = keliling ÷ 3,1416</td></tr>
+    <tr><th scope="row">Kaliper atau tongkat ukur</th><td>Diameter batang kecil dan diameter bontos kayu bulat</td><td>Ukur dua arah lalu rata-ratakan</td></tr>
+    <tr><th scope="row">Klinometer, hagameter, atau Suunto</th><td>Sudut atau persen kemiringan ke puncak dan pangkal pohon</td><td>Dipakai bersama jarak datar ke pohon</td></tr>
+    <tr><th scope="row">Pita ukur panjang (20–50 m)</th><td>Jarak ke pohon, panjang kayu bulat, batas plot</td><td>Juga untuk jari-jari plot lingkaran</td></tr>
+    <tr><th scope="row">GPS atau ponsel, kompas, tali, patok, cat</th><td>Letak plot, arah jalur, penandaan pohon</td><td>Catat koordinat pusat plot</td></tr>
+    <tr><th scope="row">Lembar catat (<em>tally sheet</em>)</th><td>Nomor pohon, jenis, diameter, tinggi, kualitas</td><td>Bisa juga di aplikasi pendataan</td></tr>
+  </tbody>
+</table>
+
+<h2 id="diameter">Mengukur diameter setinggi dada (DBH)</h2>
+<p>Diameter setinggi dada (<em>diameter at breast height</em>, DBH) adalah diameter batang pada ketinggian <strong>1,3 m</strong> dari permukaan tanah. Angka 1,3 m dipakai agar pengukuran nyaman dilakukan orang dewasa dan tidak terganggu pelebaran pangkal batang. Supaya hasil tiap pengukur sebanding, ikuti aturan berikut:</p>
+<figure class="diagram">
+  <svg viewBox="0 0 640 280" role="img" aria-labelledby="dbh-judul dbh-ket">
+    <title id="dbh-judul">Letak pengukuran diameter setinggi dada</title>
+    <desc id="dbh-ket">Empat contoh. Di tanah datar diameter diukur 1,3 meter dari permukaan tanah. Di lereng diukur dari sisi lereng atas. Pada pohon berbanir diukur di atas banir. Pada pohon yang bercabang di bawah 1,3 meter, setiap batang diukur sebagai pohon tersendiri.</desc>
+    <g class="d-fill-soil">
+      <rect x="73" y="40" width="24" height="190"/>
+      <rect x="233" y="40" width="24" height="182"/>
+      <path d="M388 40h24v130l24 60h-72l24-60z"/>
+      <rect x="545" y="175" width="24" height="55"/>
+      <path d="M545 175h12l-12-135h-12z"/>
+      <path d="M557 175h12l25-135h-12z"/>
+    </g>
+    <g class="d-soil" fill="none" stroke="currentColor" stroke-width="3">
+      <path d="M20 230h130"/>
+      <path d="M175 245L315 185"/>
+      <path d="M335 230h130"/>
+      <path d="M490 230h135"/>
+    </g>
+    <g class="d-primary" fill="none" stroke="currentColor" stroke-width="3">
+      <path d="M64 140h42"/>
+      <path d="M224 120h42"/>
+      <path d="M379 150h42"/>
+      <path d="M533 140h22M559 140h22"/>
+    </g>
+    <g class="d-muted" fill="none" stroke="currentColor" stroke-width="1.2">
+      <path d="M122 230v-90M116 230h12M116 140h12"/>
+      <path d="M278 207v-87M272 207h12M272 120h12"/>
+      <path d="M612 230v-90M606 230h12M606 140h12"/>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12">
+      <text x="128" y="190">1,3 m</text>
+      <text x="284" y="168">1,3 m</text>
+      <text x="425" y="146">ukur di sini</text>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="85" y="254">Tanah datar</text><text x="85" y="270">1,3 m dari tanah</text>
+      <text x="245" y="254">Lereng</text><text x="245" y="270">dari sisi lereng atas</text>
+      <text x="400" y="254">Berbanir</text><text x="400" y="270">di atas ujung banir</text>
+      <text x="560" y="254">Bercabang &lt; 1,3 m</text><text x="560" y="270">ukur tiap batang</text>
+    </g>
+  </svg>
+  <figcaption>Garis tebal menandai titik ukur diameter. Bila batang menggembung atau bercacat tepat di 1,3 m, ukur sedikit di atas atau di bawahnya pada bagian yang normal dan catat keterangannya.</figcaption>
+</figure>
+<ul>
+  <li><strong>Tanah datar:</strong> ukur 1,3 m dari permukaan tanah. Buat tongkat sepanjang 1,3 m agar titiknya selalu sama.</li>
+  <li><strong>Lereng:</strong> ukur 1,3 m dari permukaan tanah di sisi lereng atas.</li>
+  <li><strong>Pohon miring:</strong> ukur 1,3 m menyusuri batang di sisi bawah kemiringannya, dengan pita tegak lurus sumbu batang.</li>
+  <li><strong>Berbanir:</strong> ukur di atas ujung banir, pada bagian batang yang sudah bulat normal; catat tinggi titik ukurnya.</li>
+  <li><strong>Bercabang di bawah 1,3 m:</strong> setiap batang dicatat sebagai satu pohon. Bila percabangan di atas 1,3 m, cukup satu pengukuran di bawah percabangan.</li>
+  <li><strong>Pita harus rapat dan datar</strong> melingkari batang, tidak terpuntir, dan tidak melewati liana atau kulit yang mengelupas.</li>
+</ul>
+<div class="formula">Diameter (cm) = keliling (cm) ÷ π = keliling ÷ 3,1416
+Contoh: keliling 94,2 cm → D = 94,2 ÷ 3,1416 = 30,0 cm</div>
+<p>Dalam analisis vegetasi di Indonesia, tumbuhan berkayu lazim dibagi menjadi tingkat pertumbuhan <strong>semai</strong> (anakan setinggi kurang dari 1,5 m), <strong>pancang</strong> (tinggi 1,5 m atau lebih dengan diameter kurang dari 10 cm), <strong>tiang</strong> (diameter 10 sampai kurang dari 20 cm), dan <strong>pohon</strong> (diameter 20 cm atau lebih). Batas diameter minimal yang diukur harus ditulis dalam laporan, karena memengaruhi jumlah pohon per hektare.</p>
+
+<h2 id="tinggi">Mengukur tinggi pohon</h2>
+<p>Bedakan <strong>tinggi total</strong> (sampai pucuk) dan <strong>tinggi bebas cabang</strong> (sampai cabang besar pertama atau batas batang yang masih layak dijadikan kayu pertukangan). Volume kayu perkakas biasanya dihitung dengan tinggi bebas cabang.</p>
+<ol class="steps">
+  <li><h3>Ambil jarak datar</h3><p>Berdiri pada jarak datar (J) yang diketahui, misalnya 15 atau 20 m, dari tempat pucuk dan pangkal pohon terlihat jelas. Jarak yang kira-kira sama dengan tinggi pohon membuat sudut bidik tidak terlalu curam.</p></li>
+  <li><h3>Bidik puncak</h3><p>Baca sudut (α<sub>1</sub>) atau persen kemiringan (p<sub>1</sub>) ke puncak, atau ke cabang pertama untuk tinggi bebas cabang.</p></li>
+  <li><h3>Bidik pangkal</h3><p>Baca sudut (α<sub>2</sub>) atau persen (p<sub>2</sub>) ke pangkal batang. Bacaan ke bawah biasanya bertanda negatif.</p></li>
+  <li><h3>Hitung</h3><p>Bila mata berada di antara puncak dan pangkal, jumlahkan kedua bacaan (nilai mutlak). Bila pangkal juga di atas mata (pengukur di lereng bawah), kurangkan.</p></li>
+</ol>
+<div class="formula">Dengan sudut  : T = J × (tan α1 + tan α2)
+Dengan persen : T = J × (p1 + p2) ÷ 100
+Contoh 1: J = 20 m, puncak +70%, pangkal −10%  → T = 20 × (70 + 10) ÷ 100 = 16 m
+Contoh 2: J = 20 m, α1 = 35°, α2 = 5° → T = 20 × (0,700 + 0,087) = 15,75 m</div>
+<p>Hagameter dan Suunto sering memiliki skala yang langsung terbaca dalam meter untuk jarak 15, 20, atau 30 m. Ukur ulang beberapa pohon contoh dengan cara berbeda untuk memeriksa kesalahan.</p>
+
+<h2 id="lbds">Luas bidang dasar (LBDS)</h2>
+<p>Luas bidang dasar adalah luas penampang batang setinggi dada. Jumlah LBDS per hektare menggambarkan kerapatan tegakan dan sering dipakai untuk menentukan perlu tidaknya <a href="/kehutanan/pemeliharaan-tegakan/">penjarangan</a>.</p>
+<div class="formula">g (m²) = 0,7854 × D² ÷ 10.000          D dalam cm; 0,7854 = π ÷ 4
+D = 20 cm → g = 0,0314 m²
+D = 30 cm → g = 0,0707 m²
+LBDS per ha = jumlah g dalam plot × faktor per ha</div>
+
+<h2 id="volume-berdiri">Volume pohon berdiri</h2>
+<p>Batang pohon tidak berbentuk silinder sempurna; ia meruncing ke atas. Karena itu volume silinder dikalikan <strong>angka bentuk</strong> (<em>f</em>), yaitu perbandingan volume batang sebenarnya dengan volume silinder berdiameter dan bertinggi sama. Kalkulator Serum78 memakai angka bentuk bawaan <strong>0,7</strong> yang lazim untuk pohon hutan; gunakan angka bentuk atau tabel volume lokal bila tersedia untuk jenis dan daerah Anda.</p>
+<div class="formula">V (m³) = 0,25 × π × (D ÷ 100)² × T × f
+        D = diameter setinggi dada (cm), T = tinggi (m), f = angka bentuk
+Contoh: D = 30 cm, T bebas cabang = 15 m, f = 0,7
+V = 0,25 × 3,1416 × 0,30² × 15 × 0,7 = 0,742 m³</div>
+<p><strong>Tabel volume lokal</strong> (tabel isi pohon berdiri) disusun dari pengukuran banyak pohon contoh yang ditebang dan diukur per seksi. Tabel ini memberi volume langsung dari diameter, atau dari diameter dan tinggi, untuk satu jenis di satu wilayah. Bila tabel tersedia, hasilnya lebih teliti daripada memakai angka bentuk umum.</p>
+
+<h2 id="kayu-bulat">Volume kayu bulat menurut tata usaha kayu</h2>
+<p>Metode pengukuran kayu bulat rimba Indonesia diuraikan dalam Peraturan Dirjen Bina Produksi Kehutanan P.14/VI-BIKPHH/2009, yang menetapkan petugas pengukurnya adalah tenaga teknis bersertifikat (GANISPHPL pengujian kayu bulat rimba). Yang dimaksud kayu bulat rimba adalah batang atau cabang semua jenis kayu <em>selain jati</em>, baik dari hutan alam maupun hutan tanaman. Penatausahaan hasil hutan kini diatur Permen LHK 8/2021: hasil hutan dari hutan negara diukur dan diuji tenaga teknis pengelolaan hutan (GANISPH) sebagai dasar PNBP, sedangkan hasil hutan hak ditetapkan jenisnya, diukur, dan dihitung sendiri oleh pemiliknya (Pasal 292). Metodenya mengikuti Standar Nasional Indonesia, dan bila belum ada SNI, Menteri menetapkan metodenya (Pasal 295). Karena itu pastikan juga ketentuan teknis yang berlaku saat ini di KPH atau dinas kehutanan provinsi.</p>
+<table>
+  <caption>Kelompok kayu bulat rimba menurut diameter</caption>
+  <thead><tr><th scope="col">Kelompok</th><th scope="col" class="num">Diameter</th><th scope="col">Keterangan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kayu Bulat (KB)</th><td class="num">≥ 50 cm</td><td>Batang dari pohon yang ditebang dan dipotong</td></tr>
+    <tr><th scope="row">Kayu Bulat Sedang (KBS)</th><td class="num">30–49 cm</td><td></td></tr>
+    <tr><th scope="row">Kayu Bulat Kecil (KBK)</th><td class="num">&lt; 30 cm</td><td>Termasuk kayu ≥ 30 cm yang cacat/gerowong lebih dari 40%, limbah pembalakan, kayu bakau, tonggak, cerucuk, dan cabang</td></tr>
+  </tbody>
+</table>
+<ol class="steps">
+  <li><h3>Siapkan batang</h3><p>Batang harus bebas banir, cabang, dan ranting, sudah dikuliti, dan kedua bontosnya dipotong siku dan rata.</p></li>
+  <li><h3>Ukur panjang</h3><p>Panjang adalah jarak terpendek antara kedua bontos, sejajar sumbu kayu, dicatat dalam kelipatan 10 cm dan dibulatkan ke bawah (8,19 m dicatat 8,10 m).</p></li>
+  <li><h3>Ukur diameter</h3><p>Pada setiap bontos ukur garis tengah terpendek dan terpanjang melalui pusat bontos, tanpa kulit, dalam cm penuh dibulatkan ke bawah. Rata-ratanya adalah diameter ujung (du) dan diameter pangkal (dp). Diameter kayu: d = (du + dp) ÷ 2, dibulatkan ke bawah.</p></li>
+  <li><h3>Hitung isi</h3><p>Gunakan rumus Brereton metrik atau Tabel A. Kayu dari hutan tanaman yang panjangnya sampai 5 m cukup diukur di bontos ujung; isinya dihitung dengan Tabel B untuk panjang 1–5 m, sedangkan yang kurang dari 1 m tetap memakai Tabel A.</p></li>
+</ol>
+<div class="formula">Brereton : I (m³) = 0,7854 × d² × p ÷ 10.000          d cm, p m
+Contoh P.14/2009: d1 = 68, d2 = 73 → du = 70,5 → 70 cm
+                  d3 = 70, d4 = 77 → dp = 73,5 → 73 cm
+                  d = (70 + 73) ÷ 2 = 71,5 → 71 cm;  p = 10,56 → 10,50 m
+                  I = 0,7854 × 71² × 10,50 ÷ 10.000 = 4,157 → 4,16 m³</div>
+<p><strong>Tabel B untuk kayu hutan tanaman 1–5 m.</strong> Karena hanya bontos ujung yang diukur, rumusnya dikoreksi menurut kelompok panjang. Untuk panjang 1,60–3,00 m: I = 0,7854 × (1,0223 d + 0,7962)² × p ÷ 10.000. Contoh: diameter ujung 20 cm dan panjang 2,0 m memberi 0,071 m³, sedangkan rumus Brereton biasa memberi 0,063 m³. Kelompok panjang lain memakai koefisien sendiri: 1–1,50 m → (1,0134 d + 0,3537); 3,10–4,00 m → (1,0220 d + 1,2534); 4,10–5,00 m → (1,0171 d + 1,8493), masing-masing dikuadratkan lalu dikalikan 0,7854 × p ÷ 10.000.</p>
+<p><strong>Kayu bercacat.</strong> Gerowong atau teras busuk mengurangi isi. Persentase cacat bontos dihitung %Cb = 1,273 × (diameter cacat)² ÷ d² × 100%. Contoh dalam peraturan: d = 74 cm, panjang 17,20 m, isi kotor 7,40 m³, diameter cacat 31 cm → %Cb = 22,3%, isi cacat 1,65 m³, isi bersih 5,75 m³.</p>
+<div class="callout note">
+  <p class="callout-title">Aturan lain dalam P.14/2009</p>
+  <p>Kayu yang diukur di air harus terapung minimal seperempat bagiannya, dan isinya dikalikan 1,04 karena bias pengukuran 4%. Selisih isi antara pemeriksaan ulang dan dokumen tidak boleh lebih dari 5% untuk kayu yang diukur per batang, dan 10% untuk kayu yang diukur dalam stapel meter. Satu stapel meter (sm) adalah tumpukan berukuran lebar 1 m × tinggi 1 m × panjang 1 m, dikonversi ke m³ dengan angka konversi resmi.</p>
+</div>
+
+<h2 id="plot">Inventarisasi dengan petak contoh (plot)</h2>
+<p>Mengukur semua pohon (sensus) hanya praktis untuk areal kecil, misalnya hutan rakyat 1.000 m². Untuk areal luas, ukur sebagian kecil areal dalam plot, lalu kalikan ke seluruh luas.</p>
+<ol class="steps">
+  <li><h3>Tentukan tujuan dan batas</h3><p>Volume kayu, jumlah pohon, permudaan, atau karbon? Tetapkan batas areal dan diameter minimal yang diukur.</p></li>
+  <li><h3>Bagi menjadi strata</h3><p>Pisahkan bagian yang jelas berbeda, misalnya umur tanam, jenis, atau kerapatan, agar galat lebih kecil.</p></li>
+  <li><h3>Pilih bentuk dan ukuran plot</h3><p>Plot lingkaran mudah dibuat dari satu titik pusat; plot bujur sangkar cocok untuk plot bersarang.</p></li>
+  <li><h3>Tentukan intensitas sampling</h3><p>Intensitas sampling = luas seluruh plot ÷ luas areal × 100%. Contoh: areal 50 ha dengan intensitas 2% berarti 1 ha plot, yaitu 25 plot 20 × 20 m.</p></li>
+  <li><h3>Sebar plot secara sistematik</h3><p>Letakkan plot pada titik-titik grid berjarak sama dengan titik awal acak, catat koordinatnya.</p></li>
+  <li><h3>Ukur dan catat</h3><p>Ukur semua pohon di dalam plot di atas diameter minimal: jenis, D, tinggi, dan kondisi. Pohon tepat di batas: masuk bila pusat batangnya di dalam plot.</p></li>
+  <li><h3>Hitung per hektare dan galatnya</h3><p>Kalikan hasil tiap plot dengan faktor per ha, hitung rata-rata, simpangan baku, dan galat sampling.</p></li>
+</ol>
+<table>
+  <caption>Ukuran plot yang umum dan faktor pengali per hektare</caption>
+  <thead><tr><th scope="col">Plot</th><th scope="col" class="num">Luas</th><th scope="col" class="num">Faktor per ha</th><th scope="col">Pemakaian</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">2 × 2 m</th><td class="num">4 m²</td><td class="num">2.500</td><td>Semai dan tumbuhan bawah (plot bersarang)</td></tr>
+    <tr><th scope="row">5 × 5 m</th><td class="num">25 m²</td><td class="num">400</td><td>Pancang</td></tr>
+    <tr><th scope="row">10 × 10 m</th><td class="num">100 m²</td><td class="num">100</td><td>Tiang</td></tr>
+    <tr><th scope="row">20 × 20 m</th><td class="num">400 m²</td><td class="num">25</td><td>Pohon; juga plot hutan rakyat</td></tr>
+    <tr><th scope="row">Lingkaran r = 11,28 m</th><td class="num">400 m² (0,04 ha)</td><td class="num">25</td><td>Tegakan tanaman</td></tr>
+    <tr><th scope="row">Lingkaran r = 17,84 m</th><td class="num">1.000 m² (0,1 ha)</td><td class="num">10</td><td>Tegakan berdiameter besar</td></tr>
+  </tbody>
+</table>
+<div class="formula">Faktor per ha = 10.000 ÷ luas plot (m²)
+Jari-jari plot lingkaran r = √(luas ÷ π)      0,1 ha → √(1.000 ÷ 3,1416) = 17,84 m
+Jumlah plot n ≈ t² × CV² ÷ E²
+  CV = koefisien variasi antarplot (%), E = galat yang diinginkan (%), t ≈ 2
+  Contoh: CV 40%, E 10% → n = 4 × 1.600 ÷ 100 = 64 plot</div>
+<p>Jumlah plot dari rumus di atas adalah perkiraan awal; jalankan plot pendahuluan untuk mengetahui CV tegakan Anda. Dasar statistiknya dibahas di <a href="/riset/analisis-data-pertanian/">analisis data pertanian</a>. Untuk plot cadangan karbon, ikuti tata cara SNI 7724:2011.</p>
+
+<h2 id="contoh-hitungan">Contoh hitungan dari satu plot 20 × 20 m</h2>
+<p>Hutan rakyat sengon diukur dengan satu plot 20 × 20 m (400 m², faktor 25). Di dalamnya ada enam pohon. Volume dihitung dengan tinggi bebas cabang dan angka bentuk 0,7.</p>
+<table>
+  <thead><tr><th scope="col">Pohon</th><th scope="col" class="num">D (cm)</th><th scope="col" class="num">T bebas cabang (m)</th><th scope="col" class="num">g (m²)</th><th scope="col" class="num">V (m³)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1</th><td class="num">22</td><td class="num">8</td><td class="num">0,0380</td><td class="num">0,213</td></tr>
+    <tr><th scope="row">2</th><td class="num">25</td><td class="num">10</td><td class="num">0,0491</td><td class="num">0,344</td></tr>
+    <tr><th scope="row">3</th><td class="num">28</td><td class="num">11</td><td class="num">0,0616</td><td class="num">0,474</td></tr>
+    <tr><th scope="row">4</th><td class="num">30</td><td class="num">12</td><td class="num">0,0707</td><td class="num">0,594</td></tr>
+    <tr><th scope="row">5</th><td class="num">33</td><td class="num">12</td><td class="num">0,0855</td><td class="num">0,718</td></tr>
+    <tr><th scope="row">6</th><td class="num">36</td><td class="num">14</td><td class="num">0,1018</td><td class="num">0,998</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Jumlah plot</th><td class="num">–</td><td class="num">–</td><td class="num">0,4067</td><td class="num">3,340</td></tr></tfoot>
+</table>
+<table>
+  <caption>Hasil plot diterjemahkan ke berbagai luas</caption>
+  <thead><tr><th scope="col">Besaran</th><th scope="col" class="num">Per m²</th><th scope="col" class="num">Per plot 400 m²</th><th scope="col" class="num">Per 1.000 m²</th><th scope="col" class="num">Per hektare</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Jumlah pohon</th><td class="num">0,015</td><td class="num">6</td><td class="num">15</td><td class="num">150</td></tr>
+    <tr><th scope="row">LBDS</th><td class="num">0,001 m²</td><td class="num">0,41 m²</td><td class="num">1,02 m²</td><td class="num">10,17 m²</td></tr>
+    <tr><th scope="row">Volume bebas cabang</th><td class="num">0,0084 m³ (±8,4 liter)</td><td class="num">3,34 m³</td><td class="num">8,35 m³</td><td class="num">83,5 m³</td></tr>
+    <tr><th scope="row">Volume rata-rata per pohon</th><td class="num">–</td><td class="num">0,557 m³</td><td class="num">0,557 m³</td><td class="num">0,557 m³</td></tr>
+  </tbody>
+</table>
+<p>Satu plot saja belum cukup untuk taksiran yang andal; gunakan beberapa plot lalu rata-ratakan. Hitung sendiri pohon lain dengan kalkulator berikut.</p>
+
+<div data-widget="kalkulator" data-kalkulator="volume-kayu">
+  <p class="noscript-note">Kalkulator memerlukan JavaScript. Buka <a href="/kalkulator/volume-kayu/">kalkulator volume kayu</a>.</p>
+</div>
+
+<h2 id="kesalahan-umum">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Mengukur keliling lalu mencatatnya sebagai diameter — hasil volume menjadi hampir 10 kali lipat (π² ≈ 9,9).</li>
+  <li>Titik ukur tidak tepat 1,3 m atau berbeda antarpengukur, terutama di lereng dan pada pohon berbanir.</li>
+  <li>Memakai tinggi total untuk menaksir kayu pertukangan, padahal bagian tajuk tidak menjadi kayu perkakas.</li>
+  <li>Memakai angka bentuk 0,7 untuk semua jenis dan umur tanpa memeriksa tabel volume lokal.</li>
+  <li>Hanya mengukur plot di bagian tegakan yang bagus atau di pinggir jalan sehingga taksiran terlalu tinggi.</li>
+  <li>Lupa menyebut diameter minimal, luas plot, dan tahun pengukuran dalam laporan.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Mengapa diameter diukur pada 1,3 m?</summary>
+  <p>Ketinggian 1,3 m dari tanah (setinggi dada orang dewasa) sudah melewati pelebaran pangkal batang dan nyaman diukur. Karena semua pengukur memakai titik yang sama, hasil antarwaktu dan antartempat dapat dibandingkan. Di lereng diukur dari sisi atas, dan pada pohon berbanir di atas banir.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana menghitung kubikasi satu pohon sengon berdiameter 30 cm?</summary>
+  <p>Dengan tinggi bebas cabang 12 m dan angka bentuk 0,7: V = 0,25 × 3,1416 × 0,30² × 12 × 0,7 = 0,594 m³. Bila tinggi bebas cabangnya 15 m, volumenya 0,742 m³. Angka ini adalah taksiran pohon berdiri; isi kayu bulat yang dicatat setelah ditebang dihitung dengan rumus Brereton dan pembulatan resmi.</p>
+</details>
+<details class="faq">
+  <summary>Apa itu angka bentuk dan berapa nilainya?</summary>
+  <p>Angka bentuk adalah perbandingan volume batang sebenarnya dengan volume silinder yang berdiameter dan bertinggi sama. Nilai 0,7 dipakai sebagai angka umum; setiap jenis, umur, dan tempat tumbuh bisa berbeda, sehingga tabel volume atau angka bentuk lokal lebih dianjurkan bila tersedia.</p>
+</details>
+<details class="faq">
+  <summary>Berapa banyak plot yang harus dibuat?</summary>
+  <p>Tergantung keragaman tegakan dan ketelitian yang diinginkan. Perkiraan awal n ≈ t² × CV² ÷ E²; misalnya koefisien variasi 40% dan galat 10% membutuhkan sekitar 64 plot. Untuk hutan rakyat yang kecil, sensus semua pohon sering lebih mudah daripada sampling.</p>
+</details>
+<details class="faq">
+  <summary>Apa beda rumus Brereton, Smalian, dan Huber?</summary>
+  <p>Brereton memakai diameter rata-rata kedua bontos dan dipakai dalam tabel isi kayu bulat rimba Indonesia. Smalian merata-ratakan luas penampang kedua bontos, sedangkan Huber memakai diameter di tengah batang. Ketiganya tersedia di <a href="/kalkulator/volume-kayu/">kalkulator volume kayu</a>.</p>
+</details>

@@ -1,0 +1,80 @@
+{
+  "slug": "tembakau",
+  "nama": "Tembakau",
+  "nama_latin": "Nicotiana tabacum L.",
+  "famili": "Solanaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Semusim industri",
+  "tipe_tanaman": "semusim",
+  "halaman": "/perkebunan/tembakau/",
+  "ringkas": "Tanaman semusim yang daunnya dipanen bertahap lalu diolah menjadi bahan baku rokok dan cerutu; mutu daun sangat ditentukan tanah, iklim, dan jenis pupuk.",
+  "umur_panen": { "min": 60, "max": 120, "satuan": "hari", "keterangan": "setelah tanam; daun dipetik bertahap dari bawah ke atas" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 900],
+    "suhu_c": [21, 32],
+    "curah_hujan_mm_th": [1500, 3500],
+    "ph": [5.0, 6.0],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; peka genangan dan angin kencang",
+    "tanah_cocok": ["andosol", "aluvial", "regosol", "podsolik-merah-kuning"],
+    "catatan": "pH 5,0–5,6 umumnya sesuai; tembakau virginia lebih cocok pada pH 5,5–6,0. Tanah berpasir yang ringan dan porous menghasilkan daun berwarna cerah, sedangkan tanah lempung berdebu sampai lempung berliat menghasilkan daun cokelat. Curah hujan rata-rata dataran rendah ±2.000 mm/tahun, dataran tinggi 1.500–3.500 mm/tahun."
+  },
+  "pola_tanam": [
+    { "id": "100x50", "nama": "Baris 100 × 50 cm (1 bibit/lubang)", "tipe": "persegi", "jarak_cm": [100, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak umum; disesuaikan dengan jenis tembakau dan kesuburan tanah" },
+    { "id": "90x50", "nama": "Baris 90 × 50 cm", "tipe": "persegi", "jarak_cm": [90, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Lebih rapat, untuk jenis berdaun kecil" },
+    { "id": "120x50", "nama": "Baris 120 × 50 cm", "tipe": "persegi", "jarak_cm": [120, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Gulud lebar, untuk jenis berdaun besar atau tanah sangat subur" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "sulam_persen": 10,
+    "persemaian": "Benih yang sangat halus disemai di bedengan bernaungan atau di baki semai; bibit dipindah setelah berumur sekitar 5–7 minggu dengan 4–6 helai daun dan batang kokoh.",
+    "keterangan": "Gunakan benih varietas yang sesuai dengan jenis tembakau dan permintaan pabrik di daerah setempat."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan (2024), Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Tabel 31 (tembakau); SP-36 dan KNO₃ menurut status P dan K tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [180, 180], "satuan": "kg/ha", "waktu": "Dibagi 2 kali pada awal pertumbuhan" },
+      { "pupuk": "sp-36", "dosis": [80, 120], "satuan": "kg/ha", "waktu": "Seluruhnya saat tanam; 120 kg untuk status P rendah, 80 kg untuk status tinggi" },
+      { "pupuk": "kno3", "dosis": [160, 240], "satuan": "kg/ha", "waktu": "Dibagi 2 kali bersama urea; 240 kg untuk status K rendah, 160 kg untuk status tinggi" }
+    ],
+    "alternatif": [
+      { "nama": "Pupuk majemuk NPK 15-10-12 (Kementan 2024; perhatikan kadar klornya)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [600, 750], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 9], "satuan": "t/ha", "waktu": "Saat pengolahan tanah atau di lubang tanam" }
+    ],
+    "jadwal": [
+      { "waktu": "Pengolahan tanah", "rincian": "Pupuk kandang matang 5–9 t/ha dicampur dengan tanah gulud." },
+      { "waktu": "Saat tanam – 1 minggu setelah tanam", "rincian": "Seluruh SP-36 dan separuh urea serta KNO₃, ditugal di samping tanaman lalu ditutup tanah." },
+      { "waktu": "3–4 minggu setelah tanam", "rincian": "Sisa urea dan KNO₃ sebelum pembumbunan; pemupukan N yang terlambat membuat daun lambat masak dan mutunya turun." }
+    ],
+    "keterangan": "Sumber kalium dianjurkan KNO₃ atau ZK karena klorida (dari KCl) menurunkan daya bakar, warna, dan aroma daun. Bila memakai NPK 15-10-12, pilih produk yang kadar klornya rendah dan tanyakan ke pabrik pembeli."
+  },
+  "air": {
+    "kebutuhan": "Air cukup pada 1–6 minggu setelah tanam; tembakau musim kemarau (VO) ditanam menjelang akhir musim hujan dan diairi dengan leb bila perlu.",
+    "kritis": "Genangan menyebabkan layu dan busuk akar; hujan lebat saat panen menurunkan mutu daun."
+  },
+  "hasil": {
+    "potensi": [0.7, 2.2],
+    "satuan": "t/ha",
+    "bentuk": "daun kering (rajangan atau krosok)",
+    "keterangan": "Potensi varietas rajangan Temanggung dan Madura sekitar 0,7–1,1 t/ha; virginia Coker 1,13–1,83 t/ha dan Dixie Bright 101 1,41–2,22 t/ha (Amelia, 2012, dalam Kementan, 2024)."
+  },
+  "opt_utama": {
+    "hama": ["Ulat grayak (Spodoptera litura)", "Ulat pupus (Helicoverpa armigera)", "Kutu daun (Myzus persicae)", "Kutu kebul (Bemisia tabaci)"],
+    "penyakit": ["Lanas (Phytophthora nicotianae)", "Layu bakteri (Ralstonia solanacearum)", "Penyakit mosaik (virus)", "Bercak daun patik (Cercospora nicotianae)", "Rebah semai di persemaian"]
+  },
+  "varietas": [
+    { "nama": "Kemloko 1", "keterangan": "Rajangan Temanggung; potensi 787–1.011 kg/ha, nikotin 3,75–8,65%" },
+    { "nama": "Kemloko 2 dan Kemloko 3", "keterangan": "Rajangan Temanggung; potensi 704–984 dan 695–855 kg/ha" },
+    { "nama": "Sindoro", "keterangan": "Rajangan Temanggung; potensi 747–971 kg/ha, nikotin 3,39–8,21%" },
+    { "nama": "Prancak N-1 dan Prancak N-2", "keterangan": "Tembakau Madura; potensi 862–1.119 dan 789–1.027 kg/ha, nikotin 1,76–2,62%" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (syarat tumbuh tembakau, Tabel 4–8 dan Tabel 31)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" }
+  ]
+}

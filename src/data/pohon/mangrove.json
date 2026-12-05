@@ -1,0 +1,58 @@
+{
+  "slug": "mangrove",
+  "nama": "Mangrove (bakau)",
+  "nama_latin": "Rhizophora spp., Avicennia spp., Sonneratia spp., Bruguiera spp.",
+  "famili": "Rhizophoraceae, Acanthaceae, Lythraceae, dan lain-lain",
+  "nama_lain": ["bakau (Rhizophora)", "api-api (Avicennia)", "pedada (Sonneratia)", "tancang (Bruguiera)", "hutan payau"],
+  "ringkas": "Kelompok pohon pantai berlumpur yang tergenang pasang surut: pelindung pantai, tempat berkembang biak ikan dan udang, dan penyimpan karbon. Bakau ditanam langsung dari propagul.",
+  "syarat_tumbuh": {
+    "tanah_cocok": ["aluvial"],
+    "catatan": "Tumbuh di zona pasang surut pantai yang terlindung dan di muara sungai. Bakau minyak (Rhizophora apiculata) tumbuh mengelompok di rawa yang tergenang pasang normal, pada lumpur lunak yang dalam di muara, sering di balik zona api-api dan pedada; tidak tumbuh di rawa air tawar dan menghindari tanah keras. Setiap jenis menempati zona genangan tertentu, jadi pilih jenis sesuai lokasi."
+  },
+  "jarak_tanam": [
+    { "id": "1x1", "nama": "1 × 1 m (rapat)", "tipe": "persegi", "jarak_m": [1, 1], "default": true, "keterangan": "Persen hidup bakau minyak umur 11 bulan di Lampung Timur 95%" },
+    { "id": "1x2", "nama": "1 × 2 m", "tipe": "persegi", "jarak_m": [1, 2], "keterangan": "Persen hidup bakau minyak umur 11 bulan di Lampung Timur 68,3%" },
+    { "id": "2x2", "nama": "2 × 2 m (pengayaan)", "tipe": "persegi", "jarak_m": [2, 2], "keterangan": "Persen hidup bakau minyak umur 11 bulan di Lampung Timur 85%" }
+  ],
+  "daur_tahun": [20, 30],
+  "riap": {
+    "nilai": [0.32, 0.32],
+    "satuan": "cm/tahun (riap diameter)",
+    "keterangan": "Rata-rata riap diameter bakau minyak selama 30 tahun di Matang, Malaysia. Bahan kering di atas tanah 160–190 t/ha pada umur 15 tahun (Thailand) dan 257 t/ha pada umur 28 tahun (Semenanjung Malaysia); guguran serasah 6–11,5 t/ha/tahun. Daur hutan produksi bakau umumnya 20–30 tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.96, 1.17],
+    "kelas_kuat": "I",
+    "keterangan": "Kerapatan kering udara bakau minyak 960–1.170 kg/m³; keras, kuat, dan berat (kelas kuat diturunkan dari berat jenis). Nilai kalor batang dan akar tunjang 15.000–19.000 kJ/kg, arangnya 32.200 kJ/kg. Kulit kering udara mengandung tanin 8–40%.",
+    "kegunaan": ["arang dan kayu bakar", "tiang, cerucuk, dan pancang perikanan", "serpih kayu", "mebel"]
+  },
+  "benih": {
+    "keterangan": "Propagul (hipokotil) bakau minyak sampai 40 × 1,2 cm sebelum jatuh dan tetap hidup 4–5 bulan; bakau hitam (R. mucronata) 36–64 × 1,8–2,5 cm, kadang lebih dari 100 cm; R. stylosa sampai 30 cm. Di Filipina, propagul bakau hitam dikeringanginkan beberapa hari di tempat teduh sebelum ditanam agar kurang disukai kepiting."
+  },
+  "kegunaan": [
+    "Pelindung pantai dari abrasi dan gelombang",
+    "Tempat pemijahan dan pembesaran ikan, udang, dan kepiting",
+    "Penyimpan karbon biru di biomassa dan tanah",
+    "Kayu bakar, arang, dan tiang",
+    "Tanin dan pewarna dari kulit kayu",
+    "Atap dan gula dari nipah"
+  ],
+  "perbanyakan": "Bakau (Rhizophora), tancang (Bruguiera), dan tengar (Ceriops) bersifat vivipar: biji berkecambah selagi buah di pohon dan membentuk propagul yang ditanam langsung atau disemai di polybag. Api-api dan pedada diperbanyak dari buah atau benih, umumnya disemai dahulu di persemaian.",
+  "hama_penyakit": [
+    "Kumbang Poecilips fallax yang melubangi propagul",
+    "Kepiting Sesarma pemakan propagul dan bibit yang baru ditanam",
+    "Monyet ekor panjang pencabut propagul",
+    "Ulat kantong dan ulat Strelote lipara pemakan daun",
+    "Paku laut Acrostichum dan tumbuhan pembelit Derris trifoliata",
+    "Teritip dan sampah yang menempel pada bibit"
+  ],
+  "halaman": "/kehutanan/mangrove/",
+  "sumber": [
+    { "judul": "Rhizophora apiculata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_apiculata_(PROSEA)" },
+    { "judul": "Rhizophora mucronata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_mucronata_(PROSEA)" },
+    { "judul": "Panduan Pengenalan Mangrove di Indonesia (Noor, Khazali, Suryadiputra)", "penerbit": "Wetlands International – Indonesia Programme dan Ditjen PHKA" },
+    { "judul": "Pengaruh Jarak Tanam terhadap Pertumbuhan Mangrove Hasil Rehabilitasi di Lampung Timur", "penerbit": "Jurnal Silvikultur Tropika 16(2), IPB University (Amanta dkk.)", "tahun": 2025, "url": "https://journal.ipb.ac.id/jsilvik/article/view/65236" },
+    { "judul": "Keputusan Presiden Nomor 32 Tahun 1990 tentang Pengelolaan Kawasan Lindung", "penerbit": "Pemerintah Republik Indonesia", "tahun": 1990, "url": "https://pasal.id/peraturan/keppres/keppres-no-32-tahun-1990" },
+    { "judul": "Peraturan Pemerintah Nomor 27 Tahun 2025 tentang Perlindungan dan Pengelolaan Ekosistem Mangrove", "penerbit": "Pemerintah Republik Indonesia (JDIH BPK)", "tahun": 2025, "url": "https://peraturan.bpk.go.id/Details/320198/pp-no-27-tahun-2025" }
+  ]
+}

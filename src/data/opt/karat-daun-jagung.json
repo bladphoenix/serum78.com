@@ -1,0 +1,61 @@
+{
+  "slug": "karat-daun-jagung",
+  "nama": "Karat daun jagung",
+  "nama_lain": ["karat jagung", "karat selatan", "southern rust", "southern corn rust"],
+  "nama_ilmiah": "Puccinia polysora",
+  "penulis_takson": "Underw., 1897",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Pucciniaceae",
+  "tanaman_inang": ["jagung"],
+  "inang_lain": "Kerabat liar jagung seperti teosinte dan _Tripsacum_. Inang perantaranya tidak diketahui; di daerah tropis penyakit bertahan dari satu pertanaman jagung ke pertanaman berikutnya.",
+  "bagian_diserang": ["daun", "pelepah daun", "kelobot"],
+  "fase_rentan": "Menjelang berbunga sampai pengisian biji; serangan berat sebelum biji terisi penuh paling merugikan.",
+  "ringkas": "Penyakit jamur yang membentuk bintil kecil jingga kecokelatan berisi tepung spora di permukaan daun; daun cepat mengering dan biji tidak penuh. Paling berat pada musim hujan di dataran rendah.",
+  "gejala": [
+    "Bintil (pustul) kecil, bulat sampai lonjong, berwarna jingga sampai cokelat keemasan, tersebar rapat terutama di permukaan atas daun.",
+    "Bintil yang pecah mengeluarkan tepung spora berwarna karat yang menempel di jari bila daun diusap.",
+    "Serangan berat membuat daun menguning lalu mengering lebih awal, dimulai dari daun bawah; bintil juga muncul pada pelepah dan kelobot.",
+    "Menjelang akhir musim, di sekitar bintil dapat terbentuk bintil cokelat tua kehitaman berisi teliospora.",
+    "Tongkol lebih kecil, pengisian biji tidak sempurna, dan batang melemah sehingga mudah rebah."
+  ],
+  "tanda": "Tepung spora (urediniospora) berwarna jingga sampai cokelat keemasan yang keluar dari bintil yang pecah.",
+  "bioekologi": "Jamur karat adalah parasit obligat: hanya dapat hidup pada jaringan jagung yang masih hijau. Spora diterbangkan angin sampai jauh, berkecambah di permukaan daun yang basah oleh embun atau hujan, lalu masuk melalui mulut daun (stomata). Siklus infeksinya singkat sehingga dalam beberapa minggu penyakit dapat meluas ke seluruh hamparan. Curah hujan sangat menunjang perkembangan penyakit karena membuat pertanaman lembap dan memudahkan penularan antartanaman dan antarpertanaman. Di Indonesia jagung ditanam sepanjang tahun, sehingga spora selalu tersedia dari pertanaman yang lebih tua dan jagung yang tumbuh sendiri.",
+  "faktor_pemicu": [
+    "Musim hujan dan kelembapan tinggi; daun lama basah oleh embun",
+    "Varietas peka atau ras patogen yang ganas di lokasi tersebut",
+    "Tanam tidak serempak sehingga pertanaman tua yang bergejala berada di dekat pertanaman muda",
+    "Jarak tanam terlalu rapat",
+    "Jagung ditanam terus-menerus sepanjang tahun di satu hamparan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas yang menurut deskripsinya tahan atau agak tahan karat. Respons varietas dapat berbeda antarlokasi karena ras patogen berbeda, jadi bandingkan hasilnya di lahan sendiri.",
+      "Tanam serempak dalam satu hamparan dan hindari menanam bertumpang tindih dengan pertanaman jagung tua yang sudah bergejala.",
+      "Atur jarak tanam agar tajuk tidak terlalu rapat. Dalam satu uji di dataran rendah Medan, jarak 70 × 25 cm paling baik menekan serangan karat dan varietas BISI 13 bereaksi tahan.",
+      "Pupuk berimbang sesuai rekomendasi setempat, termasuk kalium.",
+      "Musnahkan sisa tanaman dan jagung yang tumbuh sendiri setelah panen, dan beri jeda atau rotasi dengan tanaman bukan jagung."
+    ],
+    "mekanis_fisik": [
+      "Pada pertanaman kecil dengan serangan awal, petik dan musnahkan daun bawah yang penuh bintil karat."
+    ],
+    "kimia": {
+      "catatan": "Fungisida hanya dipertimbangkan bila karat sudah muncul sebelum atau saat berbunga pada varietas peka dan cuaca terus lembap; setelah biji mengeras, penyemprotan biasanya tidak lagi menguntungkan. Pilih fungisida yang terdaftar untuk karat jagung, ikuti dosis label, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting jagung"],
+  "sebaran": "Umum di sentra jagung dataran rendah di seluruh Indonesia, terutama pada musim hujan. Dalam penelitian di Prafi, Manokwari (Papua Barat) yang terbit pada 2023, semua varietas yang diuji bereaksi peka.",
+  "terkait": ["hawar-daun-jagung", "bulai", "hawar-pelepah"],
+  "halaman_terkait": ["/pangan/jagung/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Di dataran tinggi yang sejuk juga dijumpai karat biasa (_Puccinia sorghi_) dengan bintil lebih lonjong berwarna cokelat kayu manis di kedua permukaan daun; cara pengendaliannya sama.",
+  "sumber": [
+    { "judul": "Interaksi Faktor Iklim dan Varietas terhadap Laju Perkembangan Penyakit Karat Daun (Puccinia polysora) pada Jagung", "penerbit": "R.M.R. Ruimassa, R. Sari & E.A. Martanto — Jurnal Triton 14(1): 141–152, Politeknik Pembangunan Pertanian Manokwari", "tahun": 2023, "url": "https://jurnal.polbangtanmanokwari.ac.id/index.php/jt/article/view/371" },
+    { "judul": "Uji Ketahanan Beberapa Varietas dan Pengaruh Jarak Tanam terhadap Penyakit Karat Daun (Puccinia polysora) pada Tanaman Jagung di Dataran Rendah", "penerbit": "S. Aditya dkk. — Jurnal Agroekoteknologi 1(4), Universitas Sumatera Utara", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429079" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia", "penerbit": "H. Semangun — Gadjah Mada University Press", "tahun": 2008 },
+    { "judul": "Puccinia polysora (PUCCPY)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PUCCPY" }
+  ],
+  "diperbarui": "2026-11-19"
+}

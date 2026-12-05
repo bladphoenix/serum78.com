@@ -1,0 +1,84 @@
+{
+  "slug": "jahe",
+  "nama": "Jahe",
+  "nama_latin": "Zingiber officinale Rosc.",
+  "famili": "Zingiberaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Tanaman obat",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/jahe/",
+  "ringkas": "Tanaman rimpang beraroma pedas yang ditanam dari potongan rimpang bertunas; dipanen muda pada 3–4 bulan atau tua pada 8–10 bulan untuk bumbu, simplisia, dan bibit.",
+  "umur_panen": { "min": 8, "max": 10, "satuan": "bulan", "keterangan": "setelah tanam untuk jahe tua (bumbu, simplisia, bibit); jahe muda dipanen 3–4 bulan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [25, 30],
+    "curah_hujan_mm_th": [2500, 4000],
+    "ph": [4.5, 7.4],
+    "kelembapan_persen": [80, 80],
+    "penyinaran": "Penuh, lebih dari 8 jam per hari; naungan berat menurunkan hasil rimpang",
+    "drainase": "Baik; tanah gembur dan tidak tergenang karena rimpang mudah busuk",
+    "tanah_cocok": ["andosol", "latosol"],
+    "catatan": "Tumbuh baik dari dataran rendah sampai ±900 m dpl dengan produksi optimal pada 400–800 m dpl; varietas Jewot dianjurkan untuk 800–1.000 m dpl. Memerlukan 7–9 bulan basah dan pH optimum 6,8–7,4 (masih tumbuh pada pH 4,5). Tanah berdrainase buruk seperti rawa, liat berat, atau pasir kasar tidak cocok. Hindari lahan bekas jahe, tomat, cabai, kentang, terung, atau pisang yang pernah terserang layu bakteri; beri jeda dengan tanaman bukan inang."
+  },
+  "pola_tanam": [
+    { "id": "persegi-60x40", "nama": "60 × 40 cm", "tipe": "persegi", "jarak_cm": [60, 40], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "default": true, "keterangan": "Jarak umum jahe putih kecil (emprit), jahe merah, dan jahe putih besar di lahan subur" },
+    { "id": "persegi-80x40", "nama": "80 × 40 cm (jahe putih besar)", "tipe": "persegi", "jarak_cm": [80, 40], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Jahe putih besar (jahe gajah) yang rumpunnya besar" },
+    { "id": "persegi-50x40", "nama": "50 × 40 cm (bedengan rapat)", "tipe": "persegi", "jarak_cm": [50, 40], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Jahe merah atau emprit di bedengan untuk panen tua" }
+  ],
+  "benih": {
+    "bahan_tanam": "potong rimpang",
+    "satuan_benih": "rimpang bibit",
+    "kebutuhan_kg_ha": [900, 2800],
+    "sulam_persen": 10,
+    "persemaian": "Rimpang tua (umur ±10–12 bulan) dari tanaman sehat ditunaskan di tempat teduh beralas jerami 2–4 minggu sampai tunas sepanjang ±1–2 cm, lalu dipotong dengan 2–3 mata tunas per potong. Bobot potongan ±20–40 g untuk jahe putih kecil dan merah, ±40–60 g untuk jahe putih besar.",
+    "keterangan": "Kebutuhan bibit tergantung jenis dan jarak tanam: dengan potongan 20–40 g, jahe putih kecil dan jahe merah memerlukan sekitar 0,9–1,8 t/ha; jahe putih besar dengan potongan 40–60 g sekitar 1,4–2,8 t/ha (termasuk cadangan 10%). Celup potongan bibit dalam larutan agens hayati atau fungisida terdaftar, lalu kering-anginkan. Jangan memakai bibit dari kebun yang terserang layu bakteri."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan (2024), Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Tabel 24 (jahe): urea 300 kg/ha; SP-36 dan KCl 160–240 kg/ha menurut status P dan K tanah; pupuk organik 15–20 t/ha",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [300, 300], "satuan": "kg/ha", "waktu": "Tiga kali sama banyak: 1, 2, dan 3 BST, disertai pembumbunan" },
+      { "pupuk": "sp-36", "dosis": [160, 240], "satuan": "kg/ha", "waktu": "Seluruhnya saat tanam di alur atau lubang tanam; 240 kg/ha bila status P tanah rendah, 200 sedang, 160 tinggi" },
+      { "pupuk": "kcl", "dosis": [160, 240], "satuan": "kg/ha", "waktu": "Dua kali: separuh saat tanam, separuh 2 BST; 240 kg/ha bila status K tanah rendah, 200 sedang, 160 tinggi" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea untuk status P dan K sedang (Kementan 2024, Tabel 24); jahe bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [850, 850], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [15, 15], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [15, 20], "satuan": "t/ha", "waktu": "Saat olah tanah atau di lubang tanam (±0,35–0,5 kg per lubang pada jarak 60 × 40 cm)" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; ditabur saat olah tanah 2–4 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Olah tanah, buat bedengan atau guludan, tabur dolomit bila masam." },
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang, seluruh SP-36, dan separuh KCl di alur atau lubang tanam, ditutup tanah tipis sebelum bibit diletakkan." },
+      { "waktu": "1 BST", "rincian": "Pemupukan I: 1/3 urea ditabur di samping rumpun lalu dibumbun." },
+      { "waktu": "2 BST", "rincian": "Pemupukan II: 1/3 urea + separuh KCl, disertai penyiangan dan pembumbunan." },
+      { "waktu": "3 BST", "rincian": "Pemupukan III: sisa urea; bumbun agar rimpang tidak muncul ke permukaan." }
+    ],
+    "keterangan": "Takaran NPK 15-10-12 menurut status hara berkisar 750–875 kg/ha ditambah 10–50 kg urea/ha. Mulsa jerami atau daun kering setelah tanam menjaga kelembapan dan menekan gulma. Untuk jahe organik, pupuk anorganik diganti pupuk kandang atau kompos dalam jumlah lebih besar sesuai standar pertanian organik."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata selama 7–9 bulan; pada kemarau disiram atau dileb, tetapi tidak boleh tergenang.",
+    "kritis": "Pertunasan awal (0–2 BST) dan pembentukan rimpang (3–6 BST)."
+  },
+  "hasil": { "potensi": [10, 30], "satuan": "t/ha", "bentuk": "rimpang segar jahe tua (tergantung jenis)", "rata_nasional": { "nilai": 23.8, "satuan": "t/ha", "bentuk": "rimpang segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2,38 kg/m² dari 8.343 ha luas panen" } },
+  "opt_utama": {
+    "hama": ["Lalat rimpang (Mimegralla coeruleifrons)", "Kutu perisai rimpang (Aspidiella hartii)", "Uret (larva kumbang)", "Nematoda (Meloidogyne spp., Radopholus similis)"],
+    "penyakit": ["Layu bakteri (Ralstonia solanacearum)", "Busuk rimpang (Fusarium spp., Pythium spp.)", "Bercak daun (Phyllosticta zingiberi)"]
+  },
+  "varietas": [
+    { "nama": "Jahe putih besar (jahe gajah), mis. Cimanggu-1", "keterangan": "Rimpang besar dan gemuk, rasa kurang pedas; untuk bumbu, minuman, dan ekspor segar" },
+    { "nama": "Jahe putih kecil (jahe emprit), mis. Halina 1–4", "keterangan": "Rimpang kecil berlapis, lebih pedas dan beraroma; untuk minyak atsiri, jamu, dan bumbu" },
+    { "nama": "Jahe merah, mis. Jahira 1 dan Jahira 2", "keterangan": "Rimpang kecil kemerahan, sangat pedas; banyak dipakai industri jamu" },
+    { "nama": "Jewot", "keterangan": "Varietas asal Pacitan untuk dataran tinggi 800–1.000 m dpl" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (bagian tanaman jahe: syarat tumbuh, Tabel 12 varietas, dan Tabel 24)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 57/Permentan/OT.140/9/2012 tentang Pedoman Budidaya Tanaman Obat yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 4.1–4.3 (luas panen, produksi, dan produktivitas tanaman biofarmaka)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Plant Resources of South-East Asia No. 13: Spices (de Guzman, C.C. & Siemonsma, J.S., ed.)", "penerbit": "PROSEA / Backhuys Publishers, Leiden", "tahun": 1999 }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "karat-putih-bayam",
+  "nama": "Karat putih bayam",
+  "nama_lain": ["karat putih", "white rust", "white blister rust"],
+  "nama_ilmiah": "Wilsoniana bliti",
+  "penulis_takson": "(Biv.) Thines, 2005",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Albuginaceae",
+  "tanaman_inang": ["bayam"],
+  "inang_lain": "Berbagai spesies _Amaranthus_, termasuk bayam duri (_A. spinosus_) dan bayam liar lain di sekitar kebun; di dunia tercatat 33 spesies _Amaranthus_ sebagai inangnya.",
+  "bagian_diserang": ["daun", "batang"],
+  "fase_rentan": "Sepanjang pertumbuhan, terutama pada musim hujan atau saat malam sejuk dan lembap.",
+  "ringkas": "Penyakit oomisetes daun bayam: bintil putih seperti kapur di bawah daun dan bercak kuning di atasnya; daun berkerut, mengering, dan tidak laku dijual. Berkembang saat cuaca sejuk dan lembap.",
+  "gejala": [
+    "Bercak hijau pucat sampai kuning di permukaan atas daun.",
+    "Di permukaan bawah daun, tepat di bawah bercak, muncul bintil (pustul) putih seperti kapur yang bulat atau tidak beraturan, kecil, dan sering berkelompok.",
+    "Bintil pecah dan mengeluarkan tepung spora putih; jaringan di atasnya kemudian mati dan berwarna keputihan sampai cokelat muda.",
+    "Daun muda yang terserang berkerut dan berubah bentuk; pada serangan berat ruas batang memendek, daun mengecil, mengering, dan gugur."
+  ],
+  "tanda": "Massa sporangium putih yang tersusun berantai di bawah kulit daun dan keluar saat bintil pecah; oospora cokelat kekuningan di jaringan tua.",
+  "bioekologi": "Penyebab karat putih bayam adalah oomisetes parasit obligat dari kelompok karat putih (Albuginales), bukan jamur karat sejati. Sporangium dibentuk berantai di bawah kulit daun, dilepaskan setelah kulit daun pecah, lalu terbawa angin dan percikan air ke tanaman lain. Dalam lapisan air, sporangium dapat melepaskan zoospora yang masuk melalui mulut daun, sehingga daun yang lama basah sangat membantu infeksi. Suhu sejuk dan kelembapan udara tinggi mendukung perkembangan penyakit. Oospora berdinding tebal terbentuk di jaringan yang sakit dan membantu patogen bertahan pada sisa tanaman. Bayam liar di sekitar kebun dapat menjadi sumber spora.",
+  "faktor_pemicu": [
+    "Cuaca sejuk dengan kelembapan udara tinggi",
+    "Penyiraman dengan percikan, terutama sore hari",
+    "Pertanaman rapat",
+    "Bayam liar dan sisa tanaman sakit di sekitar bedengan",
+    "Menanam bayam terus-menerus di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Hindari penyiraman yang memercik; siram di pangkal tanaman pada pagi hari agar daun cepat kering.",
+      "Atur jarak tanam agar tidak terlalu rapat.",
+      "Tanam bayam merah dan bayam hijau berselang-seling dalam satu lahan; cara ini dianjurkan untuk mengurangi penyebaran penyakit.",
+      "Lakukan rotasi dengan tanaman bukan bayam-bayaman dan bersihkan bayam liar di sekitar kebun."
+    ],
+    "hayati": [
+      "Semprotan bakteri antagonis _Pseudomonas fluorescens_ dianjurkan Kerala Agricultural University (India) sebagai pengendalian hayati karat putih bayam."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman yang terserang berat; jangan membuangnya di dekat bedengan.",
+      "Panen lebih awal bila serangan mulai meluas agar kerugian tidak bertambah."
+    ],
+    "kimia": {
+      "catatan": "Bubur bordo atau fungisida tembaga dapat disemprotkan sebagai pencegahan. Karena bayam dipanen dalam waktu singkat, utamakan cara budi daya, pilih produk yang terdaftar untuk sayuran daun, dan patuhi masa tunggu panen pada label.",
+      "bahan_aktif": ["tembaga hidroksida", "tembaga oksiklorida"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Pseudomonas fluorescens_ (bakteri antagonis)"],
+  "status": ["OPT utama bayam"],
+  "sebaran": "Tersebar luas di daerah penanaman bayam di daerah tropis dan subtropis, termasuk Indonesia.",
+  "terkait": ["karat-putih-kangkung", "ulat-daun-bayam", "rebah-kecambah"],
+  "halaman_terkait": ["/hortikultura/bayam/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lamanya _Albugo bliti_. Karat putih pada bayam dapat juga disebabkan spesies _Wilsoniana_ lain, misalnya _W. amaranthi_, dan pada 2026 dideskripsikan satu spesies baru dari India; gejala dan pengendaliannya serupa. Walaupun disebut karat, penyakit ini tidak berkerabat dengan jamur karat seperti karat kedelai.",
+  "sumber": [
+    { "judul": "Amaranthus: White rust (Albugo bliti)", "penerbit": "KAU Agri-Infotech Portal, Centre for e-Learning, Kerala Agricultural University", "url": "https://celkau.in/crops/vegetables/amaranthus/whiterust.php", "catatan": "Gejala, kondisi pemicu, cara budi daya, agens hayati, dan fungisida tembaga" },
+    { "judul": "First report of a species of Wilsoniana from India causing white rust disease of Amaranthus blitum subsp. oleraceus (L.) Costea", "penerbit": "A.B. De & M. Ghosh — Plant Pathology & Quarantine 16(1): 168–172", "tahun": 2026, "url": "https://plantpathologyquarantine.org/pdf/PP16_1_15.pdf", "catatan": "Kisaran inang W. bliti (33 spesies Amaranthus), gejala, dan penyebaran sporangium" },
+    { "judul": "A revision of Albugo (Chromista, Peronosporomycetes)", "penerbit": "M. Thines & O. Spring — Mycotaxon 92: 443–458", "tahun": 2005, "catatan": "Pemindahan Albugo bliti ke marga baru Wilsoniana" }
+  ],
+  "diperbarui": "2026-11-19"
+}

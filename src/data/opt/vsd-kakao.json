@@ -1,0 +1,73 @@
+{
+  "slug": "vsd-kakao",
+  "nama": "VSD (vascular streak dieback)",
+  "nama_lain": ["penyakit pembuluh kayu kakao", "mati ranting VSD", "vascular streak dieback", "VSD"],
+  "nama_ilmiah": "Rhizoctonia theobromae",
+  "penulis_takson": "(P.H.B. Talbot & Keane) Oberw., R. Bauer, Garnica & R. Kirschner",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Ceratobasidiaceae",
+  "tanaman_inang": ["kakao"],
+  "inang_lain": "Inang utama yang dikenal adalah kakao (_Theobroma cacao_). Jamurnya bersifat obligat, yaitu hanya dapat hidup pada jaringan kakao yang hidup, dan sangat sulit dibiakkan pada media buatan.",
+  "bagian_diserang": ["daun", "ranting", "jaringan pembuluh kayu", "bibit"],
+  "fase_rentan": "Daun muda pada tunas baru (flush) di musim hujan. Bibit di pembibitan dan tanaman muda paling mudah mati; tanaman dewasa mengalami mati ranting dan penurunan produksi.",
+  "ringkas": "Penyakit pembuluh kayu kakao oleh jamur obligat: daun menguning berbercak hijau lalu gugur, ranting mati dari ujung, dan produksi turun. Kendali utamanya pangkas sanitasi dan klon tahan.",
+  "gejala": [
+    "Satu atau dua daun pada ranting, biasanya daun kedua atau ketiga dari pucuk, menguning dengan bercak-bercak hijau yang tersebar, lalu gugur; gejala kemudian menjalar ke daun lain pada ranting yang sama.",
+    "Bekas duduk tangkai daun yang gugur, bila diiris tipis, menunjukkan tiga noktah cokelat, yaitu berkas pembuluh yang terinfeksi.",
+    "Bila kulit ranting sakit dikerok atau ranting dibelah memanjang, tampak garis-garis cokelat pada kayu; dari gejala inilah nama vascular streak (garis pembuluh) berasal.",
+    "Pori kulit (lentisel) ranting membesar sehingga kulit terasa kasar, tunas di ketiak daun tumbuh tidak normal, lalu ranting gundul dan mati dari ujung (dieback).",
+    "Bibit dan tanaman muda dapat mati; pada tanaman dewasa serangan berat membuat tanaman berhenti berbuah. Ulasan Balitbangtan mencatat kehilangan hasil sekitar 30–45% (Harni dkk., 2019)."
+  ],
+  "tanda": "Pada cuaca basah, di bekas duduk daun atau kulit ranting yang sakit tampak lapisan jamur putih yang tipis, rata, dan tampak seperti beludru; inilah tubuh buah (basidiokarp) penghasil spora. Miselium jamur berada di dalam pembuluh kayu sehingga tidak terlihat dari luar.",
+  "bioekologi": "Spora jamur (basidiospora) dibentuk pada tubuh buah di bekas duduk daun ranting sakit ketika udara basah, lalu dilepaskan dan terbawa angin. Spora hanya berhasil menginfeksi daun muda pada tunas yang belum mengeras, dan keberhasilan perkecambahan serta infeksinya sangat ditentukan kondisi lingkungan. Jamur kemudian tumbuh di dalam pembuluh kayu dari daun ke ranting; gejala baru tampak beberapa bulan setelah infeksi, sehingga bibit yang terlihat sehat dapat sudah membawa penyakit. Penyebaran jarak jauh terjadi melalui bahan tanam yang terinfeksi, seperti bibit dan entres dari kebun sakit (Harni dkk., 2019). Di Kolaka Timur, Sulawesi Tenggara, serangan lebih berat pada kebun monokultur, tajuk yang rapat, kebun dekat sungai yang lebih lembap, dan tanaman yang kekurangan kalium (Khaerati dkk., 2016). Nama penyebabnya beberapa kali berganti: _Oncobasidium theobromae_ (1971), _Ceratobasidium theobromae_ (2012), dan kini _Rhizoctonia theobromae_ (2013).",
+  "faktor_pemicu": [
+    "Curah hujan dan kelembapan tinggi saat tanaman banyak bertunas",
+    "Tajuk kakao dan naungan yang terlalu rapat",
+    "Kebun monokultur dan kebun di dekat sungai yang selalu lembap",
+    "Kekurangan kalium",
+    "Bibit atau entres dari kebun yang sakit",
+    "Klon kakao yang peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam klon kakao yang tahan atau toleran VSD yang dianjurkan untuk daerah setempat (tanyakan ke dinas perkebunan atau penyuluh); kombinasi klon tahan dan budidaya yang tepat adalah strategi yang paling efisien (Harni dkk., 2019).",
+      "Ambil entres dan kayu okulasi hanya dari pohon induk yang sehat, dan jangan membawa bibit dari kebun yang terserang ke kebun baru.",
+      "Tempatkan pembibitan jauh dari kebun kakao yang sakit, karena bibit muda paling mudah terinfeksi dan mati.",
+      "Atur naungan dan pangkas tajuk agar kebun tidak terlalu rapat dan lembap; bila memungkinkan tanam kakao bersama tanaman lain karena serangan lebih berat pada kebun monokultur (Khaerati dkk., 2016).",
+      "Pupuk berimbang dengan kalium yang cukup; kekurangan kalium membuat tanaman lebih peka (Khaerati dkk., 2016).",
+      "Pada pohon tua yang terserang berat, lakukan sambung samping dengan entres klon tahan."
+    ],
+    "hayati": [
+      "Gunakan agens hayati _Trichoderma_ spp.: metabolit sekunder _T. amazonicum_ menekan VSD pada bibit kakao sampai 81,8% dan _T. virens_ 63,2%, setara dengan fungisida pembanding (Harni dkk., 2017).",
+      "Fungisida nabati dari minyak cengkeh dan minyak serai wangi menurunkan intensitas serangan pada kakao sambung samping umur 2 tahun berturut-turut 38,6% dan 31,6% (Harni & Baharuddin, 2014); pakai sebagai pelengkap pangkas sanitasi."
+    ],
+    "mekanis_fisik": [
+      "Pangkas sanitasi: potong ranting sakit sampai sekitar 30 cm di bawah batas garis cokelat terakhir pada kayu. Periksa bidang potongan; bila masih ada garis cokelat, potong lagi lebih ke bawah.",
+      "Ulangi pangkas sanitasi secara rutin, terutama pada musim hujan, dan keluarkan potongan ranting sakit dari kebun.",
+      "Cabut dan musnahkan bibit yang bergejala di pembibitan."
+    ],
+    "kimia": {
+      "catatan": "Fungisida hanya pelengkap pangkas sanitasi dan klon tahan, terutama untuk melindungi bibit dan tunas muda pada musim hujan di daerah serangan berat. Pakai fungisida sistemik yang terdaftar untuk VSD kakao, ikuti dosis dan interval pada label, dan gilir golongan cara kerjanya (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Trichoderma_ spp. (jamur antagonis), termasuk _T. amazonicum_ dan _T. virens_"
+  ],
+  "status": ["OPT utama kakao"],
+  "sebaran": "Menyebar luas di sentra produksi kakao Indonesia; pada 2007 sekitar 70.000 ha kebun kakao tercatat terserang (Harni dkk., 2019). Serangan dilaporkan antara lain di Sulawesi Tenggara (Kolaka Timur dan Konawe). Di luar Indonesia, penyakit ini terdapat di negara-negara Asia Tenggara lain dan Melanesia, termasuk Papua Nugini (Samuels dkk., 2012).",
+  "terkait": ["busuk-phytophthora-palmivora", "jamur-upas", "penggerek-buah-kakao", "kepik-helopeltis"],
+  "halaman_terkait": ["/perkebunan/kakao/", "/budidaya/penyakit-tanaman/", "/opt/gejala-dan-diagnosis-opt/"],
+  "catatan": "Pustaka Indonesia masih banyak memakai nama _Oncobasidium theobromae_ atau _Ceratobasidium theobromae_ untuk jamur yang sama. Daun kakao yang menguning karena kekurangan hara atau kekeringan tidak disertai bercak hijau, tiga noktah pada bekas duduk daun, dan garis cokelat pada kayu ranting.",
+  "sumber": [
+    { "judul": "Perkembangan Pengendalian Penyakit Vascular Streak Dieback pada Tanaman Kakao", "penerbit": "R. Harni, D. Wahyuno & I.M. Trisawa — Perspektif: Review Penelitian Tanaman Industri 18(2), Kementerian Pertanian", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1460469" },
+    { "judul": "Pengaruh Lingkungan dan Teknik Budidaya terhadap Epidemi Penyakit Vascular Streak Dieback (VSD) pada Tanaman Kakao", "penerbit": "Khaerati, S. Wiyono & E.T. Tondok — Jurnal Penelitian Tanaman Industri 22(1), Kementerian Pertanian", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/610762" },
+    { "judul": "Potensi Metabolit Sekunder Trichoderma spp. untuk Mengendalikan Penyakit Vascular Streak Dieback (VSD) pada Bibit Kakao", "penerbit": "R. Harni, W. Amaria, Syafaruddin & A.H. Mahsunah — Jurnal Tanaman Industri dan Penyegar 4(2)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/626545" },
+    { "judul": "Keefektifan Minyak Cengkeh, Serai Wangi, dan Ekstrak Bawang Putih terhadap Penyakit Vascular Streak Dieback (Ceratobasidium theobromae) pada Kakao", "penerbit": "R. Harni & Baharuddin — Jurnal Tanaman Industri dan Penyegar 1(3)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/339287" },
+    { "judul": "Vascular streak dieback of cacao in Southeast Asia and Melanesia: in planta detection of the pathogen and a new taxonomy (G.J. Samuels dkk.)", "penerbit": "Fungal Biology 116(1): 11–23", "tahun": 2012, "url": "https://doi.org/10.1016/j.funbio.2011.07.009" }
+  ],
+  "diperbarui": "2026-11-19"
+}

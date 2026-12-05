@@ -1,0 +1,68 @@
+{
+  "slug": "lada",
+  "nama": "Lada",
+  "nama_latin": "Piper nigrum L.",
+  "famili": "Piperaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Rempah",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/lada/",
+  "ringkas": "Tanaman merambat penghasil lada hitam (khas Lampung) dan lada putih (khas Bangka Belitung), dibudidayakan pada tiang panjat hidup atau mati.",
+  "umur_panen": { "min": 2, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam setek sampai panen pertama; produksi meningkat sampai beberapa tahun berikutnya" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "suhu_c": [20, 34],
+    "curah_hujan_mm_th": [2000, 3000],
+    "ph": [5.5, 7.0],
+    "kelembapan_persen": [70, 90],
+    "penyinaran": "Butuh naungan ringan pada fase muda; tanaman dewasa cukup cahaya agar berbunga lebat",
+    "drainase": "Baik; genangan memicu busuk pangkal batang",
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol", "aluvial"],
+    "catatan": "Hujan merata dengan musim kering pendek (sekitar 2–3 bulan) untuk merangsang pembungaan. Tanah gembur, kaya bahan organik, tidak berlapisan padas; lahan miring perlu teras."
+  },
+  "pola_tanam": [
+    { "id": "2x2-5", "nama": "Persegi panjang 2 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2], "satuan_tanam": "tanaman", "default": true, "keterangan": "Satu tiang panjat per titik; umum untuk tiang hidup" },
+    { "id": "2x2", "nama": "Persegi 2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2], "satuan_tanam": "tanaman", "keterangan": "Umum untuk tiang panjat mati (kayu atau beton) di Bangka Belitung" },
+    { "id": "2-5x2-5", "nama": "Persegi 2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5], "satuan_tanam": "tanaman", "keterangan": "Tiang hidup bertajuk lebar atau tanah sangat subur" }
+  ],
+  "benih": {
+    "bahan_tanam": "setek",
+    "satuan_benih": "setek",
+    "sulam_persen": 10,
+    "persemaian": "Setek dari sulur panjat (bukan sulur gantung atau sulur cacing) tanaman induk yang sehat; setek panjang 5–7 ruas dapat langsung ditanam, setek pendek 1–2 ruas berdaun dibibitkan di polybag bernaungan.",
+    "keterangan": "Ambil setek dari kebun induk varietas unggul yang bebas penyakit busuk pangkal batang dan penyakit kuning."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Uji formula pupuk berimbang Balittri di Lampung (Tjahjana dkk., 2012): NPK 12-12-17 dosis 1.600 g/pohon/tahun memberi pertumbuhan dan hasil tertinggi pada lada menghasilkan; sesuaikan dengan analisis tanah",
+    "anorganik": [
+      { "nama": "NPK 12-12-17-2 (NPKMg)", "dosis": [1.6, 1.6], "satuan": "kg/pohon/tahun", "waktu": "Tanaman menghasilkan; dibagi 3–4 kali selama musim hujan, ditabur melingkar di bawah tajuk" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "kg/pohon/tahun", "waktu": "Awal musim hujan, dibenamkan dangkal di sekeliling tanaman" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang atau kompos dicampur tanah lubang tanam di dekat tiang panjat." },
+      { "waktu": "Tanaman muda (tahun 1–2)", "rincian": "NPK dosis kecil yang naik setiap tahun, dibagi beberapa kali selama musim hujan." },
+      { "waktu": "Tanaman menghasilkan", "rincian": "Dosis penuh dibagi 3–4 kali; beri pupuk saat tanah lembap dan jangan menimbun pupuk menempel pada pangkal batang." }
+    ],
+    "keterangan": "Dosis untuk tanaman yang sudah menghasilkan; pada 2.000 tanaman/ha setara ±3,2 t NPK/ha per tahun, jadi tanaman muda diberi takaran yang jauh lebih kecil. Formula 12-12-17-2 adalah NPK 12-12-17 dengan tambahan 2% MgO. Akar lada dangkal dan mudah luka; tabur pupuk melingkar sekitar 30–50 cm dari pangkal batang lalu tutup tipis dengan tanah atau mulsa. Pupuk organik dan tiang panjat hidup berupa kacangan (gamal) membantu menyediakan nitrogen."
+  },
+  "air": {
+    "kebutuhan": "Hujan 2.000–3.000 mm/tahun yang merata; kelembapan udara tinggi.",
+    "kritis": "Kekeringan saat berbunga dan pembentukan buah menggugurkan bunga; tanah tergenang memicu busuk pangkal batang."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek batang lada (Lophobaris piperis)", "Kepik pengisap buah (Dasynus piperis)", "Pengisap bunga (Diconocoris hewetti)"],
+    "penyakit": ["Busuk pangkal batang (Phytophthora capsici)", "Penyakit kuning (nematoda dan jamur)", "Penyakit kerdil (virus)", "Jamur pirang (Septobasidium)"]
+  },
+  "varietas": [
+    { "nama": "Petaling 1 dan Petaling 2", "keterangan": "Varietas unggul asal Bangka" },
+    { "nama": "Natar 1 dan Natar 2", "keterangan": "Varietas unggul asal Lampung" },
+    { "nama": "Chunuk dan Lampung Daun Kecil (LDK)", "keterangan": "Varietas lokal unggul yang banyak ditanam" }
+  ],
+  "sumber": [
+    { "judul": "Formula Pupuk Berimbang Tanaman Lada di Lampung (B.E. Tjahjana, U. Daras, dan N. Heryana)", "penerbit": "Buletin Riset Tanaman Rempah dan Aneka Tanaman Industri (kini Jurnal Tanaman Industri dan Penyegar) Vol. 3 No. 3, Balai Penelitian Tanaman Industri dan Penyegar", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454433" },
+    { "judul": "Rujukan umum: publikasi teknis budidaya lada Balittro dan Direktorat Jenderal Perkebunan (judul publikasi persis belum diverifikasi daring; angka pupuk kandang, syarat tumbuh, dan jarak tanam adalah kisaran umum)", "penerbit": "Balittro dan Direktorat Jenderal Perkebunan, Kementerian Pertanian" }
+  ]
+}

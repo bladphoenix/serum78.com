@@ -1,0 +1,79 @@
+{
+  "slug": "penggerek-buah-kakao",
+  "nama": "Penggerek buah kakao",
+  "nama_lain": ["PBK", "cocoa pod borer", "CPB"],
+  "nama_ilmiah": "Conopomorpha cramerella",
+  "penulis_takson": "(Snellen, 1904)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Gracillariidae",
+  "tanaman_inang": ["kakao", "rambutan"],
+  "inang_lain": "Selain kakao dan rambutan, ulat dapat berkembang dalam buah pulasan (_Nephelium mutabile_), nam-nam (_Cynometra cauliflora_), matoa (_Pometia pinnata_), dan kerabatnya. Pohon-pohon ini dapat menjadi tempat bertahan PBK di sekitar kebun kakao.",
+  "bagian_diserang": ["buah", "daging buah dan plasenta", "biji"],
+  "fase_rentan": "Sejak buah muda sampai menjelang masak; telur diletakkan pada buah muda, sedangkan kerusakan biji baru terlihat saat buah dipanen dan dibelah.",
+  "ringkas": "Ulat ngengat kecil menggerek daging buah dan plasenta kakao: buah masak belang, biji melekat dan kempis. Di Jawa Timur kehilangan hasil tercatat 37–46% sebelum dikendalikan.",
+  "gejala": [
+    "Buah masak tidak merata: kulit buah belang hijau-kuning (atau merah-jingga pada klon berbuah merah) atau tampak masak lebih awal.",
+    "Buah yang terserang tidak berbunyi bila diguncang karena biji saling melekat di dalamnya.",
+    "Pada kulit buah terdapat lubang keluar ulat yang sangat kecil, tempat ulat keluar untuk berkepompong.",
+    "Bila buah dibelah, daging buah dan plasenta berwarna cokelat kehitaman dengan bekas gerekan; biji saling melekat, sulit dikeluarkan, kecil, dan banyak yang kempis.",
+    "Mutu dan bobot biji kering turun; di Jawa Timur kehilangan hasil sebelum pengendalian mencapai 37,4–45,6%."
+  ],
+  "tanda": "Ngengat sangat kecil berwarna cokelat keabuan dengan bercak kuning jingga di ujung sayap depan, aktif pada malam hari dan pada siang hari beristirahat di sisi bawah cabang yang mendatar. Telur pipih berwarna jingga diletakkan satu per satu di alur kulit buah. Ulat berwarna putih krem hidup di dalam buah. Kepompong terbungkus kokon tipis di permukaan buah, daun, atau serasah.",
+  "bioekologi": "Ngengat bertelur pada malam hari di alur kulit buah muda. Ulat yang menetas langsung menggerek kulit buah dari bagian bawah telur, lalu makan daging buah dan plasenta selama sekitar dua minggu (14–18 hari) sehingga perkembangan biji terganggu. Ulat yang sudah besar keluar dengan membuat lubang kecil, kemudian berkepompong di permukaan buah, daun, atau serasah selama sekitar satu minggu. Satu generasi berlangsung sekitar satu bulan, sehingga populasi cepat meningkat bila buah tersedia sepanjang tahun. Karena ulat berada di dalam buah, pengendalian setelah ulat masuk sangat sulit.",
+  "faktor_pemicu": [
+    "Panen jarang sehingga buah masak terlalu lama di pohon",
+    "Kulit buah dan buah busuk ditumpuk di kebun",
+    "Tajuk tinggi dan rimbun tanpa pemangkasan",
+    "Buah tersedia terus-menerus sepanjang tahun, termasuk dari kebun tetangga yang tidak dikendalikan",
+    "Klon dengan kulit buah beralur dalam dan kasar"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Panen sering, sedikitnya seminggu sekali, dan petik semua buah yang masak agar ulat tidak sempat keluar dan berkepompong.",
+      "Pangkas tajuk agar tidak terlalu tinggi dan rimbun sehingga kebun terang, buah mudah dipantau, dan tempat istirahat ngengat berkurang.",
+      "Sanitasi: segera benamkan atau kubur kulit buah, buah busuk, dan sisa panen; jangan ditumpuk di kebun.",
+      "Pupuk berimbang agar tanaman sehat dan mampu menanggung serangan.",
+      "Sarungi buah muda dengan kantong plastik bening sebelum ngengat sempat bertelur pada kulit buah.",
+      "Remajakan atau sambung samping kebun yang rusak dengan klon yang kulit buahnya licin, mengilap, keras, dan sedikit beralur, misalnya Sulawesi 2 dan Sulawesi 3 yang disebut tahan PBK.",
+      "Pantau serangan dengan memeriksa sekitar 100 buah saat panen; cara ini paling mendekati pemeriksaan semua buah masak."
+    ],
+    "hayati": [
+      "Kembangkan semut hitam (_Dolichoderus thoracicus_) dengan sarang buatan dari lipatan daun kelapa atau bahan organik lain yang digantung di pohon kakao. Semut ini hidup bersama kutu putih penghasil embun madu dan memangsa ulat PBK.",
+      "Semprotkan jamur entomopatogen _Beauveria bassiana_ atau _Paecilomyces fumosoroseus_ sesuai anjuran petugas.",
+      "Nematoda entomopatogen _Heterorhabditis_ sp. yang dipadukan dengan penyarungan buah menekan serangan sampai sekitar 90%; bila dipakai tanpa penyarungan, busuk buah justru meningkat.",
+      "Lestarikan semut predator dan musuh alami lain dengan tidak menyemprot insektisida berspektrum luas secara rutin."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap feromon seks untuk memantau atau menangkap massal ngengat; di Jawa Timur 4 perangkap per hektare menurunkan kehilangan hasil sekitar 68%.",
+      "Lakukan rampasan, yaitu memetik habis semua buah, termasuk yang masih muda, pada akhir musim panen agar siklus hidup PBK terputus.",
+      "Kumpulkan buah yang terserang dan benamkan ke dalam tanah agar ulat di dalamnya mati."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila serangan tinggi dan cara lain belum cukup. Pakai insektisida yang terdaftar untuk PBK, arahkan semprotan pada buah muda (sekitar 8 cm) dan cabang mendatar tempat ngengat beristirahat pada siang hari, ikuti dosis pada label, dan rotasi golongan cara kerja. Hindari penyemprotan rutin berspektrum luas yang membunuh semut hitam dan musuh alami lain.",
+      "bahan_aktif": ["lamda-sihalotrin", "sipermetrin", "bifentrin", "metoksifenozida"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Semut hitam _Dolichoderus thoracicus_",
+    "Jamur _Beauveria bassiana_",
+    "Jamur _Paecilomyces fumosoroseus_",
+    "Nematoda entomopatogen _Heterorhabditis_ sp."
+  ],
+  "status": ["OPT utama kakao"],
+  "sebaran": "Tersebar di sentra kakao Indonesia; penelitian dan pengamatan serangan tercatat antara lain di Kolaka (Sulawesi Tenggara), Mamuju (Sulawesi Barat), Banggai (Sulawesi Tengah), Jawa Timur, dan Aceh Utara.",
+  "terkait": ["kepik-helopeltis", "busuk-phytophthora-palmivora", "vsd-kakao", "penggerek-batang-merah"],
+  "halaman_terkait": ["/perkebunan/kakao/", "/hortikultura/rambutan/"],
+  "catatan": "Panen sering, pemangkasan, sanitasi, dan pemupukan (PsPSP) adalah empat tindakan rutin yang menjadi inti pengendalian PBK di kebun rakyat; penyarungan buah, semut hitam, dan perangkap feromon melengkapinya.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Tanaman Penyegar dan Tahunan (Kakao, Kopi, dan Jambu Mete)", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/196" },
+    { "judul": "Effectiveness of Sex Pheromone in Controlling Cocoa Pod Borer, Conopomorpha cramerella (Snell.)", "penerbit": "Pelita Perkebunan 30(2), Pusat Penelitian Kopi dan Kakao Indonesia (E. Sulistyowati)", "tahun": 2014, "url": "https://www.ccrjournal.com/index.php/ccrj/article/view/8" },
+    { "judul": "Development of Monitoring Technique for Cocoa Pod Borer (Conopomorpha cramerella Snell.)", "penerbit": "Pelita Perkebunan 21(3) (E. Sulistyowati, S. Wardani, E. Mufrihati)", "tahun": 2005, "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v21i3.24" },
+    { "judul": "Sinergisme Heterorhabditis sp. dengan Penyarungan Buah dalam Mengendalikan Penggerek Buah Kakao Conopomorpha cramerella", "penerbit": "Jurnal Tanaman Industri dan Penyegar 4(1) (Samsudin, G. Indriati)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/339207" },
+    { "judul": "Identity of the South-East Asian cocoa moth, Conopomorpha cramerella (Snellen) (Lepidoptera: Gracillariidae), with descriptions of three allied new species", "penerbit": "Bulletin of Entomological Research 76(1): 41–51 (J.D. Bradley)", "tahun": 1986, "url": "https://doi.org/10.1017/S000748530001525X" },
+    { "judul": "Conopomorpha cramerella (cocoa pod borer)", "penerbit": "CABI Compendium", "tahun": 2020, "url": "https://doi.org/10.1079/cabicompendium.7017" }
+  ],
+  "diperbarui": "2026-11-19"
+}

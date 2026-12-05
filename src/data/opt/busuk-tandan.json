@@ -1,0 +1,57 @@
+{
+  "slug": "busuk-tandan",
+  "nama": "Busuk tandan",
+  "nama_lain": ["busuk tandan Marasmius", "bunch rot"],
+  "nama_ilmiah": "Marasmius palmivorus",
+  "penulis_takson": "Sharples",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Marasmiaceae",
+  "tanaman_inang": ["kelapa-sawit"],
+  "bagian_diserang": ["tandan buah", "buah", "bunga jantan"],
+  "fase_rentan": "Tanaman muda yang baru mulai berbuah, terutama pada musim hujan.",
+  "ringkas": "Jamur yang menyelimuti tandan kelapa sawit dengan benang putih dan membusukkan buahnya, terutama pada tanaman muda di musim hujan; jumlah dan mutu minyak turun.",
+  "gejala": [
+    "Benang jamur putih seperti kapas tumbuh di permukaan tandan, mula-mula di sela-sela buah, lalu menyelimuti sebagian atau seluruh tandan.",
+    "Buah di bawah lapisan jamur menjadi cokelat, lunak, dan busuk; daging buah yang membusuk menurunkan mutu minyak.",
+    "Serangan biasanya bermula dari tandan yang terlambat dipanen, buah yang busuk, atau bunga jantan tua yang tertinggal di ketiak pelepah."
+  ],
+  "tanda": "Miselium putih tipis seperti kapas atau sarang laba-laba di permukaan tandan dan buah.",
+  "bioekologi": "_Marasmius palmivorus_ pada dasarnya jamur saprofit yang hidup pada bahan organik yang membusuk, seperti bunga jantan tua, buah busuk, dan sisa tandan di ketiak pelepah. Dari bahan tersebut jamur menjalar ke tandan yang sedang berkembang dan membusukkan buahnya. Penyakit berkembang pada udara lembap dan musim hujan, di kebun yang tajuknya rapat, dan terutama pada tanaman muda yang menghasilkan banyak tandan kecil dengan penyerbukan kurang sempurna.",
+  "faktor_pemicu": [
+    "Musim hujan dan kelembapan udara tinggi",
+    "Tandan terlambat dipanen dan buah busuk dibiarkan di pohon",
+    "Bunga jantan tua dan sisa tandan menumpuk di ketiak pelepah",
+    "Penunasan pelepah tidak teratur sehingga tajuk rapat dan lembap",
+    "Penyerbukan kurang baik pada tanaman muda"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Panen tepat waktu dengan rotasi panen yang teratur agar tidak ada tandan lewat masak atau busuk di pohon.",
+      "Lakukan penunasan pelepah secara teratur dan bersihkan bunga jantan tua serta sisa tandan dari ketiak pelepah.",
+      "Pada tanaman belum menghasilkan, lakukan kastrasi (membuang bunga jantan dan betina awal) sesuai anjuran untuk mengurangi bahan organik tempat jamur berkembang.",
+      "Jaga sirkulasi udara di dalam tajuk dan kebersihan piringan."
+    ],
+    "mekanis_fisik": [
+      "Potong dan keluarkan tandan yang terserang dari pohon, lalu benamkan atau komposkan jauh dari tanaman.",
+      "Kumpulkan buah dan brondolan yang membusuk di piringan."
+    ],
+    "kimia": {
+      "catatan": "Pengendalian kimia umumnya tidak diperlukan bila sanitasi, penunasan, dan panen teratur dijalankan. Bila serangan meluas pada tanaman muda, gunakan hanya fungisida yang terdaftar untuk kelapa sawit sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kelapa sawit"],
+  "sebaran": "Ditemukan di perkebunan kelapa sawit Indonesia dan negara Asia Tenggara lainnya, terutama pada kebun muda dan pada musim hujan.",
+  "terkait": ["busuk-pangkal-batang-ganoderma", "bercak-daun-pestalotiopsis", "busuk-thielaviopsis"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Sebagian pustaka terbaru memindahkan spesies ini ke genus _Marasmiellus_ (_Marasmiellus palmivorus_); basis data ini memakai nama yang lazim di pustaka Indonesia.",
+  "sumber": [
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 },
+    { "judul": "Oil Palm Diseases and Disorders", "penerbit": "Oxford University Press (P.D. Turner)", "tahun": 1981 },
+    { "judul": "The Oil Palm, edisi ke-5", "penerbit": "Wiley Blackwell (R.H.V. Corley & P.B. Tinker)", "tahun": 2016 }
+  ],
+  "diperbarui": "2026-11-19"
+}

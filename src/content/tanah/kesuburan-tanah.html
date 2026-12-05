@@ -1,0 +1,135 @@
+<!--meta
+{
+  "title": "Kesuburan Tanah: Konsep, Hukum Minimum, dan Faktor Pembatas",
+  "summary": "Apa arti tanah subur, perbedaan kesuburan dan produktivitas, hukum minimum Liebig dan hukum hasil berkurang, faktor pembatas yang paling sering di Indonesia, serta cara menilai kesuburan dengan uji tanah, petak omisi, dan pengamatan tanaman.",
+  "group": "Sifat & Kesuburan Tanah",
+  "order": 5,
+  "tags": ["kesuburan tanah", "tanah subur", "hukum minimum", "Liebig", "faktor pembatas", "Mitscherlich", "petak omisi", "evaluasi kesuburan", "produktivitas lahan"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/status-kesuburan-tanah/", "/tanah/membaca-hasil-uji-tanah/", "/pupuk/pemupukan-berimbang/", "/hara/unsur-hara-esensial/", "/tanah/kesesuaian-lahan/", "/tanah/ph-tanah-dan-pengapuran/"],
+  "sources": [
+    { "title": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam (A. Kasno)", "publisher": "Jurnal Sumberdaya Lahan 13(1): 27–40", "year": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "title": "Petunjuk Teknis Analisis Kimia Tanah, Tanaman, Air, dan Pupuk. Edisi 2", "publisher": "Balai Penelitian Tanah", "year": 2009 },
+    { "title": "Site-Specific Nutrient Management (SSNM) — nutrient omission plot technique", "publisher": "International Rice Research Institute (IRRI)" },
+    { "title": "Metode Pemupukan Urea, SP-36 dan KCl pada Padi Sawah", "publisher": "BPTP Sumatera Barat, Badan Litbang Pertanian" },
+    { "title": "Peraturan Menteri Pertanian Nomor 13 Tahun 2022 tentang Penggunaan Dosis Pupuk N, P, K untuk Padi, Jagung, dan Kedelai pada Lahan Sawah", "publisher": "Kementerian Pertanian", "year": 2022 }
+  ]
+}
+-->
+<p>Petani sering menyebut tanah "subur" bila tanamannya tumbuh hijau dan berbuah lebat. Dalam ilmu tanah, kesuburan berarti kemampuan tanah menyediakan hara, air, udara, dan ruang tumbuh akar dalam jumlah yang cukup dan seimbang. Kata kuncinya <strong>seimbang</strong>: satu kekurangan saja sudah cukup untuk menahan hasil panen, sebanyak apa pun pupuk lain yang diberikan.</p>
+
+<h2 id="konsep">Kesuburan, produktivitas, dan kesehatan tanah</h2>
+<table>
+  <thead><tr><th scope="col">Istilah</th><th scope="col">Artinya</th><th scope="col">Contoh</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kesuburan kimia</th><td>Ketersediaan hara, pH, KTK, tidak ada unsur beracun</td><td>P tersedia cukup, Al rendah</td></tr>
+    <tr><th scope="row">Kesuburan fisik</th><td>Struktur, porositas, daya simpan air, kedalaman efektif</td><td>Tanah gembur sedalam 50 cm lebih</td></tr>
+    <tr><th scope="row">Kesuburan biologi</th><td>Aktivitas mikroba, cacing, mikoriza</td><td>Sisa tanaman cepat terurai</td></tr>
+    <tr><th scope="row">Kesuburan potensial vs aktual</th><td>Kemampuan bawaan tanah vs keadaan saat ini setelah dikelola</td><td>Tanah vulkanis subur tetapi terkuras karena erosi</td></tr>
+    <tr><th scope="row">Produktivitas</th><td>Kemampuan lahan menghasilkan panen, ditentukan tanah, iklim, air, dan pengelolaan</td><td>Tanah subur di lereng curam bisa kurang produktif</td></tr>
+  </tbody>
+</table>
+
+<h2 id="hukum-minimum">Hukum minimum Liebig</h2>
+<p>Justus von Liebig (abad ke-19) merumuskan bahwa pertumbuhan tanaman ditentukan oleh faktor yang <strong>paling kurang</strong> tersedia, bukan oleh jumlah total hara. Perumpamaannya tong kayu dengan papan yang tidak sama tinggi: air hanya dapat diisi sampai papan terpendek.</p>
+<figure class="diagram">
+  <svg viewBox="0 0 520 300" role="img" aria-labelledby="tong-judul tong-ket">
+    <title id="tong-judul">Tong Liebig: hasil dibatasi faktor paling kurang</title>
+    <desc id="tong-ket">Tong dari tujuh papan berlabel P, N, K, pH, air, bahan organik, dan kalsium-magnesium. Papan P paling pendek sehingga air dalam tong hanya setinggi papan P dan sisanya meluap keluar.</desc>
+    <g class="d-fill-info"><rect x="120" y="145" width="278" height="115"/></g>
+    <g class="d-soil" fill="none" stroke="currentColor" stroke-width="2">
+      <rect x="120" y="145" width="38" height="115" rx="3"/>
+      <rect x="160" y="70" width="38" height="190" rx="3"/>
+      <rect x="200" y="90" width="38" height="170" rx="3"/>
+      <rect x="240" y="60" width="38" height="200" rx="3"/>
+      <rect x="280" y="80" width="38" height="180" rx="3"/>
+      <rect x="320" y="105" width="38" height="155" rx="3"/>
+      <rect x="360" y="75" width="38" height="185" rx="3"/>
+    </g>
+    <g class="d-info" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+      <path d="M128 145C110 140 98 160 90 205"/>
+      <path d="M142 145C118 145 102 178 98 222"/>
+    </g>
+    <g fill="currentColor" font-size="13" text-anchor="middle">
+      <text x="139" y="250">P</text><text x="179" y="250">N</text><text x="219" y="250">K</text><text x="259" y="250">pH</text><text x="299" y="250">Air</text><text x="339" y="250">BO</text><text x="379" y="250">Ca/Mg</text>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12">
+      <text x="260" y="30" text-anchor="middle">Tinggi air = hasil panen yang mungkin dicapai</text>
+      <text x="408" y="150">← batas hasil</text>
+      <text x="20" y="245">Air meluap:</text>
+      <text x="20" y="260">pupuk lain</text>
+      <text x="20" y="275">terbuang</text>
+    </g>
+    <g class="d-muted" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"><path d="M120 145H405"/></g>
+  </svg>
+  <figcaption>Dalam contoh ini fosfor (P) adalah faktor pembatas. Menambah urea atau KCl tidak menaikkan hasil sebelum kekurangan P diatasi; setelah itu faktor pembatas berikutnya (misalnya bahan organik) yang menentukan.</figcaption>
+</figure>
+
+<h2 id="hasil-berkurang">Hukum hasil yang makin berkurang</h2>
+<p>Mitscherlich menunjukkan bahwa tambahan hasil dari setiap tambahan pupuk makin lama makin kecil, sampai akhirnya hampir nol atau bahkan turun karena keracunan atau rebah.</p>
+<div class="formula">Hasil (y) mendekati hasil maksimum (A) secara eksponensial:
+y = A × (1 − 10^(−c × (x + b)))
+x = takaran pupuk, b = pasokan hara dari tanah, c = koefisien efek
+Artinya: 100 kg pupuk pertama memberi tambahan hasil terbesar,
+100 kg berikutnya lebih kecil, dan seterusnya.</div>
+<p>Dua hukum ini menjadi dasar <a href="/pupuk/pemupukan-berimbang/">pemupukan berimbang</a>: atasi dulu faktor yang paling kurang, lalu berikan pupuk sampai titik yang masih menguntungkan secara ekonomi, bukan sampai hasil maksimum mutlak.</p>
+
+<h2 id="faktor-pembatas">Faktor pembatas yang sering dijumpai di Indonesia</h2>
+<table>
+  <thead><tr><th scope="col">Faktor pembatas</th><th scope="col">Tempat umum</th><th scope="col">Cara mengatasi</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Kemasaman dan Al tinggi</th><td><a href="/tanah/lahan-kering-masam/">Lahan kering masam</a> Sumatera, Kalimantan, Papua</td><td>Kapur/dolomit, bahan organik, varietas toleran</td></tr>
+    <tr><th scope="row">P rendah</th><td>Tanah masam dan berkapur</td><td>SP-36 atau fosfat alam sesuai status P</td></tr>
+    <tr><th scope="row">Bahan organik rendah</th><td>Lahan intensif, bekas erosi</td><td>Kompos, pupuk kandang, pengembalian sisa panen</td></tr>
+    <tr><th scope="row">Air</th><td><a href="/tanah/lahan-kering-iklim-kering/">Lahan kering iklim kering</a> NTT dan NTB</td><td>Panen air, mulsa, irigasi hemat, tanaman tahan kering</td></tr>
+    <tr><th scope="row">Drainase buruk / genangan</th><td>Rawa, dataran banjir</td><td>Saluran, surjan, tata air</td></tr>
+    <tr><th scope="row">Kedalaman efektif dangkal</th><td>Tanah berbatu, Litosol, lereng</td><td>Tanaman berakar dangkal, teras, lubang tanam besar</td></tr>
+    <tr><th scope="row">Erosi dan lereng curam</th><td>Lahan pegunungan</td><td><a href="/tanah/konservasi-tanah-dan-air/">Konservasi tanah dan air</a></td></tr>
+    <tr><th scope="row">Salinitas</th><td>Pesisir, bekas tsunami/banjir rob</td><td>Pencucian, varietas toleran salin</td></tr>
+  </tbody>
+</table>
+<p>Contoh nyata: pada penelitian kedelai di lahan kering masam (Subandi dan Wijanarko 2013, dikutip Kasno 2019), pengapuran untuk menurunkan kejenuhan Al menjadi 20% bersama pupuk Phonska 300 kg/ha menaikkan hasil dari 0,45 menjadi 0,69 t/ha. Pupuk NPK baru efektif setelah faktor pembatas kemasaman diturunkan.</p>
+
+<h2 id="menilai">Cara menilai kesuburan tanah</h2>
+<ol class="steps">
+  <li><h3>Amati tanaman dan tanah</h3><p>Warna daun, pola gejala, perakaran, warna dan struktur tanah memberi petunjuk awal. Lihat <a href="/hara/gejala-kekurangan-hara/">gejala kekurangan hara</a>.</p></li>
+  <li><h3>Uji tanah</h3><p>Ambil contoh komposit dan analisis di laboratorium atau dengan PUTS/PUTK; lihat <a href="/tanah/uji-tanah/">uji tanah</a> dan <a href="/tanah/membaca-hasil-uji-tanah/">membaca hasil uji tanah</a>.</p></li>
+  <li><h3>Analisis jaringan tanaman</h3><p>Kadar hara daun pada fase tertentu menunjukkan apa yang benar-benar diserap; banyak dipakai pada kelapa sawit, kakao, dan buah-buahan.</p></li>
+  <li><h3>Petak omisi</h3><p>Buat beberapa petak kecil di lahan sendiri: pemupukan lengkap NPK, tanpa N, tanpa P, dan tanpa K. Selisih hasil petak lengkap dengan petak "minus" menunjukkan seberapa besar tanaman bergantung pada pupuk itu. Teknik ini dipakai dalam pemupukan hara spesifik lokasi (SSNM) yang dikembangkan IRRI.</p></li>
+  <li><h3>Pantau dari musim ke musim</h3><p>Catat takaran pupuk, hasil, dan hasil uji tanah per petak. Tren selama beberapa tahun lebih bermakna daripada satu angka.</p></li>
+</ol>
+
+<h2 id="contoh-omisi">Contoh membaca petak omisi padi</h2>
+<table>
+  <caption>Contoh ilustrasi hasil petak omisi (GKG, t/ha)</caption>
+  <thead><tr><th scope="col">Petak</th><th scope="col" class="num">Hasil</th><th scope="col" class="num">Selisih dari NPK</th><th scope="col">Tafsir</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">NPK lengkap</th><td class="num">6,5</td><td class="num">–</td><td>Pembanding</td></tr>
+    <tr><th scope="row">Tanpa N (PK)</th><td class="num">3,8</td><td class="num">2,7</td><td>Tanah sangat bergantung pada pupuk N</td></tr>
+    <tr><th scope="row">Tanpa P (NK)</th><td class="num">6,2</td><td class="num">0,3</td><td>Pasokan P tanah cukup; SP-36 cukup takaran pemeliharaan</td></tr>
+    <tr><th scope="row">Tanpa K (NP)</th><td class="num">5,6</td><td class="num">0,9</td><td>K perlu ditambah atau jerami dikembalikan</td></tr>
+  </tbody>
+</table>
+<p>Angka di atas hanya ilustrasi cara membaca. Ukuran petak omisi untuk padi cukup beberapa puluh meter persegi per perlakuan, dipanen dengan <a href="/riset/ubinan/">ubinan</a>. Takaran resmi per kecamatan untuk padi, jagung, dan kedelai di lahan sawah diatur dalam Permentan Nomor 13 Tahun 2022 (periksa pembaruannya di JDIH Kementerian Pertanian).</p>
+
+<h2 id="kesalahan">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Menambah urea setiap kali hasil turun, padahal faktor pembatasnya P, K, kemasaman, atau air.</li>
+  <li>Menganggap tanah hitam pasti subur; tanah gambut hitam justru sangat miskin hara.</li>
+  <li>Memupuk sampai hasil maksimum tanpa menghitung untung-rugi tambahan pupuk.</li>
+  <li>Mengabaikan kesuburan fisik dan biologi; pupuk tidak efektif di tanah padat dan miskin bahan organik.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Apa ciri tanah subur?</summary>
+  <p>Gembur dan dalam, berwarna gelap di lapisan atas karena bahan organik, banyak cacing, tidak tergenang lama, pH sekitar 5,5–7,0, serta kadar P, K, dan kation basa minimal sedang menurut kriteria uji tanah.</p>
+</details>
+<details class="faq">
+  <summary>Apa yang dimaksud faktor pembatas?</summary>
+  <p>Faktor pertumbuhan yang paling kurang dibandingkan kebutuhan tanaman, misalnya P yang rendah, pH yang terlalu masam, atau air yang kurang. Selama faktor ini belum diatasi, menambah faktor lain hampir tidak menaikkan hasil.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana mengembalikan kesuburan tanah yang menurun?</summary>
+  <p>Uji tanah untuk mengetahui faktor pembatas, perbaiki pH bila masam, kembalikan bahan organik setiap musim, pupuk berimbang sesuai status hara, cegah erosi, dan lakukan rotasi tanaman.</p>
+</details>

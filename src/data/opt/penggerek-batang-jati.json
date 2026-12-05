@@ -1,0 +1,57 @@
+{
+  "slug": "penggerek-batang-jati",
+  "nama": "Penggerek batang jati",
+  "nama_lain": ["kumbang ambrosia jati", "teak ambrosia beetle"],
+  "nama_ilmiah": "Xyleborus destruens",
+  "penulis_takson": "Blandford, 1896",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae (Scolytinae)",
+  "tanaman_inang": ["jati"],
+  "bagian_diserang": ["batang", "kayu gubal", "kayu teras"],
+  "fase_rentan": "Pohon jati hidup yang tumbuh di daerah tanpa musim kemarau tegas (basah hampir sepanjang tahun).",
+  "ringkas": "Kumbang ambrosia kecil yang menggerek batang jati hidup dengan lorong bercabang sampai ke kayu teras; kayu berlubang kecil dan bernoda gelap sehingga nilainya turun. Banyak di daerah tanpa kemarau tegas.",
+  "gejala": [
+    "Lubang-lubang kecil seukuran lubang jarum pada kulit batang, kadang disertai serbuk halus.",
+    "Kayu yang digergaji menunjukkan lubang kecil dan lorong bercabang yang dindingnya bernoda gelap kehitaman.",
+    "Kayu cacat dan bernilai rendah walaupun pohon tetap hidup.",
+    "Serangan lebih banyak pada tegakan di daerah yang basah hampir sepanjang tahun."
+  ],
+  "tanda": "Kumbang sangat kecil (beberapa milimeter), silindris, berwarna cokelat gelap sampai hitam; di dinding lorong terdapat lapisan jamur ambrosia yang menjadi makanan larva.",
+  "bioekologi": "_Xyleborus destruens_ termasuk kumbang ambrosia. Kumbang betina menggerek batang jati yang masih hidup dan membuat lorong bercabang yang meluas sampai ke kayu teras (Nair & Sumardi, 2000). Seperti kumbang ambrosia lain, kumbang ini membawa dan menumbuhkan jamur di dinding lorong sebagai makanan larvanya, dan jamur tersebut menodai kayu di sekitar lorong. Hama ini banyak terdapat di daerah tanpa musim kemarau tegas, sehingga daerah seperti itu dihindari untuk penanaman jati (Kalshoven, 1953 dalam Nair & Sumardi, 2000). Di Jawa, yang sebagian besar hutan jatinya berada di daerah bermusim kemarau tegas, hama ini tergolong kurang penting dibanding ulat jati dan inger-inger.",
+  "faktor_pemicu": [
+    "Penanaman jati di daerah basah tanpa musim kemarau tegas",
+    "Pohon yang merana atau tertekan",
+    "Batang yang terluka saat pemeliharaan atau penyaradan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam jati hanya di daerah yang sesuai, yaitu yang memiliki musim kemarau tegas; hindari daerah yang basah sepanjang tahun (Nair & Sumardi, 2000).",
+      "Pelihara kesehatan tegakan dengan penjarangan dan pemeliharaan tepat waktu.",
+      "Hindari melukai batang saat pemangkasan, penjarangan, dan penyaradan."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Tebang lebih dahulu pohon yang banyak lubang gereknya saat penjarangan dan keluarkan kayunya dari petak.",
+      "Olah segera kayu hasil tebangan dan jangan biarkan lama di hutan."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada pengendalian kimia yang praktis untuk kumbang ambrosia di dalam batang pohon hidup. Utamakan pemilihan lokasi tanam dan sanitasi tegakan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting jati di daerah beriklim basah"],
+  "sebaran": "Tercatat pada jati di Indonesia (PROSEA), terutama di lokasi yang tidak memiliki musim kemarau tegas.",
+  "terkait": ["penggerek-cabang-kopi", "inger-inger", "oleng-oleng", "ulat-jati"],
+  "halaman_terkait": ["/kehutanan/jati/", "/kehutanan/silvikultur/"],
+  "catatan": "Lubang besar seperti sarang lebah pada kayu jati disebabkan ulat oleng-oleng (_Duomitus ceramicus_), sedangkan batang yang menggembung dan berongga disebabkan inger-inger (_Neotermes tectonae_). Kumbang ambrosia lain sekerabat, misalnya penggerek cabang kopi (_Xylosandrus compactus_), menyerang ranting dan bibit berbagai pohon.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pest Outbreaks in Tropical Forest Plantations: Is There a Greater Risk for Exotic Tree Species? (K.S.S. Nair)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2001, "url": "https://doi.org/10.17528/cifor/000984" },
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

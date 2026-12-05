@@ -1,0 +1,64 @@
+{
+  "slug": "kerdil-hampa-padi",
+  "nama": "Kerdil hampa",
+  "nama_lain": ["kerdil hampa padi", "RRSV", "rice ragged stunt"],
+  "nama_ilmiah": "Oryzavirus (Rice ragged stunt virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Oryzavirus (Spinareoviridae; dahulu Reoviridae)",
+  "tanaman_inang": ["padi-sawah"],
+  "inang_lain": "Terutama padi dan kerabat liarnya (_Oryza_ spp.).",
+  "bagian_diserang": ["seluruh tanaman", "daun", "malai"],
+  "fase_rentan": "Tanaman muda, sejak persemaian sampai fase anakan; makin muda saat tertular, makin berat gejalanya.",
+  "ringkas": "Penyakit virus yang ditularkan wereng batang cokelat: tanaman kerdil, tepi daun bergerigi dan ujungnya terpuntir, malai keluar tidak sempurna dan gabahnya hampa. Tanaman sakit tidak dapat disembuhkan.",
+  "gejala": [
+    "Tanaman kerdil dengan daun berwarna hijau tua.",
+    "Tepi daun bergerigi atau sobek tidak rata, dan ujung daun sering terpuntir atau melintir.",
+    "Tulang daun membengkak membentuk tonjolan memanjang (puru) pada helai daun bagian bawah dan pelepah.",
+    "Pembungaan terlambat; malai keluar tidak sempurna dan banyak gabah yang hampa.",
+    "Kadang muncul cabang dari buku batang bagian atas."
+  ],
+  "tanda": "Tidak tampak tanda patogen. Yang dapat diamati adalah vektornya, wereng batang cokelat, di pangkal rumpun.",
+  "bioekologi": "Virus ditularkan oleh wereng batang cokelat (_Nilaparvata lugens_) secara persisten-propagatif: setelah mengisap tanaman sakit, virus memerlukan masa inkubasi dan memperbanyak diri di dalam tubuh wereng sebelum dapat ditularkan, dan wereng tetap mampu menularkan dalam waktu lama. Virus tidak menular melalui benih, tanah, maupun air. Karena itu ledakan kerdil hampa selalu terkait dengan ledakan wereng batang cokelat dan sering muncul bersama kerdil rumput. Singgang dan tanaman padi sakit yang dibiarkan di lahan menjadi sumber virus bagi pertanaman berikutnya.",
+  "faktor_pemicu": [
+    "Populasi wereng batang cokelat tinggi, termasuk wereng pendatang yang membawa virus",
+    "Tanam tidak serempak sehingga selalu ada tanaman muda di dekat tanaman sakit",
+    "Singgang dan tanaman sakit tidak dimusnahkan",
+    "Varietas yang peka wereng ditanam terus-menerus",
+    "Pemakaian insektisida yang tidak tepat sehingga memicu resurjensi wereng"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan luas, lalu gilir dengan tanaman bukan padi (palawija) untuk memutus siklus wereng dan virus.",
+      "Gunakan varietas tahan wereng batang cokelat dan pergilirkan varietas sesuai tingkat ketahanan dan biotipe wereng setempat.",
+      "Bersihkan singgang, padi yang tumbuh sendiri, dan tanaman sakit di sekitar persemaian dan pertanaman.",
+      "Pupuk N secukupnya, misalnya dengan bantuan bagan warna daun, karena tanaman yang terlalu subur disukai wereng."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami wereng, seperti laba-laba serigala (_Lycosa pseudoannulata_) dan kepik _Cyrtorhinus lividipennis_, dengan tidak menyemprot insektisida berspektrum luas pada awal musim.",
+      "Gunakan jamur entomopatogen seperti _Metarhizium_ atau _Beauveria_ untuk menekan populasi wereng."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman bergejala sejak dini lalu benamkan atau musnahkan (eradikasi) agar tidak menjadi sumber virus.",
+      "Pantau wereng secara rutin di pangkal rumpun dan dengan lampu perangkap untuk mengetahui kedatangan wereng pendatang."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat dikendalikan dengan pestisida. Insektisida hanya ditujukan pada vektornya, wereng batang cokelat, bila populasinya masih melewati ambang pengendalian wereng setelah cara lain dijalankan. Pilih bahan aktif yang terdaftar untuk wereng batang cokelat dan tidak memicu resurjensi, ikuti dosis label, serta gilir kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Wereng batang cokelat (_Nilaparvata lugens_), persisten-propagatif; tidak ditularkan melalui benih.",
+  "status": ["OPT penting padi"],
+  "sebaran": "Muncul di daerah yang mengalami ledakan wereng batang cokelat, terutama di Jawa. Ledakan kerdil rumput dan kerdil hampa di Pantura Jawa Barat pada 2017 dilaporkan menyebabkan sekitar 2.000 ha sawah puso.",
+  "terkait": ["wereng-batang-cokelat", "kerdil-rumput-padi", "tungro"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Gejala kerdil hampa sering bercampur dengan kerdil rumput pada hamparan yang sama. Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Oryzavirus oryzae_.",
+  "sumber": [
+    { "judul": "6 Ancaman Utama pada Tanaman Padi beserta Cara Pengendaliannya", "penerbit": "R.O. Rachman — Buletin Teknologi & Inovasi Pertanian 5(1), Kementerian Pertanian", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/berkala/btip/article/view/4503" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia", "penerbit": "H. Semangun — Gadjah Mada University Press", "tahun": 2008 },
+    { "judul": "Rice ragged stunt (Rice Knowledge Bank)", "penerbit": "International Rice Research Institute (IRRI)" },
+    { "judul": "Oryzavirus oryzae (RRSV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RRSV00" }
+  ],
+  "diperbarui": "2026-11-19"
+}

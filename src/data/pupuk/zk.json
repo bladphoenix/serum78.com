@@ -1,0 +1,27 @@
+{
+  "slug": "zk",
+  "nama": "ZK (kalium sulfat)",
+  "nama_lain": ["Kalium sulfat", "Potassium sulphate", "SOP (sulphate of potash)", "Zwavelzuur kalium"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "K₂SO₄",
+  "ringkas": "Pupuk kalium bebas klor (50% K₂O) yang juga memberi belerang (17% S); pilihan utama untuk tanaman yang peka klor seperti tembakau dan kentang.",
+  "kandungan": { "K2O": 50, "S": 17 },
+  "bentuk": "Serbuk (tepung)",
+  "warna": "Putih",
+  "reaksi_tanah": "Netral",
+  "kelarutan": "Larut dalam air, tetapi kelarutannya hanya sekitar sepertiga KCl",
+  "standar": "Label produsen BUMN: K₂O 50%, S 17%",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi; dijual sebagai pupuk komersial."
+  },
+  "kegunaan": "Sumber K dan S untuk tanaman peka klor atau yang mutunya dinilai dari rasa, aroma, dan warna: tembakau (kelenturan, warna, aroma daun), kentang, melon, semangka, dan nanas. Juga tepat untuk tanah yang tidak boleh ditambah klorida, misalnya tanah salin.",
+  "cara_aplikasi": "Sebagai pengganti KCl dengan takaran ±1,2 kali takaran KCl untuk jumlah K₂O yang sama. Diberikan sebagai pupuk dasar dan/atau susulan, dibenamkan dekat perakaran; untuk dosis besar bagi menjadi beberapa kali.",
+  "perhatian": "Harga per kg K₂O umumnya lebih mahal daripada KCl, jadi utamakan untuk tanaman yang memang peka klor. Larutan yang terlalu pekat untuk semprotan daun dapat merusak daun; ikuti konsentrasi anjuran.",
+  "halaman": "/pupuk/zk/",
+  "sumber": [
+    { "judul": "ZK — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/pupuk-zk?hl=en" },
+    { "judul": "Pupuk Indonesia Products (ZK: 50% kalium, 17% sulfur)", "penerbit": "PT Pupuk Indonesia (Persero)", "url": "https://pupuk-indonesia.com/product" },
+    { "judul": "Potassium sulfate (Nutrient Source Specifics No. 5)", "penerbit": "International Plant Nutrition Institute, via Mosaic Crop Nutrition", "url": "https://www.cropnutrition.com/resource-library/potassium-sulfate" }
+  ]
+}

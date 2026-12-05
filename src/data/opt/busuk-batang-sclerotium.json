@@ -1,0 +1,71 @@
+{
+  "slug": "busuk-batang-sclerotium",
+  "nama": "Busuk batang Sclerotium",
+  "nama_lain": ["busuk pangkal batang", "layu Sclerotium", "southern blight", "sclerotium rot"],
+  "nama_ilmiah": "Athelia rolfsii",
+  "penulis_takson": "(Curzi) C.C. Tu & Kimbr.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Atheliaceae",
+  "tanaman_inang": ["kedelai", "kacang-tanah", "porang", "cabai-merah"],
+  "inang_lain": "Sangat polifag: berbagai kacang-kacangan, sayuran, umbi-umbian, tanaman hias, dan gulma.",
+  "bagian_diserang": ["pangkal batang", "akar", "polong", "umbi", "bibit"],
+  "fase_rentan": "Semua fase, terutama bibit dan tanaman muda; pada kacang tanah juga saat polong terbentuk di dalam tanah.",
+  "ringkas": "Jamur tular tanah yang membusukkan pangkal batang, polong, dan umbi; ditandai benang jamur putih dan butiran sklerotium seperti biji sawi di pangkal tanaman.",
+  "gejala": [
+    "Daun menguning dan tanaman layu mendadak, satu per satu atau berkelompok di petak.",
+    "Pangkal batang dekat permukaan tanah busuk basah lalu berwarna cokelat; tanaman mudah rebah dan dicabut.",
+    "Di pangkal batang dan tanah sekitarnya tampak benang jamur putih seperti kapas yang menyebar berbentuk kipas.",
+    "Butiran kecil bulat (sklerotium) seperti biji sawi muncul di atas benang jamur, mula-mula putih lalu cokelat tua.",
+    "Polong kacang tanah dan umbi porang dapat ikut membusuk; pada persemaian terjadi rebah kecambah."
+  ],
+  "tanda": "Miselium putih tebal di pangkal batang dan butiran sklerotium berwarna putih sampai cokelat tua yang mudah dilihat dengan mata telanjang.",
+  "bioekologi": "Jamur hidup di tanah dan bertahan lama dalam bentuk sklerotium, juga pada sisa tanaman. Sklerotium berkecambah bila tanah lembap dan hangat, terutama di sekitar bahan organik yang belum terurai di permukaan tanah, lalu menginfeksi pangkal batang. Penyebaran terjadi melalui tanah yang terbawa alat dan air, serta melalui bibit atau umbi sakit. Tanah masam, termasuk lahan gambut, memudahkan perkembangan jamur ini. Penurunan produksi kacang tanah akibat penyakit ini di Nusa Tenggara Barat dilaporkan dapat mencapai 58,3% per tahun (Chairudin dkk., 2018), dan pada cabai kehilangan hasil dapat mencapai 75% (Yanti dkk., 2022).",
+  "faktor_pemicu": [
+    "Tanah lembap, hangat, dan berdrainase buruk",
+    "Tanah masam atau lahan gambut",
+    "Sisa tanaman dan bahan organik mentah di permukaan tanah",
+    "Tanaman inang ditanam terus-menerus di lahan yang sama",
+    "Luka pada pangkal batang saat penyiangan atau pembumbunan",
+    "Bibit atau umbi dari tanaman sakit"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir tanaman dengan padi sawah atau jagung, dan jangan menanam tanaman inang terus-menerus di lahan bermasalah.",
+      "Olah tanah dalam untuk membenamkan sklerotium, dan perbaiki drainase.",
+      "Beri kapur pada tanah masam atau gambut sesuai hasil uji tanah, karena tanah masam memudahkan perkembangan jamur ini; di lahan gambut, pilih juga varietas kacang tanah yang lebih jarang terserang.",
+      "Gunakan bibit atau umbi sehat; pada porang pilih umbi dan katak yang tidak luka atau busuk.",
+      "Hindari melukai pangkal batang saat menyiang dan membumbun, dan jangan menimbun sisa tanaman mentah di pangkal tanaman."
+    ],
+    "hayati": [
+      "Aplikasikan _Trichoderma_ (mis. _T. harzianum_) ke tanah atau lubang tanam; pada porang, butiran _Trichoderma_ dengan ekstrak daun bandotan menekan infeksi sekitar 64%.",
+      "Gunakan bakteri antagonis _Bacillus_ spp., yang efektif menekan rebah kecambah dan busuk pangkal batang pada cabai.",
+      "Jamur endofit _T. harzianum_ dan _Beauveria bassiana_ meningkatkan ketahanan kedelai terhadap busuk pangkal batang.",
+      "Fungisida nabati dan kompos matang dapat membantu menekan jamur di tanah."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman sakit bersama tanah di sekitarnya, masukkan ke kantong, lalu musnahkan jauh dari lahan.",
+      "Bersihkan alat dari tanah sebelum dipakai di petak lain."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dapat dipakai untuk perlakuan benih atau bibit dan penyiraman pangkal tanaman di lahan endemis, tetapi hasilnya terbatas bila tanah sudah penuh sklerotium. Gunakan fungisida yang terdaftar untuk sasaran ini pada tanaman yang bersangkutan dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kedelai, kacang tanah, dan porang"],
+  "sebaran": "Tersebar luas di Indonesia pada lahan kering, sawah sesudah padi, dan lahan gambut; serangan berat dilaporkan pada kacang tanah di Nusa Tenggara Barat dan di lahan gambut, serta pada porang dan cabai.",
+  "terkait": ["rebah-kecambah", "layu-bakteri", "bercak-daun-kacang-tanah"],
+  "halaman_terkait": ["/pangan/kedelai/", "/pangan/kacang-tanah/", "/pangan/porang/", "/hortikultura/cabai-merah/", "/pupuk/kapur-pertanian/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama yang lebih dikenal di Indonesia adalah _Sclerotium rolfsii_, yaitu bentuk aseksual (anamorf) dari _Athelia rolfsii_.",
+  "sumber": [
+    { "judul": "Pengaruh Varietas Kacang Tanah (Arachis hypogaea L.) dan Dosis Pengapuran terhadap Penyakit Busuk Batang Sclerotium rolfsii Sacc. pada Lahan Gambut", "penerbit": "Jurnal Agrotek Lestari 4(1), Universitas Teuku Umar (Chairudin, Yanti, Zalukhu)", "tahun": 2018, "url": "https://doi.org/10.35308/jal.v4i1.636" },
+    { "judul": "Konsorsium Bacillus spp. untuk Pengendalian Penyakit Rebah Kecambah dan Busuk Batang (Sclerotium rolfsii) pada Tanaman Cabai", "penerbit": "Jurnal AGRO 9(2), UIN Sunan Gunung Djati Bandung (Yanti dkk.)", "tahun": 2022, "url": "https://journal.uinsgd.ac.id/index.php/ja/article/view/17954" },
+    { "judul": "Efikasi Formulasi Granular Kombinasi Trichoderma sp. dan Ekstrak Daun Bandotan terhadap Sclerotium rolfsii pada Porang (Amorphophallus oncophyllus)", "penerbit": "Bioeduscience 8(3), Universitas Muhammadiyah Prof. Dr. Hamka (Raniah dkk.)", "tahun": 2024, "url": "https://journal.uhamka.ac.id/index.php/bioeduscience/article/view/14880" },
+    { "judul": "Induksi Ketahanan Tanaman Kedelai dengan Cendawan Endofit Trichoderma harzianum dan Beauveria bassiana untuk Menekan Penyakit Busuk Pangkal Batang (Sclerotium rolfsii)", "penerbit": "Jurnal Pengendalian Hayati 3(1), Universitas Jember (Munawara & Haryadi)", "tahun": 2020, "url": "https://doi.org/10.19184/jph.v3i1.17146" },
+    { "judul": "Pengendalian Athelia rolfsii Penyebab Busuk Pangkal Batang pada Kacang Tanah dengan Fungisida Nabati dan Agensia Hayati (Review)", "penerbit": "Jurnal Agrosains dan Teknologi 8(2), Universitas Muhammadiyah Jakarta (Idris, Agustien, Mansyurdin)", "tahun": 2023, "url": "https://doi.org/10.24853/jat.8.2.87-93" },
+    { "judul": "Athelia rolfsii (SCLORO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/SCLORO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

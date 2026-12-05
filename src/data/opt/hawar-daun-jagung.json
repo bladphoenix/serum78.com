@@ -1,0 +1,62 @@
+{
+  "slug": "hawar-daun-jagung",
+  "nama": "Hawar daun jagung",
+  "nama_lain": ["hawar daun Helminthosporium", "hawar daun turcicum", "northern corn leaf blight"],
+  "nama_ilmiah": "Exserohilum turcicum",
+  "penulis_takson": "(Pass.) K.J. Leonard & Suggs",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pleosporaceae",
+  "tanaman_inang": ["jagung", "sorgum"],
+  "inang_lain": "Rumput-rumputan sekerabat, termasuk sorgum liar.",
+  "bagian_diserang": ["daun", "pelepah daun", "klobot"],
+  "fase_rentan": "Menjelang berbunga sampai pengisian biji; infeksi berat sebelum keluar rambut tongkol paling menurunkan hasil.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak lonjong besar seperti cerutu berwarna kelabu sampai cokelat pada daun jagung hingga daun kering seperti terbakar.",
+  "gejala": [
+    "Bercak kecil lonjong kebasahan berwarna hijau kelabu, mula-mula muncul pada daun bawah.",
+    "Bercak membesar menjadi lonjong panjang seperti cerutu berwarna kelabu sampai cokelat kekuningan.",
+    "Bercak menyatu sehingga daun mengering seperti terbakar, merambat dari daun bawah ke daun atas.",
+    "Dalam cuaca lembap permukaan bercak tampak kehitaman karena spora jamur.",
+    "Serangan berat sebelum dan saat berbunga membuat pengisian biji kurang dan tongkol kecil."
+  ],
+  "tanda": "Lapisan kelabu kehitaman berupa konidiofor dan konidia di permukaan bercak, terutama di sisi bawah daun saat lembap.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman jagung di permukaan tanah. Spora (konidia) diterbangkan angin dan percikan air hujan ke daun, lalu menginfeksi bila daun basah lama oleh embun atau hujan. Penyakit berkembang pada cuaca lembap dengan suhu sedang, sehingga sering berat di dataran tinggi dan pada musim hujan. Hawar daun termasuk penyakit penting jagung di Indonesia dengan kehilangan hasil yang dilaporkan dapat mencapai 50% (Tuszahrohmi dkk., 2019).",
+  "faktor_pemicu": [
+    "Embun lama dan hujan berkepanjangan",
+    "Varietas rentan",
+    "Sisa tanaman jagung sakit dibiarkan di permukaan lahan",
+    "Jagung ditanam terus-menerus tanpa pergiliran",
+    "Pertanaman terlalu rapat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan hawar daun, mis. Bima 20 URI yang menurut deskripsinya tahan bulai, karat, dan hawar daun.",
+      "Gilir jagung dengan tanaman bukan rumput-rumputan, mis. kacang-kacangan.",
+      "Benamkan atau musnahkan sisa tanaman jagung yang sakit setelah panen.",
+      "Pupuk berimbang dan atur jarak tanam agar tajuk tidak terlalu lembap."
+    ],
+    "hayati": [
+      "Bakteri antagonis _Paenibacillus polymyxa_ dan _Pseudomonas fluorescens_ yang disemprotkan ke daun menekan hawar daun jagung dalam penelitian Tuszahrohmi dkk. (2019).",
+      "Ekstrak rimpang lengkuas diteliti sebagai fungisida nabati untuk menekan hawar daun pada jagung manis."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipertimbangkan bila bercak meluas cepat ke daun di sekitar dan di atas tongkol sebelum berbunga, terutama pada varietas rentan dan pertanaman benih. Gunakan fungisida yang terdaftar untuk hawar daun jagung sesuai label dan rotasi kelompok cara kerja (FRAC).",
+      "bahan_aktif": ["difenokonazol", "epoksikonazol + piraklostrobin"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting jagung"],
+  "sebaran": "Tersebar di sentra jagung Indonesia, terutama di dataran tinggi dan daerah yang lembap.",
+  "terkait": ["bulai", "karat-daun-jagung", "antraknosa-sorgum"],
+  "halaman_terkait": ["/pangan/jagung/", "/pangan/sorgum/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pustaka Indonesia sering menyebut penyebabnya _Helminthosporium turcicum_. Gejala hawar daun juga dapat disebabkan _Bipolaris maydis_ (_Helminthosporium maydis_) yang bercaknya lebih kecil dan sempit; cara pengendaliannya serupa.",
+  "sumber": [
+    { "judul": "Efektivitas Paenibacillus polymyxa dan Pseudomonas fluorescens dalam Pengendalian Penyakit Hawar Daun (Helminthosporium turcicum) pada Tanaman Jagung", "penerbit": "Agrovigor 12(2), Universitas Trunojoyo Madura (Tuszahrohmi, Romadi, Kurniasari)", "tahun": 2019, "url": "https://doi.org/10.21107/agrovigor.v12i2.5578" },
+    { "judul": "Pengaruh Beberapa Jenis dan Dosis Fungisida terhadap Penyakit Hawar Daun (Helminthosporium sp.) dan Keanekaragaman Jamur Endofit pada Daun Tanaman Jagung", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan 11(4), Universitas Brawijaya (Safitri, Martosudiro, Choliq)", "tahun": 2023, "url": "https://doi.org/10.21776/ub.jurnalhpt.2023.011.4.3" },
+    { "judul": "Pengaruh Konsentrasi Ekstrak Rimpang Lengkuas (Alpinia galanga) terhadap Intensitas Serangan Penyakit Hawar Daun (Helminthosporium turcicum) pada Tanaman Jagung Manis", "penerbit": "Agroscript 6(1), Universitas Perjuangan Tasikmalaya (Muliani dkk.)", "tahun": 2024, "url": "https://doi.org/10.36423/agroscript.v6i1.1536" },
+    { "judul": "Adaptasi Beberapa Varietas Jagung Hibrida di Lahan Kering Tegalan Kabupaten Lombok Timur", "penerbit": "Prosiding Seminar Nasional, Universitas Muhammadiyah Mataram (Triguna dkk.)", "tahun": 2021, "url": "https://journal.ummat.ac.id/index.php/SEMNASPUMMAT/article/download/6864/3795" },
+    { "judul": "Exserohilum turcicum (SETOTU)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/SETOTU" }
+  ],
+  "diperbarui": "2026-11-19"
+}

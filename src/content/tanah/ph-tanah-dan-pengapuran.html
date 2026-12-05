@@ -1,0 +1,187 @@
+<!--meta
+{
+  "title": "pH Tanah dan Pengapuran: Kemasaman, Al-dd, dan Kebutuhan Kapur",
+  "summary": "Penyebab dan dampak tanah masam, cara mengukur pH, rumus kebutuhan kapur metode Al-dd lengkap dengan contoh per hektare, per 1.000 m², per m², dan per lubang tanam, serta perbandingan dolomit, kaptan, dan kapur tohor.",
+  "group": "Sifat & Kesuburan Tanah",
+  "order": 6,
+  "tags": ["pH tanah", "tanah masam", "pengapuran", "kapur pertanian", "dolomit", "kaptan", "Al-dd", "aluminium", "kebutuhan kapur", "kapur tohor"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/kebutuhan-kapur/", "/pupuk/dolomit/", "/pupuk/kapur-pertanian/", "/tanah/lahan-kering-masam/", "/tanah/membaca-hasil-uji-tanah/", "/hara/keracunan-hara/"],
+  "sources": [
+    { "title": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam (A. Kasno)", "publisher": "Jurnal Sumberdaya Lahan 13(1): 27–40, BBSDLP", "year": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "title": "Penerapan SNI 482:2018: Pentingnya Kapur Pertanian dalam Budidaya Padi Sawah", "publisher": "BPSIP Kepulauan Bangka Belitung (kini BRMP Bangka Belitung), Kementerian Pertanian", "year": 2023, "url": "https://babel.brmp.pertanian.go.id/berita/penerapan-sni-4822018-pentingnya-kapur-pertanian-dalam-budidaya-padi-sawah" },
+    { "title": "Perangkat Uji Tanah Kering (Upland Soil Test Kit) Versi 3.0 — bagan kebutuhan kapur", "publisher": "Balai Penelitian Tanah, BBSDLP", "year": 2021, "url": "https://data.hortikultura.pertanian.go.id/jica/Materials/Chapter%205/5-4%20Panduan%20Penggunaan%20PUTK.pdf" },
+    { "title": "Petunjuk Teknis Analisis Kimia Tanah, Tanaman, Air, dan Pupuk. Edisi 2", "publisher": "Balai Penelitian Tanah", "year": 2009 },
+    { "title": "Exchangeable aluminum as a criterion for liming leached mineral soils (E.J. Kamprath)", "publisher": "Soil Science Society of America Proceedings 34: 252–254", "year": 1970 }
+  ]
+}
+-->
+<p>Sebagian besar lahan kering di Indonesia bersifat masam. Pada tanah masam, akar tanaman bukan hanya kekurangan hara, tetapi juga diracuni oleh aluminium yang larut. Pengapuran adalah cara paling langsung untuk memperbaikinya, asalkan takarannya dihitung dari hasil uji tanah dan bukan sekadar "secukupnya".</p>
+
+<dl class="fact-grid">
+  <div><dt>Tanah masam</dt><dd>pH (H<sub>2</sub>O) &lt; 5,5</dd></div>
+  <div><dt>Rumus kapur (target pH ±5,5)</dt><dd>1,5 × Al-dd</dd></div>
+  <div><dt>Setara per 1 cmol(+)/kg Al-dd</dt><dd>1,5 t CaCO<sub>3</sub>/ha (0–20 cm)</dd></div>
+  <div><dt>Waktu pemberian</dt><dd>±1–2 minggu sebelum tanam</dd></div>
+</dl>
+
+<h2 id="apa-itu-ph">Apa itu pH tanah</h2>
+<p>pH menyatakan kemasaman larutan tanah pada skala 0–14. Nilai 7 netral; makin kecil makin masam. Skalanya logaritmik: tanah pH 4,5 sepuluh kali lebih masam daripada tanah pH 5,5. Kriteria Balai Penelitian Tanah membagi pH (H<sub>2</sub>O) menjadi enam kelas:</p>
+<div data-panel="kriteria-tanah" data-parameter="ph_h2o"></div>
+
+<figure class="diagram">
+  <svg viewBox="0 0 640 230" role="img" aria-labelledby="ph-judul ph-ket">
+    <title id="ph-judul">Skala pH tanah dan pengaruhnya terhadap tanaman</title>
+    <desc id="ph-ket">Garis skala pH dari 3,5 sampai 9. Di bawah pH 5,5 aluminium larut dan meracuni akar serta fosfor terikat. Antara pH 5,5 dan 7,0 sebagian besar tanaman tumbuh baik, dengan ketersediaan hara umumnya terbaik sekitar pH 6,0–7,0. Di atas pH 7 besi, mangan, seng, dan fosfor makin sulit tersedia.</desc>
+    <g class="d-fill-gold"><rect x="40" y="70" width="233" height="44"/></g>
+    <g class="d-fill-primary"><rect x="273" y="70" width="174" height="44"/></g>
+    <g class="d-fill-info"><rect x="447" y="70" width="173" height="44"/></g>
+    <g class="d-stroke" fill="none" stroke-width="1.5"><rect x="40" y="70" width="580" height="44" rx="3"/></g>
+    <g class="d-muted" stroke="currentColor" stroke-width="1.2">
+      <path d="M40 114v8M98 114v8M156 114v8M214 114v8M273 114v8M331 114v8M389 114v8M447 114v8M505 114v8M563 114v8M620 114v8"/>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="40" y="138">3,5</text><text x="98" y="138">4,0</text><text x="156" y="138">4,5</text><text x="214" y="138">5,0</text><text x="273" y="138">5,5</text><text x="331" y="138">6,0</text><text x="389" y="138">6,5</text><text x="447" y="138">7,0</text><text x="505" y="138">7,5</text><text x="563" y="138">8,0</text><text x="620" y="138">8,5</text>
+    </g>
+    <g fill="currentColor" font-size="13" text-anchor="middle">
+      <text x="156" y="97" class="d-gold">Masam: Al larut, P terikat</text>
+      <text x="360" y="97" class="d-primary">Hara paling tersedia</text>
+      <text x="533" y="97" class="d-info">Fe, Mn, Zn, P sulit</text>
+    </g>
+    <g class="d-muted" fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="320" y="40">Sebagian besar tanaman tumbuh baik pada pH 5,5–7,0</text>
+      <text x="156" y="170">Perlu kapur</text>
+      <text x="389" y="170">Pertahankan</text>
+      <text x="563" y="170">Jangan dikapur</text>
+      <text x="320" y="205">Padi sawah lebih toleran karena penggenangan menaikkan pH tanah masam mendekati netral</text>
+    </g>
+  </svg>
+  <figcaption>Skala pH dan pengaruh umumnya. Kebutuhan tiap tanaman berbeda; lihat syarat tumbuh di halaman komoditas.</figcaption>
+</figure>
+
+<h2 id="penyebab">Mengapa tanah menjadi masam</h2>
+<ul>
+  <li><strong>Curah hujan tinggi.</strong> Lahan kering masam terbentuk di daerah bercurah hujan &gt; 2.000 mm/tahun. Air hujan mencuci kation basa (Ca, Mg, K, Na) sehingga kompleks jerapan diisi H<sup>+</sup> dan Al<sup>3+</sup>.</li>
+  <li><strong>Bahan induk masam dan pelapukan lanjut.</strong> Ultisol (Podsolik Merah Kuning) dan Oxisol didominasi pasir kuarsa dan liat kaolinit yang miskin hara.</li>
+  <li><strong>Pupuk amonium dan urea.</strong> Perubahan amonium menjadi nitrat melepaskan ion H<sup>+</sup>; pemakaian ZA dan urea bertahun-tahun tanpa kapur dan bahan organik menurunkan pH.</li>
+  <li><strong>Panen.</strong> Setiap panen mengangkut kation basa keluar dari lahan.</li>
+  <li><strong>Oksidasi pirit.</strong> Di rawa pasang surut, pirit (FeS<sub>2</sub>) yang tersingkap udara membentuk asam sulfat sampai pH &lt; 3,5; lihat <a href="/tanah/lahan-rawa-pasang-surut/">lahan rawa pasang surut</a>.</li>
+</ul>
+
+<h2 id="dampak">Dampak tanah masam bagi tanaman</h2>
+<table>
+  <thead><tr><th scope="col">Masalah</th><th scope="col">Penyebab</th><th scope="col">Gejala di lapangan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Keracunan aluminium</th><td>Al<sup>3+</sup> larut pada pH rendah; kejenuhan Al tinggi</td><td>Akar pendek, tebal, bercabang sedikit; tanaman kerdil dan mudah layu</td></tr>
+    <tr><th scope="row">Kekurangan fosfor</th><td>P diikat Al dan Fe menjadi tidak tersedia</td><td>Daun tua keunguan, pertumbuhan lambat walau sudah dipupuk SP-36</td></tr>
+    <tr><th scope="row">Kekurangan Ca dan Mg</th><td>Kation basa tercuci</td><td>Daun muda keriting (Ca), klorosis di antara tulang daun tua (Mg)</td></tr>
+    <tr><th scope="row">Keracunan mangan</th><td>Mn larut berlebihan pada pH sangat rendah</td><td>Bintik cokelat pada daun</td></tr>
+    <tr><th scope="row">Fiksasi N oleh bintil akar terganggu</th><td>Rhizobium peka kemasaman</td><td>Kacang-kacangan sedikit berbintil, daun pucat</td></tr>
+  </tbody>
+</table>
+<p>Kedelai termasuk tanaman yang peka kemasaman. Penelitian di Ultisol, Oxisol, dan Inceptisol Indonesia menunjukkan batas toleransi pH untuk hasil kedelai sekitar 4,7, dengan batas kejenuhan kemasaman (Al + H) 10% pada Ultisol dan 15% pada Oxisol dan Inceptisol.</p>
+
+<h2 id="mengukur">Cara mengukur pH dan kebutuhan kapur</h2>
+<ol>
+  <li><strong>Laboratorium:</strong> pH H<sub>2</sub>O dan pH KCl dengan pH meter, ditambah <strong>Al-dd dan H-dd</strong> (ekstrak KCl 1 N). Inilah dasar perhitungan kapur yang paling tepat. pH KCl biasanya lebih rendah daripada pH H<sub>2</sub>O karena KCl melepaskan H<sup>+</sup> dan Al<sup>3+</sup> yang terjerap.</li>
+  <li><strong>PUTK:</strong> perangkat uji tanah kering menetapkan pH dan perkiraan kebutuhan kapur langsung di lapangan; lihat <a href="/tanah/puts-dan-putk/">PUTS dan PUTK</a>.</li>
+  <li><strong>pH meter lapangan atau kertas pH:</strong> campur tanah dan air bebas ion, kocok, diamkan, lalu ukur. Kalibrasi pH meter dengan larutan penyangga pH 4 dan 7. Alat "tusuk" murah sering kurang akurat.</li>
+</ol>
+
+<h2 id="rumus-al-dd">Rumus kebutuhan kapur metode Al-dd</h2>
+<p>Metode ini diusulkan Kamprath (1970) untuk tanah mineral masam yang tercuci dan banyak dipakai di daerah tropika: kapur diberikan untuk menetralkan aluminium dapat ditukar, bukan untuk mencapai pH netral. Untuk menaikkan pH sampai sekitar 5,5, diperlukan kapur setara 1,5 kali Al-dd.</p>
+<div class="formula">Kebutuhan kapur (cmol(+)/kg)   = faktor × Al-dd (cmol(+)/kg)
+Berat tanah (t/ha)              = kedalaman (cm) × berat isi (g/cm³) × 100
+1 cmol(+) CaCO₃/kg              = 0,5 g CaCO₃/kg = 0,05% berat tanah
+
+Kapur (t CaCO₃/ha) = faktor × Al-dd × berat tanah × 0,0005
+Kapur sebenarnya   = kapur CaCO₃ × 100 ÷ nilai setara CaCO₃ bahan (%)
+
+Lapisan 20 cm, berat isi 1,0 → berat tanah 2.000 t/ha
+→ 1 cmol(+)/kg Al-dd × 1,5 = 1,5 t CaCO₃/ha</div>
+<table>
+  <caption>Faktor pengali Al-dd yang dipakai dalam anjuran dan penelitian</caption>
+  <thead><tr><th scope="col">Faktor</th><th scope="col">Dasar</th><th scope="col">Pemakaian</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">0,5</th><td>Penelitian kedelai di lahan masam Lampung: dolomit setara 0,5 × Al-dd menurunkan Al-dd dari 0,88–1,08 menjadi 0,00–0,02 cmol(+)/kg dan menaikkan pH 4,7 → 5,5 (Tulang Bawang) serta 5,3 → 5,7 (Lampung Tengah)</td><td>Takaran hemat pada tanah ber-Al-dd rendah (sekitar 1 cmol(+)/kg); pantau dengan uji ulang</td></tr>
+    <tr><th scope="row">1,5</th><td>Kamprath (1970)</td><td>Anjuran umum untuk menetralkan Al-dd sampai pH sekitar 5,5; faktor bawaan kalkulator Serum78</td></tr>
+  </tbody>
+</table>
+<p>Rumus yang sama dipakai <a href="/kalkulator/kebutuhan-kapur/">kalkulator kebutuhan kapur</a> Serum78 (faktor bawaan 1,5; kedalaman 20 cm; berat isi 1,0 g/cm³), sehingga hasil hitungan tangan dan kalkulator selalu sama.</p>
+
+<h3>Contoh hitungan</h3>
+<p>Hasil lab: Al-dd 2,0 cmol(+)/kg; kapur diberikan ke lapisan 0–20 cm berat isi 1,0 g/cm³; target pH ±5,5 (faktor 1,5).</p>
+<div class="formula">Kapur CaCO₃ = 1,5 × 2,0 × 2.000 × 0,0005 = 3,0 t/ha
+Dengan kaptan bernilai setara 85% CaCO₃: 3,0 × 100 ÷ 85 = 3,5 t/ha</div>
+<table>
+  <caption>Takaran kapur untuk Al-dd 2,0 cmol(+)/kg (faktor 1,5)</caption>
+  <thead><tr><th scope="col">Bahan</th><th scope="col" class="num">Per ha</th><th scope="col" class="num">Per 1.000 m²</th><th scope="col" class="num">Per m²</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Setara CaCO<sub>3</sub> murni</th><td class="num">3,0 t</td><td class="num">300 kg</td><td class="num">300 g</td></tr>
+    <tr><th scope="row">Kaptan (setara 85% CaCO<sub>3</sub>)</th><td class="num">3,5 t</td><td class="num">353 kg</td><td class="num">353 g</td></tr>
+    <tr><th scope="row">Dolomit (CaO 30%, MgO 18%; setara ±98%)</th><td class="num">3,1 t</td><td class="num">306 kg</td><td class="num">306 g</td></tr>
+  </tbody>
+</table>
+<p><strong>Per lubang tanam</strong> (tanaman tahunan): lubang 60 × 60 × 60 cm berisi 0,216 m³ tanah ≈ 216 kg (berat isi 1,0). Kapur CaCO<sub>3</sub> = 1,5 × 2,0 × 216 kg × 0,0005 = 0,32 kg, atau sekitar 0,4 kg kaptan per lubang, dicampur dengan tanah galian.</p>
+
+<div data-widget="kalkulator" data-kalkulator="kebutuhan-kapur">
+  <p class="noscript-note">Kalkulator interaktif memerlukan JavaScript. Buka <a href="/kalkulator/kebutuhan-kapur/">kalkulator kebutuhan kapur</a>.</p>
+</div>
+
+<h2 id="jenis-kapur">Dolomit, kaptan, atau kapur tohor?</h2>
+<p>Daya netralisasi kapur dinyatakan sebagai <strong>nilai setara CaCO<sub>3</sub></strong>. Nilai teoretis bahan murni dihitung dari massa molekulnya; produk di pasar lebih rendah karena tidak murni. Untuk produk berlabel CaO dan MgO, nilai setara ≈ 1,78 × %CaO + 2,48 × %MgO.</p>
+<table>
+  <caption>Perbandingan bahan kapur pertanian</caption>
+  <thead><tr><th scope="col">Bahan</th><th scope="col">Rumus</th><th scope="col" class="num">Setara CaCO<sub>3</sub> (murni)</th><th scope="col">Kelebihan</th><th scope="col">Catatan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/pupuk/kapur-pertanian/">Kaptan</a> (kalsit)</th><td>CaCO<sub>3</sub></td><td class="num">100%</td><td>Murah, aman, menambah Ca</td><td>SNI 482:2018: CaCO<sub>3</sub> total ≥ 85% atau CaO total ≥ 48%</td></tr>
+    <tr><th scope="row"><a href="/pupuk/dolomit/">Dolomit</a></th><td>CaMg(CO<sub>3</sub>)<sub>2</sub></td><td class="num">±109%</td><td>Menambah Ca dan Mg sekaligus</td><td>Umumnya CaO ≥ 29% dan MgO ≥ 18%; pilihan utama bila Mg-dd rendah</td></tr>
+    <tr><th scope="row">Kapur tohor</th><td>CaO</td><td class="num">±178%</td><td>Bereaksi sangat cepat</td><td>Panas dan kaustik; berbahaya bagi kulit dan mata; jarang dipakai petani</td></tr>
+    <tr><th scope="row">Kapur padam</th><td>Ca(OH)<sub>2</sub></td><td class="num">±135%</td><td>Cepat bereaksi</td><td>Kaustik; tangani dengan sarung tangan dan masker</td></tr>
+  </tbody>
+</table>
+<p>Kehalusan sama pentingnya dengan kadar: butir yang lebih halus bereaksi lebih cepat karena permukaannya lebih luas. Pilih produk bersertifikat SNI dan perhatikan keterangan ukuran butir (mesh) pada label.</p>
+
+<h2 id="cara-aplikasi">Cara memberikan kapur</h2>
+<ol class="steps">
+  <li><h3>Uji tanah dulu</h3><p>Tetapkan pH, Al-dd, Ca-dd, dan Mg-dd. Bila Mg-dd rendah, pakai dolomit. Bila pH sudah ≥ 5,5 dan Al-dd hampir nol, kapur tidak diperlukan.</p></li>
+  <li><h3>Hitung takaran</h3><p>Gunakan rumus Al-dd di atas atau kalkulator. Takaran besar pada tanah sangat masam sebaiknya diberikan bertahap, misalnya dibagi dua dengan selang sekitar tiga minggu.</p></li>
+  <li><h3>Sebar rata dan benamkan</h3><p>Sebar merata di permukaan saat tanah lembap, lalu campur dengan cangkul atau bajak sampai kedalaman 15–20 cm. Kapur bergerak lambat ke bawah bila hanya ditabur di permukaan.</p></li>
+  <li><h3>Beri jeda</h3><p>Berikan sekitar 1–2 minggu sebelum tanam dan 7–10 hari sebelum pupuk lain. Jangan mencampur kapur langsung dengan urea, ZA, atau pupuk kandang segar, karena nitrogen dapat hilang sebagai amonia.</p></li>
+  <li><h3>Pantau</h3><p>Uji ulang pH setiap tahun sebelum musim tanam (dan Al-dd bila memungkinkan) sebelum memutuskan mengapur lagi. Pupuk amonium, panen, dan hujan lambat laun menurunkan pH kembali.</p></li>
+</ol>
+
+<div class="callout warn">
+  <p class="callout-title">Jangan berlebihan</p>
+  <p>Pengapuran sampai pH di atas 7 justru membuat Fe, Mn, Zn, B, dan P sulit tersedia, sehingga muncul gejala kekurangan hara mikro. Targetnya menetralkan Al, bukan membuat tanah netral. Pada lahan gambut dan sulfat masam, takaran kapur mengikuti anjuran khusus; lihat <a href="/tanah/lahan-gambut/">lahan gambut</a>.</p>
+</div>
+
+<h2 id="tanah-alkalis">Bagaimana dengan tanah alkalis?</h2>
+<p>Tanah berkapur (Renzina, sebagian Grumusol dan Mediteran) dapat ber-pH di atas 7,5. Jangan dikapur. Pilih pupuk bereaksi masam seperti ZA, tambahkan bahan organik, dan gunakan uji P Olsen, bukan Bray-1. Gejala yang sering muncul adalah klorosis daun muda akibat kekurangan Fe atau Zn; lihat <a href="/hara/gejala-kekurangan-hara/">gejala kekurangan hara</a>.</p>
+
+<h2 id="kesalahan">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Mengapur tanpa uji tanah, atau hanya berdasarkan warna tanah.</li>
+  <li>Memakai kaptan pada tanah yang kekurangan Mg; seharusnya dolomit.</li>
+  <li>Menabur kapur di permukaan tanpa dibenamkan pada tanaman semusim.</li>
+  <li>Mencampur kapur dengan urea atau ZA di karung atau ember.</li>
+  <li>Menganggap kapur sebagai pupuk pengganti NPK; kapur memperbaiki kondisi tanah, bukan memenuhi seluruh kebutuhan hara.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Berapa kebutuhan dolomit per hektare?</summary>
+  <p>Tergantung Al-dd. Dengan rumus 1,5 × Al-dd untuk lapisan 20 cm (berat isi 1,0 g/cm³), setiap 1 cmol(+)/kg Al-dd membutuhkan sekitar 1,5 t CaCO<sub>3</sub>/ha. Al-dd 2 cmol(+)/kg berarti ±3 t/ha, atau 300 g per meter persegi. Tanpa data Al-dd, bagan kebutuhan kapur PUTK memberi 1–2 t/ha untuk kedelai dan 0,5–2 t/ha untuk jagung menurut hasil uji di lapangan, sedangkan sebagian anjuran umum menyebut sekitar 3 t/ha; hitungan dari Al-dd tetap lebih tepat.</p>
+</details>
+<details class="faq">
+  <summary>Lebih baik dolomit atau kaptan?</summary>
+  <p>Dolomit bila Mg-dd tanah rendah atau untuk tanaman yang banyak membutuhkan Mg (kelapa sawit, jagung, kedelai). Kaptan bila Mg sudah cukup dan yang dibutuhkan hanya Ca dan penetralan Al. Keduanya sama-sama efektif menaikkan pH.</p>
+</details>
+<details class="faq">
+  <summary>Apakah sawah perlu dikapur?</summary>
+  <p>Umumnya tidak, karena penggenangan menaikkan pH tanah masam mendekati netral. Pengapuran sawah hanya dianjurkan pada tanah yang sangat masam, misalnya sawah sulfat masam atau aluvial masam, berdasarkan uji tanah.</p>
+</details>
+<details class="faq">
+  <summary>Kapan hasil pengapuran terlihat?</summary>
+  <p>Kapur halus mulai bereaksi dalam beberapa minggu setelah dibenamkan pada tanah yang lembap, sehingga pengaruhnya pada tanaman sudah terlihat pada musim tanam pertama. Uji ulang tanah untuk mengetahui berapa lama efeknya bertahan di lahan Anda.</p>
+</details>

@@ -1,0 +1,65 @@
+{
+  "slug": "penggerek-pucuk-mahoni",
+  "nama": "Penggerek pucuk mahoni",
+  "nama_lain": ["ulat pucuk mahoni", "mahogany shoot borer", "cedar tip moth"],
+  "nama_ilmiah": "Hypsipyla robusta",
+  "penulis_takson": "(Moore, 1886)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Pyralidae",
+  "tanaman_inang": ["mahoni"],
+  "inang_lain": "Pohon famili Meliaceae lain, misalnya suren (_Toona_ spp.), _Khaya_, dan _Chukrasia_. Mahoni daun kecil (_Swietenia mahagoni_) lebih peka terhadap hama dan penyakit daripada mahoni daun lebar (_S. macrophylla_) (PROSEA).",
+  "bagian_diserang": ["pucuk", "tunas muda", "batang muda"],
+  "fase_rentan": "Pohon muda umur 3–6 tahun setinggi 2–8 m paling berat terserang; pohon yang sudah tua tidak lagi peka.",
+  "ringkas": "Ulat ngengat yang menggerek pucuk utama mahoni muda sehingga pucuk mati, batang bercabang atau bengkok, dan pertumbuhan terhambat; hama yang membatasi perluasan hutan tanaman mahoni.",
+  "gejala": [
+    "Pucuk utama layu, menghitam, lalu mati (mati pucuk), terutama saat pohon sedang bertunas.",
+    "Pada pucuk terdapat lubang gerek yang mengeluarkan kotoran ulat bercampur benang sutra dan getah.",
+    "Bila pucuk dibelah, tampak lorong gerekan berisi ulat.",
+    "Setelah pucuk mati, tumbuh beberapa tunas samping sehingga batang bercabang (menggarpu) atau bengkok dan nilai kayunya turun.",
+    "Serangan berulang setiap kali pohon bertunas membuat pohon muda tumbuh lambat dan kerdil."
+  ],
+  "tanda": "Ulat berada di dalam lorong pucuk dan tunas muda. Ngengat dewasa berwarna abu-abu kecokelatan dan aktif pada malam hari.",
+  "bioekologi": "Ngengat betina bertelur pada pucuk dan tunas muda; ulat menggerek masuk ke pucuk dan merusak kuncup ujung sehingga pertumbuhan terhambat dan batang bercabang. Siklus hidupnya 1–2 bulan sehingga terdapat beberapa generasi yang tumpang tindih dan serangan berulang setiap kali pohon bertunas. Di Jawa Barat, pohon umur 3–6 tahun setinggi 2–8 m paling berat terserang (Morgan & Suratmo, 1976); sekitar 90% pohon umur 3 tahun (tinggi 2,5 m) terserang, sedangkan pada pohon umur 14 tahun (13 m) hanya 5% (Suratmo, 1977 dalam Nair & Sumardi, 2000). Pada kerabatnya di Amerika tropis, _H. grandella_, anakan yang tumbuh di tempat terbuka lebih sering diserang daripada anakan yang ternaungi dari atas atau samping (Nair, 2001). Penggerek pucuk ini telah membatasi perluasan hutan tanaman mahoni di Indonesia dan di banyak negara lain.",
+  "faktor_pemicu": [
+    "Hutan tanaman mahoni monokultur yang terbuka tanpa naungan",
+    "Pertumbuhan pucuk dan cabang samping yang sangat subur di tempat terbuka",
+    "Pohon muda umur 3–6 tahun",
+    "Pohon mahoni dan Meliaceae lain yang terserang di sekitar kebun sebagai sumber ngengat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam mahoni bercampur dengan jenis cepat tumbuh lain daripada monokultur yang rentan hama (PROSEA).",
+      "Beri naungan ringan, misalnya menanam sengon beberapa tahun lebih dulu atau lamtoro (_Leucaena leucocephala_) di baris berselang, agar pertumbuhan pucuk dan cabang samping tidak terlalu subur (PROSEA).",
+      "Gunakan jarak tanam rapat untuk menekan pertumbuhan cabang samping yang terlalu kuat (PROSEA).",
+      "Tanam pohon penghalang: akasia (_Acacia mangium_) di sekeliling kebun mahoni mencegah serangan pada uji awal (Matsumoto dkk., 1997), dan mimba (_Azadirachta indica_) yang ditanam campur menurunkan serangan (Suharti dkk., 1995 dalam Nair & Sumardi, 2000); cara ini masih perlu diuji dalam skala besar.",
+      "Pilih mahoni daun lebar yang lebih tahan daripada mahoni daun kecil, dan gunakan bibit dari pohon induk yang tumbuh cepat dan baik."
+    ],
+    "hayati": [
+      "Lestarikan predator dan parasitoid ulat dengan tidak menyemprot insektisida berspektrum luas di hutan tanaman."
+    ],
+    "mekanis_fisik": [
+      "Periksa pucuk secara rutin, terutama saat pohon bertunas; potong pucuk yang terserang di bawah lorong gerekan dan musnahkan ulatnya.",
+      "Setelah pucuk mati, sisakan satu tunas pengganti yang paling tegak dan buang tunas lain agar batang tetap lurus."
+    ],
+    "kimia": {
+      "catatan": "Pengendalian dengan insektisida, parasitoid, maupun pengaturan naungan sejauh ini belum menghasilkan cara yang praktis (Nair & Sumardi, 2000), sehingga insektisida tidak dianjurkan untuk hutan tanaman. Untuk bibit bernilai tinggi di persemaian, pakai hanya insektisida yang terdaftar untuk sasaran ini dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama mahoni"],
+  "sebaran": "Seluruh daerah penanaman mahoni di Indonesia, terutama hutan tanaman di Jawa Barat; tersebar luas di Asia, Afrika, dan Australia.",
+  "terkait": ["penggerek-cabang-kopi"],
+  "halaman_terkait": ["/kehutanan/mahoni/", "/kehutanan/pemeliharaan-tegakan/", "/kehutanan/agroforestri/"],
+  "catatan": "Di Amerika tropis, perannya digantikan kerabatnya, _Hypsipyla grandella_. Di Australia utara, _H. robusta_ pernah ditemukan aktif menyerang tajuk pohon mahoni berumur 50 tahun, tetapi di sebagian besar negara serangan hanya pada pohon muda (Nair, 2001). Di persemaian, bibit mahoni juga dapat rebah karena kumbang ambrosia _Xylosandrus compactus_ yang bertelur di lorong batang bibit (Nair & Sumardi, 2000).",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pest Outbreaks in Tropical Forest Plantations: Is There a Greater Risk for Exotic Tree Species? (K.S.S. Nair)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2001, "url": "https://doi.org/10.17528/cifor/000984" },
+    { "judul": "Swietenia (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Swietenia_(PROSEA)" },
+    { "judul": "Host preferences of Hypsipyla robusta (Moore) (Lepidoptera: Pyralidae) in West Java", "penerbit": "F.D. Morgan & F.G. Suratmo — Australian Forestry 39(2): 103–112", "tahun": 1976 },
+    { "judul": "A promising method to protect mahogany plantations from attack by the shoot borer, Hypsipyla robusta Moore (Lepidoptera: Pyralidae)", "penerbit": "K. Matsumoto, K. Mulyadi & R.S.B. Irianto — JIRCAS Journal 5: 23–29", "tahun": 1997 }
+  ],
+  "diperbarui": "2026-11-19"
+}

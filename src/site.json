@@ -1,0 +1,11 @@
+{
+  "name": "Serum78",
+  "tagline": "Ensiklopedia & Aplikasi Pertanian Indonesia",
+  "description": "Panduan lengkap pertanian, perkebunan, dan kehutanan Indonesia: jenis tanah, unsur hara, pupuk, budidaya per meter persegi, kalkulator, data riset, dan aplikasi pendataan usaha tani.",
+  "url": "https://serum78.com",
+  "lang": "id",
+  "locale": "id_ID",
+  "themeColor": "#2f6b3f",
+  "appPath": "/aplikasi/",
+  "disclaimer": "Angka dosis, jarak tanam, dan hasil di situs ini adalah acuan umum dari pustaka resmi. Kondisi tiap lahan berbeda; gunakan hasil uji tanah dan rekomendasi penyuluh setempat sebelum mengambil keputusan."
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "bawang-merah",
+  "nama": "Bawang merah",
+  "nama_latin": "Allium cepa L. kelompok Aggregatum (sin. Allium ascalonicum auct.)",
+  "famili": "Amaryllidaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran umbi lapis",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/bawang-merah/",
+  "ringkas": "Sayuran umbi lapis yang ditanam dari umbi bibit (atau biji TSS) di bedengan berparit, terutama di dataran rendah, dipanen sekitar dua bulan setelah tanam, lalu dikeringanginkan sebelum dijual atau disimpan sebagai bibit.",
+  "umur_panen": { "min": 55, "max": 70, "satuan": "hari", "keterangan": "setelah tanam umbi (HST); varietas genjah 55–59, sedang 60–65, dan dalam lebih dari 66 HST" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 2000],
+    "suhu_c": [25, 32],
+    "curah_hujan_mm_th": [1000, 2000],
+    "ph": [6.0, 7.0],
+    "penyinaran": "Penuh, langsung, 12 jam atau lebih per hari; tidak tahan naungan",
+    "drainase": "Baik; tidak tahan genangan; di sawah perlu bedengan tinggi dan parit dalam",
+    "tanah_cocok": ["aluvial", "regosol", "latosol", "andosol"],
+    "catatan": "Panduan produksi benih umbi Balitsa (2021) menyebut lokasi tanam 0–2.000 m dpl, tanah gembur dan subur ber-pH 6–7 dengan drainase baik, curah hujan 1.000–2.000 mm/tahun, dan penyinaran langsung ≥ 12 jam per hari; suhu di atas adalah kisaran umum. Sentra terbesar (Brebes, Nganjuk, Bima) berada di dataran rendah, tetapi bawang merah juga ditanam di dataran tinggi seperti Solok dan Enrekang. Hujan dan kelembapan tinggi memicu penyakit daun."
+  },
+  "pola_tanam": [
+    { "id": "sawah-bedengan-150-20x15", "nama": "Lahan sawah: bedengan 150 cm + parit 50 cm, jarak 20 × 15 cm", "tipe": "baris-ganda", "jarak_cm": [20, 15], "lorong_cm": 80, "baris_per_unit": 7, "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "default": true, "keterangan": "Anjuran umum: tujuh baris melintang bedengan berjarak 20 cm, satu umbi bibit per lubang tiap 15 cm. Unit bedengan + parit 200 cm, sehingga populasi efektif ±233.300 rumpun/ha (parit sudah diperhitungkan)." },
+    { "id": "kering-bedengan-120-20x15", "nama": "Lahan kering: bedengan 120 cm + parit 40 cm, jarak 20 × 15 cm", "tipe": "baris-ganda", "jarak_cm": [20, 15], "lorong_cm": 60, "baris_per_unit": 6, "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Enam baris per bedengan; unit 160 cm, 250.000 rumpun/ha. Balitsa (2021) memakai bedengan 110–120 cm dengan parit 50 cm." },
+    { "id": "sawah-bedengan-150-20x20", "nama": "Musim hujan: bedengan 150 cm + parit 50 cm, jarak 20 × 20 cm", "tipe": "baris-ganda", "jarak_cm": [20, 20], "lorong_cm": 80, "baris_per_unit": 7, "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Lebih renggang agar tajuk tidak lembap; 175.000 rumpun/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "umbi bibit",
+    "satuan_benih": "umbi bibit",
+    "kebutuhan_kg_ha": [1000, 1500],
+    "sulam_persen": 5,
+    "persemaian": "Umbi bibit tidak disemai: dipilih yang sehat, padat, berukuran sedang, sudah melewati masa dormansi 2–3 bulan setelah panen, dan ujungnya dipotong ±1/4–1/3 bagian sebelum tanam (Balitsa memakai 1/3). Bila memakai biji TSS, ±5 kg biji untuk 1 ha disemai ±6 minggu, lalu bibit ditanam berjarak 10 × 10 cm.",
+    "keterangan": "Kebutuhan 1–1,5 t/ha berlaku untuk umbi bibit berukuran sedang (kira-kira 4–6 g per umbi); analisis usaha tani dalam webinar Ditjen Hortikultura 2021 memakai ±1,1 t umbi bibit per hektare. Umbi lebih besar membutuhkan bobot bibit lebih banyak."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan 2021 (Balai Penelitian Tanah), Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Lampiran 103–136 (bawang merah, tanah non-Andisol/dataran rendah) — rentang = status hara tinggi s.d. rendah; sesuaikan dengan uji tanah dan penyuluh",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [100, 260], "satuan": "kg/ha", "waktu": "Pupuk susulan: 1/2 pada ±15 HST, 1/2 pada ±30 HST" },
+      { "pupuk": "urea", "dosis": [130, 225], "satuan": "kg/ha", "waktu": "Pupuk susulan bersama ZA: 1/2 pada ±15 HST, 1/2 pada ±30 HST" },
+      { "pupuk": "sp-36", "dosis": [150, 300], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar, 2–3 hari sebelum tanam" },
+      { "pupuk": "kcl", "dosis": [75, 225], "satuan": "kg/ha", "waktu": "1/2 pada ±15 HST, 1/2 pada ±30 HST" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + ZA (Kementan 2021, non-Andisol; status tinggi s.d. rendah)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [350, 700], "satuan": "kg/ha" },
+        { "pupuk": "za", "dosis": [100, 260], "satuan": "kg/ha" }
+      ] },
+      { "nama": "Tanah Andisol/dataran tinggi (Kementan 2021, Lampiran 69–102)", "anorganik": [
+        { "pupuk": "za", "dosis": [185, 185], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [165, 165], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [185, 260], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [200, 240], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Matang; disebar dan diaduk saat pengolahan tanah atau 1–2 minggu sebelum tanam (Balitsa 2021: 10–15 t/ha)" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1.5, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 6 (dolomit atau kaptan, anjuran Balitsa); diaduk minimal 2 minggu sebelum tanam, takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "Pengolahan tanah (2–4 minggu sebelum tanam)", "rincian": "Pupuk kandang atau kompos matang disebar dan diaduk; dolomit bila pH tanah di bawah 6." },
+      { "waktu": "2–3 hari sebelum tanam", "rincian": "Seluruh SP-36 ditabur di bedengan lalu diaduk dengan tanah lapisan atas." },
+      { "waktu": "±15 HST", "rincian": "Susulan I: 1/2 urea + 1/2 ZA + 1/2 KCl, ditabur di antara barisan lalu disiram." },
+      { "waktu": "±30 HST", "rincian": "Susulan II: sisa urea, ZA, dan KCl. Setelah ±35 HST jangan menambah N karena umbi sulit kering dan tidak tahan simpan." }
+    ],
+    "keterangan": "Status P dan K diukur dengan uji tanah atau PUTK. Contoh status sedang di tanah non-Andisol (mis. Brebes): ZA 185 + urea 165 + SP-36 225 + KCl 150 kg/ha, atau NPK 15-10-12 525 + ZA 185 kg/ha. Sebagian N diberikan dalam bentuk ZA karena bawang membutuhkan belerang untuk aroma dan mutu umbi. Bawang merah termasuk komoditas hortikultura sasaran pupuk bersubsidi bersama cabai dan bawang putih (Permentan 15/2025 Pasal 3 ayat 3; pasal ini tidak diubah Permentan 3/2026)."
+  },
+  "air": {
+    "kebutuhan": "Siram atau leb setiap hari pada 1–2 minggu pertama (pagi atau sore), lalu sesuai kebutuhan agar tanah lembap. Siram juga setelah hujan untuk mencuci percikan tanah dari daun.",
+    "kritis": "Pembentukan dan pembesaran umbi (±30–50 HST); kurangi air 7–10 hari menjelang panen."
+  },
+  "hasil": { "potensi": [10, 20], "satuan": "t/ha", "bentuk": "umbi kering panen", "rata_nasional": { "nilai": 10.93, "satuan": "t/ha", "bentuk": "umbi", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Ulat bawang (Spodoptera exigua)", "Thrips (Thrips tabaci)", "Lalat pengorok daun (Liriomyza chinensis)", "Ulat grayak (Spodoptera litura)", "Ulat tanah (Agrotis ipsilon)"],
+    "penyakit": ["Bercak ungu atau trotol (Alternaria porri)", "Antraknosa atau otomatis (Colletotrichum)", "Layu fusarium atau moler", "Embun bulu (Peronospora destructor)", "Busuk umbi"]
+  },
+  "varietas": [
+    { "nama": "Bima Brebes", "keterangan": "Varietas lokal dataran rendah yang banyak diproduksi petani" },
+    { "nama": "Super Philip, Tajuk, Batu Ijo", "keterangan": "Jenis umbi lain yang banyak diproduksi petani (Ditjen Hortikultura 2021); pilih sesuai musim dan ketinggian" },
+    { "nama": "Varietas TSS (biji), mis. Tuk Tuk, Lokananta, Sanren F1", "keterangan": "Ditanam dari biji botani; semai lalu pindah tanam, umur panen ±65–70 HST" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura (per Kabupaten), Lampiran 69–136 (bawang merah, tanah Andisol dan non-Andisol)", "penerbit": "Balai Penelitian Tanah, Badan Litbang Pertanian, Kementerian Pertanian (Husnain, Widowati dkk.)", "tahun": 2021, "url": "https://kikp-pertanian.id/polbangtanmalang/uploaded_files/temporary/DigitalCollection/YTliMDRiMmE4NGM3NDY0ZjY1YWMxOGJmYjUxNjg5Yjg1MzYwNDYwNw==.pdf" },
+    { "judul": "Teknologi Produksi Benih Bawang Merah (bahan bimtek: lokasi, bedengan, pemupukan, penanaman, dormansi, panen)", "penerbit": "Balitsa (Joko Pinilih), bimtek Ditjen Hortikultura 30 Juli 2021", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/23/Teknologi_Produksi_Benih_Bwg_Mrh.pdf" },
+    { "judul": "Peningkatan Produksi dan Daya Saing Bawang Merah (sentra produksi ATAP 2020 dan jenis yang banyak diproduksi)", "penerbit": "Direktorat Sayuran dan Tanaman Obat, Ditjen Hortikultura", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/253/Draft_Webinar_Bawang_Merah_13_Sept_edit.pdf" },
+    { "judul": "Prospek Bawang Merah TSS (benih biji 5 kg/ha, persemaian 42 hari)", "penerbit": "Direktorat Sayuran dan Tanaman Obat, Ditjen Hortikultura", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/86/Paparan_Prospek_Bawang_Merah_TSS_-_Webinar_edit.pdf" },
+    { "judul": "Teknologi TSS di Indonesia (bahan webinar Ditjen Hortikultura; varietas TSS, jarak tanam 10 × 10 cm, kebutuhan umbi bibit 1,1 t/ha)", "penerbit": "PT East West Seed Indonesia", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/webi/uploads/webinarfile/2021/85/Kementan_Webinar_Series_Teknologi_TSS_di_Indonesia.pdf" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (produksi dan produktivitas bawang merah 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Sekilas Pandang Sehitam Manis, True Seed of Shallot (TSS)", "penerbit": "Pertanian Press, Kementerian Pertanian (Farmia, Mastur, dan Khoiriyah)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/180" },
+    { "judul": "Allium: Budidaya, Perbenihan, serta Pengelolaan Hama dan Penyakit", "penerbit": "Pertanian Press, Kementerian Pertanian (Krestini dkk.)", "tahun": 2026, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/301" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 3 Tahun 2026 tentang Perubahan atas Permentan 15/2025 (tidak mengubah Pasal 3)", "penerbit": "Kementerian Pertanian, via JDIH BPK", "tahun": 2026, "url": "https://peraturan.bpk.go.id/Details/350110/permentan-no-3-tahun-2026" }
+  ]
+}

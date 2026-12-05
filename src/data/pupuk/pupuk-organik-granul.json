@@ -1,0 +1,32 @@
+{
+  "slug": "pupuk-organik-granul",
+  "nama": "Pupuk organik granul",
+  "nama_lain": ["Pupuk organik padat granul", "Pupuk organik bersubsidi", "Petroganik"],
+  "jenis": "organik",
+  "ringkas": "Pupuk organik padat berbentuk butiran, dibuat dari kompos atau kotoran ternak yang dikeringkan lalu digranulasi; bentuk inilah yang disalurkan sebagai pupuk organik bersubsidi.",
+  "kandungan": { "C_organik": 15, "CN": [15, 25] },
+  "bentuk": "Granul (butiran ±2–5 mm)",
+  "warna": "Cokelat kehitaman",
+  "reaksi_tanah": "pH produk 4–9 (syarat mutu); menambah bahan organik dan daya sangga tanah",
+  "standar": "Kepmentan 261/KPTS/SR.310/M/4/2019 (persyaratan teknis minimal pupuk organik padat: C-organik ≥15%, C/N ≤25, kadar air 8–20%, pH 4–9, N + P₂O₅ + K₂O ≥2%); SNI 7763:2024 pupuk organik padat (sebelumnya SNI 7763:2018). Label Petroganik: C-organik 15%, C/N 15–25, kadar air 8–20%, pH 4–9",
+  "subsidi": {
+    "status": true,
+    "het_rp_kg": 640,
+    "dasar": "Kepmentan No. 1117/Kpts./SR.310/M/10/2025",
+    "berlaku_sejak": "2025-10-22",
+    "catatan": "Kemasan 40 kg (Rp25.600 per sak) bertuliskan Pupuk Bersubsidi Pemerintah; hanya untuk petani terdaftar e-RDKK dengan lahan paling luas 2 ha per musim tanam"
+  },
+  "kegunaan": "Menambah bahan organik tanah, memperbaiki struktur dan daya simpan air, meningkatkan efisiensi pupuk anorganik. Kandungan haranya rendah sehingga tetap perlu dilengkapi pupuk N, P, K.",
+  "cara_aplikasi": "Disebar merata sebagai pupuk dasar saat pengolahan tanah terakhir atau sebelum tanam, lalu dibenamkan. Contoh anjuran berimbang padi sawah: 500 kg/ha (50 g/m²) bersama 300 kg NPK dan 200 kg urea per hektare.",
+  "perhatian": "Simpan di tempat kering dan teduh. Butiran yang hancur menjadi debu dan berbau busuk menandakan produk lembap atau belum matang. Kadar C-organik di bawah 15% tidak memenuhi syarat mutu.",
+  "halaman": "/pupuk/pupuk-bersubsidi/",
+  "sumber": [
+    { "judul": "Keputusan Menteri Pertanian Nomor 261/KPTS/SR.310/M/4/2019 tentang Persyaratan Teknis Minimal Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah", "penerbit": "Kementerian Pertanian", "tahun": 2019 },
+    { "judul": "Composting for a More Sustainable Palm Oil Waste Management: A Systematic Literature Review (Supriatna dkk.), Tabel 4: PTM Kepmentan 261/2019 — C-organik minimal 15%, C/N ≤25, kadar air 8–20%, pH 4–9, N + P₂O₅ + K₂O minimal 2%", "penerbit": "The Scientific World Journal", "tahun": 2022, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671718/table/tab4" },
+    { "judul": "Brosur Petroganik bersubsidi (granul cokelat kehitaman; C-organik 15%, C/N 15–25, kadar air 8–20%, pH 4–9)", "penerbit": "PT Pupuk Indonesia (Persero)", "url": "https://distribution-branding.pupuk-indonesia.com/public/file_upload/brosur/67a476acaef7bBrosur%20Petroganik%20Sub%20rev.pdf" },
+    { "judul": "Harga Eceran Tertinggi (HET) Pupuk Subsidi Turun (Kepmentan No. 1117/Kpts./SR.310/M/10/2025)", "penerbit": "BRMP Kepulauan Bangka Belitung, Kementerian Pertanian", "tahun": 2025, "url": "https://babel.brmp.pertanian.go.id/berita/harga-eceran-tertinggi-het-pupuk-subsidi-turun" },
+    { "judul": "Harga Pupuk Subsidi Turun 20%, Ini Daftarnya (pupuk organik Rp640/kg, Rp25.600 per sak 40 kg)", "penerbit": "detikFinance", "tahun": 2025, "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8173611/harga-pupuk-subsidi-turun-20-ini-daftarnya" },
+    { "judul": "Pupuk Bokashi Limbah Kulit Kopi untuk Meningkatkan Produksi Rumput Odot (menyebut persyaratan mutu SNI 7763:2024)", "penerbit": "Politeknik Pembangunan Pertanian Bogor", "url": "https://polbangtan-bogor.ac.id/storage/attachments/mzPuWr9lmSRK5fZACuX2p4zaKXe9M2FOKSQL93Lq.pdf" },
+    { "judul": "Petrokimia Gresik Anjurkan Pemupukan Berimbang (5:3:2)", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/news/petrokimia-gresik-anjurkan-pemupukan-berimbang?hl=en" }
+  ]
+}

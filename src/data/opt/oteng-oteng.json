@@ -1,0 +1,63 @@
+{
+  "slug": "oteng-oteng",
+  "nama": "Kumbang oteng-oteng",
+  "nama_lain": ["oteng-oteng", "kumbang daun labu", "pumpkin beetle", "cucurbit beetle"],
+  "nama_ilmiah": "Aulacophora spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Chrysomelidae",
+  "tanaman_inang": ["mentimun", "melon", "semangka"],
+  "inang_lain": "Labu-labuan lain seperti labu, blewah, pare, gambas, dan labu siam.",
+  "bagian_diserang": ["daun", "bunga", "buah muda", "akar"],
+  "fase_rentan": "Bibit dan tanaman muda (daun lembaga dan daun pertama), lalu saat berbunga dan awal pembentukan buah.",
+  "ringkas": "Kumbang jingga yang melubangi daun labu-labuan dengan pola bulat khas serta memakan bunga dan buah muda; bibit muda bisa habis. Larvanya hidup di tanah memakan akar.",
+  "gejala": [
+    "Lubang bulat atau setengah lingkaran pada daun; kumbang lebih dulu menggigit alur melingkar, lalu memakan jaringan daun di dalamnya.",
+    "Daun lembaga dan daun muda bibit habis dimakan sehingga tanaman muda mati atau harus disulam.",
+    "Bunga dan buah muda tergores atau berlubang; buah yang menyentuh tanah dapat dilukai larva dan mudah busuk.",
+    "Larva di dalam tanah merusak akar dan pangkal batang sehingga tanaman layu."
+  ],
+  "tanda": "Kumbang lonjong berukuran kurang dari 1 cm, berwarna jingga atau kuning kemerahan mengilap; pada beberapa jenis sayapnya hitam. Kumbang lamban pada pagi hari yang sejuk dan aktif terbang ketika hari panas.",
+  "bioekologi": "Telur diletakkan di tanah lembap dekat pangkal tanaman. Larva berwarna krem hidup di tanah dan memakan akar, pangkal batang, serta buah yang menyentuh tanah, lalu berkepompong di tanah. Kumbang dewasa memakan daun, bunga, dan buah muda. Jenis yang paling sering dijumpai adalah _Aulacophora indica_, yang dalam pustaka lama Indonesia disebut _A. similis_ atau _A. femoralis_. Pada melon, makin tinggi populasi kumbang dewasa makin tinggi pula intensitas serangannya.",
+  "faktor_pemicu": [
+    "Labu-labuan ditanam terus-menerus di sekitar lahan",
+    "Sisa tanaman labu-labuan dan gulma tidak dibersihkan",
+    "Tanah terbuka tanpa mulsa di sekitar pangkal tanaman",
+    "Tanam tidak serempak"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Lindungi bibit dengan sungkup kasa sampai tanaman cukup kuat; buka sungkup saat tanaman berbunga agar penyerbukan oleh serangga tidak terganggu.",
+      "Gunakan mulsa plastik atau jerami agar kumbang tidak mudah bertelur di tanah sekitar pangkal tanaman dan buah tidak menyentuh tanah.",
+      "Rotasi dengan tanaman bukan labu-labuan dan bersihkan sisa tanaman setelah panen.",
+      "Tanam serempak dalam satu hamparan."
+    ],
+    "hayati": [
+      "Dalam uji pada melon di Sembalun, Lombok Timur, serbuk mimba dan jamur _Beauveria bassiana_ paling konsisten menekan populasi kumbang dan intensitas serangan.",
+      "Perlakuan rizobakteri pemacu pertumbuhan (PGPR) pada mentimun mengurangi kerusakan akibat makan kumbang."
+    ],
+    "mekanis_fisik": [
+      "Pungut kumbang pada pagi hari ketika kumbang masih lamban, lalu musnahkan.",
+      "Sulam bibit yang rusak berat dan musnahkan daun yang dipenuhi kumbang."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila populasi kumbang tinggi pada fase bibit dan cara lain tidak cukup. Pilih yang terdaftar untuk labu-labuan, semprot sore hari saat lebah penyerbuk tidak aktif, ikuti dosis label, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Beauveria bassiana_", "Laba-laba"],
+  "status": ["OPT penting mentimun, melon, dan semangka"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["lalat-buah-melon", "kutu-daun-kapas", "thrips-melon", "embun-tepung-labu"],
+  "halaman_terkait": ["/hortikultura/mentimun/", "/hortikultura/melon/", "/hortikultura/semangka/"],
+  "catatan": "Genotipe hasil persilangan blewah dengan melon menunjukkan perbedaan ketahanan terhadap kumbang ini, sehingga varietas yang lebih tahan berpeluang dikembangkan.",
+  "sumber": [
+    { "judul": "Pengujian Lima Bioinsektisida terhadap Hama Oteng-oteng (Aulacophora sp.) pada Budidaya Melon Berkelanjutan", "penerbit": "U. Hasanah, M. Sarjan & W. Astiko — Jurnal Ilmiah Mahasiswa Agrokomplek 5(3)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6668605" },
+    { "judul": "Eating Behavior of Imago Aulacophora similis Oliver on Cucumber (Cucumis sativus L.) with Treatment Plant Growth Promoting Rhizobacteria (PGPR)", "penerbit": "D. Wulandari, L.Q. Aini & H. Tarno — Research Journal of Life Science 7(3)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2206185" },
+    { "judul": "Evaluasi Ketahanan Beberapa Genotipe Hasil Persilangan Blewah (Cucumis melo var. cantalupensis) dengan Melon (Cucumis melo) terhadap Hama Kumbang Daun (Aulacophora sp.)", "penerbit": "R. Sholihatin — CROP AGRO 13(2)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2783150" },
+    { "judul": "The Pests of Crops in Indonesia", "penerbit": "L.G.E. Kalshoven, direvisi dan diterjemahkan P.A. van der Laan — PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 },
+    { "judul": "Aulacophora indica (AUACSI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/AUACSI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

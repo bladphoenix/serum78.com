@@ -1,0 +1,69 @@
+{
+  "slug": "penggerek-batang-tebu",
+  "nama": "Penggerek batang tebu bergaris",
+  "nama_lain": ["penggerek batang bergaris", "spotted stalk borer"],
+  "nama_ilmiah": "Chilo sacchariphagus",
+  "penulis_takson": "(Bojer, 1856)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["tebu"],
+  "inang_lain": "Terutama tebu dan kerabat liarnya.",
+  "bagian_diserang": ["batang (ruas)", "pelepah daun", "daun muda", "pucuk"],
+  "fase_rentan": "Sejak tebu muda sampai menjelang tebang; ruas batang yang sedang tumbuh paling banyak digerek.",
+  "ringkas": "Ulat penggerek yang mula-mula memakan daun muda lalu menggerek ruas batang tebu dan membuat lorong di dalamnya, sehingga bobot tebu dan rendemen turun serta batang mudah patah.",
+  "gejala": [
+    "Daun muda berlubang atau berbercak transparan seperti jendela bekas gerekan ulat muda.",
+    "Lubang gerek pada ruas batang dengan kotoran ulat; bila batang dibelah tampak lorong gerekan dengan jaringan yang berubah merah kecokelatan.",
+    "Pada serangan berat, ruas yang digerek berderet dari pangkal batang sampai dekat titik tumbuh; di kebun yang diamati, ruas ke-14 sampai ke-20 paling banyak terserang.",
+    "Pada tebu muda, gerekan yang mencapai titik tumbuh menyebabkan pucuk mati.",
+    "Batang terserang lebih ringan, mudah patah, dan rendemennya rendah."
+  ],
+  "tanda": "Ulat berwarna putih kekuningan dengan garis-garis memanjang berwarna keunguan dan bintik-bintik gelap di punggung; ngengatnya berwarna cokelat jerami dan aktif pada malam hari.",
+  "bioekologi": "Ngengat betina meletakkan telur berkelompok yang tersusun seperti sisik pada daun. Ulat yang menetas mula-mula memakan daun muda dan pelepah, kemudian menggerek masuk ke ruas batang dan membuat lorong di dalamnya, lalu berkepompong di dalam lorong; ngengat keluar melalui lubang yang telah disiapkan ulat. Generasi saling tumpang-tindih sepanjang musim tanam. Pengamatan di perkebunan menunjukkan curah hujan sangat berpengaruh: makin tinggi curah hujan, makin banyak ruas yang terserang, sehingga prakiraan hujan tahunan dapat dipakai untuk mengantisipasi serangan. Ulat penggerek juga dapat terbawa dalam bibit dari kebun yang terserang.",
+  "faktor_pemicu": [
+    "Bibit dari kebun yang terserang",
+    "Curah hujan tinggi",
+    "Daun kering yang tidak diklentek sehingga menjadi tempat berlindung",
+    "Pemupukan nitrogen berlebihan",
+    "Penyemprotan insektisida berspektrum luas yang membunuh parasitoid"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat dari kebun bibit yang bebas penggerek, dan buang bibit yang berlubang gerek.",
+      "Tanam varietas yang lebih tahan bila tersedia dan pupuk nitrogen sesuai anjuran.",
+      "Lakukan klentek secara teratur untuk membuang daun kering dan mengurangi tempat berlindung hama.",
+      "Setelah tebang, bersihkan sisa batang dan tunggul yang terserang."
+    ],
+    "hayati": [
+      "Lepaskan parasitoid telur _Trichogramma_ spp. secara berkala; parasitoid ini diperbanyak pada telur ngengat beras (_Corcyra cephalonica_).",
+      "Manfaatkan parasitoid larva _Cotesia flavipes_ (Braconidae), _Xanthocampoplex_ sp. (Ichneumonidae), dan lalat _Sturmiopsis inferens_ (Tachinidae) yang dibiakkan dan diteliti di Sumatra Utara; parasitisasi _C. flavipes_ di laboratorium 27–41%.",
+      "Jamur _Beauveria bassiana_ dan _Metarhizium anisopliae_ sedang diuji terhadap ulat penggerek ini di laboratorium."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan batang serta pucuk yang terserang pada tebu muda.",
+      "Pasang perangkap feromon atau perangkap cahaya untuk memantau ngengat penggerek."
+    ],
+    "kimia": {
+      "catatan": "Insektisida dipakai hanya bila serangan tinggi dan cara lain tidak cukup, dengan insektisida terdaftar untuk penggerek tebu sesuai label. Dalam uji di perkebunan, petak yang diberi klorantraniliprol memiliki batang terserang lebih sedikit dibanding kontrol walaupun pola serangannya sama. Dalam uji P3GI, herbisida yang dipakai di kebun tebu menurunkan penetasan dan menaikkan kematian parasitoid _Trichogramma_, sedangkan klorantraniliprol menambah jumlah parasitoid cacat; atur waktu aplikasi pestisida agar tidak bersamaan dengan pelepasan parasitoid.",
+      "bahan_aktif": ["klorantraniliprol"]
+    }
+  },
+  "musuh_alami": ["_Trichogramma_ spp. (parasitoid telur)", "_Cotesia flavipes_ (parasitoid larva, Braconidae)", "_Xanthocampoplex_ sp. (parasitoid larva, Ichneumonidae)", "_Sturmiopsis inferens_ (lalat parasitoid, Tachinidae)", "Jamur _Beauveria bassiana_ dan _Metarhizium anisopliae_"],
+  "status": ["OPT utama tebu"],
+  "sebaran": "Sentra tebu di Jawa, Sumatra, dan pulau lain.",
+  "terkait": ["penggerek-pucuk-tebu", "kutu-bulu-putih", "penggerek-batang-jagung", "luka-api"],
+  "halaman_terkait": ["/perkebunan/tebu/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "catatan": "Di pertanaman tebu Indonesia dikenal beberapa penggerek batang lain, misalnya _Chilo auricilius_, yang pengendaliannya serupa; penggerek pucuk (_Scirpophaga excerptalis_) dibahas tersendiri.",
+  "sumber": [
+    { "judul": "Pola serangan penggerek batang Chilo sacchariphagus Bojer. (Lepidoptera: Pyrallidae) pada ruas tebu", "penerbit": "E.M. Achadian, Y. Mahalli & D. Siahaan — Indonesian Sugar Research Journal 2(2), P3GI", "tahun": 2022, "url": "https://doi.org/10.54256/isrj.v2i2.81" },
+    { "judul": "Pengaruh Aplikasi Pestisida pada Tanaman Tebu terhadap Parasitoid Trichogramma japonicum (Hymenoptera: Trichogrammatidae)", "penerbit": "M. Aliyah, S. Yuliana, E. Susanti & E.M. Achadian — Indonesian Sugar Research Journal 2(2), P3GI", "tahun": 2022, "url": "https://ejurnal.p3gi.co.id/index.php/p3gi/article/view/77" },
+    { "judul": "Parasititasi Cotesia flavipes Cam. (Hymenoptera: Braconidae) terhadap Larva Chilo auricilius Dudg. (Lepidoptera: Crambidae) dan Chilo sacchariphagus Boj. (Lepidoptera: Crambidae) di Laboratorium", "penerbit": "S. Budianto, M.C. Tobing & Hasanuddin — Jurnal Agroekoteknologi 2(3), Universitas Sumatera Utara", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429284" },
+    { "judul": "Pengaruh Umur Parasitoid Xanthocampoplex sp. (Hymenoptera: Ichneumonidae) terhadap Jumlah Larva Chilo sacchariphagus Bojer (Lepidoptera: Crambidae) di Laboratorium", "penerbit": "S.M.D. Panggabean, M.C. Tobing & L. Lubis — Jurnal Agroekoteknologi 3(1)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429484" },
+    { "judul": "Pengaruh Lama Inokulasi dan Ukuran Larva Chilo sacchariphagus Boj. (Lepidoptera: Crambidae) untuk Perbanyakan Sturmiopsis inferens Towns. (Diptera: Tachinidae) di Laboratorium", "penerbit": "C. Maharani, M.C. Tobing & S. Oemry — Jurnal Agroekoteknologi 4(1)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429818" },
+    { "judul": "Efektivitas Jumlah Telur Corcyra cephalonica Terparasitasi Trichogramma sp. terhadap Persentase Telur yang Terparasit dan Jumlah Larva Penggerek Batang Tebu Bergaris (Chilo sacchariphagus)", "penerbit": "Y. Setiati, N.H. Mutmainah & M. Subandi — Jurnal Agro 3(1)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/456918" },
+    { "judul": "Uji Efektifitas Jamur Entomopatogen Beauveria bassiana (Bals.) dan Metarrhizium anisopliae (Metch) terhadap Chilo sacchariphagus Boj. (Lepidoptera: Pyralidae) di Laboratorium", "penerbit": "N.B. Sianturi, Y. Pangestiningsih & L. Lubis — Jurnal Agroekoteknologi 2(4)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1429442" }
+  ],
+  "diperbarui": "2026-11-19"
+}

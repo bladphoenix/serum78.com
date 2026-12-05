@@ -1,0 +1,63 @@
+{
+  "slug": "lalat-bibit",
+  "nama": "Lalat bibit",
+  "nama_lain": ["lalat pucuk", "shoot fly"],
+  "nama_ilmiah": "Atherigona spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Muscidae",
+  "tanaman_inang": ["padi-gogo", "jagung", "sorgum"],
+  "inang_lain": "Rumput-rumputan liar dan serealia lain; tiap jenis _Atherigona_ cenderung memilih inang tertentu.",
+  "bagian_diserang": ["pucuk (titik tumbuh)", "batang muda"],
+  "fase_rentan": "Bibit muda pada minggu-minggu pertama setelah tumbuh; pada jagung terutama sejak perkecambahan.",
+  "ringkas": "Lalat kecil yang larvanya menggerek titik tumbuh bibit jagung, sorgum, dan padi gogo; daun pucuk layu, mengering, dan mudah dicabut, sehingga bibit mati atau tumbuh tak produktif.",
+  "gejala": [
+    "Daun pucuk (daun termuda yang masih menggulung) menguning, layu, lalu mengering; bila ditarik mudah tercabut dan pangkalnya busuk berbau (gejala sundep atau dead heart).",
+    "Bibit mati sehingga populasi tanaman berkurang dan perlu disulam.",
+    "Tanaman yang bertahan tumbuh kerdil atau membentuk anakan samping yang kurang produktif.",
+    "Telur putih kecil memanjang menempel di permukaan bawah daun bibit."
+  ],
+  "tanda": "Lalat kecil berwarna abu-abu, mirip lalat rumah tetapi jauh lebih kecil, hinggap di bibit terutama pagi hari. Larva (belatung) putih kekuningan tanpa kaki berada di dalam pucuk yang mati; kepompong cokelat ditemukan di dalam batang atau di tanah dekat pangkal tanaman.",
+  "bioekologi": "Lalat betina meletakkan telur satu per satu pada daun bibit. Larva yang menetas merayap ke bawah, masuk ke gulungan daun pucuk, lalu memotong titik tumbuh sehingga daun pucuk mati. Larva berkepompong di dalam batang atau di tanah, dan daur hidupnya singkat sehingga terjadi banyak generasi dalam setahun. Di Indonesia dikenal beberapa jenis, antara lain _Atherigona exigua_ yang menjadi OPT utama jagung (Salaki dan Watung, 2022) dan _A. oryzae_ pada padi gogo; pada sorgum, jenis utama di Asia adalah lalat pucuk sorgum _A. soccata_. Serangan lebih berat pada musim hujan dan pada pertanaman yang ditanam terlambat dari sekitarnya.",
+  "faktor_pemicu": [
+    "Tanam terlambat atau tidak serempak dengan pertanaman sekitar",
+    "Kelembapan tinggi pada musim hujan",
+    "Banyak rumput inang di sekitar lahan",
+    "Serealia ditanam beruntun sepanjang tahun"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dan jangan terlambat dari pertanaman sekitar.",
+      "Pada daerah endemis, gunakan perlakuan benih dengan insektisida terdaftar sesuai label.",
+      "Tambah sedikit jumlah benih per lubang lalu jarangkan, sehingga bibit yang terserang dapat dibuang tanpa mengurangi populasi tanaman.",
+      "Bersihkan rumput inang di sekitar lahan dan gilir dengan tanaman bukan serealia.",
+      "Pada sorgum, pilih varietas yang lebih toleran bila tersedia."
+    ],
+    "hayati": [
+      "Bakteri _Bacillus thuringiensis_ isolat lokal mematikan larva _A. exigua_ dalam uji laboratorium dan berpotensi dikembangkan sebagai bioinsektisida (Salaki dan Watung, 2022).",
+      "Lestarikan musuh alami seperti parasitoid, laba-laba, dan semut predator dengan menghindari penyemprotan insektisida spektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan bibit yang bergejala sundep beserta larvanya.",
+      "Pada sorgum, gunakan perangkap berumpan tepung ikan untuk memantau kedatangan lalat."
+    ],
+    "kimia": {
+      "catatan": "Cara kimia yang paling efektif adalah perlakuan benih sebelum tanam di daerah endemis, karena larva yang sudah masuk ke pucuk sulit dijangkau semprotan. Gunakan insektisida terdaftar untuk lalat bibit pada tanaman yang bersangkutan dan ikuti dosis label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Bacillus thuringiensis_ (bakteri patogen serangga)", "Laba-laba dan semut predator"],
+  "status": ["OPT penting jagung, sorgum, dan padi gogo"],
+  "sebaran": "Lahan kering di seluruh Indonesia; _A. exigua_ dilaporkan sebagai OPT utama jagung di Sulawesi Utara.",
+  "terkait": ["lalat-kacang", "penggerek-batang-jagung", "ulat-grayak-jagung"],
+  "halaman_terkait": ["/pangan/jagung/", "/pangan/sorgum/", "/pangan/padi-gogo/"],
+  "catatan": "Jenis _Atherigona_ sulit dibedakan tanpa mikroskop. Lalat buah cabai _Atherigona orientalis_ adalah kerabatnya yang menyerang buah, bukan bibit.",
+  "sumber": [
+    { "judul": "Biopesticide application of Bacillus thuringiensis local isolate to control Atherigona exigua pest on corn plants (C.L. Salaki, J. Watung)", "penerbit": "Jurnal Agroekoteknologi Terapan 3(2), Universitas Sam Ratulangi", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3126289" },
+    { "judul": "Pengelolaan hama prapanen jagung (M.S. Pabbage, A.M. Adnan, N. Nonci), dalam Jagung: Teknik Produksi dan Pengembangan", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Bogor", "tahun": 2007 },
+    { "judul": "The Pests of Crops in Indonesia (L.G.E. Kalshoven, direvisi P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

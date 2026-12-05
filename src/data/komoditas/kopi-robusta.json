@@ -1,0 +1,77 @@
+{
+  "slug": "kopi-robusta",
+  "nama": "Kopi robusta",
+  "nama_latin": "Coffea canephora Pierre ex A.Froehner",
+  "famili": "Rubiaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Penyegar",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/kopi-robusta/",
+  "ringkas": "Kopi dataran rendah sampai menengah yang produktif dan relatif tahan karat daun; menyerbuk silang sehingga ditanam dari beberapa klon unggul sekaligus.",
+  "umur_panen": { "min": 2.5, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam bibit klonal sampai panen pertama; buah masak sekitar 9–11 bulan setelah bunga mekar" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [100, 600],
+    "suhu_c": [24, 30],
+    "curah_hujan_mm_th": [1250, 2500],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Perlu naungan sebagian dari pohon penaung",
+    "drainase": "Baik; tanah gembur, solum dalam, tidak tergenang",
+    "tanah_cocok": ["latosol", "podsolik-merah-kuning", "andosol", "regosol"],
+    "catatan": "Butuh sekitar 3–4 bulan kering untuk pembungaan yang baik. Masih dapat tumbuh sampai ±800 m dpl, tetapi produksi terbaik di dataran rendah–menengah. Di atas 1.000 m dpl lebih cocok arabika."
+  },
+  "pola_tanam": [
+    { "id": "2-5x2-5", "nama": "Persegi 2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak anjuran umum" },
+    { "id": "2-75x2-75", "nama": "Persegi 2,75 × 2,75 m", "tipe": "persegi", "jarak_m": [2.75, 2.75], "satuan_tanam": "pohon", "keterangan": "Klon bertajuk besar atau sistem batang ganda" },
+    { "id": "3x3", "nama": "Persegi 3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "satuan_tanam": "pohon", "keterangan": "Tanah subur atau tumpang sari dengan tanaman lain" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit klonal",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Bibit setek berakar atau bibit sambungan (batang bawah semaian disambung entres klon unggul) di polybag; bibit siap tanam umur sekitar 6–9 bulan.",
+    "keterangan": "Robusta menyerbuk silang dan tidak dapat membuahi dirinya sendiri. Tanam minimal 3–4 klon unggul yang serempak berbunga, berselang-seling per baris, agar pembuahan berhasil."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Anjuran umum Puslitkoka untuk kopi umur 5–10 tahun, dibagi 2 kali setahun; sesuaikan dengan analisis tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [300, 300], "satuan": "g/pohon/tahun", "waktu": "2 kali: awal dan akhir musim hujan" },
+      { "pupuk": "sp-36", "dosis": [160, 160], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" },
+      { "pupuk": "kcl", "dosis": [200, 200], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" },
+      { "pupuk": "kieserit", "dosis": [100, 100], "satuan": "g/pohon/tahun", "waktu": "2 kali bersama urea" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "kg/lubang", "waktu": "Dicampur tanah galian sebelum tanam; tambah kompos kulit kopi tiap tahun" }
+    ],
+    "jadwal": [
+      { "waktu": "Sebelum tanam", "rincian": "Pupuk kandang atau kompos di lubang tanam yang dibuat beberapa bulan sebelumnya." },
+      { "waktu": "Awal musim hujan", "rincian": "Separuh dosis tahunan ditabur dalam alur melingkar di bawah tepi tajuk lalu ditutup tanah." },
+      { "waktu": "Akhir musim hujan", "rincian": "Separuh sisanya; pada tanah masam tambahkan dolomit sesuai hasil uji tanah." }
+    ],
+    "keterangan": "Dosis untuk tanaman umur 5–10 tahun; tanaman muda memakai dosis lebih kecil (tabel per umur ada di halaman kopi arabika)."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.250–2.500 mm/tahun dengan 3–4 bulan kering untuk memicu pembungaan.",
+    "kritis": "Bunga mekar dan pembentukan buah muda; kemarau panjang setelah berbunga menggugurkan buah."
+  },
+  "hasil": {
+    "potensi": [1.5, 2.5],
+    "satuan": "t kopi biji/ha/tahun",
+    "bentuk": "kopi biji (green bean) dari klon unggul",
+    "keterangan": "Kebun rakyat dengan bibit asal biji dan tanpa pemupukan sering di bawah 1 t/ha/tahun."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek buah kopi (Hypothenemus hampei)", "Penggerek cabang (Xylosandrus spp.)", "Kutu hijau dan kutu putih", "Nematoda parasit akar"],
+    "penyakit": ["Jamur upas (Corticium salmonicolor)", "Karat daun (umumnya ringan pada robusta)", "Busuk akar", "Bercak daun"]
+  },
+  "varietas": [
+    { "nama": "Klon BP (BP 42, BP 234, BP 358, BP 409, BP 436, BP 534, BP 936, BP 939)", "keterangan": "Klon anjuran Puslitkoka; ditanam campuran beberapa klon yang serempak berbunga" },
+    { "nama": "SA 237", "keterangan": "Klon anjuran yang sering dipakai dalam komposisi poliklonal" },
+    { "nama": "BP 308", "keterangan": "Klon tahan nematoda; dipakai terutama sebagai batang bawah" }
+  ],
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 49/Permentan/OT.140/4/2014 tentang Pedoman Teknis Budidaya Kopi yang Baik (Good Agriculture Practices/GAP on Coffee), berstatus berlaku", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2014, "url": "https://peraturan.bpk.go.id/Details/198391/permentan-no-49permentanot14042014-tahun-2014" },
+    { "judul": "Budidaya dan Pasca Panen Kopi (Prastowo dkk.)", "penerbit": "Pusat Penelitian dan Pengembangan Perkebunan, Kementerian Pertanian", "tahun": 2010 },
+    { "judul": "SNI 01-2907-2008 Biji kopi", "penerbit": "Badan Standardisasi Nasional", "tahun": 2008 }
+  ]
+}

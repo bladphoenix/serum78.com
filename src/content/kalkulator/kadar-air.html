@@ -1,0 +1,74 @@
+<!--meta
+{
+  "title": "Kalkulator Kadar Air: Bobot Gabah Setelah Dijemur dan Susutnya",
+  "summary": "Hitung bobot hasil panen setelah dikeringkan ke kadar air tertentu, besar susutnya, atau kadar air contoh dari bobot basah dan kering. Cocok untuk gabah, jagung pipilan, kopi, dan hasil panen lain.",
+  "group": "Panen & Hasil",
+  "order": 2,
+  "tags": ["kadar air", "susut gabah", "GKP ke GKG", "menjemur gabah", "moisture meter", "bobot kering"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/ubinan/", "/budidaya/panen-dan-pascapanen/", "/pangan/panen-pascapanen-padi/", "/pangan/padi/"],
+  "sources": [
+    { "title": "Rincian HPP Gabah dan Beras yang Berlaku Mulai 15 Januari 2025", "publisher": "Kompas TV", "year": 2025, "url": "https://www.kompas.tv/ekonomi/566751/rincian-hpp-gabah-dan-beras-yang-berlaku-mulai-15-januari-2025", "note": "Kepbadan No. 2/2025: GKP Rp6.500/kg, kadar air maksimal 25%, kadar hampa maksimal 10%" },
+    { "title": "Tok! Pemerintah revisi aturan harga pembelian gabah petani (Kepbadan No. 14 Tahun 2025)", "publisher": "CNBC Indonesia", "year": 2025, "url": "https://www.cnbcindonesia.com/news/20250130090109-4-606576/tok-pemerintah-revisi-aturan-harga-pembelian-gabah-petani/amp", "note": "Ditetapkan 24 Januari 2025: Lampiran I huruf A dan Lampiran II (rafaksi) Kepbadan No. 2/2025 dicabut; HPP GKP Rp6.500/kg tetap" },
+    { "title": "Mentan jamin Bulog siap serap 4 juta ton gabah petani Rp6.500 per kg pada 2026", "publisher": "Kumparan", "year": 2026, "url": "https://kumparan.com/kumparanbisnis/mentan-jamin-bulog-siap-serap-4-juta-ton-gabah-petani-rp-6-500-per-kg-pada-2026-26cOoKAFqEV", "note": "12 Januari 2026: HPP GKP tetap Rp6.500/kg untuk semua kualitas" },
+    { "title": "Konversi Gabah ke Beras (SKGB) Tahun 2018", "publisher": "Badan Pusat Statistik", "year": 2018, "url": "https://www.bps.go.id/id/publication/2018/12/21/029eabe94ce2660ca5ade63a/konversi-gabah-ke-beras--skgb--tahun-2018.html", "note": "Kadar air GKP umumnya sekitar 25% dan GKG sekitar 14% (mengacu Inpres No. 5/2015); konversi nasional GKP ke GKG 83,38%, GKG ke beras 64,02%" }
+  ]
+}
+-->
+<p>Hasil panen yang baru dipetik masih banyak mengandung air. Saat dijemur atau dikeringkan dengan mesin, airnya menguap sehingga bobotnya turun, padahal bahan keringnya tetap. Kalkulator ini menghitung berapa bobot yang tersisa pada kadar air tertentu, berapa susutnya, dan berapa kadar air sebuah contoh bila Anda menimbangnya sebelum dan sesudah dikeringkan.</p>
+
+<div data-widget="kalkulator" data-kalkulator="kadar-air">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah untuk menghitung secara manual.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih yang ingin dihitung: <strong>bobot setelah dikeringkan</strong> atau <strong>kadar air dari bobot</strong>.</li>
+  <li>Untuk bobot setelah dikeringkan, isi bobot awal, kadar air saat ditimbang (dari alat ukur kadar air), dan kadar air target, misalnya 14% untuk gabah kering giling (GKG).</li>
+  <li>Untuk kadar air dari bobot, timbang contoh bahan (misalnya 100 g), keringkan sampai bobotnya tidak turun lagi, lalu timbang kembali.</li>
+  <li>Hasil langsung berubah setiap kali angka diganti. Tombol <em>Salin tautan hasil</em> menyimpan isian Anda di alamat halaman sehingga bisa dibagikan.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Bobot akhir = bobot awal × (100 − kadar air awal) ÷ (100 − kadar air akhir)
+Susut      = bobot awal − bobot akhir
+Bahan kering mutlak = bobot awal × (100 − kadar air awal) ÷ 100
+
+Kadar air basis basah  = (bobot basah − bobot kering) ÷ bobot basah × 100
+Kadar air basis kering = (bobot basah − bobot kering) ÷ bobot kering × 100</div>
+<p>Rumus pertama berlaku karena bahan kering tidak berubah selama pengeringan; yang berkurang hanya air. Kadar air gabah dan hasil panen lain selalu dinyatakan dalam <strong>basis basah</strong>.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: 1.000 kg gabah kering panen (GKP) dengan kadar air 25% dikeringkan sampai kadar air 14% (GKG).</p>
+<div class="formula">Bobot akhir = 1.000 × (100 − 25) ÷ (100 − 14) = 1.000 × 75 ÷ 86 = 872,09 kg
+Susut      = 1.000 − 872,09 = 127,91 kg (12,79% dari bobot awal)
+Bahan kering mutlak = 1.000 × 75 ÷ 100 = 750 kg</div>
+<table>
+  <caption>Bobot 1.000 kg gabah berkadar air 25% pada beberapa kadar air</caption>
+  <thead><tr><th scope="col">Kadar air</th><th scope="col" class="num">Bobot (kg)</th><th scope="col" class="num">Susut (kg)</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">25%</th><td class="num">1.000</td><td class="num">0</td></tr>
+    <tr><th scope="row">20%</th><td class="num">937,5</td><td class="num">62,5</td></tr>
+    <tr><th scope="row">18%</th><td class="num">914,63</td><td class="num">85,37</td></tr>
+    <tr><th scope="row">16%</th><td class="num">892,86</td><td class="num">107,14</td></tr>
+    <tr><th scope="row">14%</th><td class="num">872,09</td><td class="num">127,91</td></tr>
+    <tr><th scope="row">12%</th><td class="num">852,27</td><td class="num">147,73</td></tr>
+  </tbody>
+</table>
+<p>Contoh mode kedua: contoh 100 g yang setelah dikeringkan tinggal 86 g berarti kehilangan 14 g air. Kadar air basis basahnya 14 ÷ 100 × 100 = 14%, sedangkan basis keringnya 14 ÷ 86 × 100 = 16,28%.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Kepbadan No. 2/2025 semula menetapkan HPP gabah kering panen (GKP) Rp6.500/kg dengan kadar air paling tinggi 25% dan kadar hampa paling tinggi 10%, tetapi Kepbadan No. 14/2025 (24 Januari 2025) mencabut ketentuan kualitas dan rafaksi itu sehingga HPP GKP di tingkat petani berlaku untuk semua kualitas; angka Rp6.500/kg masih menjadi acuan pada 2026. Gabah kering giling (GKG) adalah gabah yang sudah dikeringkan sampai kadar air paling tinggi 14%. Periksa aturan terbaru Badan Pangan Nasional karena syarat dan harga dapat berubah. Rinciannya ada di <a href="/pangan/panen-pascapanen-padi/">panen dan pascapanen padi</a>.</li>
+  <li>Kalkulator ini menghitung susut karena air saja. Susut karena gabah hampa, kotoran, tercecer, atau dimakan hama perlu dihitung terpisah.</li>
+  <li>Hasil alat ukur kadar air bisa berbeda dari cara oven. Kalibrasikan alat secara berkala dan ambil beberapa contoh dari bagian tumpukan yang berbeda.</li>
+  <li>Badan Pusat Statistik memakai angka konversi tersendiri dari Survei Konversi Gabah ke Beras (SKGB) 2018 untuk statistik nasional. Untuk menghitung panen Anda sendiri, gunakan kadar air hasil pengukuran.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/kalkulator/ubinan/">Kalkulator ubinan</a></li>
+  <li><a class="chip" href="/kalkulator/usaha-tani/">Analisis usaha tani</a></li>
+  <li><a class="chip" href="/pangan/panen-pascapanen-padi/">Panen dan pascapanen padi</a></li>
+  <li><a class="chip" href="/budidaya/panen-dan-pascapanen/">Panen dan pascapanen</a></li>
+</ul>

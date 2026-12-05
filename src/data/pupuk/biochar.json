@@ -1,0 +1,20 @@
+{
+  "slug": "biochar",
+  "nama": "Biochar (arang hayati)",
+  "nama_lain": ["Arang hayati", "Biocharcoal", "Arang sekam", "Arang tempurung untuk tanah"],
+  "jenis": "pembenah",
+  "ringkas": "Arang halus yang sangat berpori dari biomassa (sekam, tempurung, kayu, tongkol jagung) yang dipanaskan dengan sedikit atau tanpa oksigen; dipakai sebagai pembenah tanah.",
+  "bentuk": "Butiran atau serbuk arang berpori",
+  "warna": "Hitam",
+  "reaksi_tanah": "Umumnya bersifat basa sehingga dapat menaikkan pH tanah masam; besarnya bergantung bahan dan suhu pembuatan",
+  "standar": "Pembenah tanah yang diedarkan wajib terdaftar (Permentan No. 01 Tahun 2019) dan memenuhi persyaratan teknis minimal Kepmentan 261/KPTS/SR.310/M/4/2019",
+  "kegunaan": "Membantu tanah menahan hara dan air sehingga pupuk tidak mudah tercuci, memperbaiki tanah berpasir dan masam, menjadi bahan media semai yang ringan dan porus, serta menyimpan karbon di tanah sampai ratusan tahun lebih.",
+  "cara_aplikasi": "Haluskan, lalu campur dengan kompos atau pupuk kandang beberapa waktu sebelum dibenamkan ke lapisan olah atau lubang tanam. Untuk media semai, arang sekam dicampur dengan tanah dan pupuk kandang.",
+  "perhatian": "Biochar sendiri hampir tidak mengandung hara N; bila dipakai murni dalam jumlah besar dapat menyerap hara pada awalnya. Jangan membuat arang dari kayu bercat/berpengawet atau plastik. Gunakan masker saat menghaluskan dan padamkan bara dengan air sampai benar-benar dingin.",
+  "halaman": "/pupuk/biochar-dan-arang-sekam/",
+  "sumber": [
+    { "judul": "About Biochar", "penerbit": "International Biochar Initiative", "url": "https://biochar-international.org/about-biochar/" },
+    { "judul": "Keputusan Menteri Pertanian Nomor 261/KPTS/SR.310/M/4/2019 tentang Persyaratan Teknis Minimal Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah", "penerbit": "Kementerian Pertanian", "tahun": 2019 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 01 Tahun 2019 tentang Pendaftaran Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah (Berita Negara 2019 No. 5)", "penerbit": "Kementerian Pertanian (peraturan.go.id)", "tahun": 2019, "url": "https://peraturan.go.id/files/bn5-2019.pdf" }
+  ]
+}

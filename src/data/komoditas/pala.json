@@ -1,0 +1,73 @@
+{
+  "slug": "pala",
+  "nama": "Pala",
+  "nama_latin": "Myristica fragrans Houtt.",
+  "famili": "Myristicaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Rempah",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/pala/",
+  "ringkas": "Pohon rempah asli Kepulauan Banda yang menghasilkan biji pala dan fuli; berumah dua sehingga perlu bibit sambung dari induk betina dan sedikit pohon jantan.",
+  "umur_panen": { "min": 5, "max": 7, "satuan": "tahun", "keterangan": "setelah tanam sampai mulai berbuah (bibit sambung lebih cepat); buah dipanen saat kulitnya mulai merekah" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 700],
+    "suhu_c": [25, 30],
+    "curah_hujan_mm_th": [2000, 3500],
+    "ph": [5.5, 7.0],
+    "penyinaran": "Tanaman muda perlu naungan; pohon dewasa menyukai cahaya penuh",
+    "drainase": "Baik; tanah lembap tetapi tidak tergenang",
+    "tanah_cocok": ["latosol", "andosol", "podsolik-merah-kuning"],
+    "catatan": "Tumbuh subur di tanah yang dalam, liat, dan kaya bahan organik dengan drainase baik. Di habitat aslinya tanah tetap lembap sepanjang tahun; bila hujan kurang, tanaman perlu disiram. Suhu 25–30 °C (77–86 °F)."
+  },
+  "pola_tanam": [
+    { "id": "10x10", "nama": "Persegi 10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "satuan_tanam": "pohon", "default": true, "keterangan": "Tajuk pala dewasa lebar; jarak lebar memudahkan panen dan sirkulasi udara" },
+    { "id": "9x9", "nama": "Persegi 9 × 9 m", "tipe": "persegi", "jarak_m": [9, 9], "satuan_tanam": "pohon", "keterangan": "Lahan datar dan subur sedang" },
+    { "id": "8x8", "nama": "Persegi 8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "satuan_tanam": "pohon", "keterangan": "Lahan berlereng atau tumpang sari dengan tanaman sela pada masa muda" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit sambung",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Biji dari buah masak disemai di bedeng bernaungan, dipindah ke polybag, lalu disambung dengan entres dari pohon induk betina yang produktif agar jenis kelamin bibit pasti.",
+    "keterangan": "Bibit asal biji baru ketahuan jantan atau betina setelah berbunga bertahun-tahun kemudian. Siapkan sebagian kecil bibit jantan sebagai penyerbuk."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kementan (2024), Tabel 32 (pala): urea 200, SP-36 120–180, KCl 80–120 kg/ha/tahun; dikonversi ke per pohon pada populasi 100 pohon/ha (10 × 10 m)",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [2.0, 2.0], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun: awal musim hujan dan menjelang kemarau" },
+      { "pupuk": "sp-36", "dosis": [1.2, 1.8], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; dosis tinggi untuk status P tanah rendah" },
+      { "pupuk": "kcl", "dosis": [0.8, 1.2], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; dosis tinggi untuk status K tanah rendah" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea (Kementan 2024, Tabel 32)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [5.0, 6.75], "satuan": "kg/pohon/tahun" },
+        { "pupuk": "urea", "dosis": [0, 0.35], "satuan": "kg/pohon/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [7.5, 10], "satuan": "kg/pohon/tahun", "waktu": "Tanaman di atas 3 tahun; tanaman di bawah 3 tahun 2,5–5 kg/pohon/tahun" }
+    ],
+    "jadwal": [
+      { "waktu": "Semester I (awal musim hujan)", "rincian": "Separuh dosis tahunan ditabur dalam alur melingkar di bawah tepi tajuk lalu ditutup tanah, bersama pupuk organik." },
+      { "waktu": "Semester II (menjelang kemarau)", "rincian": "Separuh sisanya dengan cara yang sama." }
+    ],
+    "keterangan": "Kementan (2024) menyajikan dosis dalam kg/ha; angka per pohon di sini adalah dosis per ha dibagi 100 pohon. Bila jarak tanam lebih rapat, dosis per pohon turun sebanding. Untuk pala umur 4–6 tahun dipakai Tabel 33 (lihat artikel)."
+  },
+  "air": {
+    "kebutuhan": "Hujan 2.000–3.500 mm/tahun yang merata; tanah harus tetap lembap.",
+    "kritis": "Bibit dan tanaman muda peka kekeringan dan sinar matahari langsung; siram dan naungi pada kemarau."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek batang", "Kumbang gudang biji pala (Araecerus fasciculatus)"],
+    "penyakit": ["Busuk buah (jamur)", "Jamur akar", "Kanker batang"]
+  },
+  "varietas": [
+    { "nama": "Pala Banda (Myristica fragrans)", "keterangan": "Jenis pala utama di Maluku, Maluku Utara, dan Sulawesi Utara" },
+    { "nama": "Pala lokal unggul daerah", "keterangan": "Beberapa daerah sentra (Sulawesi Utara, Aceh, Maluku Utara) mempunyai pohon induk terpilih sebagai sumber entres" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (bagian tanaman pala; Tabel 32 dan 33)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" },
+    { "judul": "Outlook Pala (Zikria, R.; data sentra dan produksi 2013–2022, dikutip dalam Kementan 2024)", "penerbit": "Pusat Data dan Sistem Informasi Pertanian, Sekretariat Jenderal Kementerian Pertanian", "tahun": 2022 }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "silikon",
+  "nama": "Silikon (silika)",
+  "simbol": "Si",
+  "kelompok": "bermanfaat",
+  "ringkas": "Unsur bermanfaat yang diserap padi dalam jumlah lebih besar daripada N: menegakkan daun, menguatkan batang agar tidak rebah, menambah ketahanan terhadap penyakit jamur, dan menekan keracunan Fe serta Mn.",
+  "bentuk_diserap": ["Si(OH)₄ (asam monosilikat tak terurai)"],
+  "mobilitas": "Imobil",
+  "lokasi_gejala": "Daun dewasa (padi)",
+  "fungsi": [
+    "Diendapkan sebagai silika amorf terhidrasi (SiO₂·nH₂O) di jaringan sehingga daun tegak dan batang kuat",
+    "Mengurangi kerebahan, termasuk akibat pemupukan N tinggi",
+    "Menurunkan serangan penyakit jamur",
+    "Mencegah atau mengurangi keracunan Mn dan Fe; diduga membantu ketersediaan P tanah"
+  ],
+  "gejala_kekurangan": [
+    "Pada padi sawah yang kurang Si pertumbuhan vegetatif dan hasil gabah turun tajam",
+    "Daun dewasa mengalami nekrosis dan tanaman layu",
+    "Tanaman lebih mudah rebah dan terserang penyakit",
+    "Pada tebu pertumbuhan terhambat bila Si tersedia rendah"
+  ],
+  "penyebab_kekurangan": [
+    "Jerami terus diangkut keluar sawah, padahal sebagian besar Si yang diserap padi tersimpan di jerami",
+    "Panen tinggi berulang tanpa pengembalian sisa tanaman",
+    "Serapan N tinggi dengan serapan K rendah, yang menurunkan serapan Si sehingga padi lebih rentan penyakit blas"
+  ],
+  "halaman": "/hara/silikon/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: beneficial elements — silicon", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 6: Plant nutrition and resistance to stress (serapan N tinggi dan K rendah menurunkan serapan Si; padi lebih rentan blas)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e03.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: padi menyerap rata-rata 52 kg Si per ton gabah; tanggap padi dan tebu terhadap silikat", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

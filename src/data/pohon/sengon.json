@@ -1,0 +1,65 @@
+{
+  "slug": "sengon",
+  "nama": "Sengon",
+  "nama_latin": "Falcataria falcata (L.) Greuter & R.Rankin",
+  "famili": "Fabaceae",
+  "nama_lain": ["sengon laut", "jeungjing (Sunda)", "albasia", "batai (nama dagang)", "Paraserianthes falcataria (sinonim)"],
+  "ringkas": "Pohon legum cepat tumbuh penghasil kayu ringan untuk papan, peti, kayu lapis, dan pulp; andalan hutan rakyat di Jawa.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 2300],
+    "curah_hujan_mm_th": [2000, 4000],
+    "suhu_c": [22, 29],
+    "tanah_cocok": ["latosol", "regosol", "laterit", "podsolik-merah-kuning"],
+    "catatan": "Curah hujan rata-rata ±2.800 mm/tahun dengan musim kering paling lama 2(–4) bulan; suhu optimum 22–29 °C. Tumbuh pada tanah berpasir sampai tanah laterit asalkan berdrainase baik; tidak tumbuh baik di tanah becek atau tergenang."
+  },
+  "jarak_tanam": [
+    { "id": "3x3", "nama": "3 × 3 m", "tipe": "persegi", "jarak_m": [3, 3], "default": true },
+    { "id": "3x2", "nama": "3 × 2 m", "tipe": "persegi", "jarak_m": [3, 2] },
+    { "id": "2x2", "nama": "2 × 2 m", "tipe": "persegi", "jarak_m": [2, 2], "keterangan": "Rapat; perlu penjarangan lebih awal" },
+    { "id": "4x2", "nama": "4 × 2 m", "tipe": "persegi", "jarak_m": [4, 2] },
+    { "id": "4x4", "nama": "4 × 4 m", "tipe": "persegi", "jarak_m": [4, 4], "keterangan": "Lebar; cocok untuk tumpangsari dan pohon penaung" }
+  ],
+  "daur_tahun": [8, 15],
+  "riap": {
+    "nilai": [25, 30],
+    "satuan": "m³/ha/tahun",
+    "keterangan": "Riap volume rata-rata pada daur 8–12 tahun, kisaran (10–)25–30(–40) m³/ha/tahun; di tapak subur di Indonesia dilaporkan 50–55 m³/ha/tahun pada umur 9–12 tahun."
+  },
+  "kayu": {
+    "berat_jenis": [0.24, 0.49],
+    "kelas_awet": "IV–V",
+    "kelas_kuat": "IV–V",
+    "keterangan": "Kerapatan (230–)300–500 kg/m³ pada kadar air 12%; BJ rata-rata ±0,33. Tidak awet: umur pakai di tanah 0,5–2 tahun, tiang yang diawetkan dapat bertahan sekitar 15 tahun.",
+    "kegunaan": ["papan dan peti kemas", "kayu lapis dan vinir", "pulp dan kertas", "korek api", "papan partikel", "mebel ringan"]
+  },
+  "benih": {
+    "bobot_1000_butir_g": [16, 26],
+    "butir_per_kg": [38500, 62500],
+    "perlakuan": "Seduh dengan air mendidih 1–3 menit, tiriskan, lalu rendam dalam air biasa sekitar 18 jam",
+    "keterangan": "Daya berkecambah setelah perlakuan 80% hingga hampir 100%; benih tanpa perlakuan berkecambah dalam 5–10 hari, kadang sampai 4 minggu."
+  },
+  "kegunaan": [
+    "Kayu rakyat cepat panen",
+    "Pohon penaung kopi dan kakao",
+    "Penyubur tanah melalui bintil akar penambat nitrogen",
+    "Kayu bakar dan arang",
+    "Penghijauan lahan kritis"
+  ],
+  "perbanyakan": "Benih yang diseduh air mendidih lalu direndam air biasa, disemai di bedeng tabur dan disapih ke polybag; bibit siap tanam ditanam pada awal musim hujan.",
+  "hama_penyakit": [
+    "Boktor Xystrocera festiva (penggerek kulit dan kayu)",
+    "Karat tumor atau karat puru Uromycladium falcatarium",
+    "Ulat kuning Eurema blanda dan E. hecabe (pemakan daun)",
+    "Penggerek batang Zeuzera coffeae",
+    "Jamur upas Corticium salmonicolor",
+    "Akar merah Ganoderma pseudoferreum",
+    "Rebah semai di persemaian"
+  ],
+  "halaman": "/kehutanan/sengon/",
+  "sumber": [
+    { "judul": "Paraserianthes falcataria (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Paraserianthes_falcataria_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan" },
+    { "judul": "Falcataria falcata", "penerbit": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Falcataria_falcata" },
+    { "judul": "Daftar Kayu di Indonesia (lampiran skripsi Y. Indrafandi, mengutip PKKI 1961)", "penerbit": "Repositori Universitas Muhammadiyah Mataram", "tahun": 2021, "url": "https://repository.ummat.ac.id/3652/3/BAB%20V-LAMPIRAN.pdf" }
+  ]
+}

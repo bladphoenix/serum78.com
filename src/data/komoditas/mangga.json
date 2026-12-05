@@ -1,0 +1,93 @@
+{
+  "slug": "mangga",
+  "nama": "Mangga",
+  "nama_latin": "Mangifera indica L.",
+  "famili": "Anacardiaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/mangga/",
+  "ringkas": "Pohon buah dataran rendah beriklim kering yang berbunga setelah kemarau tegas; diperbanyak dengan sambung pucuk atau okulasi dan mulai berbuah 3–5 tahun setelah tanam.",
+  "umur_panen": { "min": 3, "max": 5, "satuan": "tahun", "keterangan": "setelah tanam bibit sambung/okulasi untuk mulai berbuah; buah dipetik ±3–4 bulan setelah bunga mekar" },
+  "umur_ekonomis_tahun": [20, 40],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "suhu_c": [24, 30],
+    "curah_hujan_mm_th": [750, 2000],
+    "ph": [5.5, 7.5],
+    "penyinaran": "Penuh; tajuk yang ternaungi atau terlalu rimbun sedikit berbunga",
+    "drainase": "Baik; tanah dalam dan tidak tergenang",
+    "tanah_cocok": ["aluvial", "latosol", "regosol", "mediteran", "grumusol"],
+    "catatan": "Pembungaan memerlukan musim kemarau tegas 3–4 bulan. Hujan saat berbunga memicu antraknosa dan bunga rontok, sehingga sentra mangga berada di daerah beriklim kering seperti pantura Jawa Barat, Jawa Timur, Bali, NTB, dan Sulawesi Selatan. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-8x8", "nama": "8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum kebun dengan pemangkasan bentuk; 156 pohon/ha" },
+    { "id": "persegi-10x10", "nama": "10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Jarak tradisional untuk pohon bertajuk lebar; 100 pohon/ha" },
+    { "id": "persegi-6x6", "nama": "6 × 6 m", "tipe": "persegi", "jarak_m": [6, 6], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Kerapatan sedang dengan pemangkasan rutin setelah panen; 278 pohon/ha" },
+    { "id": "persegi-5x5", "nama": "5 × 5 m (kerapatan tinggi)", "tipe": "persegi", "jarak_m": [5, 5], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Tajuk dijaga pendek dengan pemangkasan ketat; 400 pohon/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit sambung",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Batang bawah dari biji mangga lokal disemai di polibag; setelah sebesar pensil disambung pucuk atau diokulasi dengan entres dari pohon induk varietas unggul. Bibit siap tanam ±6–12 bulan setelah penyambungan, tinggi ±50–100 cm, dengan tunas baru yang daunnya sudah menua.",
+    "keterangan": "Gunakan bibit berlabel dari penangkar resmi. Bibit asal biji (bukan sambungan) lambat berbuah dan sifat buahnya tidak sama dengan induk."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Pohon menghasilkan umur 5 tahun ke atas: batas atas mengikuti jadwal TNAU untuk mangga (1,0 kg N, 1,0 kg P₂O₅, 1,5 kg K₂O, dan 50 kg pupuk kandang per pohon per tahun); batas bawah setara pemupukan umum buah-buahan di Indonesia menurut FAO (2005), 100 kg N, 100 kg P₂O₅, dan 100 kg K₂O per ha pada 156 pohon/ha — sesuaikan dengan uji tanah/daun",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [1.4, 2.2], "satuan": "kg/pohon/tahun", "waktu": "Dua kali: 2/3 setelah panen (awal musim hujan) dan 1/3 saat buah sebesar kelereng" },
+      { "pupuk": "sp-36", "dosis": [1.8, 2.8], "satuan": "kg/pohon/tahun", "waktu": "Seluruhnya setelah panen bersama pupuk kandang; kurangi bila status P tanah tinggi" },
+      { "pupuk": "kcl", "dosis": [1.1, 2.5], "satuan": "kg/pohon/tahun", "waktu": "Dua kali: separuh setelah panen, separuh saat pembesaran buah" }
+    ],
+    "alternatif": [
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk tunggal per hektare per tahun: SP-36 585, 525, atau 450 kg bila status P rendah, sedang, atau tinggi; KCl 100, 85, atau 50 kg bila status K rendah, sedang, atau tinggi", "anorganik": [
+        { "pupuk": "urea", "dosis": [230, 230], "satuan": "kg/ha/tahun" },
+        { "pupuk": "sp-36", "dosis": [450, 585], "satuan": "kg/ha/tahun" },
+        { "pupuk": "kcl", "dosis": [50, 100], "satuan": "kg/ha/tahun" }
+      ] },
+      { "nama": "Rekomendasi uji tanah PUTK (Balittanah 2021), pupuk majemuk per hektare per tahun: NPK 15-10-12 450, 350, atau 225 kg ditambah urea 75, 100, atau 150 kg bila status K rendah, sedang, atau tinggi (mangga bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [225, 450], "satuan": "kg/ha/tahun" },
+        { "pupuk": "urea", "dosis": [75, 150], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [50, 50], "satuan": "kg/pohon/tahun", "waktu": "Setelah panen, dibenamkan dalam alur melingkar di bawah tepi tajuk" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [0.5, 1], "satuan": "kg/lubang", "syarat": "bila pH tanah < 5,5; dicampur tanah lubang tanam 2–4 minggu sebelum tanam" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 60 × 60 × 60 cm sampai 1 × 1 × 1 m diisi tanah atas + 10–20 kg pupuk kandang (+ dolomit bila masam)." },
+      { "waktu": "TBM, tiap 3–4 bulan", "rincian": "Pupuk tahunan menurut umur (lihat tabel di artikel) dibagi 3–4 kali pada musim hujan, ditabur dalam alur di bawah tepi tajuk." },
+      { "waktu": "TM, setelah panen", "rincian": "Pupuk kandang, seluruh SP-36, 2/3 urea, dan 1/2 KCl; bersamaan dengan pemangkasan pemeliharaan." },
+      { "waktu": "TM, buah sebesar kelereng", "rincian": "Sisa urea dan KCl; siram bila tanah kering agar buah tidak rontok." }
+    ],
+    "keterangan": "Dosis per pohon per tahun untuk pohon menghasilkan umur 5 tahun ke atas. Pohon muda (TBM) memakai dosis menurut umur: jadwal TNAU dimulai 0,2 kg N, 0,2 kg P₂O₅, 0,3 kg K₂O, dan 10 kg pupuk kandang pada tahun pertama, lalu naik dengan jumlah yang sama setiap tahun. Hentikan pupuk N menjelang pembungaan agar tanaman tidak bertunas daun terus."
+  },
+  "air": {
+    "kebutuhan": "Air cukup saat pertumbuhan tunas pada musim hujan; menjelang pembungaan diperlukan masa kering, dan saat buah membesar tanah perlu tetap lembap.",
+    "kritis": "Sejak buah terbentuk sampai sebesar telur; kekeringan memicu buah rontok."
+  },
+  "hasil": { "potensi": [50, 150], "satuan": "kg/pohon/tahun", "bentuk": "buah segar (pohon dewasa terawat)", "rata_nasional": { "nilai": 124.29, "satuan": "kg/pohon/tahun", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 3.302.620 ton dari 26,57 juta pohon menghasilkan" } },
+  "opt_utama": {
+    "hama": ["Lalat buah (Bactrocera dorsalis kompleks)", "Wereng mangga (Idioscopus spp.)", "Thrips", "Kutu putih", "Penggerek batang dan ranting"],
+    "penyakit": ["Antraknosa (Colletotrichum gloeosporioides)", "Embun tepung (Oidium mangiferae)", "Busuk pangkal buah dan blendok (Lasiodiplodia theobromae)", "Kudis buah"]
+  },
+  "varietas": [
+    { "nama": "Arumanis 143", "keterangan": "Kulit hijau berlilin, daging manis harum; varietas paling populer" },
+    { "nama": "Gedong Gincu", "keterangan": "Kulit merah-jingga, aroma kuat; khas Cirebon, Indramayu, dan Majalengka; banyak diekspor" },
+    { "nama": "Manalagi 69", "keterangan": "Manis, daging tebal; cocok untuk dataran rendah kering" },
+    { "nama": "Golek 31", "keterangan": "Buah panjang besar, manis segar" },
+    { "nama": "Podang Urang", "keterangan": "Mangga lokal Kediri berkulit kuning-merah" },
+    { "nama": "Garifta (Merah, Kuning, Orange, Gading)", "keterangan": "Varietas hasil pemuliaan Balitbu Tropika dengan warna kulit menarik" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Petunjuk Penggunaan Perangkat Uji Tanah Kering (Upland Soil Test Kit) Versi 3.0 — rekomendasi pupuk tanaman mangga menurut status hara P dan K (Widowati, L.R. dkk.)", "penerbit": "Balai Penelitian Tanah, Balitbangtan, Kementerian Pertanian", "tahun": 2021, "url": "https://data.hortikultura.pertanian.go.id/jica/Materials/Chapter%205/5-4%20Panduan%20Penggunaan%20PUTK.pdf" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.3 dan Tabel 3.48 (produktivitas mangga per pohon, nasional dan provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Mango — manures and fertilizers per tree by age; spacing (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_mango.html" },
+    { "judul": "Fertilizer use by crop in Indonesia, Chapter 5: The crops (fruit crops)", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e09.htm" },
+    { "judul": "Tropical Fruits, 2nd edition (Paull, R.E. & Duarte, O.)", "penerbit": "CAB International", "tahun": 2011 }
+  ]
+}

@@ -1,0 +1,80 @@
+<!--meta
+{
+  "title": "Kalkulator Kebutuhan Air Tanaman: ETc, Liter per Hari, dan per Tanaman",
+  "summary": "Hitung kebutuhan air tanaman dari evapotranspirasi acuan (ETo) dan koefisien tanaman (Kc) FAO-56: liter per hari dan per minggu untuk luas lahan Anda, serta liter per tanaman untuk irigasi tetes.",
+  "group": "Tanam, Bibit & Air",
+  "order": 4,
+  "tags": ["kebutuhan air tanaman", "evapotranspirasi", "Kc", "ETo", "irigasi tetes", "berapa liter air per tanaman", "FAO 56"],
+  "updated": "2026-11-19",
+  "related": ["/budidaya/irigasi-dan-pengairan/", "/budidaya/iklim-dan-agroklimat/", "/kalkulator/kebutuhan-tanam/"],
+  "sources": [
+    { "title": "Crop evapotranspiration — Guidelines for computing crop water requirements (FAO Irrigation and Drainage Paper 56), Bab 6: Tabel 12 koefisien tanaman tunggal", "publisher": "FAO", "year": 1998, "url": "https://www.fao.org/4/x0490e/x0490e0b.htm" },
+    { "title": "Irrigation Water Management: Irrigation Water Needs (Training Manual No. 3), Bab 3.1, Tabel 5 nilai indikatif ETo", "publisher": "FAO", "year": 1986, "url": "https://www.fao.org/4/s2022e/s2022e07.htm" },
+    { "title": "Cropwat 8.0 Application to Investigate Water Availability for Crops in Nawungan Agricultural Land, Imogiri (Sholihah, Pulungan & Rizqi)", "publisher": "Proceedings ICoSIA 2022, Atlantis Press", "year": 2023, "url": "https://atlantis-press.com/proceedings/icosia-22/125987168", "note": "ETo 4,28–5,73 mm/hari" },
+    { "title": "Irrigation Water Management: Irrigation Scheduling (Training Manual No. 4), Annex I: Irrigation efficiencies, Tabel 8", "publisher": "FAO", "year": 1989, "url": "https://www.fao.org/4/t7202e/t7202e08.htm" }
+  ]
+}
+-->
+<p>Tanaman kehilangan air lewat penguapan dari tanah dan daun. Jumlahnya disebut evapotranspirasi dan dinyatakan dalam milimeter per hari; 1 mm air di atas 1 m² lahan sama dengan 1 liter. Kalkulator ini menghitung kebutuhan air tanaman dari dua angka: evapotranspirasi acuan (ETo) yang ditentukan cuaca, dan koefisien tanaman (Kc) yang ditentukan jenis serta fase tanaman.</p>
+
+<div data-widget="kalkulator" data-kalkulator="kebutuhan-air">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Pilih tanaman dan fase pertumbuhannya. Nilai Kc terisi otomatis dari tabel FAO-56 dan tetap bisa disunting.</li>
+  <li>Isi ETo. Bila tidak punya data stasiun cuaca, pakai kisaran khas Indonesia 3–6 mm/hari: lebih rendah di dataran tinggi yang sejuk atau saat mendung, lebih tinggi di dataran rendah yang panas.</li>
+  <li>Isi luas lahan dan pilih cara irigasi. Efisiensi terisi otomatis (permukaan 60%, sprinkler 75%, tetes 90%) dan bisa diubah.</li>
+  <li>Untuk irigasi tetes atau penyiraman per tanaman, isi jarak tanam agar muncul liter per tanaman per hari.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">ETc (mm/hari)          = Kc × ETo
+Air neto (liter/hari)  = ETc × luas (m²)                 1 mm × 1 m² = 1 liter
+Air bruto (liter/hari) = air neto ÷ (efisiensi ÷ 100)
+Per tanaman (liter)    = ETc × (a × b ÷ 10.000) ÷ (efisiensi ÷ 100)   a, b dalam cm</div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: <strong>jagung fase tengah</strong> (Kc 1,20 menurut FAO-56), ETo 4,5 mm/hari, lahan 1.000 m², irigasi permukaan (efisiensi 60%), jarak tanam 75 × 20 cm.</p>
+<div class="formula">ETc         = 1,20 × 4,5 = 5,4 mm/hari
+Air neto    = 5,4 × 1.000 = 5.400 liter/hari (5,4 m³)
+Air bruto   = 5.400 ÷ 0,60 = 9.000 liter/hari (9 m³)
+Per minggu  = 9.000 × 7 = 63.000 liter (63 m³)
+Per tanaman = 5,4 × 0,15 m² = 0,81 liter neto → 0,81 ÷ 0,60 = 1,35 liter/hari</div>
+<table>
+  <caption>Koefisien tanaman (Kc) FAO-56 untuk beberapa tanaman</caption>
+  <thead><tr><th scope="col">Tanaman</th><th scope="col" class="num">Kc awal</th><th scope="col" class="num">Kc tengah</th><th scope="col" class="num">Kc akhir</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Padi</th><td class="num">1,05</td><td class="num">1,20</td><td class="num">0,90–0,60</td></tr>
+    <tr><th scope="row">Jagung (pipilan)</th><td class="num">0,30*</td><td class="num">1,20</td><td class="num">0,60–0,35</td></tr>
+    <tr><th scope="row">Kedelai</th><td class="num">0,40*</td><td class="num">1,15</td><td class="num">0,50</td></tr>
+    <tr><th scope="row">Kacang tanah</th><td class="num">0,40*</td><td class="num">1,15</td><td class="num">0,60</td></tr>
+    <tr><th scope="row">Tomat</th><td class="num">0,60*</td><td class="num">1,15</td><td class="num">0,70–0,90</td></tr>
+    <tr><th scope="row">Cabai/paprika</th><td class="num">0,60*</td><td class="num">1,05</td><td class="num">0,90</td></tr>
+    <tr><th scope="row">Bawang (kering)</th><td class="num">0,70*</td><td class="num">1,05</td><td class="num">0,75</td></tr>
+    <tr><th scope="row">Kubis</th><td class="num">0,70*</td><td class="num">1,05</td><td class="num">0,95</td></tr>
+    <tr><th scope="row">Semangka</th><td class="num">0,40</td><td class="num">1,00</td><td class="num">0,75</td></tr>
+    <tr><th scope="row">Tebu</th><td class="num">0,40</td><td class="num">1,25</td><td class="num">0,75</td></tr>
+    <tr><th scope="row">Pisang (tahun pertama)</th><td class="num">0,50</td><td class="num">1,10</td><td class="num">1,00</td></tr>
+    <tr><th scope="row">Kakao</th><td class="num">1,00</td><td class="num">1,05</td><td class="num">1,05</td></tr>
+    <tr><th scope="row">Kopi (tanah terbuka)</th><td class="num">0,90</td><td class="num">0,95</td><td class="num">0,95</td></tr>
+    <tr><th scope="row">Karet</th><td class="num">0,95</td><td class="num">1,00</td><td class="num">1,00</td></tr>
+  </tbody>
+</table>
+<p class="small">* Nilai kelompok tanaman pada Tabel 12 FAO-56 (serealia, legum, Solanaceae, sayuran kecil). Nilai untuk iklim standar: kelembapan minimum ±45% dan angin ±2 m/detik.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li><strong>ETo khas Indonesia.</strong> Tabel indikatif FAO memberi 3–4 mm/hari untuk iklim lembap bersuhu 15–25 °C dan 5–6 mm/hari bila suhu di atas 25 °C. Perhitungan Penman-Monteith dengan CROPWAT 8.0 di Nawungan, Imogiri, Bantul menghasilkan 4,28–5,73 mm/hari. Data harian stasiun BMKG terdekat memberi angka yang lebih tepat.</li>
+  <li><strong>Efisiensi irigasi</strong> menurut FAO: permukaan 60%, sprinkler 75%, tetes 90%. Efisiensi nyata bergantung pada kerataan lahan, kebocoran saluran, dan disiplin pemberian air.</li>
+  <li><strong>Hujan.</strong> Bila turun hujan, kurangi kebutuhan dengan hujan efektif (bagian hujan yang benar-benar tersimpan di zona akar).</li>
+  <li><strong>Padi sawah</strong> juga memerlukan air untuk penggenangan, perkolasi, dan pengolahan tanah, yang tidak termasuk dalam ETc.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/budidaya/irigasi-dan-pengairan/">Irigasi dan pengairan</a></li>
+  <li><a class="chip" href="/budidaya/iklim-dan-agroklimat/">Iklim dan agroklimat</a></li>
+  <li><a class="chip" href="/kalkulator/kebutuhan-tanam/">Kebutuhan bibit &amp; pupuk</a></li>
+</ul>

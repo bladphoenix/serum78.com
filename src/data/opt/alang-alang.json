@@ -1,0 +1,94 @@
+{
+  "slug": "alang-alang",
+  "nama": "Alang-alang",
+  "nama_lain": ["ilalang", "lalang (Melayu)", "eurih (Sunda)", "cogongrass", "blady grass"],
+  "nama_ilmiah": "Imperata cylindrica",
+  "penulis_takson": "(L.) Raeusch.",
+  "kategori": "gulma",
+  "golongan": "rumput",
+  "taksonomi": "Poaceae",
+  "tanaman_inang": [
+    "padi-gogo",
+    "jagung",
+    "ubi-kayu",
+    "karet",
+    "kelapa-sawit",
+    "kelapa",
+    "kakao",
+    "kopi-arabika",
+    "kopi-robusta",
+    "lada",
+    "cengkeh",
+    "jambu-mete",
+    "kayu-manis",
+    "akasia",
+    "cendana",
+    "eukaliptus",
+    "gmelina",
+    "jati",
+    "pinus",
+    "sungkai"
+  ],
+  "inang_lain": "Menguasai padang rumput, bekas ladang dan bekas kebakaran, lahan terlantar, serta tepi jalan; juga menjadi gulma di tegalan dan pekarangan.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Tanaman muda: tanaman perkebunan belum menghasilkan (TBM), bibit dan pohon muda di hutan tanaman sampai tajuknya menutup, serta awal pertumbuhan tanaman semusim lahan kering.",
+  "ringkas": "Rumput tahunan berimpang yang menguasai lahan terbuka dan bekas terbakar; bersaing kuat dengan tanaman muda perkebunan dan kehutanan, mengeluarkan zat penghambat, dan mudah terbakar.",
+  "ciri": [
+    "Rumput tahunan tegak yang tumbuh rapat membentuk hamparan; daun berbentuk pita panjang dan tegak, tepinya kasar dan tajam, dengan tulang daun tengah keputihan yang jelas.",
+    "Rimpang putih, beruas-ruas, bercabang banyak, dan ujungnya runcing keras; sebagian besar berada di lapisan olah tanah. Potongan rimpang yang kecil pun dapat tumbuh menjadi tanaman baru.",
+    "Bunga berupa malai rapat berbentuk silinder, putih keperakan seperti kapas karena bulu halus pada bulirnya; biji kecil berbulu mudah diterbangkan angin.",
+    "Tumbuh baik di tanah masam dan miskin hara serta tahan kering, tetapi tidak tahan naungan: alang-alang merana di bawah tajuk yang rapat.",
+    "Tahan api: setelah terbakar, alang-alang cepat bertunas kembali dari rimpang dan sering berbunga serempak."
+  ],
+  "dampak": "Alang-alang merebut air dan hara sehingga pertumbuhan tanaman perkebunan muda dan pohon hutan tanaman terhambat. Jaringannya mengandung senyawa alelopati: dalam uji di Indonesia, ekstrak alang-alang membuat 91–100% kecambah kacang hijau tumbuh abnormal (Susilo dkk., 2024). Ujung rimpang yang runcing dapat menembus akar dan umbi. Hamparan alang-alang kering mudah terbakar dan apinya sering menjalar ke kebun dan hutan tanaman. Padang alang-alang di Indonesia meliputi jutaan hektare lahan yang sulit dimanfaatkan.",
+  "bioekologi": "Alang-alang berkembang biak terutama secara vegetatif melalui rimpang yang menjalar di dalam tanah, dan secara generatif melalui biji yang terbawa angin ke lahan baru. Cadangan makanan di rimpang membuatnya cepat tumbuh kembali setelah dibabat, dibakar, atau disemprot herbisida kontak. Alang-alang termasuk tumbuhan C4 yang menyukai cahaya penuh dan suhu tinggi, sehingga naungan tajuk tanaman atau tanaman penutup tanah menekan pertumbuhannya. Pembakaran berulang mematikan tumbuhan pesaing sehingga alang-alang makin dominan dan membentuk padang alang-alang.",
+  "faktor_pemicu": [
+    "Pembukaan lahan dengan membakar dan kebakaran berulang",
+    "Lahan dibiarkan terbuka tanpa tanaman penutup atau tanaman pokok yang menaungi",
+    "Pembabatan atau pengolahan tanah dangkal yang memotong rimpang tanpa mengangkatnya",
+    "Tanah masam dan miskin hara yang kurang cocok bagi tumbuhan lain"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jangan membuka atau membersihkan lahan dengan membakar; api justru memicu alang-alang tumbuh lebih rapat.",
+      "Setelah lahan dibersihkan, segera tanami dengan tanaman pokok atau tanaman sela agar tanah tidak terbuka.",
+      "Percepat penutupan tajuk dengan jarak tanam yang tepat, bibit sehat, dan pemupukan berimbang; di hutan tanaman, bersihkan piringan di sekitar bibit sampai tajuk menutup.",
+      "Jangan memindahkan tanah, bibit berpolibag, atau kompos yang tercemar rimpang alang-alang ke lahan bersih."
+    ],
+    "hayati": [
+      "Tanam kacangan penutup tanah yang merambat cepat di gawangan perkebunan, seperti _Pueraria javanica_, _Calopogonium mucunoides_, _Centrosema pubescens_, atau _Mucuna_; tajuknya menaungi dan menekan alang-alang sekaligus menahan erosi dan menambah nitrogen.",
+      "Pada rehabilitasi padang alang-alang, tanam jenis pohon pionir yang cepat tumbuh dan bertajuk lebar agar naungannya mematikan alang-alang secara bertahap."
+    ],
+    "mekanis_fisik": [
+      "Olah tanah dalam (bajak dan garu berulang) pada musim kemarau, lalu kumpulkan dan keringkan rimpang yang terangkat agar mati.",
+      "Babat berulang sebelum alang-alang berbunga untuk menguras cadangan makanan di rimpang; pembabatan sekali saja hanya merangsang tunas baru.",
+      "Rebahkan alang-alang dengan papan atau gilingan sehingga batang dan daunnya tertekuk dan pertumbuhannya terhambat, terutama di jalur sekitar bibit pohon.",
+      "Kored atau cangkul piringan di sekeliling tanaman muda secara rutin."
+    ],
+    "kimia": {
+      "catatan": "Gunakan herbisida sistemik terdaftar yang terangkut sampai ke rimpang, bukan herbisida kontak. Semprot saat alang-alang tumbuh aktif dan daunnya cukup banyak, misalnya pada tunas baru beberapa minggu setelah dibabat; jangan menyemprot daun yang baru dipotong. Jaga agar semprotan tidak mengenai tanaman pokok. Setelah alang-alang mati, segera tanami atau tutup lahan agar tidak tumbuh kembali. Ikuti dosis dan cara pakai pada label.",
+      "bahan_aktif": ["glifosat"]
+    }
+  },
+  "vektor": null,
+  "status": ["Gulma utama perkebunan, lahan kering, dan hutan tanaman"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi. Padang alang-alang luas terdapat di Sumatra, Kalimantan, Sulawesi, Nusa Tenggara, dan Papua, terutama di bekas ladang berpindah dan lahan yang sering terbakar.",
+  "terkait": ["teki", "rumput-belulang", "kirinyu", "sembung-rambat"],
+  "halaman_terkait": [
+    "/budidaya/gulma-dan-pengendaliannya/",
+    "/perkebunan/karet/",
+    "/kehutanan/pemeliharaan-tegakan/",
+    "/kehutanan/rehabilitasi-hutan-dan-lahan/",
+    "/kehutanan/kebakaran-hutan-dan-lahan/"
+  ],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Imperata cylindrica (IMPCY)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/IMPCY" },
+    { "judul": "Weed Management for Developing Countries (FAO Plant Production and Protection Paper 120; R. Labrada, J.C. Caseley, C. Parker, ed.)", "penerbit": "FAO", "tahun": 1994 },
+    { "judul": "The Imperata grasslands of tropical Asia: area, distribution, and typology (D.P. Garrity dkk.)", "penerbit": "Agroforestry Systems 36: 3–29", "tahun": 1997 },
+    { "judul": "Imperata Grassland Rehabilitation Using Agroforestry and Assisted Natural Regeneration (K.S. Friday, M.E. Drilling, D.P. Garrity)", "penerbit": "ICRAF Southeast Asian Regional Research Programme, Bogor", "tahun": 1999 },
+    { "judul": "Uji alelopati alang-alang (Imperata cylindrica) pada perkecambahan dan pertumbuhan awal kacang hijau (B.S.M. Susilo, A. Susilo, Indarwati)", "penerbit": "Journal of Applied Plant Technology 3(1)", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4315634" }
+  ],
+  "diperbarui": "2026-11-19"
+}

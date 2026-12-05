@@ -1,0 +1,64 @@
+{
+  "slug": "kacang-hijau",
+  "nama": "Kacang hijau",
+  "nama_latin": "Vigna radiata (L.) R. Wilczek",
+  "famili": "Fabaceae",
+  "kelompok": "pangan",
+  "kategori": "Kacang-kacangan",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/kacang-hijau/",
+  "ringkas": "Kacang-kacangan berumur sangat pendek (±2 bulan) dan relatif tahan kering, cocok sebagai tanaman sela sesudah padi.",
+  "umur_panen": { "min": 55, "max": 65, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai panen pertama" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "suhu_c": [25, 30],
+    "ph": [5.8, 7.0],
+    "penyinaran": "Penuh",
+    "drainase": "Baik; tidak tahan genangan",
+    "tanah_cocok": ["aluvial", "latosol", "regosol", "grumusol", "mediteran"],
+    "catatan": "Lebih tahan kekeringan daripada kedelai sehingga cocok untuk musim kemarau kedua atau sisa lengas sesudah padi. Hujan lebat saat berbunga dan panen menurunkan hasil dan mutu biji."
+  },
+  "pola_tanam": [
+    { "id": "baris-40x15", "nama": "Baris 40 × 15 cm (2 biji/lubang)", "tipe": "persegi", "jarak_cm": [40, 15], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "default": true, "keterangan": "Anjuran Balitkabi untuk musim hujan; populasi 300–400 ribu tanaman/ha" },
+    { "id": "baris-40x10", "nama": "Baris 40 × 10 cm (2 biji/lubang)", "tipe": "persegi", "jarak_cm": [40, 10], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "keterangan": "Anjuran Balitkabi untuk musim kemarau; populasi sekitar 400–500 ribu tanaman/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [15, 20],
+    "bobot_1000_butir_g": [50, 70],
+    "daya_tumbuh_min_persen": 90,
+    "keterangan": "Balitkabi: kebutuhan benih sekitar 20 kg/ha dengan daya tumbuh 90%; bobot 100 biji varietas unggul umumnya ±5–7 g. Sulam paling lambat umur 7 hari."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Balitkabi (Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar, cetakan 2015): lahan kurang subur 45 kg urea + 45–90 kg SP-36 + 50 kg KCl/ha saat tanam; di sawah bekas padi yang subur tidak perlu dipupuk",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [45, 45], "satuan": "kg/ha", "waktu": "Saat tanam" },
+      { "pupuk": "sp-36", "dosis": [45, 90], "satuan": "kg/ha", "waktu": "Saat tanam" },
+      { "pupuk": "kcl", "dosis": [50, 50], "satuan": "kg/ha", "waktu": "Saat tanam" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Seluruh pupuk dilarik di sisi lubang tanam sepanjang barisan lalu ditutup tanah; pupuk kandang dan abu dapur dapat dipakai sebagai penutup lubang." }
+    ],
+    "keterangan": "Kacang hijau membentuk bintil akar; urea cukup sebagai starter. Di sawah bekas padi yang subur, Balitkabi menyatakan kacang hijau tidak perlu dipupuk maupun diberi bahan organik."
+  },
+  "air": {
+    "kebutuhan": "Cukup dari sisa lengas tanah dan hujan ringan; airi bila tanah sangat kering menjelang berbunga.",
+    "kritis": "Menjelang berbunga (±25 HST) dan pengisian polong (±45–50 HST)."
+  },
+  "hasil": { "potensi": [1.2, 2], "satuan": "t/ha", "bentuk": "biji kering" },
+  "opt_utama": {
+    "hama": ["Lalat kacang", "Kutu daun", "Thrips", "Penggerek polong (Maruca)", "Ulat grayak"],
+    "penyakit": ["Embun tepung", "Bercak daun Cercospora", "Kudis", "Virus"]
+  },
+  "varietas": [
+    { "nama": "Seri Vima (Vima 1 dan seterusnya)", "keterangan": "Varietas unggul Balitbangtan berumur 56–60 hari: Vima 1 potensi 1,76 t/ha, tahan embun tepung; Vima 2 2,44 t/ha, toleran thrips; Vima 3 2,11 t/ha, sesuai untuk kecambah" },
+    { "nama": "Kutilang, Sriti, Murai, Kenari, Walet", "keterangan": "Varietas lama yang masih beredar; Kutilang, Sriti, Murai, dan Kenari berpotensi ±1,7–2,0 t/ha dengan umur 60–67 hari, dan Sriti, Kutilang, serta Murai dianjurkan Balitkabi untuk daerah endemis embun tepung dan bercak daun" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar (cetakan kesembilan)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Balitbangtan", "tahun": 2015, "url": "https://kikp-pertanian.id/brmptanpangan/uploaded_files/temporary/DigitalCollection/MmE0MTAwNmYzMjYyMmViYWQxZWQ5MDk4NmQ4YWMwYWIwMzMxMmQ4Mw==.pdf" },
+    { "judul": "Petunjuk teknis budidaya kacang hijau dan deskripsi varietas unggul kacang hijau", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" },
+    { "judul": "Teknologi produksi kacang hijau", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Kementerian Pertanian" }
+  ]
+}

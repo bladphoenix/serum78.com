@@ -1,0 +1,71 @@
+{
+  "slug": "lalat-pengorok-daun",
+  "nama": "Lalat pengorok daun",
+  "nama_lain": ["lalat penggorok daun", "liriomyza", "pea leafminer", "South American leafminer"],
+  "nama_ilmiah": "Liriomyza huidobrensis",
+  "penulis_takson": "(Blanchard, 1926)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Agromyzidae",
+  "tanaman_inang": ["kentang", "buncis", "tomat"],
+  "inang_lain": "Sangat polifag (tercatat 365 spesies inang dari 49 famili): selada, seledri, kacang kapri, kacang merah, mentimun, krisan, dan gulma seperti galinggang (_Galinsoga parviflora_) yang menjadi tempat berkembang biak di sekitar lahan.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Sejak tanaman muda sampai pengisian umbi atau polong; serangan biasanya mulai dari daun bawah lalu naik ke atas.",
+  "ringkas": "Lalat kecil yang larvanya menggorok jaringan daun sehingga timbul alur putih berkelok; serangan berat membuat daun kentang kering seperti terbakar.",
+  "gejala": [
+    "Bintik-bintik putih kecil tidak beraturan bekas tusukan betina saat makan dan bertelur di permukaan daun.",
+    "Alur korokan putih berkelok tidak beraturan dengan garis kotoran hitam di tepinya; korokan sering mengikuti tulang daun.",
+    "Daun yang penuh korokan menguning, mengering, dan rontok mulai dari daun bawah; dari jauh tanaman tampak seperti terbakar.",
+    "Bekas tusukan dapat dimasuki jamur dan bakteri.",
+    "Kemampuan fotosintesis turun sehingga umbi atau polong kecil dan hasil berkurang."
+  ],
+  "tanda": "Lalat sangat kecil berwarna hitam dengan bercak kuning; larva tak berkaki kuning pucat di dalam korokan; pupa cokelat kecil di tanah atau sisa tanaman.",
+  "bioekologi": "Betina menusuk daun dengan alat peletak telurnya; seekor betina dapat membuat hingga 277 tusukan per hari, tetapi telur hanya diletakkan pada 5–10% di antaranya, sisanya untuk makan. Betina bertelur 8–14 butir per hari dan hidup sampai 18 hari. Telur menetas dalam 1,5–5 hari. Larva tiga instar (total 3,6–14 hari) menggorok di dalam daun, lalu keluar melalui celah setengah lingkaran di permukaan atas daun dan jatuh ke tanah untuk berkepompong selama 8–24 hari. Lalat ini berasal dari Amerika Selatan, masuk ke Indonesia pada pertengahan 1990-an, dan cepat menjadi hama utama kentang dan sayuran dataran tinggi. Di Pangalengan, gulma di sekitar lahan, terutama galinggang, lebih berperan sebagai sumber lalat daripada sumber parasitoid. Lalat ini mudah kebal insektisida, sedangkan parasitoidnya justru banyak mati oleh penyemprotan.",
+  "faktor_pemicu": [
+    "Penyemprotan insektisida yang terlalu sering sehingga parasitoid mati dan lalat menjadi kebal",
+    "Gulma inang (galinggang dan lainnya) di dalam dan sekitar lahan",
+    "Penanaman kentang dan sayuran inang bersambung sepanjang tahun",
+    "Musim kemarau di dataran tinggi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Bersihkan gulma inang, terutama galinggang, di dalam dan sekitar lahan.",
+      "Rotasi dengan tanaman bukan inang dan beri jeda antarmusim tanam kentang.",
+      "Olah tanah dan benamkan sisa tanaman setelah panen untuk mematikan pupa di tanah.",
+      "Pupuk berimbang agar tanaman kuat dan cepat pulih."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid _Hemiptarsenus varicornis_ (Eulophidae) dan _Opius_ spp. (Braconidae), termasuk _Opius chromatomyiae_, yang umum di pertanaman kentang Indonesia.",
+      "Lalat predator _Coenosia humilis_ ikut memangsa imago lalat pengorok di pertanaman kentang.",
+      "Kurangi penyemprotan insektisida berspektrum luas; penelitian di Jawa menunjukkan penyemprotan lebih banyak merugikan musuh alami daripada lalat pengorok."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat (plastik kuning berlem) di antara tanaman untuk menangkap imago dan memantau populasi.",
+      "Petik dan musnahkan daun bawah yang penuh korokan.",
+      "Mulsa plastik dapat membantu menghalangi larva yang jatuh untuk berkepompong di tanah."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan insektisida rutin di sentra kentang Jawa terbukti tidak efektif mengendalikan lalat pengorok dan justru menekan musuh alaminya. Bila serangan tetap berat, pilih insektisida terdaftar untuk lalat pengorok daun yang bekerja translaminar (menembus jaringan daun sampai ke larva), ikuti dosis label, dan rotasi kelompok cara kerja (IRAC) karena lalat ini cepat kebal.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Hemiptarsenus varicornis_ (parasitoid larva, Eulophidae)",
+    "_Opius_ spp., mis. _Opius chromatomyiae_ (parasitoid, Braconidae)",
+    "_Coenosia humilis_ (lalat predator)"
+  ],
+  "status": ["OPT utama kentang", "Invasif"],
+  "sebaran": "Asal Amerika Selatan; kini menyebar ke Eropa, Afrika, dan Asia. Di Indonesia terutama di dataran tinggi, misalnya sentra kentang dan sayuran Pangalengan. Di dataran rendah, korokan serupa umumnya disebabkan kerabatnya _Liriomyza sativae_.",
+  "terkait": ["lalat-pengorok-daun-bawang"],
+  "halaman_terkait": ["/hortikultura/kentang/", "/hortikultura/buncis/", "/hortikultura/tomat/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Liriomyza huidobrensis (LIRIHU), datasheet", "penerbit": "EPPO Global Database", "tahun": 2024, "url": "https://gd.eppo.int/taxon/LIRIHU/datasheet", "catatan": "Direvisi 2024; biologi, gejala, kisaran inang, dan pengendalian. Diakses 19 November 2026" },
+    { "judul": "Leafminers in vegetables, ornamental plants and weeds in Indonesia: surveys of host crops, species composition and parasitoids (Rauf, Shepard & Johnson)", "penerbit": "International Journal of Pest Management 46(4): 257–266", "tahun": 2000, "url": "https://doi.org/10.1080/09670870050206028" },
+    { "judul": "Pesticide applications on Java potato fields are ineffective in controlling leafminers, and have antagonistic effects on natural enemies of leafminers (Hidrayani, Purnomo, Rauf, Ridland & Hoffmann)", "penerbit": "International Journal of Pest Management 51(3): 181–187", "tahun": 2005, "url": "https://doi.org/10.1080/09670870500189044" },
+    { "judul": "Parasitoid lalat pengorok daun pada pertanaman kentang dan tumbuhan liar di wilayah Pangalengan (Purnomo, Rauf, Sosromarsono & Santoso)", "penerbit": "Jurnal Entomologi Indonesia 2(1): 43", "tahun": 2005, "url": "https://doi.org/10.5994/jei.2.1.43", "catatan": "Parasitoid Hemiptarsenus varicornis dan Opius sp.; galinggang sebagai gulma inang utama" }
+  ],
+  "diperbarui": "2026-11-19"
+}

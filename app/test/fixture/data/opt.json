@@ -1,0 +1,11 @@
+{
+  "versi": "2026-11-19",
+  "jumlah": 5,
+  "opt": [
+    { "slug": "wereng-batang-cokelat", "nama": "Wereng batang cokelat", "nama_lain": ["WBC"], "nama_ilmiah": "Nilaparvata lugens", "kategori": "hama", "golongan": "serangga", "tanaman_inang": ["padi-sawah", "padi-gogo"], "bagian_diserang": ["pangkal batang"], "ringkas": "Menghisap cairan pangkal batang padi (fixture uji).", "url": "/opt/hama/wereng-batang-cokelat/" },
+    { "slug": "blas", "nama": "Blas", "nama_lain": ["Busuk leher"], "nama_ilmiah": "Pyricularia oryzae", "kategori": "penyakit", "golongan": "jamur", "tanaman_inang": ["padi-sawah", "padi-gogo"], "bagian_diserang": ["daun", "leher malai"], "ringkas": "Bercak belah ketupat pada daun padi (fixture uji).", "url": "/opt/penyakit/blas/" },
+    { "slug": "teki", "nama": "Teki", "nama_lain": ["Rumput teki"], "nama_ilmiah": "Cyperus rotundus", "kategori": "gulma", "golongan": "teki", "tanaman_inang": ["padi-sawah", "jagung"], "bagian_diserang": [], "ringkas": "Gulma teki berumbi (fixture uji).", "url": "/opt/gulma/teki/" },
+    { "slug": "ulat-grayak-jagung", "nama": "Ulat grayak jagung", "nama_lain": ["FAW"], "nama_ilmiah": "Spodoptera frugiperda", "kategori": "hama", "golongan": "serangga", "tanaman_inang": ["jagung"], "bagian_diserang": ["pucuk", "tongkol"], "ringkas": "Larva memakan pucuk jagung (fixture uji).", "url": "/opt/hama/ulat-grayak-jagung/" },
+    { "slug": "antraknosa-cabai", "nama": "Antraknosa", "nama_lain": ["Patek"], "nama_ilmiah": "Colletotrichum spp.", "kategori": "penyakit", "golongan": "jamur", "tanaman_inang": ["cabai-merah"], "bagian_diserang": ["buah"], "ringkas": "Busuk buah cabai (fixture uji).", "url": "/opt/penyakit/antraknosa-cabai/" }
+  ]
+}

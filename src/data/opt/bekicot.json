@@ -1,0 +1,64 @@
+{
+  "slug": "bekicot",
+  "nama": "Bekicot",
+  "nama_lain": ["siput darat Afrika", "giant African land snail", "Achatina fulica"],
+  "nama_ilmiah": "Lissachatina fulica",
+  "penulis_takson": "(Bowdich, 1822)",
+  "kategori": "hama",
+  "golongan": "moluska",
+  "taksonomi": "Stylommatophora: Achatinidae",
+  "tanaman_inang": ["selada", "buah-naga", "vanili", "eukaliptus"],
+  "inang_lain": "Sangat polifag: sayuran daun, kacang-kacangan, tanaman hias, semai tanaman perkebunan dan kehutanan di persemaian, kulit batang tanaman muda, buah yang jatuh, serta bahan organik yang membusuk.",
+  "bagian_diserang": ["daun", "pucuk", "tunas", "bunga", "polong muda", "kulit batang", "semai"],
+  "fase_rentan": "Semai di persemaian dan tanaman muda; serangan paling berat pada musim hujan dan malam yang lembap.",
+  "ringkas": "Siput darat besar bercangkang kerucut yang memakan daun, pucuk, dan semai pada malam hari atau saat lembap, meninggalkan jejak lendir mengilap. Spesies invasif dan pembawa cacing paru tikus.",
+  "gejala": [
+    "Daun berlubang tidak beraturan atau tergerus dari tepinya; semai dan kecambah di bedeng persemaian habis terpotong.",
+    "Pucuk, bunga, dan polong muda vanili dimakan; tunas muda dan kulit batang buah naga tergerus.",
+    "Jejak lendir yang mengering tampak mengilap keperakan pada daun, batang, tiang panjat, dan tanah, disertai kotoran berbentuk pita.",
+    "Kerusakan bertambah setelah hujan dan pada malam hari; siang hari bekicot bersembunyi di bawah serasah, batu, kayu, atau pot."
+  ],
+  "tanda": "Siput besar dengan cangkang kerucut memanjang berwarna cokelat kekuningan bergaris-garis cokelat tua; telurnya bulat kekuningan seperti butir mutiara kecil, diletakkan berkelompok di tanah gembur atau di bawah serasah.",
+  "bioekologi": "Bekicot bersifat hermafrodit (setiap individu memiliki alat kelamin jantan dan betina) dan biasanya kawin silang. Telur diletakkan berkelompok, ratusan butir sekaligus, di dalam tanah gembur atau di bawah serasah, dan satu individu dapat bertelur beberapa kali dalam setahun. Bekicot aktif pada malam hari dan ketika lembap. Pada musim kemarau ia membenamkan diri dan menutup mulut cangkangnya dengan selaput lendir kering (estivasi) sampai hujan datang kembali. Penyebaran jarak jauh terutama terbawa manusia bersama tanah, bibit dalam polibag, pot, media tanam, dan kendaraan.",
+  "faktor_pemicu": [
+    "Musim hujan dan malam yang lembap",
+    "Banyak tempat bersembunyi: serasah, gulma, tumpukan kayu, batu, dan pot",
+    "Bibit dan media tanam yang berasal dari daerah terserang",
+    "Kebun dan persemaian yang tidak disiangi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa bibit, polibag, pot, dan media tanam dari bekicot dan telurnya sebelum dibawa ke kebun atau persemaian.",
+      "Bersihkan tempat persembunyian: serasah, gulma, tumpukan kayu, batu, dan sampah di sekitar persemaian dan pertanaman.",
+      "Lindungi bedeng persemaian dengan penghalang di sekelilingnya, misalnya lembaran seng atau plastik yang dipasang tegak, atau gunakan rak persemaian yang ditinggikan.",
+      "Jangan memindahkan atau melepas bekicot ke daerah baru."
+    ],
+    "hayati": [
+      "Pemangsa lokal seperti burung, kadal, dan unggas ikut memakan bekicot, terutama yang masih muda.",
+      "Jangan melepas siput pemangsa (_Euglandina rosea_) atau cacing pipih (_Platydemus manokwari_) untuk mengendalikan bekicot, karena keduanya juga memusnahkan siput asli dan menimbulkan masalah baru."
+    ],
+    "mekanis_fisik": [
+      "Pungut bekicot dan kelompok telurnya pada malam hari atau pagi hari setelah hujan dengan memakai sarung tangan, lalu musnahkan.",
+      "Pasang perangkap berupa tumpukan daun pepaya, karung goni basah, atau papan di permukaan tanah, lalu kumpulkan bekicot yang berlindung di bawahnya setiap pagi.",
+      "Bekicot hasil pungutan dapat diolah menjadi pakan ternak atau ikan setelah direbus sampai matang."
+    ],
+    "kimia": {
+      "catatan": "Moluskisida hanya pelengkap bila populasi tetap tinggi setelah sanitasi dan pemungutan. Gunakan umpan moluskisida yang terdaftar untuk siput darat, letakkan di bawah penutup agar tidak termakan hewan peliharaan, unggas, atau anak-anak, ikuti dosis label, dan jangan menaburkannya pada bagian tanaman yang akan dipanen.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT penting persemaian dan sayuran daun", "invasif"],
+  "sebaran": "Seluruh Indonesia, dari pekarangan dan kebun sayur sampai persemaian tanaman hutan. Bekicot berasal dari Afrika Timur dan termasuk dalam daftar 100 spesies asing invasif terburuk di dunia.",
+  "terkait": ["keong-mas"],
+  "halaman_terkait": ["/hortikultura/selada/", "/hortikultura/buah-naga/", "/perkebunan/vanili/", "/kehutanan/eukaliptus/"],
+  "catatan": "Bekicot dapat membawa cacing paru tikus (_Angiostrongylus cantonensis_) yang dapat menyebabkan radang selaput otak pada manusia. Pakai sarung tangan saat memungut, cuci tangan dan sayuran sampai bersih, dan jangan makan bekicot yang tidak dimasak sampai matang. Dalam banyak pustaka bekicot masih disebut dengan nama lama _Achatina fulica_. Di persemaian eukaliptus di New Britain, Papua Nugini, bekicot dilaporkan dapat menghabiskan sampai 40% semai yang tidak dilindungi.",
+  "sumber": [
+    { "judul": "Achatina fulica Bowdich and Other Achatinidae as Pests in Tropical Agriculture", "penerbit": "S.K. Raut & G.M. Barker — dalam G.M. Barker (ed.), Molluscs as Crop Pests, CABI Publishing", "tahun": 2002 },
+    { "judul": "100 of the World's Worst Invasive Alien Species: A Selection from the Global Invasive Species Database", "penerbit": "S. Lowe dkk. — Invasive Species Specialist Group (ISSG), IUCN", "tahun": 2000 },
+    { "judul": "The Pests of Crops in Indonesia", "penerbit": "L.G.E. Kalshoven, direvisi dan diterjemahkan P.A. van der Laan — PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 },
+    { "judul": "Eucalyptus (PROSEA)", "penerbit": "D. Lamb, R.J. Johns dkk. — Plant Resources of South-East Asia 5(1): Timber trees, major commercial timbers, via Pl@ntUse", "tahun": 1993, "url": "https://plantuse.plantnet.org/en/Eucalyptus_(PROSEA)" },
+    { "judul": "Lissachatina fulica (ACHAFU)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ACHAFU" }
+  ],
+  "diperbarui": "2026-11-19"
+}

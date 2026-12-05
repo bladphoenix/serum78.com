@@ -1,0 +1,49 @@
+{
+  "judul": "FIXTURE UJI — batas kelas meniru src/data/kriteria/kriteria-tanah.json (dengan celah antarbatas) + parameter uji khusus",
+  "parameter": [
+    { "id": "ph_h2o", "label": "pH (H₂O)", "satuan": "", "kelas_khusus": true, "kelas": [
+      { "label": "Sangat masam", "teks": "< 4,5", "max": 4.49 },
+      { "label": "Masam", "teks": "4,5–5,5", "min": 4.5, "max": 5.54 },
+      { "label": "Agak masam", "teks": "5,6–6,5", "min": 5.55, "max": 6.54 },
+      { "label": "Netral", "teks": "6,6–7,5", "min": 6.55, "max": 7.54 },
+      { "label": "Agak alkalis", "teks": "7,6–8,5", "min": 7.55, "max": 8.54 },
+      { "label": "Alkalis", "teks": "> 8,5", "min": 8.55 } ] },
+    { "id": "c_organik", "label": "C-organik", "satuan": "%", "kelas": [
+      { "label": "Sangat rendah", "teks": "< 1,00", "max": 0.999 },
+      { "label": "Rendah", "teks": "1,00–2,00", "min": 1.0, "max": 2.0 },
+      { "label": "Sedang", "teks": "2,01–3,00", "min": 2.001, "max": 3.0 },
+      { "label": "Tinggi", "teks": "3,01–5,00", "min": 3.001, "max": 5.0 },
+      { "label": "Sangat tinggi", "teks": "> 5,00", "min": 5.001 } ] },
+    { "id": "p2o5_hcl", "label": "P₂O₅ potensial", "satuan": "mg P₂O₅/100 g", "kelas": [
+      { "label": "Sangat rendah", "teks": "< 15", "max": 14.99 },
+      { "label": "Rendah", "teks": "15–20", "min": 15, "max": 20.49 },
+      { "label": "Sedang", "teks": "21–40", "min": 20.5, "max": 40.49 },
+      { "label": "Tinggi", "teks": "41–60", "min": 40.5, "max": 60.49 },
+      { "label": "Sangat tinggi", "teks": "> 60", "min": 60.5 } ] },
+    { "id": "k2o_hcl", "label": "K₂O potensial", "satuan": "mg K₂O/100 g", "kelas": [
+      { "label": "Sangat rendah", "teks": "< 10", "max": 9.99 },
+      { "label": "Rendah", "teks": "10–20", "min": 10, "max": 20.49 },
+      { "label": "Sedang", "teks": "21–40", "min": 20.5, "max": 40.49 },
+      { "label": "Tinggi", "teks": "41–60", "min": 40.5, "max": 60.49 },
+      { "label": "Sangat tinggi", "teks": "> 60", "min": 60.5 } ] },
+    { "id": "ktk", "label": "KTK", "satuan": "cmol(+)/kg", "kelas": [
+      { "label": "Sangat rendah", "teks": "< 5", "max": 4.99 },
+      { "label": "Rendah", "teks": "5–16", "min": 5, "max": 16.49 },
+      { "label": "Sedang", "teks": "17–24", "min": 16.5, "max": 24.49 },
+      { "label": "Tinggi", "teks": "25–40", "min": 24.5, "max": 40.49 },
+      { "label": "Sangat tinggi", "teks": "> 40", "min": 40.5 } ] },
+    { "id": "kb", "label": "Kejenuhan basa", "satuan": "%", "kelas": [
+      { "label": "Sangat rendah", "teks": "< 20", "max": 19.99 },
+      { "label": "Rendah", "teks": "20–40", "min": 20, "max": 40.49 },
+      { "label": "Sedang", "teks": "41–60", "min": 40.5, "max": 60.49 },
+      { "label": "Tinggi", "teks": "61–80", "min": 60.5, "max": 80.49 },
+      { "label": "Sangat tinggi", "teks": "> 80", "min": 80.5 } ] },
+    { "id": "uji_min_awal", "label": "Uji: kelas pertama punya min", "kelas": [
+      { "label": "A", "teks": "0–10", "min": 0, "max": 10 },
+      { "label": "B", "teks": "> 10", "min": 10.5 } ] },
+    { "id": "uji_tanpa_min", "label": "Uji: hanya batas atas", "kelas": [
+      { "label": "Rendah", "teks": "≤ 5", "max": 5 },
+      { "label": "Sedang", "teks": "≤ 10", "max": 10 },
+      { "label": "Tinggi", "teks": "> 10" } ] }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "busuk-rimpang-jahe",
+  "nama": "Busuk rimpang jahe",
+  "nama_lain": ["busuk kering rimpang jahe", "layu fusarium jahe", "Fusarium yellows", "dry rot of ginger"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. zingiberi",
+  "penulis_takson": "Trujillo, 1963",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["jahe"],
+  "inang_lain": "Bentuk khusus (forma specialis) ini terutama menyerang jahe (_Zingiber officinale_); isolatnya juga diteliti menyerang kencur (_Kaempferia galanga_).",
+  "bagian_diserang": ["rimpang", "akar", "pangkal batang semu", "daun"],
+  "fase_rentan": "Sejak rimpang bibit ditanam sampai panen; gejala pada tanaman umumnya baru terlihat beberapa bulan setelah tanam, dan rimpang sakit terus membusuk di tempat penyimpanan.",
+  "ringkas": "Penyakit jamur tular tanah dan tular bibit: daun jahe menguning dari bawah, tanaman layu perlahan, dan rimpang busuk kering kecokelatan. Jamurnya mampu bertahan bertahun-tahun di tanah.",
+  "gejala": [
+    "Daun bagian bawah menguning, mula-mula dari tepi dan ujung daun, lalu menjalar ke daun di atasnya; tanaman tumbuh kerdil.",
+    "Tanaman layu perlahan dan mengering; pangkal batang semu tidak basah berlendir seperti pada layu bakteri.",
+    "Rimpang yang dibelah menunjukkan jaringan kecokelatan dengan busuk kering; lama-kelamaan rimpang mengerut dan keriput.",
+    "Rimpang sakit di gudang atau tempat penyimpanan bibit terus membusuk dan dapat ditumbuhi miselium putih.",
+    "Uji lendir negatif: potongan pangkal batang yang dicelupkan ke dalam air bening tidak mengeluarkan aliran lendir putih susu. Ini membedakannya dari layu bakteri."
+  ],
+  "tanda": "Miselium putih pada permukaan rimpang yang busuk, terutama di penyimpanan yang lembap. Di bawah mikroskop tampak makrokonidia berbentuk bulan sabit bersekat dan mikrokonidia lonjong.",
+  "bioekologi": "Jamur tular tanah dan tular bibit. Patogen masuk melalui akar dan luka pada rimpang, lalu berkembang di jaringan pembuluh dan rimpang sehingga daun menguning dan tanaman layu perlahan. Sumber penularan utama adalah rimpang bibit yang sudah terinfeksi dan tanah bekas pertanaman jahe yang sakit. Jamur dapat bertahan bertahun-tahun di tanah tanpa tanaman inang; isolat dari Temanggung dan Boyolali yang disimpan 17 tahun dalam tanah steril masih hidup dan tetap mampu menimbulkan penyakit (Soesanto dkk., 2022). Dalam uji inokulasi pada jahe gajah, busuk pada rimpang muncul 3–11,5 hari setelah inokulasi, sedangkan gejala pada tanaman baru terlihat 55,5–68,5 hari setelah inokulasi (Cahyaningrum dkk., 2017). Luka akibat lalat rimpang, nematoda, dan alat pertanian mempermudah infeksi, dan penyakit berkembang lebih cepat pada tanah yang lembap dan becek.",
+  "faktor_pemicu": [
+    "Rimpang bibit dari kebun yang pernah terserang",
+    "Menanam jahe berturut-turut di lahan yang sama",
+    "Tanah becek dan drainase buruk",
+    "Luka pada rimpang akibat lalat rimpang, nematoda, atau alat saat penyiangan dan pembumbunan",
+    "Penyimpanan rimpang bibit di tempat lembap"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan rimpang bibit tua dan sehat dari kebun yang bebas busuk rimpang; buang rimpang yang kecokelatan atau keriput saat seleksi bibit.",
+      "Pilih jenis jahe yang lebih tahan bila sesuai dengan pasar: dalam uji ketahanan, jahe merah tergolong agak tahan, sedangkan jahe gajah dan jahe emprit agak rentan (Pancasiwi dkk., 2013).",
+      "Gilir lahan dengan tanaman yang bukan jahe-jahean, misalnya jagung atau padi, dan jangan menanam jahe berturut-turut di lahan yang sama.",
+      "Buat bedengan tinggi dan saluran pembuangan agar tanah tidak becek.",
+      "Kendalikan lalat rimpang dan nematoda, dan hindari melukai rimpang saat penyiangan dan pembumbunan.",
+      "Simpan rimpang bibit di tempat yang kering, teduh, dan berventilasi baik."
+    ],
+    "hayati": [
+      "Berikan _Trichoderma harzianum_ bersama pupuk kandang sejak tanam. Di lahan endemis di Temanggung, perlakuan ini, sendiri atau dipadukan dengan serbuk daun cengkih kering, memberi hasil rimpang tertinggi (Soesanto dkk., 2005).",
+      "Bakteri _Bacillus_ sp., serbuk daun cengkih, dan ekstrak biji mimba pada percobaan yang sama memperpanjang masa inkubasi serta menekan laju infeksi dan intensitas penyakit."
+    ],
+    "mekanis_fisik": [
+      "Cabut rumpun yang menguning dan layu beserta rimpang dan tanah di sekitarnya, lalu musnahkan jauh dari kebun.",
+      "Kering-anginkan rimpang bibit di tempat teduh sebelum tanam agar luka potongan mengering.",
+      "Pisahkan dan musnahkan rimpang busuk di gudang agar tidak menular ke rimpang sehat."
+    ],
+    "kimia": {
+      "catatan": "Belum ada fungisida yang dapat menyembuhkan rimpang yang sudah terinfeksi. Bila diperlukan, perlakuan rimpang bibit dengan fungisida yang terdaftar untuk sasaran ini hanya menjadi pelengkap bibit sehat, rotasi, drainase, dan agens hayati. Ikuti dosis dan cara pakai pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma harzianum_ (jamur antagonis)", "_Bacillus_ sp. (bakteri antagonis)"],
+  "status": ["OPT penting jahe"],
+  "sebaran": "Dilaporkan di sentra jahe Jawa Tengah, antara lain Temanggung dan Boyolali. Busuk rimpang yang terutama disebabkan jamur ini merupakan salah satu kendala utama budi daya jahe di Indonesia.",
+  "terkait": ["layu-bakteri", "lalat-rimpang", "kutu-perisai-rimpang", "nematoda-puru-akar", "rebah-kecambah"],
+  "halaman_terkait": ["/hortikultura/jahe/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/"],
+  "catatan": "Busuk rimpang jahe dapat ditimbulkan beberapa patogen: _Fusarium_ (busuk kering), _Pythium_ (busuk lunak), dan bakteri _Ralstonia_ (layu bakteri dengan rimpang berlendir). Pustaka lama Indonesia kadang menyebut layu bakteri jahe sebagai busuk rimpang; berkas ini khusus membahas busuk rimpang akibat _Fusarium_.",
+  "sumber": [
+    { "judul": "Potensi Agensia Hayati dan Nabati dalam Mengendalikan Penyakit Busuk Rimpang Jahe", "penerbit": "L. Soesanto, Sudarmono, N. Prihatiningsih, A. Manan, E. Iriani & J. Pramono — Jurnal Hama dan Penyakit Tumbuhan Tropika 5(1)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482067" },
+    { "judul": "Ketahanan Tiga Varietas Jahe terhadap Fusarium oxysporum f. sp. zingiberi in Vitro dan in Planta", "penerbit": "D. Pancasiwi, Soedarmono, E. Mugiastuti & L. Soesanto — Jurnal Fitopatologi Indonesia 9(2)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314615" },
+    { "judul": "Intensitas dan Luas Serangan Beberapa Isolat Fusarium oxysporum f.sp. zingiberi pada Jahe Gajah", "penerbit": "H. Cahyaningrum, N. Prihatiningsih & Soedarmono — Jurnal Perlindungan Tanaman Indonesia 21(1)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515252" },
+    { "judul": "Uji Viabilitas dan Virulensi Fusarium oxysporum f.sp. zingiberi Isolat Boyolali dan Temanggung setelah Disimpan Tujuh Belas Tahun dalam Tanah Steril", "penerbit": "L. Soesanto, Z. Fakhiroh & W.S. Suharti — Jurnal Fitopatologi Indonesia 18(2)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3146515" },
+    { "judul": "Potensi Trichoderma harzianum dalam Mengendalikan Sembilan Isolat Fusarium oxysporum Schlecht. f.sp. zingiberi Trujillo pada Kencur", "penerbit": "A.K.E. Prabowo, N. Prihatiningsih & L. Soesanto — Jurnal Ilmu-Ilmu Pertanian Indonesia 8(2)", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1112605" },
+    { "judul": "Fusarium oxysporum f. sp. zingiberi (FUSAZI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/FUSAZI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "jamur-akar-merah",
+  "nama": "Jamur akar merah",
+  "nama_lain": ["penyakit akar merah", "JAM", "akar merah anggur (teh)", "busuk akar merah", "red root rot", "Ganoderma pseudoferreum (sinonim)"],
+  "nama_ilmiah": "Ganoderma philippii",
+  "penulis_takson": "(Bres. & Henn. ex Sacc.) Bres.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Ganodermataceae",
+  "tanaman_inang": ["akasia", "sengon", "karet", "teh", "kakao"],
+  "inang_lain": "Kisaran inangnya luas, terutama tanaman berkayu tahunan; eukaliptus juga dilaporkan dapat terserang.",
+  "bagian_diserang": ["akar", "leher akar", "pangkal batang"],
+  "fase_rentan": "Semua umur. Pada hutan tanaman akasia rotasi kedua dan ketiga, pohon semuda 6 bulan dapat mati.",
+  "ringkas": "Jamur tular tanah penyebab busuk akar yang mematikan akasia, karet, teh, kakao, dan sengon; akar sakit diselubungi selaput merah kecokelatan dan pohon mati berkelompok yang terus meluas.",
+  "gejala": [
+    "Tajuk menipis, daun menguning dan layu, lalu pohon mati. Pada akasia, warna dan kerapatan tajuk kurang dapat diandalkan untuk menduga pohon yang sudah terinfeksi.",
+    "Pohon mati berkelompok membentuk celah di tegakan; pohon yang bersebelahan dengan banyak pohon mati paling besar peluangnya ikut mati.",
+    "Permukaan akar dan leher akar diselubungi selaput berwarna merah anggur sampai merah kecokelatan yang ditempeli butiran tanah; warna merahnya tampak jelas setelah akar dicuci.",
+    "Di bawah kulit akar terdapat lapisan miselium putih krem; kayu akar yang busuk menjadi lunak, berserat, dan pucat.",
+    "Pada pohon yang sudah mati atau sakit berat kadang tumbuh tubuh buah berbentuk kipas di pangkal batang atau pada akar yang muncul di permukaan tanah."
+  ],
+  "tanda": "Tubuh buah berbentuk kipas atau rak yang keras dan menempel tanpa tangkai di pangkal batang. Permukaan atasnya cokelat kemerahan sampai cokelat tua dengan garis-garis melingkar dan tepi pucat; permukaan bawahnya berpori halus berwarna putih krem yang menggelap bila disentuh. Tanda yang paling khas di lapangan adalah selaput merah kecokelatan pada akar.",
+  "bioekologi": "_Ganoderma philippii_ menyebar terutama melalui persinggungan akar sehat dengan akar atau tunggul sakit, sehingga serangan meluas dari satu titik ke pohon di sekitarnya dan membentuk kelompok pohon mati. Tunggul dan sisa akar pohon lama yang tertinggal di tanah menjadi sumber penyakit dan menulari tanaman baru pada rotasi berikutnya; spora dari tubuh buah diduga juga dapat menginfeksi tunggul segar dan membentuk pusat serangan baru. Pemantauan hutan tanaman _Acacia mangium_ di lima lokasi di Indonesia menunjukkan bahwa kematian pohon bertambah hampir linear dengan laju penyebaran sekitar 0,3% per bulan, dan rata-rata dibutuhkan sekitar satu tahun dari terinfeksi sampai mati. Pohon yang memiliki lebih dari empat tetangga mati atau hilang berpeluang lebih dari 50% mati pada pengamatan berikutnya. Pada akhir pengamatan, lebih dari 40% pohon mati atau hilang, berkisar 20–70% menurut lokasi, umur, dan rotasi (Francis dkk., 2014). Di sebagian wilayah Indonesia, kematian pohon akasia akibat penyakit ini sekitar 20%, dan busuk akar merah dianggap ancaman terbesar bagi tegakan _A. mangium_ dewasa (Lee, 2004).",
+  "faktor_pemicu": [
+    "Tunggul dan sisa akar dari rotasi atau tanaman sebelumnya yang tidak dibersihkan",
+    "Penanaman ulang jenis rentan, terutama _Acacia mangium_, di lahan bekas serangan",
+    "Luka pada akar akibat alat berat atau pekerjaan tanah"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Bersihkan tunggul dan sisa akar saat pembukaan lahan atau peremajaan; bongkar dan musnahkan akar pohon sakit, jangan ditinggal di lubang tanam.",
+      "Pantau tegakan secara berkala dan tandai kelompok pohon mati. Karena gejala tajuk kurang dapat diandalkan, periksa akar pohon di sekeliling pusat serangan.",
+      "Buat parit isolasi di sekeliling kelompok pohon sakit untuk memutus persinggungan akar dengan pohon sehat.",
+      "Di lahan bekas serangan berat, pertimbangkan pergantian ke jenis yang lebih tahan atau rotasi jenis.",
+      "Pada karet, teh, dan kakao, periksa leher akar tanaman yang daunnya menguning; bongkar tanaman sakit berat beserta akarnya, dan biarkan bekas lubangnya terbuka beberapa waktu sebelum disulam."
+    ],
+    "hayati": [
+      "Berikan jamur antagonis _Trichoderma_ spp. bersama kompos ke lubang tanam dan ke sekitar leher akar, terutama di lahan bekas serangan."
+    ],
+    "mekanis_fisik": [
+      "Pada tanaman yang terserang ringan, buka tanah di sekitar leher akar, potong akar yang berselaput merah sampai bagian yang sehat, musnahkan potongannya, lalu timbun kembali setelah beberapa waktu."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak praktis untuk hutan tanaman yang luas dan hanya pelengkap sanitasi pada tanaman perkebunan. Bila dipakai pada karet, teh, atau kakao, pilih fungisida yang terdaftar untuk penyakit akar pada tanaman tersebut dan ikuti cara serta dosis pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)"],
+  "status": ["OPT utama akasia", "OPT penting karet dan teh"],
+  "sebaran": "Asia Tenggara sampai Papua Nugini dan Kaledonia Baru. Di Indonesia menjadi penyebab utama kematian pohon di hutan tanaman akasia di Sumatra dan Kalimantan, dan dikenal pula sebagai penyakit akar merah pada karet, teh, kakao, dan sengon. Di Malaysia, busuk akar di lokasi serangan berat mematikan lebih dari 40% pohon akasia umur 10–14 tahun.",
+  "terkait": ["jamur-akar-cokelat", "jamur-akar-putih", "busuk-pangkal-batang-ganoderma", "layu-ceratocystis"],
+  "halaman_terkait": ["/kehutanan/akasia/", "/kehutanan/sengon/", "/perkebunan/karet/", "/perkebunan/teh/", "/perkebunan/kakao/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Banyak pustaka Indonesia, terutama untuk karet, teh, dan sengon, memakai nama lama _Ganoderma pseudoferreum_. Penyakit ini berbeda dari busuk pangkal batang kelapa sawit yang disebabkan _G. boninense_.",
+  "sumber": [
+    { "judul": "Ganoderma philippii (red root rot)", "penerbit": "CABI Compendium (Paterson, R.R.M.)", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.24928", "catatan": "Sebaran dan kisaran inang, termasuk akasia dan eukaliptus" },
+    { "judul": "Disease progression in plantations of Acacia mangium affected by red root rot (Ganoderma philippii)", "penerbit": "Forest Pathology 44(6): 447–459 (Francis, A., Beadle, C., Puspitasari, D., dkk.)", "tahun": 2014, "url": "https://doi.org/10.1111/efp.12141", "catatan": "Laju penyebaran, lama sampai mati, peluang mati menurut jumlah tetangga mati" },
+    { "judul": "Diseases and potential threats to Acacia mangium plantations in Malaysia", "penerbit": "Unasylva 55(217), FAO (Lee, S.S.)", "tahun": 2004, "url": "https://www.fao.org/4/y5507e/y5507e10.htm", "catatan": "Busuk akar merah ancaman terbesar A. mangium dewasa; kematian sekitar 20% di Indonesia; pohon semuda enam bulan mati pada rotasi kedua dan ketiga; lebih dari 40% kematian pohon umur 10–14 tahun di lokasi serangan berat di Malaysia" },
+    { "judul": "Paraserianthes falcataria (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Paraserianthes_falcataria_(PROSEA)", "catatan": "Akar merah Ganoderma pseudoferreum pada hutan tanaman sengon" },
+    { "judul": "Management of fungal root-rot pathogens in tropical Acacia mangium plantations", "penerbit": "Forest Pathology 38(5): 332–355 (Eyles, A., Beadle, C., Barry, K., Francis, A., Glen, M., Mohammed, C.)", "tahun": 2008, "url": "https://doi.org/10.1111/j.1439-0329.2008.00549.x", "catatan": "Busuk akar merah (Ganoderma) dan cokelat (Phellinus) sebagai penyakit paling merugikan A. mangium" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "selada",
+  "nama": "Selada",
+  "nama_latin": "Lactuca sativa L.",
+  "famili": "Asteraceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran daun",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/selada/",
+  "ringkas": "Sayuran daun lalapan dan salad (selada keriting, romaine, krop) yang disemai lalu ditanam di bedengan atau sistem hidroponik, dipanen 1–1,5 bulan setelah tanam.",
+  "umur_panen": { "min": 30, "max": 45, "satuan": "hari", "keterangan": "setelah pindah tanam untuk selada daun; selada krop lebih lama" },
+  "syarat_tumbuh": {
+    "suhu_c": [15, 25],
+    "ph": [6.0, 6.8],
+    "penyinaran": "Cukup cahaya; di dataran rendah yang terik naungan ringan membantu",
+    "drainase": "Baik; tanah gembur yang tetap lembap",
+    "tanah_cocok": ["andosol", "latosol", "regosol", "aluvial"],
+    "catatan": "Kisaran umum: selada paling baik di dataran tinggi berhawa sejuk; selada daun (keriting) masih dapat ditanam di dataran rendah, terutama dengan naungan ringan atau secara hidroponik. Suhu tinggi memicu tanaman cepat berbunga (bolting) dan daun pahit."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-4baris-25x25", "nama": "Bedengan 100 cm + parit 30 cm, 4 baris 25 × 25 cm", "tipe": "baris-ganda", "jarak_cm": [25, 25], "lorong_cm": 55, "baris_per_unit": 4, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Empat baris melintang bedengan berjarak 25 cm, 25 cm dalam baris (selada keriting dan romaine). Unit bedengan + parit 130 cm, populasi efektif ±123.100 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-100-5baris-20x20", "nama": "Bedengan 100 cm + parit 30 cm, 5 baris 20 × 20 cm", "tipe": "baris-ganda", "jarak_cm": [20, 20], "lorong_cm": 50, "baris_per_unit": 5, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Untuk selada daun berukuran kecil; ±192.300 tanaman/ha." },
+    { "id": "rata-20x20", "nama": "Tanpa parit 20 × 20 cm (polybag, rak, hidroponik)", "tipe": "persegi", "jarak_cm": [20, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "25 tanaman per m² bidang tanam." }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [0.15, 0.3],
+    "persemaian": "Semai di baki semai atau rockwool (hidroponik); bibit dipindah setelah berdaun 3–4 helai (±2–3 minggu setelah semai). Benih selada perlu cahaya untuk berkecambah, jadi cukup ditutup sangat tipis.",
+    "keterangan": "Siapkan cadangan bibit untuk sulaman. Benih selada mudah kehilangan daya tumbuh bila disimpan di tempat panas."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Pendekatan dari acuan Kementan/BSIP 2024 (Widowati dkk.) Tabel 25 untuk sayuran daun (bayam, kangkung, caisim, daun bawang, seledri, pakcoy) — selada tidak tercantum tersendiri; rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "Dibagi 3 kali: pupuk dasar, 7–10 HST, dan 20–25 HST" },
+      { "pupuk": "sp-36", "dosis": [38, 63], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea (pendekatan Tabel 25, status P dan K sedang)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [325, 325], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [100, 100], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Matang; dicampur ke bedengan ±1 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; kalsium juga mencegah ujung daun terbakar (tipburn) — takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "±1 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + seluruh KCl + 1/3 urea diaduk ke bedengan." },
+      { "waktu": "7–10 HST", "rincian": "1/3 urea dilarutkan dan dikocorkan di antara baris." },
+      { "waktu": "20–25 HST", "rincian": "Sisa urea; hentikan pupuk N ±10 hari sebelum panen." }
+    ],
+    "keterangan": "Daun selada dimakan mentah, jadi pupuk kandang harus benar-benar matang dan tidak boleh mengenai daun. Untuk sistem hidroponik dipakai larutan nutrisi (lihat halaman hidroponik), bukan pupuk tanah. Selada bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap merata; siram pagi hari 1–2 kali sehari saat kemarau, jangan sampai becek.",
+    "kritis": "Sepanjang umur; kekurangan air membuat daun liat, pahit, dan memicu bolting."
+  },
+  "hasil": { "potensi": [10, 15], "satuan": "t/ha", "bentuk": "tanaman segar" },
+  "opt_utama": {
+    "hama": ["Ulat grayak", "Kutu daun", "Thrips", "Siput dan bekicot"],
+    "penyakit": ["Busuk lunak bakteri", "Bercak daun", "Embun bulu (Bremia lactucae)", "Busuk pangkal batang", "Ujung daun terbakar/tipburn (fisiologis)"]
+  },
+  "varietas": [
+    { "nama": "Selada keriting (daun)", "keterangan": "Paling umum; daun berkerut, tidak membentuk krop" },
+    { "nama": "Selada romaine", "keterangan": "Daun memanjang tegak, renyah" },
+    { "nama": "Selada krop", "keterangan": "Membentuk krop bulat; perlu suhu sejuk dataran tinggi" },
+    { "nama": "Selada merah", "keterangan": "Daun ungu kemerahan untuk salad" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (Tabel 25, sayuran daun — dipakai sebagai pendekatan)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan 48/2009 tentang GAP buah dan sayur)", "penerbit": "Kementerian Pertanian, Berita Negara RI 2021 No. 699", "tahun": 2021, "url": "https://peraturan.go.id/files/bn699-2021.pdf" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" }
+  ]
+}

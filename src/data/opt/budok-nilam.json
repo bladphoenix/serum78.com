@@ -1,0 +1,62 @@
+{
+  "slug": "budok-nilam",
+  "nama": "Budok nilam",
+  "nama_lain": ["budok", "karat palsu", "false rust"],
+  "nama_ilmiah": "Synchytrium pogostemonis",
+  "penulis_takson": "S.D. Patil & Mahab.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Chytridiomycota: Synchytriaceae",
+  "tanaman_inang": ["nilam"],
+  "bagian_diserang": ["batang", "daun", "tangkai daun", "pucuk"],
+  "fase_rentan": "Sejak setek di pembibitan sampai tanaman produktif; pucuk muda paling sering bergejala.",
+  "ringkas": "Penyakit terpenting nilam: batang dan daun membengkak, kasar, dan berbintil cokelat kehitaman seperti karat tetapi tanpa spora (karat palsu); tanaman kerdil dan hasil terna turun.",
+  "gejala": [
+    "Batang membengkak sehingga permukaannya kasar dengan tonjolan-tonjolan berwarna cokelat kehitaman.",
+    "Daun, tangkai daun, dan pucuk menebal dengan bintil-bintil kasar kecokelatan; gejalanya mirip karat tetapi tidak mengeluarkan serbuk spora, sehingga disebut karat palsu.",
+    "Tanaman yang terserang berat tumbuh kerdil.",
+    "Bobot daun basah turun sehingga hasil terna dan minyak per hektare berkurang."
+  ],
+  "tanda": "Jamur hidup di dalam jaringan tanaman dan tidak membentuk serbuk spora di permukaan; bintil-bintil kasar pada batang dan daun merupakan ciri khasnya.",
+  "bioekologi": "_Synchytrium pogostemonis_ tergolong jamur tular tanah yang menyerang daun, tangkai daun, dan batang, terutama bagian pucuk. Seperti jamur _Synchytrium_ lain, jamur ini membentuk spora berdinding tebal yang dapat bertahan di tanah serta spora kembara yang menyebar melalui air. Penyakit terbawa melalui setek dari tanaman sakit dan melalui tanah terinfeksi, sehingga pengelolaan bahan tanam menjadi kunci pencegahan. Jamur ini menghasilkan spora dalam jumlah besar di dalam jaringan bintil, sehingga pemakaian fungisida sistemik secara terus-menerus berisiko menimbulkan galur jamur yang tahan.",
+  "faktor_pemicu": [
+    "Setek diambil dari kebun yang terserang budok",
+    "Tanah terinfeksi terbawa ke lahan baru",
+    "Kelembapan berlebihan di pertanaman",
+    "Pemakaian satu jenis fungisida sistemik secara terus-menerus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek dari kebun induk yang bebas budok; jangan mengambil bahan tanam dari kebun yang terserang.",
+      "Cabut dan musnahkan tanaman bergejala beserta tanah di sekitar akarnya.",
+      "Jangan memindahkan tanah atau sisa tanaman dari lahan terinfeksi ke lahan baru.",
+      "Hindari kelembapan berlebihan dengan drainase dan jarak tanam yang baik."
+    ],
+    "hayati": [
+      "Campurkan kompos ampas sisa penyulingan nilam yang diperkaya jamur antagonis _Trichoderma harzianum_ atau _T. asperellum_, atau bakteri _Pseudomonas aeruginosa_, ke media tanam; perlakuan ini menambah tinggi tanaman dan jumlah daun.",
+      "Kombinasi kompos ampas nilam dan minyak serai wangi 1% menghasilkan intensitas budok terendah (10%) pada percobaan.",
+      "Beberapa isolat rizobakteri lokal dari perakaran nilam Aceh berpotensi sebagai agens hayati budok."
+    ],
+    "mekanis_fisik": [
+      "Pangkas dan musnahkan bagian tanaman yang bergejala sejak dini."
+    ],
+    "kimia": {
+      "catatan": "Fungisida hanya bila serangan berat atau diperkirakan akan terjadi ledakan penyakit. Penelitian di Magelang menunjukkan fungisida sistemik menurunkan intensitas budok secara nyata, tetapi karena risiko timbulnya jamur tahan, pemakaiannya perlu diselingi fungisida kontak berbahan tembaga atau fungisida dengan cara kerja berbeda. Pakai fungisida yang terdaftar, ikuti dosis pada label, dan perhatikan residu pada daun karena minyak nilam adalah komoditas ekspor.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama nilam"],
+  "sebaran": "Sentra nilam di Aceh dan Jawa Tengah (antara lain Magelang); di Aceh budok menjadi masalah utama budi daya nilam.",
+  "terkait": ["nematoda-luka-akar-nilam", "layu-bakteri"],
+  "halaman_terkait": ["/perkebunan/nilam/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pada percobaan, setek yang bergejala budok masih dapat pulih setelah disemprot fungisida, tetapi cara paling aman tetap memakai setek dari kebun induk yang sehat.",
+  "sumber": [
+    { "judul": "Pengendalian Penyakit Budok dengan Fungisida dan Deteksi Residu pada Daun Nilam", "penerbit": "Jurnal Fitopatologi Indonesia 9(3): 89–94 (C. Sumardiyono, S. Hartono, Nasrun, Sukamto)", "tahun": 2013, "url": "https://doi.org/10.14692/jfi.9.3.89" },
+    { "judul": "Integrasi antara Kompos Limbah Ampas Nilam, Mikrob Antagonis dan Minyak Atsiri untuk Mengendalikan Penyakit Budok (Synchytrium pogostemonis)", "penerbit": "Jurnal Fitopatologi Indonesia 18(4): 153–159 (R. Sriwati, V. Pratiwi, H. Oktarina)", "tahun": 2022, "url": "https://doi.org/10.14692/jfi.18.4.153-159" },
+    { "judul": "Biokontrol Rizobakteri Indigenous terhadap Synchytrium pogostemonis Penyebab Penyakit Budok pada Nilam Aceh (Pogostemon cablin Benth.)", "penerbit": "Kultivasi 21(1) (Halimursyadah, S. Hafsah, S.N. Nasution, Zuraida)", "tahun": 2022, "url": "https://doi.org/10.24198/kultivasi.v21i1.36316" },
+    { "judul": "The life cycle of Synchytrium pogostemonis on Pogostemon cablin", "penerbit": "Microbiology Indonesia 4(3): 127–131 (D. Wahyuno)", "tahun": 2010 }
+  ],
+  "diperbarui": "2026-11-19"
+}

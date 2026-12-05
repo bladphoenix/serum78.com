@@ -1,0 +1,62 @@
+{
+  "slug": "hawar-bakteri-ubi-kayu",
+  "nama": "Hawar bakteri ubi kayu",
+  "nama_lain": ["hawar daun bakteri singkong", "cassava bacterial blight", "CBB"],
+  "nama_ilmiah": "Xanthomonas phaseoli pv. manihotis",
+  "penulis_takson": "(Bondar 1915) Constantin et al. 2016",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Xanthomonadaceae",
+  "tanaman_inang": ["ubi-kayu"],
+  "inang_lain": "Tumbuhan lain dari marga _Manihot_.",
+  "bagian_diserang": ["daun", "tangkai daun", "batang muda", "pucuk", "jaringan pembuluh"],
+  "fase_rentan": "Musim hujan, sejak tanaman muda; setek dari tanaman sakit membawa penyakit sejak awal tanam.",
+  "ringkas": "Penyakit bakteri yang menimbulkan bercak bersudut kebasahan pada daun, daun layu, dan pucuk mati; menular terutama lewat setek dari tanaman sakit.",
+  "gejala": [
+    "Bercak bersudut kebasahan seperti tersiram minyak pada daun, dibatasi tulang daun dan terlihat jelas dari permukaan bawah daun.",
+    "Bercak meluas dan menyatu menjadi hawar cokelat; daun layu lalu gugur.",
+    "Pada bercak daun dan batang muda sering keluar lendir (eksudat) kekuningan.",
+    "Pucuk dan ujung cabang mati dari atas (mati pucuk), dan batang muda bergaris cokelat.",
+    "Bila batang dipotong, berkas pembuluh tampak cokelat; tanaman yang terserang berat dapat mati."
+  ],
+  "tanda": "Eksudat bakteri berupa tetesan lendir kekuningan pada bercak daun atau batang muda, terutama pada pagi hari yang lembap.",
+  "bioekologi": "Bakteri bertahan di dalam batang tanaman sakit dan terbawa setek, sehingga penyakit menyebar jarak jauh melalui bibit. Di pertanaman, bakteri menyebar lewat percikan air hujan, hujan yang tertiup angin, alat potong, dan orang yang bekerja di kebun saat daun basah, lalu masuk melalui mulut daun dan luka. Penyakit berkembang cepat pada musim hujan yang hangat dan lembap, lalu mereda pada musim kemarau. Bakteri juga dapat bertahan sementara pada sisa tanaman sakit di lahan.",
+  "faktor_pemicu": [
+    "Setek berasal dari kebun yang terserang",
+    "Musim hujan disertai angin kencang",
+    "Varietas rentan",
+    "Ubi kayu ditanam terus-menerus di lahan yang sama",
+    "Alat potong yang tidak dibersihkan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Ambil setek hanya dari tanaman sehat di kebun bebas penyakit; jangan memakai batang yang bergaris cokelat atau berlendir.",
+      "Tanam varietas yang lebih tahan; menurut deskripsinya UJ-3 dan UJ-5 agak tahan hawar bakteri.",
+      "Gilir ubi kayu dengan tanaman lain, mis. jagung atau kacang-kacangan, dan bersihkan sisa tanaman sakit.",
+      "Bersihkan pisau atau parang pemotong setek dengan disinfektan setiap berpindah tanaman."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman yang bergejala berat; pada serangan awal, pangkas dan musnahkan bagian yang sakit.",
+      "Hindari bekerja di kebun saat daun basah agar bakteri tidak terbawa ke tanaman lain."
+    ],
+    "kimia": {
+      "catatan": "Bakterisida umumnya tidak efektif dan tidak ekonomis untuk hawar bakteri ubi kayu; pengendalian bertumpu pada setek sehat, varietas tahan, dan sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting ubi kayu"],
+  "sebaran": "Tercatat ada di Indonesia dan tersebar di hampir semua negara penghasil ubi kayu di Asia, Afrika, dan Amerika; ketahanan terhadap penyakit ini menjadi salah satu sifat dalam deskripsi varietas unggul ubi kayu nasional.",
+  "terkait": ["bercak-daun-ubi-kayu", "kutu-putih-ubi-kayu", "hawar-daun-bakteri-padi"],
+  "halaman_terkait": ["/pangan/ubi-kayu/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lamanya _Xanthomonas axonopodis_ pv. _manihotis_ atau _X. campestris_ pv. _manihotis_; sejak revisi Constantin dkk. (2016) patogen ini dimasukkan ke dalam _X. phaseoli_.",
+  "sumber": [
+    { "judul": "Genetic characterization of strains named as Xanthomonas axonopodis pv. dieffenbachiae leads to a taxonomic revision of the X. axonopodis species complex", "penerbit": "Plant Pathology 65(5) (Constantin dkk.)", "tahun": 2016, "url": "https://doi.org/10.1111/ppa.12461" },
+    { "judul": "Xanthomonas axonopodis pv. manihotis (cassava bacterial blight)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.56952" },
+    { "judul": "Xanthomonas phaseoli pv. manihotis (XANTMN)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/XANTMN" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2008 },
+    { "judul": "Deskripsi Varietas Unggul Aneka Kacang dan Umbi (cetakan ke-8)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian", "tahun": 2016 }
+  ],
+  "diperbarui": "2026-11-19"
+}

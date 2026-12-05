@@ -1,0 +1,43 @@
+{
+  "slug": "nitrogen",
+  "nama": "Nitrogen",
+  "simbol": "N",
+  "kelompok": "makro-primer",
+  "ringkas": "Hara mineral yang paling banyak dibutuhkan tanaman; penyusun klorofil dan semua protein, penentu warna hijau daun, jumlah anakan, dan hasil.",
+  "bentuk_diserap": ["NO₃⁻ (nitrat)", "NH₄⁺ (amonium)"],
+  "mobilitas": "Mobil",
+  "lokasi_gejala": "Daun tua (bagian bawah) lebih dulu",
+  "fungsi": [
+    "Penyusun klorofil (zat hijau daun) dan semua protein, termasuk enzim",
+    "Mendorong pertumbuhan vegetatif: daun, batang, anakan/cabang, dan pembesaran organ",
+    "Menentukan kadar protein biji (kadar protein ≈ % N biji × 6,25)",
+    "Diangkut dari daun tua ke daun muda dan ke biji/buah yang sedang berkembang"
+  ],
+  "gejala_kekurangan": [
+    "Daun menguning merata (klorosis), dimulai dari daun tua di bagian bawah; daun atas tetap hijau lebih lama",
+    "Tanaman pendek dan kurus, anakan atau cabang sedikit, luas daun kecil",
+    "Pada kekurangan berat daun tua mengering cokelat lalu mati",
+    "Hasil dan kadar protein biji turun"
+  ],
+  "gejala_kelebihan": [
+    "Fase vegetatif memanjang dan masak panen terlambat",
+    "Tanaman terlalu subur sehingga mudah rebah dan lebih disukai hama serta penyakit",
+    "Amonium tinggi pada larutan bersuasana basa dapat meracuni karena terbentuk amonia (NH₃)"
+  ],
+  "penyebab_kekurangan": [
+    "Bahan organik tanah rendah dan pupuk N kurang atau terlambat diberikan",
+    "Kehilangan N lewat penguapan amonia (urea ditabur di permukaan, terutama tanah basa), pencucian nitrat, dan denitrifikasi di tanah tergenang",
+    "Tanah berpasir dengan curah hujan tinggi",
+    "Pembenaman sisa tanaman ber-C/N tinggi yang mengikat N tanah untuk sementara"
+  ],
+  "sumber_pupuk": ["urea", "za", "npk-subsidi", "npk-phonska", "npk-16-16-16", "dap", "kno3", "pupuk-kandang", "kompos"],
+  "kadar_cukup_jaringan": "Kisaran umum 2–4% bahan kering (FAO 2006); kadar kritis padi 3,0% (seluruh tajuk, fase 1–2 buku); daun ke-17 kelapa sawit menghasilkan optimum 2,4–2,8%",
+  "halaman": "/hara/nitrogen/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika nitrogen di tanah; Tabel 14 kadar kritis hara tanaman untuk 90% hasil)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Interpretation and Management of Oil Palm Leaf Analysis Data (Better Crops International 13(1): 48–51; Tabel 3 menurut von Uexküll & Fairhurst 1991)", "penerbit": "Fairhurst, T.H. & Mutert, E. — PPI/PPIC", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 6: Plant nutrition and resistance to stress (N berlebih membuat tanaman lebih disukai serangga dan rentan penyakit)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e03.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines for some major field crops (padi)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

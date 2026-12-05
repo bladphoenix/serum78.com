@@ -1,0 +1,82 @@
+{
+  "slug": "kelapa-sawit",
+  "nama": "Kelapa sawit",
+  "nama_latin": "Elaeis guineensis Jacq.",
+  "famili": "Arecaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Tanaman Industri",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/kelapa-sawit/",
+  "ringkas": "Palma penghasil minyak sawit mentah (CPO) dan minyak inti sawit, dipanen sebagai tandan buah segar (TBS); komoditas perkebunan terluas di Indonesia.",
+  "umur_panen": { "min": 24, "max": 36, "satuan": "bulan", "keterangan": "kisaran umum setelah tanam di lapangan sampai panen pertama, umumnya ±30 bulan; menurut Permentan 131/2013 kebun yang ditanam dan dirawat baik dapat berproduksi kurang dari 30 bulan; selanjutnya rotasi panen idealnya 7 hari" },
+  "umur_ekonomis_tahun": [25, 25],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 400],
+    "suhu_c": [24, 28],
+    "curah_hujan_mm_th": [1750, 3000],
+    "ph": [4.0, 6.5],
+    "penyinaran": "Penuh, sekitar 5–7 jam per hari; produksi turun bila ternaungi",
+    "drainase": "Baik; tidak tahan genangan lama. Di lahan gambut muka air diatur dengan pintu air atau tabat",
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol", "aluvial", "organosol"],
+    "catatan": "Kriteria kesesuaian lahan mineral dalam Permentan 131/2013 (Tabel 1): tanpa faktor pembatas bila curah hujan 1.750–3.000 mm/tahun, bulan kering kurang dari 1 bulan, ketinggian 0–200 m dpl, lereng di bawah 8%, kedalaman efektif lebih dari 100 cm, dan pH 5,0–6,0. Pembatas berat: curah hujan di bawah 1.250 mm, bulan kering lebih dari 3 bulan, ketinggian di atas 400 m dpl, lereng di atas 30%. pH 4,0–5,0 dan 6,0–6,5 tergolong pembatas ringan. Defisit air yang besar menurunkan produksi 1–2 tahun kemudian. Kisaran suhu adalah anjuran umum. Lahan gambut hanya pada fungsi budidaya dengan muka air tanah paling dalam 0,4 m (PP 57/2016)."
+  },
+  "pola_tanam": [
+    { "id": "segitiga-9m", "nama": "Segitiga sama sisi 9 m", "tipe": "segitiga", "jarak_m": [9], "satuan_tanam": "pohon", "populasi_ha": 143, "default": true, "keterangan": "Jarak antarbaris 7,8 m; jarak baku di tanah mineral datar sampai bergelombang" },
+    { "id": "segitiga-9-2m", "nama": "Segitiga sama sisi 9,2 m", "tipe": "segitiga", "jarak_m": [9.2], "satuan_tanam": "pohon", "populasi_ha": 136, "keterangan": "Kerapatan lebih rendah, antara lain untuk lahan berbukit/berteras atau tanah yang sangat subur" },
+    { "id": "segitiga-8-77m", "nama": "Segitiga sama sisi 8,77 m", "tipe": "segitiga", "jarak_m": [8.77], "satuan_tanam": "pohon", "populasi_ha": 150, "keterangan": "Jarak antarbaris 7,6 m; kerapatan 148–150 pohon/ha yang dianjurkan di daerah endemik Ganoderma agar populasi produktif bertahan sampai umur 25 tahun (Permentan 131/2013 Tabel 14)" },
+    { "id": "persegi-9x9", "nama": "Persegi 9 × 9 m (pembanding)", "tipe": "persegi", "jarak_m": [9, 9], "satuan_tanam": "pohon", "keterangan": "Hanya 123 pohon/ha; menunjukkan keunggulan pola segitiga (+16% pohon pada jarak yang sama)" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "kecambah",
+    "sulam_persen": 5,
+    "persemaian": "Pembibitan dua tahap: pre-nursery ±3 bulan di polybag 14 × 22 cm (tebal 0,07 mm) di bawah naungan, lalu main nursery ±9 bulan di polybag hitam 37–40 × 50 cm (tebal 0,2 mm, media ±20 kg) berjarak 90 cm. Bibit siap tanam umur 10–14 bulan (umumnya 12 bulan).",
+    "keterangan": "Gunakan kecambah DxP (Tenera) bersertifikat dari produsen benih resmi. Kebutuhan sekitar 200 kecambah per hektare karena ada benih kosong (±10%), bibit abnormal yang diafkir (±20%), dan cadangan sisipan; Permentan 131/2013 memakai patokan 15.000 kecambah untuk 75 ha tanaman."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran umum TM umur 9–13 tahun pada tanah mineral (rujukan budidaya PPKS; tabel TM tanah mineral tidak tercantum dalam lampiran Permentan 131/2013); dosis kebun ditetapkan dari analisis daun dan tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [2.75, 2.75], "satuan": "kg/pohon/tahun", "waktu": "2–3 kali setahun saat curah hujan 100–200 mm/bulan, tabur merata di piringan mulai ±1,5 m dari pangkal batang" },
+      { "pupuk": "tsp", "dosis": [2.25, 2.25], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; dapat diganti fosfat alam atau SP-36 dengan takaran P₂O₅ setara (fosfat alam tidak diberikan bersamaan dengan urea)" },
+      { "pupuk": "kcl", "dosis": [2.25, 2.25], "satuan": "kg/pohon/tahun", "waktu": "2–3 kali setahun, di piringan" },
+      { "pupuk": "kieserit", "dosis": [1.5, 1.5], "satuan": "kg/pohon/tahun", "waktu": "2 kali setahun; pada tanah masam dapat diganti dolomit" },
+      { "pupuk": "borat", "dosis": [0.05, 0.1], "satuan": "kg/pohon/tahun", "waktu": "1–2 kali setahun di sekitar pangkal batang" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "±500 g fosfat alam (RP) per lubang tanam menurut bagan PPKS (2008) dalam Permentan 131/2013." },
+      { "waktu": "TBM-1 (tahun pertama)", "rincian": "4 kali, pada umur 3, 6, 9, dan 12 bulan setelah tanam; per aplikasi urea 100–300 g, TSP 100–200 g, dan kieserit 50–200 g menurut bagan PPKS (2008) untuk tanah mineral, ditabur merata di piringan." },
+      { "waktu": "TBM-2 dan TBM-3", "rincian": "Setiap ±4 bulan, pada umur 16, 20, 24, 28, dan 32 bulan; per aplikasi urea 300–550 g, TSP 200–300 g, dan kieserit 250–400 g (bagan PPKS 2008). Borat diberikan sesuai gejala dan anjuran kebun." },
+      { "waktu": "TM, aplikasi I", "rincian": "Sebagian dosis tahunan urea, TSP, KCl, dan kieserit pada awal musim hujan (curah hujan 100–200 mm/bulan), dengan urutan SP-36/TSP, urea, kieserit, lalu KCl." },
+      { "waktu": "TM, aplikasi II (dan III)", "rincian": "Sisanya menjelang akhir musim hujan; urea dan KCl yang mudah tercuci dapat dibagi 3 kali. Jangan memupuk saat hujan sangat lebat atau tanah tergenang." }
+    ],
+    "keterangan": "Dosis di atas untuk tanaman menghasilkan umur 9–13 tahun (puncak produksi) pada tanah mineral. Tanaman umur 3–8 tahun dan di atas 14 tahun memakai dosis lebih rendah, dan lahan gambut memakai standar PPKS tersendiri (keduanya ada di tabel artikel). Kebun besar menetapkan dosis tahunan dari analisis daun ke-17 dan analisis tanah."
+  },
+  "air": {
+    "kebutuhan": "Tadah hujan; butuh hujan merata 2.000–2.500 mm/tahun. Di lahan gambut dan rawa, muka air dikendalikan dengan saluran, pintu air, dan tabat.",
+    "kritis": "Kemarau panjang menurunkan pembentukan bunga betina dan berat tandan; dampaknya pada produksi TBS terlihat 1–2 tahun kemudian."
+  },
+  "hasil": {
+    "potensi": [25, 35],
+    "satuan": "t TBS/ha/tahun",
+    "bentuk": "tandan buah segar (TBS) pada umur produktif puncak",
+    "keterangan": "Potensi bahan tanam unggul pada kondisi optimal; Permentan 131/2013 (Tabel 3) mencantumkan 34–35 t/ha pada umur 9–13 tahun di lahan kelas S1, 30–32 t/ha di S2, dan 27–30 t/ha di S3. Rata-rata kebun rakyat jauh lebih rendah. Rendemen minyak tandan matang sekitar 21–23% dari TBS (PPKS 2008)."
+  },
+  "opt_utama": {
+    "hama": ["Ulat api (Setothosea asigna, Setora nitens)", "Ulat kantong (Metisa plana, Mahasena corbetti)", "Kumbang tanduk (Oryctes rhinoceros)", "Tikus pohon (Rattus tiomanicus)", "Rayap (terutama di gambut)"],
+    "penyakit": ["Busuk pangkal batang (Ganoderma boninense)", "Busuk tandan (Marasmius palmivorus)", "Penyakit tajuk (crown disease) pada TBM", "Busuk pucuk (spear rot)"]
+  },
+  "varietas": [
+    { "nama": "DxP PPKS (Simalungun, Langkat, Avros, Yangambi, PPKS 540, PPKS 239, PPKS 718)", "keterangan": "Varietas Tenera hasil persilangan Dura × Pisifera dari Pusat Penelitian Kelapa Sawit (PPKS) Medan" },
+    { "nama": "DxP produsen benih swasta (mis. Socfindo, Lonsum, Dami Mas)", "keterangan": "Tenera bersertifikat; beberapa dirakit lebih toleran Ganoderma atau bertajuk lebih pendek" }
+  ],
+  "sumber": [
+    { "judul": "Lampiran Peraturan Menteri Pertanian Nomor 131/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Kelapa Sawit (Elaeis guineensis) yang Baik (berstatus berlaku menurut JDIH BPK)", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2013, "url": "https://peraturan.bpk.go.id/Download/152995/Lamp.%20Permentan%20Nomor%20131%20Tahun%202013.pdf" },
+    { "judul": "Produktivitas Kelapa Sawit (Elaeis guineensis Jacq.) yang Dipupuk dengan Tandan Kosong dan Limbah Cair Pabrik Kelapa Sawit (S. Prayitno, D. Indradewa, dan B.H. Sunarminto)", "penerbit": "Ilmu Pertanian Vol. 15 No. 1: 37–48, Universitas Gadjah Mada", "tahun": 2008, "url": "https://journal.ugm.ac.id/jip/article/download/1546/1342" },
+    { "judul": "Kelapa Sawit (Elaeis guineensis Jacq.) di Indonesia, Edisi 2 (A.U. Lubis)", "penerbit": "Pusat Penelitian Kelapa Sawit", "tahun": 2008 },
+    { "judul": "Panduan Lengkap Kelapa Sawit: Manajemen Agribisnis dari Hulu hingga Hilir (I. Pahan)", "penerbit": "Penebar Swadaya", "tahun": 2008 },
+    { "judul": "Peraturan Presiden Nomor 16 Tahun 2025 tentang Sistem Sertifikasi Kelapa Sawit Berkelanjutan Indonesia (ISPO; mencabut Perpres Nomor 44 Tahun 2020)", "penerbit": "Pemerintah Republik Indonesia (basis data peraturan.go.id)", "tahun": 2025, "url": "https://peraturan.go.id/id/perpres-no-16-tahun-2025" },
+    { "judul": "Peraturan Pemerintah Nomor 57 Tahun 2016 tentang Perubahan atas PP Nomor 71 Tahun 2014 tentang Perlindungan dan Pengelolaan Ekosistem Gambut", "penerbit": "Pemerintah Republik Indonesia (basis data peraturan.go.id)", "tahun": 2016, "url": "https://peraturan.go.id/id/pp-no-57-tahun-2016" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 13 Tahun 2024 tentang Pembelian Tandan Buah Segar Kelapa Sawit Produksi Pekebun Mitra (mencabut Permentan Nomor 01 Tahun 2018)", "penerbit": "Kementerian Pertanian (basis data peraturan.go.id)", "tahun": 2024, "url": "https://peraturan.go.id/id/permentan-no-13-tahun-2024" }
+  ]
+}

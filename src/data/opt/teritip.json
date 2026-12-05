@@ -1,0 +1,57 @@
+{
+  "slug": "teritip",
+  "nama": "Teritip",
+  "nama_lain": ["tritip", "barnacle", "striped barnacle", "Balanus amphitrite"],
+  "nama_ilmiah": "Amphibalanus amphitrite",
+  "penulis_takson": "(Darwin, 1854)",
+  "kategori": "hama",
+  "golongan": "lainnya",
+  "taksonomi": "Sessilia: Balanidae",
+  "tanaman_inang": ["mangrove"],
+  "inang_lain": "Menempel pada hampir semua permukaan keras di perairan payau dan laut, seperti batu, tiang, perahu, dan cangkang; pada mangrove terutama batang dan akar semai bakau (_Rhizophora mucronata_).",
+  "bagian_diserang": ["batang bibit", "akar", "propagul"],
+  "fase_rentan": "Semai dan bibit muda di zona pasang surut, terutama pada bulan-bulan pertama setelah tanam.",
+  "ringkas": "Krustasea bercangkang kapur yang menempel rapat pada batang dan akar bibit mangrove; bibit menjadi berat, kulitnya rusak, lalu patah atau mati. Salah satu penyebab gagalnya rehabilitasi mangrove.",
+  "gejala": [
+    "Batang dan akar bibit tertutup kerak cangkang kapur kecil berbentuk kerucut yang menempel rapat.",
+    "Batang bibit menjadi berat sehingga mudah melengkung, rebah, atau patah oleh arus dan ombak.",
+    "Kulit batang di bawah teritip rusak dan pertumbuhan bibit terhambat; serangan berat dapat mematikan bibit.",
+    "Penempelan paling banyak pada bagian batang yang terendam saat air pasang."
+  ],
+  "tanda": "Teritip dewasa berupa kerucut kapur kecil berwarna keputihan dengan garis-garis keunguan, berlubang di puncaknya dan tertutup lempeng. Saat terendam air, teritip menjulurkan kaki berbulu untuk menyaring makanan.",
+  "bioekologi": "Teritip termasuk krustasea, kerabat udang dan kepiting, yang hidup menempel. Larvanya berenang bebas di air laut, lalu larva tahap akhir mencari permukaan keras untuk menempel dan berubah menjadi teritip dewasa yang tidak berpindah lagi. Teritip tidak memakan tanaman; ia menyaring plankton dari air, tetapi tempelannya yang padat memberatkan dan merusak kulit batang bibit sehingga bibit dapat mati (Noer dkk., 2021). Di kawasan rehabilitasi mangrove pascatsunami di Aceh, teritip _Balanus amphitrite_ (kini _Amphibalanus amphitrite_) adalah hama yang paling melimpah dan menjadi salah satu penyebab gagalnya rehabilitasi; kelimpahannya berbeda nyata antara petak dekat laut dan petak dekat darat (Dewiyanti & Yunita, 2013). Di Desa Basule, Konawe Utara, kepadatan teritip di petak semai _Rhizophora mucronata_ mencapai 12,66–17,22 individu/m² dan lebih tinggi di lokasi yang mangrovenya lebih rapat (Noer dkk., 2021). Di kawasan rehabilitasi Gampong Baro, Aceh Jaya, ditemukan 12 jenis organisme pengganggu di kawasan rehabilitasi dan 8 jenis di rumah bibit, dengan intensitas serangan tertinggi 13,80% atau tergolong sedang (Berutu dkk., 2022).",
+  "faktor_pemicu": [
+    "Bibit ditanam terlalu rendah sehingga terendam lama setiap kali pasang",
+    "Pemeliharaan jarang sehingga teritip menumpuk pada batang"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pilih lokasi dan zona tanam yang sesuai tinggi genangannya; hindari menanam terlalu rendah sehingga bibit terendam lama setiap pasang.",
+      "Di lokasi yang banyak teritip, tanam bibit yang lebih tinggi dan berbatang kuat.",
+      "Periksa bibit secara rutin saat air surut, misalnya setiap 1–2 minggu pada bulan-bulan pertama."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Bersihkan teritip dari batang dan akar bibit secara rutin saat air surut dengan hati-hati, misalnya dikerik perlahan dengan bilah bambu, agar kulit batang tidak terluka.",
+      "Angkat sampah plastik dan benda lain yang tersangkut pada bibit karena ikut memberatkan dan menjadi tempat menempel teritip.",
+      "Tegakkan kembali bibit yang miring dan perbaiki ikatannya pada ajir."
+    ],
+    "kimia": {
+      "catatan": "Jangan memakai cat antiteritip (antifouling) atau pestisida pada bibit mangrove karena mencemari perairan dan membahayakan biota. Pengendalian cukup secara mekanis.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting rehabilitasi mangrove"],
+  "sebaran": "Perairan payau dan laut di seluruh pesisir Indonesia; masalah pada bibit mangrove tercatat antara lain di Aceh dan Konawe Utara (Sulawesi Tenggara).",
+  "terkait": ["kepiting-pemakan-propagul", "kumbang-penggerek-propagul", "monyet-ekor-panjang", "paku-laut"],
+  "halaman_terkait": ["/kehutanan/mangrove/", "/kehutanan/rehabilitasi-hutan-dan-lahan/"],
+  "catatan": "Teritip pada bibit mangrove dapat terdiri atas beberapa jenis _Balanus_ dan _Amphibalanus_ yang sulit dibedakan di lapangan; cara pengendaliannya sama. Teritip bukan parasit, tetapi tetap merugikan karena memberatkan dan merusak bibit.",
+  "sumber": [
+    { "judul": "Penempelan Teritip Amphibalanus amphitrite pada Semai Mangrove Rhizopora mucronata di Area Rehabilitasi Mangrove Desa Basule Kabupaten Konawe Utara", "penerbit": "F. Noer, M. Ramli & Ira — Jurnal Sapa Laut 6(3), Universitas Halu Oleo", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2369272" },
+    { "judul": "Identifikasi dan Kelimpahan Hama Penyebab Ketidakberhasilan Rehabilitasi Ekosistem Mangrove", "penerbit": "I. Dewiyanti & Yunita — Ilmu Kelautan: Indonesian Journal of Marine Sciences 18(3), Universitas Diponegoro", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1385958" },
+    { "judul": "Identifikasi Hama di Rumah Bibit dan Kawasan Rehabilitasi Mangrove Gampong Baro, Kabupaten Aceh Jaya", "penerbit": "R.A. Berutu, M. Suriani & I. Kusumawati — Jurnal Laot Ilmu Kelautan 4(1), Universitas Teuku Umar", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2612883" }
+  ],
+  "diperbarui": "2026-11-19"
+}

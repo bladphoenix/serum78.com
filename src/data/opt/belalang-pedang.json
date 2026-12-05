@@ -1,0 +1,66 @@
+{
+  "slug": "belalang-pedang",
+  "nama": "Belalang pedang",
+  "nama_lain": ["belalang kelapa", "belalang Sexava", "coconut long-horned grasshopper"],
+  "nama_ilmiah": "Sexava spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Orthoptera: Tettigoniidae",
+  "tanaman_inang": ["kelapa", "kelapa-sawit"],
+  "inang_lain": "Terutama kelapa. _Sexava nubila_ pernah meledak di perkebunan kelapa sawit di Papua Barat, dan dalam uji laboratorium belalang ini juga memakan daun pisang.",
+  "bagian_diserang": ["daun", "buah muda"],
+  "fase_rentan": "Semua umur; serangan berat pada kelapa dewasa membuat daun tinggal lidi sehingga produksi kopra turun tajam.",
+  "ringkas": "Belalang bersungut panjang yang nimfa dan imagonya memakan daun kelapa sampai tinggal lidi dan melukai buah muda; ledakannya di Sangihe-Talaud menurunkan produktivitas kebun rakyat lebih dari separuh.",
+  "gejala": [
+    "Helai anak daun termakan dari tepi; pada serangan berat hanya tersisa tulang daun (lidi) sehingga tajuk tampak meranggas.",
+    "Kulit buah tergigit; buah muda yang terserang gugur, sedangkan buah pada tandan berumur lebih dari sekitar 3 bulan tetap berkembang sampai tua.",
+    "Jaringan buah di sekitar luka gigitan mengering dan mati beberapa milimeter, tanpa diikuti penyakit sekunder.",
+    "Pohon yang daunnya habis berulang kali berhenti berbuah dan dapat mati."
+  ],
+  "tanda": "Belalang besar berwarna hijau sampai cokelat dengan sungut sangat panjang dan alat peletak telur (ovipositor) betina berbentuk pedang. Belalang aktif makan pada malam hari dan bersembunyi di tajuk pada siang hari.",
+  "bioekologi": "Di Indonesia dikenal tiga spesies utama, yaitu _Sexava nubila_, _S. coriacea_, dan _S. karnyi_. Betina meletakkan telur di dalam tanah atau pasir di sekitar pangkal pohon; dalam uji di Talaud, telur paling banyak diletakkan di pasir lembap, dan produksi telur tertinggi bila belalang diberi pakan campuran daun kelapa dan daun pisang. Nimfa yang menetas memanjat batang ke tajuk untuk makan daun. Secara alami hanya sekitar 14% populasi yang bertahan hidup karena sebagian besar mati oleh faktor lingkungan dan musuh alami; bila keseimbangan ini terganggu terjadi ledakan, seperti di Kabupaten Sangihe dan Talaud pada awal 2004 yang merusak berat sekitar 13.000 ha kebun kelapa dan menurunkan produktivitas kebun rakyat menjadi 0,4–0,5 ton kopra per hektare per tahun.",
+  "faktor_pemicu": [
+    "Berkurangnya musuh alami, misalnya akibat penyemprotan insektisida berspektrum luas",
+    "Tanah berpasir yang lembap di sekitar pangkal pohon, tempat yang disukai untuk bertelur",
+    "Pengendalian yang tidak serempak antarkebun",
+    "Kebun kelapa yang kurang terawat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Lakukan pengamatan rutin dan pengendalian serempak dalam satu hamparan saat populasi nimfa masih rendah.",
+      "Terapkan kultur teknis yang baik dan tumpang sari di bawah kelapa sebagai bagian dari pengendalian terpadu.",
+      "Bersihkan dan gemburkan tanah di piringan pohon untuk mengganggu tempat bertelur.",
+      "Patuhi aturan karantina: jangan memindahkan tanah, bibit, atau bahan tanaman dari daerah serangan ke daerah bebas."
+    ],
+    "hayati": [
+      "Perbanyak dan lepaskan parasitoid telur _Leefmansia bicolor_ (Encyrtidae); teknik perbanyakannya sudah dilatihkan kepada petani, misalnya di Halmahera Utara.",
+      "Jamur _Metarhizium_ isolat dari kumbang janur (Metabron) mematikan sekitar 90% nimfa dan 86% imago Sexava dalam pengujian dan dapat bertahan serta berkembang sendiri di alam bila kondisinya sesuai.",
+      "Lestarikan pemangsa alami seperti burung bentet (_Lanius schach_), gagak, semut rangrang (_Oecophylla smaragdina_), dan belalang sembah; burung bentet pernah didatangkan dari Yogyakarta ke Pulau Salibabu untuk menekan Sexava."
+    ],
+    "mekanis_fisik": [
+      "Pasang pita plastik licin melingkari batang untuk menghambat nimfa memanjat ke tajuk.",
+      "Tangkap dan musnahkan nimfa serta imago yang dijumpai di sekitar pangkal pohon dan pada tanaman sela."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya dipakai saat ledakan, sebaiknya serempak pada stadium nimfa, dengan insektisida terdaftar untuk sasaran ini; ikuti dosis label dan arahan petugas perlindungan tanaman. Penyemprotan berulang membunuh parasitoid dan pemangsa alami sehingga memperbesar risiko ledakan berikutnya.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Leefmansia bicolor_ (parasitoid telur, Encyrtidae)", "Jamur _Metarhizium_", "Burung bentet (_Lanius schach_)", "Semut rangrang (_Oecophylla smaragdina_)", "Belalang sembah dan burung gagak"],
+  "status": ["OPT penting kelapa"],
+  "sebaran": "Hanya di kawasan timur Indonesia, terutama Sulawesi Utara (Kepulauan Sangihe dan Talaud), Sulawesi Tengah, Maluku Utara (Halmahera), dan Papua Barat (Manokwari).",
+  "terkait": ["kumbang-badak", "kumbang-janur-kelapa", "kumbang-sagu"],
+  "halaman_terkait": ["/perkebunan/kelapa/", "/perkebunan/kelapa-sawit/", "/budidaya/pengendalian-hama-terpadu/"],
+  "catatan": "Ketiga spesies Sexava di Indonesia mirip satu sama lain; pembedaannya memerlukan pemeriksaan morfologi oleh ahli. Ledakan _S. nubila_ di kebun kelapa sawit Manokwari pada 2016 menyebabkan kerusakan anak daun 20–100%, padahal sebelumnya hama ini hanya dikenal pada kelapa.",
+  "sumber": [
+    { "judul": "Upaya Pengendalian Hama Sexava spp. Secara Terpadu", "penerbit": "M. Darwis — Perspektif 5(2), Puslitbang Perkebunan", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/395034" },
+    { "judul": "Analisis kerusakan daun dan buah kelapa akibat serangan belalang Sexava", "penerbit": "F.X. Wagiman, M.L.A. Hosang & F. Lala — Jurnal Entomologi Indonesia 16(3): 171", "tahun": 2019, "url": "https://doi.org/10.5994/jei.16.3.171" },
+    { "judul": "Sexava nubila (Orthoptera: Tettigoniidae): Ledakan dan Kerusakannya pada Tanaman Kelapa Sawit", "penerbit": "J.C. Alouw & M.L.A. Hosang — Buletin Palma 17(2)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1671554" },
+    { "judul": "Preferensi pada Media Peneluran dan Pemberian Pakan terhadap Produksi Telur Sexava nubila Stal. (Orthoptera: Tettigonidae)", "penerbit": "D.G. Buambitun, Ch.L. Salaki, J. Manueke & M.F. Dien — Eugenia 21(2), Universitas Sam Ratulangi", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1397321" },
+    { "judul": "The Introduction of Predatory Bird Lanius schach from Yogyakarta to Salibabu Island for Controlling Sexava spp. on Coconut Palm", "penerbit": "F.X. Wagiman, N.S. Putro, F. Lala & M.L.A. Hosang — Buletin Palma 15(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1671569" },
+    { "judul": "Pelatihan Perbanyakan Parasitoid Leefmansia bicolor untuk Mengendalikan Hama Sexava sp. di Desa Daru, Kecamatan Kao Utara, Kabupaten Halmahera Utara", "penerbit": "Sunarno — Jurnal PengaMAS 1(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1721247" },
+    { "judul": "Identifikasi Perbedaan Morfologi Belalang Kelapa: Sexava coriacea, S. nubila, dan S. karnyii", "penerbit": "A. Widyantoro, Artini, B. Athoriyah & K. Arianti — Jurnal HPT (Hama Penyakit Tumbuhan) 14(3)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6759638" }
+  ],
+  "diperbarui": "2026-11-19"
+}

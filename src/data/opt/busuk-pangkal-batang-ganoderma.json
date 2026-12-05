@@ -1,0 +1,69 @@
+{
+  "slug": "busuk-pangkal-batang-ganoderma",
+  "nama": "Busuk pangkal batang Ganoderma",
+  "nama_lain": ["BPB", "busuk pangkal batang", "penyakit Ganoderma", "basal stem rot (BSR)"],
+  "nama_ilmiah": "Ganoderma boninense",
+  "penulis_takson": "Pat.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Ganodermataceae",
+  "tanaman_inang": ["kelapa-sawit"],
+  "inang_lain": "Berbagai jenis palem. Tunggul, batang, dan akar sawit atau kelapa tua yang tertinggal saat peremajaan menjadi sumber infeksi utama bagi tanaman baru.",
+  "bagian_diserang": ["akar", "pangkal batang", "batang"],
+  "fase_rentan": "Semua umur. Di kebun peremajaan generasi kedua dan seterusnya, serangan muncul makin dini, bahkan pada tanaman muda.",
+  "ringkas": "Penyakit paling merusak kelapa sawit di Indonesia: jamur membusukkan akar dan pangkal batang sehingga daun tombak tidak membuka, tajuk pucat, muncul badan buah jamur di pangkal batang, lalu pohon tumbang.",
+  "gejala": [
+    "Beberapa daun tombak (pelepah muda di pucuk) tidak membuka sehingga tampak menumpuk; tajuk pucat atau menguning.",
+    "Pelepah tua patah dan menggantung mengelilingi batang seperti rok, dimulai dari pelepah bawah.",
+    "Muncul badan buah jamur yang keras, berbentuk kipas atau setengah lingkaran, berwarna cokelat kemerahan dengan tepi putih krem, di pangkal batang atau akar dekat permukaan tanah.",
+    "Bila pangkal batang dipotong, jaringan di dalamnya busuk kering berwarna cokelat muda dengan garis-garis gelap yang tidak beraturan.",
+    "Pada serangan lanjut batang keropos, pohon tumbang atau patah, dan tandan yang dihasilkan sedikit serta kecil.",
+    "Di lahan gambut, jamur yang sama juga menyerang batang bagian atas (busuk batang atas) sehingga batang patah di bagian tengah."
+  ],
+  "tanda": "Badan buah (basidiokarp) yang keras seperti kayu di pangkal batang atau akar; miselium putih di dalam jaringan batang yang membusuk.",
+  "bioekologi": "Jamur hidup dan bertahan lama pada tunggul, batang, dan akar sawit atau kelapa tua yang membusuk. Penularan utama terjadi melalui kontak akar tanaman sehat dengan akar atau jaringan sakit; spora dari badan buah diduga berperan dalam penyebaran jarak jauh dan infeksi batang atas. Gejala di tajuk baru terlihat setelah pangkal batang rusak berat, sehingga penyakit sering terlambat diketahui. Penyakit menyebar lebih cepat di tanah miskin hara dan mikroba seperti tanah berpasir, dengan laju infeksi 1,77–1,83 pohon per bulan per 100 pohon (Susanto dkk., 2014). Di kebun peremajaan, sumber infeksi dari generasi sebelumnya makin banyak sehingga serangan datang lebih awal dan lebih berat. Badan buah dari pohon yang menunjukkan busuk pangkal batang maupun busuk batang atas di Labuhan Batu dan Kampar seluruhnya teridentifikasi sebagai _G. boninense_ (Susanto dkk., 2013).",
+  "faktor_pemicu": [
+    "Tunggul, batang, dan akar tua yang tidak dibersihkan saat peremajaan",
+    "Penanaman ulang di lahan bekas serangan Ganoderma tanpa sanitasi",
+    "Tanah berpasir atau miskin hara dan bahan organik",
+    "Lahan gambut (untuk busuk batang atas)",
+    "Bahan tanam yang rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Saat peremajaan, musnahkan sumber infeksi: cacah batang tua dan bongkar akar yang sakit tanpa membakar. Sanitasi akar yang baik menunda infeksi sampai sekitar 2 tahun setelah perlakuan (Priwiratama dkk., 2014).",
+      "Gunakan lubang tanam besar atau sistem lubang di dalam lubang (hole in hole); cara ini menekan kejadian penyakit sampai 7 tahun setelah perlakuan (Priwiratama dkk., 2014).",
+      "Tanam bahan tanam (benih DxP) yang lebih toleran Ganoderma dari produsen benih resmi.",
+      "Di daerah endemik, gunakan kerapatan tanam yang dianjurkan untuk daerah tersebut agar populasi pohon produktif tetap cukup bila sebagian pohon mati.",
+      "Lakukan sensus penyakit secara berkala untuk menemukan pohon bergejala sedini mungkin."
+    ],
+    "hayati": [
+      "Aplikasikan _Trichoderma_ spp. di lubang tanam dan di sekitar pangkal batang, sendiri atau dalam formula bersama mikoriza arbuskular.",
+      "Tambahkan bahan organik seperti tandan kosong atau kompos untuk meningkatkan kehidupan mikroba antagonis di tanah, terutama pada tanah berpasir."
+    ],
+    "mekanis_fisik": [
+      "Pada pohon terserang ringan, gali tanah di sekitar pangkal batang dan buang jaringan sakit, lalu bumbun dengan tanah yang dicampur _Trichoderma_; cara ini memperpanjang umur produktif pohon sampai sekitar 3 tahun (Priwiratama dkk., 2014).",
+      "Buat parit isolasi sekitar 4 × 4 m di sekeliling pohon sakit untuk memutus kontak akar; parit ini mencegah penularan ke pohon tetangga sampai 2 tahun (Priwiratama dkk., 2014).",
+      "Tumbangkan pohon yang sudah parah, lalu cacah dan bongkar batang serta akarnya agar tidak menjadi sumber infeksi."
+    ],
+    "kimia": {
+      "catatan": "Belum ada fungisida yang dapat menyembuhkan pohon yang sudah terserang berat. Injeksi atau penyiraman fungisida sistemik hanya memperlambat perkembangan penyakit; bila dipakai, gunakan produk yang terdaftar untuk kelapa sawit dan ikuti label. Utamakan sanitasi, cara kultur teknis, dan pengendalian hayati.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kelapa sawit"],
+  "sebaran": "Tersebar di sentra kelapa sawit Sumatra dan Kalimantan; makin berat pada kebun peremajaan generasi kedua dan seterusnya, tanah berpasir, dan lahan gambut. Busuk batang atas oleh jamur yang sama ditemukan di Labuhan Batu (Sumatera Utara) dan Kampar (Riau).",
+  "terkait": ["busuk-tandan", "jamur-akar-merah", "jamur-akar-putih", "kumbang-badak"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/budidaya/penyakit-tanaman/", "/opt/musuh-alami-dan-agens-hayati/", "/tanah/lahan-gambut/"],
+  "catatan": "EPPO Global Database kini memakai nama _Ganoderma orbiforme_ dan menempatkan _G. boninense_ sebagai sinonimnya; pustaka dan pedoman di Indonesia masih memakai _G. boninense_. Batang sawit tua yang dibiarkan membusuk saat peremajaan juga menjadi tempat berkembang biak kumbang badak, sehingga sanitasi peremajaan sekaligus menekan kedua OPT.",
+  "sumber": [
+    { "judul": "Pengendalian Penyakit Busuk Pangkal Batang Kelapa Sawit secara Kultur Teknis", "penerbit": "H. Priwiratama, A.E. Prasetyo & A. Susanto — Jurnal Fitopatologi Indonesia 10(1), Pusat Penelitian Kelapa Sawit", "tahun": 2014, "url": "https://journal.ipb.ac.id/jfiti/article/view/8516" },
+    { "judul": "Laju Infeksi Ganoderma pada Empat Kelas Tekstur Tanah", "penerbit": "A. Susanto, A.E. Prasetyo & S. Wening — Jurnal Fitopatologi Indonesia 9(2)", "tahun": 2014, "url": "https://journal.ipb.ac.id/jfiti/article/view/8069" },
+    { "judul": "Ganoderma boninense Penyebab Penyakit Busuk Batang Atas Kelapa Sawit", "penerbit": "A. Susanto, A.E. Prasetyo, H. Priwiratama, S. Wening & Surianto — Jurnal Fitopatologi Indonesia 9(4)", "tahun": 2013, "url": "https://journal.ipb.ac.id/jfiti/article/view/8471" },
+    { "judul": "Formulasi Trichoderma dan Mikoriza Arbuskular untuk Pengendalian Penyakit Busuk Pangkal Batang pada Kelapa Sawit", "penerbit": "H.C. Sinthya E, H.S. Khairani, M.S. Sinaga, N. Toruan-Mathius & A.A. Nawangsih — Jurnal Fitopatologi Indonesia 20(6): 286–294", "tahun": 2024, "url": "https://journal.ipb.ac.id/jfiti/article/view/19547" },
+    { "judul": "Ganoderma orbiforme (GANOBO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/GANOBO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

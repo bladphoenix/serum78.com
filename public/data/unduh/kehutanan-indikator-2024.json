@@ -1,0 +1,54 @@
+{
+ "slug": "kehutanan-indikator-2024",
+ "judul": "Indikator luas kehutanan Indonesia 2024",
+ "deskripsi": "Luas kawasan hutan daratan dan perairan, lahan kritis, kebakaran hutan, dan area rehabilitasi menurut Info Statistik Kementerian Kehutanan (data sampai Desember 2024).",
+ "sumber": {
+  "nama": "Kementerian Kehutanan",
+  "judul": "Info Statistik, laman resmi Kementerian Kehutanan",
+  "url": "https://www.kehutanan.go.id/",
+  "diakses": "2026-11-19"
+ },
+ "tahun": 2024,
+ "catatan": "Angka administratif yang ditampilkan Kementerian Kehutanan pada laman resminya (diakses 19 November 2026). Pada laman yang sama tercatat 10.259 penyuluh kehutanan (data sampai Desember 2024), produksi kayu bulat PBPH 3.701.343,15 m³ (data sampai Januari 2025), dan 16.668 Kelompok Usaha Perhutanan Sosial (data sampai 2026); siaran pers Kementerian Kehutanan SP.714/HKLN/11/2026 (16 November 2026) menyebut 16.905 KUPS. Kawasan hutan adalah status hukum lahan, bukan luas tutupan hutan. Laman hanya memberi label \"data sampai Desember 2024\" tanpa menyebut periode luas kebakaran hutan dan area rehabilitasi, dan tidak mencantumkan satuan untuk kawasan hutan (dianggap hektare). Angka kebakaran 376.805,05 ha sama persis dengan indikasi luas kebakaran hutan dan lahan Januari–Desember 2024 dari SiPongi yang dikutip media (misalnya GoodStats, 25 Maret 2025, dengan rincian per pulau yang jumlahnya tepat sama), jadi kemungkinan besar merupakan total tahunan 2024 untuk hutan dan lahan. Cakupan angka rehabilitasi belum dapat dipastikan: angka itu jauh lebih kecil daripada rehabilitasi hutan dan lahan 2024 seluas 217.900 ha (71.300 ha di dalam dan 146.600 ha di luar kawasan hutan) yang disampaikan Kementerian Kehutanan (dikutip Kompas.com, 21 Maret 2025), jadi kemungkinan hanya mencakup sebagian kegiatan. Untuk rincian karhutla per periode, rujuk SIPONGI dengan mencantumkan sumber \"SIPONGI KEMENHUT\". Luas kawasan hutan menurut fungsi tersedia di dataset kawasan-hutan-fungsi.",
+ "kolom": [
+  {
+   "id": "indikator",
+   "label": "Indikator",
+   "tipe": "teks"
+  },
+  {
+   "id": "luas",
+   "label": "Luas",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "keterangan",
+   "label": "Keterangan",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "indikator": "Kawasan hutan",
+   "luas": 125541298.8,
+   "keterangan": "Daratan dan perairan; data sampai Desember 2024"
+  },
+  {
+   "indikator": "Lahan kritis",
+   "luas": 12744925.32,
+   "keterangan": "Data sampai Desember 2024; diperbarui periodik setiap 5 tahun dan ditinjau setiap 2 tahun"
+  },
+  {
+   "indikator": "Kebakaran hutan",
+   "luas": 376805.05,
+   "keterangan": "Data sampai Desember 2024; sama persis dengan indikasi luas kebakaran hutan dan lahan Januari–Desember 2024 di SiPongi yang dikutip media"
+  },
+  {
+   "indikator": "Area rehabilitasi",
+   "luas": 56221.76,
+   "keterangan": "Data sampai Desember 2024"
+  }
+ ]
+}

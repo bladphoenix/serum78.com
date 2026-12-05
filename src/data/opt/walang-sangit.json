@@ -1,0 +1,70 @@
+{
+  "slug": "walang-sangit",
+  "nama": "Walang sangit",
+  "nama_lain": ["rice bug", "rice ear bug"],
+  "nama_ilmiah": "Leptocorisa oratoria",
+  "penulis_takson": "(Fabricius, 1794)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Alydidae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo"],
+  "inang_lain": "Rumput-rumputan liar di pematang dan sekitar sawah, tempat walang sangit hidup dan berkembang biak sebelum padi berbunga.",
+  "bagian_diserang": ["gabah (bulir) masak susu", "malai"],
+  "fase_rentan": "Berbunga sampai masak susu; gabah yang sudah mengeras jauh lebih jarang dirusak.",
+  "ringkas": "Kepik ramping berbau menyengat yang mengisap bulir padi saat masak susu sehingga gabah hampa atau berbintik cokelat dan mutu beras turun.",
+  "gejala": [
+    "Gabah hampa atau hanya terisi sebagian karena cairan bulir diisap saat masak susu.",
+    "Kulit gabah berbintik cokelat kehitaman bekas tusukan, yang kemudian dapat ditumbuhi jamur sekunder.",
+    "Malai yang terserang berat tetap tegak karena bulirnya ringan dan dapat berwarna cokelat kusam.",
+    "Beras dari gabah terserang mudah patah dan kusam sehingga mutunya turun.",
+    "Tercium bau khas yang menyengat di pertanaman saat populasi tinggi."
+  ],
+  "tanda": "Kepik ramping panjang berwarna hijau kecokelatan dengan kaki dan antena panjang; nimfa berwarna hijau. Walang sangit aktif pada pagi dan sore hari, lalu bersembunyi di pangkal tanaman atau rumput pematang saat siang terik. Telur berwarna cokelat kemerahan diletakkan berbaris pada daun.",
+  "bioekologi": "Walang sangit hidup dan berkembang biak pada rumput-rumputan, lalu pindah ke pertanaman padi saat padi mulai berbunga. Nimfa dan imago sama-sama mengisap bulir; kerusakan paling berat terjadi pada fase masak susu, dan isi gabah yang sudah diisap tidak dapat pulih. Populasi tinggi umum terjadi bila tanam tidak serempak sehingga di satu hamparan selalu ada padi yang sedang berbunga. Di Merauke, intensitas kerusakan tercatat 13,78% dengan populasi tertinggi pada pengamatan sekitar 55 hari setelah tanam (Sembiring, 2022).",
+  "faktor_pemicu": [
+    "Tanam tidak serempak sehingga padi berbunga bergiliran di satu hamparan",
+    "Banyak gulma rumput di pematang dan sekitar sawah",
+    "Sawah berbatasan dengan hutan, semak, atau lahan bera berumput",
+    "Penyemprotan insektisida berspektrum luas yang membunuh parasitoid dan predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan agar masa berbunga dan masak susu bersamaan.",
+      "Bersihkan gulma rumput di pematang dan sekitar sawah sebelum padi berbunga.",
+      "Amati pertanaman pada pagi hari sejak fase berbunga, terutama petak yang berbatasan dengan semak atau lahan bera."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid telur seperti _Ooencyrtus malayensis_, yang ditemukan memarasit telur walang sangit di pertanaman padi dataran rendah dan sedang di Sumatera Barat.",
+      "Semprotkan jamur entomopatogen _Metarhizium anisopliae_ atau _Beauveria bassiana_ saat populasi mulai muncul; isolat _M. anisopliae_ asal Lampung membunuh hingga 44,67% walang sangit dalam uji laboratorium.",
+      "Lestarikan predator seperti laba-laba dan belalang sembah dengan membatasi insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap bau dari bahan organik berbau amis atau busuk (mis. terasi, limbah udang, atau bangkai keong mas) di beberapa titik, lalu musnahkan walang sangit yang berkumpul; dalam uji di Cianjur, perangkap terasi paling banyak menarik walang sangit.",
+      "Tangkap walang sangit dengan jaring serangga pada pagi atau sore hari saat populasi tinggi."
+    ],
+    "kimia": {
+      "catatan": "Pertimbangkan insektisida hanya bila populasi tinggi pada fase berbunga sampai masak susu dan cara lain tidak cukup; konsultasikan dengan petugas POPT setempat. Pakai insektisida yang terdaftar untuk walang sangit pada padi, semprot pada pagi atau sore hari saat walang sangit aktif, dan patuhi dosis serta batas waktu sebelum panen pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Ooencyrtus malayensis_ (parasitoid telur)",
+    "_Metarhizium anisopliae_ dan _Beauveria bassiana_ (jamur entomopatogen)",
+    "Laba-laba dan belalang sembah (predator)"
+  ],
+  "status": ["OPT penting padi"],
+  "sebaran": "Seluruh sentra padi Indonesia, dari Sumatera sampai Papua; penelitian lapangan antara lain di Sumatera Barat, Lampung, dan Merauke.",
+  "terkait": ["kepik-pengisap-polong", "burung-pipit", "wereng-batang-cokelat"],
+  "halaman_terkait": ["/pangan/hama-penyakit-padi/", "/pangan/padi/", "/pangan/padi-gogo/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Banyak pustaka menulis nama ilmiahnya _Leptocorisa oratorius_. Walang sangit sekerabat (famili Alydidae) dengan kepik pengisap polong kedelai _Riptortus linearis_.",
+  "sumber": [
+    { "judul": "Tingkat Serangan dan Padat Populasi Walang Sangit (Leptocorisa oratorius) di Distrik Tanah Miring Kabupaten Merauke", "penerbit": "Biocelebes 16(2), Universitas Tadulako (Sembiring)", "tahun": 2022, "url": "https://bestjournal.untad.ac.id/index.php/Biocelebes/article/view/15987" },
+    { "judul": "Distribusi Parasitoid Ooencyrtus malayensis di Pertanaman Padi Sumatera Barat: Kandidat Pengendali Hayati Walang Sangit (Leptocorisa oratorius F.)", "penerbit": "LUMBUNG 19(2), Politeknik Pertanian Negeri Payakumbuh (Maulina & Muflihayati)", "tahun": 2020, "url": "https://jurnalpolitanipyk.ac.id/index.php/LUMBUNG/article/view/206" },
+    { "judul": "Virulensi Beberapa Isolat Metarhizium anisopliae terhadap Walang Sangit (Leptocorisa oratorius F.) di Laboratorium", "penerbit": "Jurnal Agrotek Tropika 4(2), Universitas Lampung (Perwira, Purnomo, Solikhin)", "tahun": 2016, "url": "https://doi.org/10.23960/jat.v4i2.1860" },
+    { "judul": "Uji Efektivitas Beberapa Bahan Perangkap Organik terhadap Populasi Walang Sangit (Leptocorisa oratorius) pada Tanaman Padi", "penerbit": "Agroscience 11(1), Universitas Suryakancana (Yuliani, Sari, Sadiah)", "tahun": 2021, "url": "https://jurnal.unsur.ac.id/agroscience/article/view/1529" },
+    { "judul": "Rice Knowledge Bank: Rice bug", "penerbit": "International Rice Research Institute (IRRI)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

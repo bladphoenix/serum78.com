@@ -1,0 +1,65 @@
+{
+  "slug": "ulat-daun-bayam",
+  "nama": "Ulat daun bayam",
+  "nama_lain": ["beet webworm", "Hawaiian beet webworm"],
+  "nama_ilmiah": "Spoladea recurvalis",
+  "penulis_takson": "(Fabricius, 1775)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["bayam"],
+  "inang_lain": "Bit dan bayam Eropa (_Spinacia oleracea_), jengger ayam (_Celosia_), serta gulma bayam liar (_Amaranthus_ spp.) dan _Chenopodium_ spp.",
+  "bagian_diserang": ["daun", "pucuk", "bunga"],
+  "fase_rentan": "Sepanjang umur tanaman; kerugian terbesar karena daun yang akan dipanen menjadi rusak.",
+  "ringkas": "Ulat hijau kecil yang menggulung dan merekatkan daun bayam dengan benang, lalu memakan daun dari dalam sehingga daun berlubang, tinggal tulang, dan tidak laku dijual.",
+  "gejala": [
+    "Ulat muda makan di permukaan bawah daun dan menyisakan lapisan atas yang tipis dan bening seperti jendela.",
+    "Daun tergulung, terlipat, atau beberapa daun direkatkan dengan benang sutra; di dalamnya terdapat ulat dan kotorannya.",
+    "Daun berlubang tidak beraturan sampai tinggal tulang daun; pada populasi tinggi tanaman gundul dalam waktu singkat.",
+    "Bunga dan pucuk juga dapat dimakan."
+  ],
+  "tanda": "Ulat berbulu halus berwarna putih krem saat baru menetas, kemudian hijau keabu-abuan dengan garis gelap di punggung, panjang dewasa sampai 25 mm, dan berubah kemerahan menjelang berkepompong. Ngengat cokelat tua dengan pita putih melintang pada sayap dan perut, panjang sekitar 10 mm dengan rentang sayap 22–24 mm.",
+  "bioekologi": "Telur diletakkan satu per satu atau berkelompok di dekat ibu tulang daun pada permukaan bawah. Ulat mula-mula makan di bawah daun, lalu di dalam gulungan daun, dan berkepompong di dalam tanah. Satu generasi sekitar 30 hari. Ngengat tertarik cahaya, berlindung di bawah daun pada siang hari, dan dikenal mampu bermigrasi jauh. Gulma bayam liar dan _Chenopodium_ menjadi tempat hama bertahan di antara musim tanam.",
+  "faktor_pemicu": [
+    "Gulma bayam liar dan _Chenopodium_ di sekitar lahan",
+    "Menanam bayam berdampingan dengan pertanaman yang sedang terserang",
+    "Sisa tanaman yang tidak dimusnahkan setelah panen"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jangan menanam bayam di samping pertanaman yang sedang terserang.",
+      "Bersihkan gulma, terutama bayam liar dan _Chenopodium_, di dalam dan sekitar lahan.",
+      "Gilir bayam dengan tanaman bukan inang dan musnahkan sisa tanaman setelah panen.",
+      "Periksa permukaan bawah daun dan daun yang menggulung sedikitnya dua kali seminggu karena umur bayam pendek."
+    ],
+    "hayati": [
+      "Semprot insektisida hayati _Bacillus thuringiensis_ segera setelah gejala tampak; semprotan harus merata karena ulat harus memakannya, ulat kecil lebih peka daripada ulat besar, dan telur tidak terpengaruh.",
+      "Banyak parasitoid menyerang ulat ini; hindari insektisida berspektrum luas agar parasitoid tetap ada.",
+      "Pestisida nabati seperti mimba atau ekstrak cabai dengan tambahan sabun membantu menjangkau ulat di dalam gulungan daun."
+    ],
+    "mekanis_fisik": [
+      "Petik daun yang tergulung atau terikat benang, atau pencet gulungan daun dengan jari untuk membunuh ulat di dalamnya.",
+      "Kumpulkan dan musnahkan daun serta sisa tanaman yang terserang."
+    ],
+    "kimia": {
+      "catatan": "Karena bayam dipanen muda dan langsung dimasak, utamakan cara nonkimia dan insektisida hayati. Bila terpaksa memakai insektisida, pilih yang terdaftar untuk sayuran daun, ikuti dosis label, dan patuhi batas waktu sebelum panen karena sangat menentukan keamanan konsumen. Hindari piretroid sintetis yang ikut membunuh musuh alami.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Parasitoid larva (berbagai tawon dan lalat parasitoid)",
+    "Bakteri _Bacillus thuringiensis_"
+  ],
+  "status": ["OPT utama bayam"],
+  "sebaran": "Tersebar luas di daerah tropis dan subtropis Asia, Afrika, Amerika, dan Pasifik, termasuk sentra sayuran daun di Indonesia.",
+  "terkait": ["ulat-grayak", "karat-putih-bayam"],
+  "halaman_terkait": ["/hortikultura/bayam/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Nama lama: _Hymenia recurvalis_. Selain bayam, ulat ini dapat merusak daun, bunga, dan polong kacang-kacangan (kedelai, kacang hijau, kacang tanah, buncis) serta terung; kerusakan pada kacang-kacangan serius bila serangan bertepatan dengan pengisian polong.",
+  "sumber": [
+    { "judul": "Beet webworm (lembar fakta no. 345)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/beet_webworm_345.htm" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "tikus-pohon",
+  "nama": "Tikus pohon",
+  "nama_lain": ["tikus belukar", "Malaysian wood rat", "Malayan wood rat"],
+  "nama_ilmiah": "Rattus tiomanicus",
+  "penulis_takson": "(Miller, 1900)",
+  "kategori": "hama",
+  "golongan": "tikus",
+  "taksonomi": "Rodentia: Muridae",
+  "tanaman_inang": ["kelapa-sawit", "kelapa"],
+  "inang_lain": "Memakan berbagai bahan pakan di kebun; di kebun kelapa, kerusakan buah juga ditimbulkan tikus kelapa (_Rattus rattus_) dan bajing kelapa (_Callosciurus notatus_).",
+  "bagian_diserang": ["buah", "brondolan", "tandan", "pucuk tanaman muda"],
+  "fase_rentan": "Tanaman menghasilkan (buah di tandan dan brondolan), juga tanaman belum menghasilkan yang pucuk dan pangkal pelepahnya dikerat.",
+  "ringkas": "Tikus pemanjat yang mengerat daging buah dan brondolan kelapa sawit serta buah kelapa; serangan berat (lebih dari 50%) nyata menurunkan rendemen minyak dan menaikkan asam lemak bebas CPO.",
+  "gejala": [
+    "Buah pada tandan dan brondolan di piringan berbekas keratan; daging buah (mesokarp) dimakan.",
+    "Bekas keratan baru tampak segar, sedangkan bekas keratan lama mengering dan menghitam; keratan baru dipakai sebagai dasar sensus serangan.",
+    "Pada kelapa, terdapat lubang dekat tampuk buah dengan lubang pada sabut dan tempurung yang sama besar.",
+    "Pada tanaman muda, pucuk dan pangkal pelepah dikerat sehingga pertumbuhan terganggu.",
+    "Serangan berat menurunkan bobot buah dan rendemen minyak (OER) serta menaikkan kadar asam lemak bebas (ALB) minyak sawit mentah."
+  ],
+  "tanda": "Tikus berukuran sedang dan pandai memanjat, berbulu cokelat di punggung dan berperut pucat, aktif pada malam hari, dan bersarang di tumpukan pelepah, ketiak pelepah, serta semak di dalam kebun.",
+  "bioekologi": "Tikus pohon hidup dan berkembang biak di dalam kebun kelapa sawit dengan buah sawit sebagai pakan utama, sehingga populasinya dapat tinggi dan kerusakan buah berlangsung terus-menerus tanpa disadari. Tikus memakan daging buah pada tandan di pohon maupun brondolan yang jatuh ke piringan. Penelitian di Palangkaraya, Kalimantan Tengah, menunjukkan serangan berat (lebih dari 50%) nyata menurunkan rendemen minyak dan meningkatkan kadar asam lemak bebas CPO dibandingkan buah tanpa serangan.",
+  "faktor_pemicu": [
+    "Tumpukan pelepah dan semak yang menjadi tempat bersarang",
+    "Buah dan brondolan tersedia sepanjang tahun",
+    "Populasi burung hantu dan pemangsa lain rendah",
+    "Pengendalian tidak serentak antarblok"
+  ],
+  "ambang": {
+    "teks": "Pengumpanan rodentisida dilakukan bila insidensi serangan lebih dari 5%. Umpan dipasang 1 buah per pokok; setelah 4 hari, bila lebih dari 20% umpan termakan, pengumpanan diulang keesokan harinya, dan dihentikan bila umpan yang termakan kurang dari 20%.",
+    "sumber": "Direktorat Pelindungan Perkebunan, Buku Pedoman Pengenalan dan Pengendalian OPT Kelapa (Pertanian Press, 2025)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Lakukan sensus serangan secara berkala dengan menghitung pokok yang buah atau brondolannya berbekas keratan baru.",
+      "Jaga kebersihan piringan dan kebun; pada kelapa, buang pelepah kering dan sisa tandan dari mahkota agar tikus tidak bersarang.",
+      "Panen dan kutip brondolan tepat waktu agar pakan tikus berkurang.",
+      "Lakukan pengendalian serentak antarblok dan antarkebun yang bertetangga."
+    ],
+    "hayati": [
+      "Pelihara burung hantu _Tyto alba_ dengan memasang kandang (gupon) di kebun; burung hantu menjadi tumpuan pengendalian tikus di perkebunan kelapa sawit.",
+      "Bila insidensi atau populasi tikus tinggi, padukan burung hantu dengan pengumpanan rodentisida.",
+      "Pedoman Ditjenbun menyebut protozoa _Sarcocystis singaporensis_ sebagai rodentisida hayati yang dapat dipadukan dengan burung hantu."
+    ],
+    "mekanis_fisik": [
+      "Pada kelapa, pasang lingkaran pelindung dari seng di batang agar tikus tidak dapat memanjat ke mahkota.",
+      "Pada kebun kecil, pasang perangkap tikus di jalur lintasannya."
+    ],
+    "kimia": {
+      "catatan": "Rodentisida umpan (golongan antikoagulan) hanya bila insidensi serangan melewati ambang. Pasang 1 umpan per pokok di piringan, periksa dan ganti umpan yang termakan sesuai jadwal sensus, ikuti dosis pada label, dan jauhkan dari ternak, anak-anak, serta hewan peliharaan. Di kebun yang memelihara _Tyto alba_, pilih antikoagulan generasi pertama karena antikoagulan generasi kedua berisiko meracuni burung hantu yang memakan tikus mati.",
+      "bahan_aktif": ["kumatetralil"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Burung hantu _Tyto alba_", "Ular dan burung pemangsa lain"],
+  "status": ["OPT utama kelapa sawit", "OPT penting kelapa"],
+  "sebaran": "Sumatra, Kalimantan, Jawa, dan pulau-pulau di sekitarnya; menjadi hama di perkebunan kelapa sawit, antara lain di Sumatra Utara dan Kalimantan Tengah.",
+  "terkait": ["tikus-sawah", "ulat-api", "ulat-kantong"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/perkebunan/kelapa/"],
+  "catatan": "Pada tanaman kelapa, lubang yang lebar dan tidak teratur di ujung buah biasanya disebabkan bajing kelapa, bukan tikus; bajing aktif pada siang hari.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Kelapa", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/195" },
+    { "judul": "A critical review of the development of rat control in Malaysian agriculture since the 1960s", "penerbit": "Crop Protection 22(3): 445–461 (B.J. Wood, G.F. Chung)", "tahun": 2003, "url": "https://doi.org/10.1016/S0261-2194(02)00207-7" },
+    { "judul": "The Effect of the Tree Rats (Rattus tiomanicus (Miller, 1900)) Attack on the Quality of Crude Palm Oil (CPO) of Palm Oil (Elaeis guineensis Jacq.) Plantations of Palangkaraya, Central Kalimantan", "penerbit": "Jurnal Ilmiah Biologi Eksperimen dan Keanekaragaman Hayati 11(2) (D.R.N. Dasuki, N. Nurcahyani, D.F. Mumtazah, J. Master)", "tahun": 2024, "url": "https://jurnalbiologi.fmipa.unila.ac.id/index.php/jbekh/article/view/369" },
+    { "judul": "Rattus tiomanicus (Malayan wood rat)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.46832" }
+  ],
+  "diperbarui": "2026-11-19"
+}

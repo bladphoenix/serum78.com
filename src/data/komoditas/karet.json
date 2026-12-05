@@ -1,0 +1,81 @@
+{
+  "slug": "karet",
+  "nama": "Karet",
+  "nama_latin": "Hevea brasiliensis (Willd. ex A.Juss.) Müll.Arg.",
+  "famili": "Euphorbiaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Tanaman Industri",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/karet/",
+  "ringkas": "Pohon penghasil lateks yang disadap untuk bahan baku karet alam; ditanam dari bibit okulasi klon unggul dan disadap mulai umur sekitar 5 tahun.",
+  "umur_panen": { "min": 5, "max": 6, "satuan": "tahun", "keterangan": "setelah tanam sampai matang sadap (lilit batang ≥ 45 cm pada 100 cm di atas pertautan okulasi)" },
+  "umur_ekonomis_tahun": [25, 30],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 600],
+    "suhu_c": [25, 30],
+    "curah_hujan_mm_th": [2000, 4000],
+    "ph": [4.0, 6.5],
+    "penyinaran": "Penuh, sekitar 5–7 jam per hari",
+    "drainase": "Baik; solum dalam (lebih dari 1 m), tidak tergenang, air tanah tidak dangkal",
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol", "aluvial", "regosol"],
+    "catatan": "Paling baik di dataran rendah di bawah ±200 m dpl; makin tinggi tempat, pertumbuhan makin lambat dan matang sadap makin lama, dan di atas ±600 m dpl karet tidak dianjurkan. Hujan sebaiknya tidak kurang dari 2.000 mm/tahun (optimal sekitar 2.500–4.000 mm) dan merata dengan 100–150 hari hujan per tahun; hujan pagi hari mengganggu penyadapan. Karet toleran tanah masam, dengan pH optimum sekitar 5,0–6,0."
+  },
+  "pola_tanam": [
+    { "id": "6x3", "nama": "Persegi panjang 6 × 3 m", "tipe": "persegi", "jarak_m": [6, 3], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak anjuran umum kebun monokultur" },
+    { "id": "6-67x3", "nama": "Persegi panjang 6,67 × 3 m", "tipe": "persegi", "jarak_m": [6.67, 3], "satuan_tanam": "pohon", "keterangan": "Sekitar 500 pohon/ha" },
+    { "id": "7x3", "nama": "Persegi panjang 7 × 3 m", "tipe": "persegi", "jarak_m": [7, 3], "satuan_tanam": "pohon", "keterangan": "Gawangan lebih lebar untuk tumpang sari tanaman pangan selama TBM" },
+    { "id": "5x4", "nama": "Persegi panjang 5 × 4 m", "tipe": "persegi", "jarak_m": [5, 4], "satuan_tanam": "pohon", "keterangan": "Populasi sama dengan 6,67 × 3 m (500 pohon/ha) dengan gawangan lebih sempit" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit okulasi",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Bibit okulasi klon anjuran dalam bentuk stum mata tidur atau bibit polybag 1–2 payung daun (lebih dianjurkan karena lebih cepat tumbuh dan seragam). Batang bawah berasal dari biji klon anjuran; entres dari kebun entres klon murni.",
+    "keterangan": "Jangan menanam bibit asal biji (seedling) untuk kebun produksi karena hasilnya jauh lebih rendah dan tidak seragam. Beli bibit bersertifikat dari penangkar terdaftar."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum TM umur sekitar 6–15 tahun; batas atasnya sama dengan anjuran Balai Penelitian Sembawa (2003, dikutip Kailani 2020): urea 175 g, SP-36 130 g, KCl 150 g per pohon per aplikasi, dua kali setahun; sesuaikan dengan analisis tanah dan daun",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [300, 350], "satuan": "g/pohon/tahun", "waktu": "2 kali setahun (awal dan akhir musim hujan)" },
+      { "pupuk": "sp-36", "dosis": [200, 260], "satuan": "g/pohon/tahun", "waktu": "2 kali setahun bersama urea dan KCl" },
+      { "pupuk": "kcl", "dosis": [250, 300], "satuan": "g/pohon/tahun", "waktu": "2 kali setahun" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "kg/lubang", "waktu": "Dicampur tanah lapisan atas saat tanam" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk organik dan pupuk P (SP-36 atau fosfat alam) dicampur dengan tanah lapisan atas di lubang tanam." },
+      { "waktu": "TBM (tahun 1–5)", "rincian": "2–3 kali setahun dengan dosis yang naik bertahap; tabur di piringan selebar tajuk yang sudah bersih gulma." },
+      { "waktu": "TM, semester I", "rincian": "Separuh dosis tahunan pada awal musim hujan, ditabur di jalur sepanjang barisan atau di piringan." },
+      { "waktu": "TM, semester II", "rincian": "Separuh sisanya menjelang akhir musim hujan." }
+    ],
+    "keterangan": "Dosis untuk tanaman menghasilkan umur 6–15 tahun pada populasi ±556 pohon/ha. Tanaman tua memakai dosis sedikit lebih rendah. Bersihkan gulma di jalur pupuk sebelum aplikasi dan benamkan tipis bila tanah miring."
+  },
+  "air": {
+    "kebutuhan": "Tadah hujan; hujan sekitar 2.000–4.000 mm/tahun yang merata dengan 100–150 hari hujan.",
+    "kritis": "Saat gugur daun (meranggas) di musim kemarau dan saat daun baru tumbuh, produksi lateks turun; penyadapan dikurangi atau diistirahatkan."
+  },
+  "hasil": {
+    "potensi": [1.5, 2.5],
+    "satuan": "t karet kering/ha/tahun",
+    "bentuk": "karet kering dari klon unggul",
+    "keterangan": "Kebun rakyat dengan bibit asalan dan sadap berlebih sering di bawah 1 t/ha/tahun."
+  },
+  "opt_utama": {
+    "hama": ["Rayap", "Babi hutan dan tikus pada TBM", "Uret (larva kumbang)"],
+    "penyakit": ["Jamur akar putih (Rigidoporus microporus)", "Kering alur sadap (KAS)", "Gugur daun Corynespora, Colletotrichum, Oidium, dan Pestalotiopsis", "Jamur upas (Corticium salmonicolor)", "Busuk bidang sadap (mouldy rot, Ceratocystis fimbriata)"]
+  },
+  "varietas": [
+    { "nama": "Klon penghasil lateks", "keterangan": "Antara lain IRR 112, IRR 118, PB 260, PB 330, PB 340, BPM 24, BPM 107, BPM 109" },
+    { "nama": "Klon penghasil lateks–kayu", "keterangan": "Antara lain IRR 5, IRR 39, IRR 42, RRIC 100" }
+  ],
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 132/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Karet (Hevea brasiliensis) yang Baik (berstatus berlaku; lampiran tidak tersedia di JDIH BPK)", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2013, "url": "https://peraturan.bpk.go.id/Details/160407" },
+    { "judul": "Pemupukan pada Tanaman Karet (Havea brasiliensis) di Instalasi Benih Perkebunan Kualu Provinsi Riau (Kailani), mengutip anjuran Balai Penelitian Sembawa 2003", "penerbit": "Jurnal Agro Indragiri Vol. 5 No. 1, Universitas Islam Indragiri", "tahun": 2020, "url": "https://ejournal.unisi.ac.id/index.php/jai/article/view/1455" },
+    { "judul": "Saptabina Usahatani Karet Rakyat", "penerbit": "Balai Penelitian Sembawa, Pusat Penelitian Karet" },
+    { "judul": "Rekomendasi klon karet anjuran periode 2010–2014", "penerbit": "Pusat Penelitian Karet, Lembaga Riset Perkebunan Indonesia" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 38/Permentan/OT.140/8/2008 tentang Pedoman Pengolahan dan Pemasaran Bahan Olah Karet (Bokar)", "penerbit": "Kementerian Pertanian", "tahun": 2008 },
+    { "judul": "SNI 06-2047-2002 Bahan olah karet", "penerbit": "Badan Standardisasi Nasional", "tahun": 2002 }
+  ]
+}

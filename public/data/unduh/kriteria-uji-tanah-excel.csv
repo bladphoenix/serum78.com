@@ -1,0 +1,82 @@
+﻿Parameter;Satuan;Metode;Kelas;Rentang;Batas bawah;Batas atas
+pH (H₂O);;"pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab";Sangat masam;< 4,5;;4,49
+pH (H₂O);;"pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab";Masam;4,5–5,5;4,5;5,54
+pH (H₂O);;"pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab";Agak masam;5,6–6,5;5,55;6,54
+pH (H₂O);;"pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab";Netral;6,6–7,5;6,55;7,54
+pH (H₂O);;"pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab";Agak alkalis;7,6–8,5;7,55;8,54
+pH (H₂O);;"pH meter (elektroda gelas), suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air; Juknis Edisi 3); lab lain dapat memakai 1 : 2,5 — catat perbandingan yang dipakai lab";Alkalis;> 8,5;8,55;
+C-organik;%;Walkley & Black (oksidasi dikromat);Sangat rendah;< 1,00;;0,999
+C-organik;%;Walkley & Black (oksidasi dikromat);Rendah;1,00–2,00;1;2
+C-organik;%;Walkley & Black (oksidasi dikromat);Sedang;2,01–3,00;2,001;3
+C-organik;%;Walkley & Black (oksidasi dikromat);Tinggi;3,01–5,00;3,001;5
+C-organik;%;Walkley & Black (oksidasi dikromat);Sangat tinggi;> 5,00;5,001;
+N-total;%;Kjeldahl;Sangat rendah;< 0,10;;0,099
+N-total;%;Kjeldahl;Rendah;0,10–0,20;0,1;0,204
+N-total;%;Kjeldahl;Sedang;0,21–0,50;0,205;0,504
+N-total;%;Kjeldahl;Tinggi;0,51–0,75;0,505;0,754
+N-total;%;Kjeldahl;Sangat tinggi;> 0,75;0,755;
+Rasio C/N;;C-organik ÷ N-total;Sangat rendah;< 5;;4,99
+Rasio C/N;;C-organik ÷ N-total;Rendah;5–10;5;10,49
+Rasio C/N;;C-organik ÷ N-total;Sedang;11–15;10,5;15,49
+Rasio C/N;;C-organik ÷ N-total;Tinggi;16–25;15,5;25,49
+Rasio C/N;;C-organik ÷ N-total;Sangat tinggi;> 25;25,5;
+P₂O₅ potensial;mg P₂O₅/100 g;Ekstrak HCl 25%;Sangat rendah;< 15;;14,99
+P₂O₅ potensial;mg P₂O₅/100 g;Ekstrak HCl 25%;Rendah;15–20;15;20,49
+P₂O₅ potensial;mg P₂O₅/100 g;Ekstrak HCl 25%;Sedang;21–40;20,5;40,49
+P₂O₅ potensial;mg P₂O₅/100 g;Ekstrak HCl 25%;Tinggi;41–60;40,5;60,49
+P₂O₅ potensial;mg P₂O₅/100 g;Ekstrak HCl 25%;Sangat tinggi;> 60;60,5;
+P₂O₅ tersedia (Bray-1);ppm P₂O₅;"Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15";Sangat rendah;< 10;;9,99
+P₂O₅ tersedia (Bray-1);ppm P₂O₅;"Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15";Rendah;10–15;10;15,49
+P₂O₅ tersedia (Bray-1);ppm P₂O₅;"Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15";Sedang;16–25;15,5;25,49
+P₂O₅ tersedia (Bray-1);ppm P₂O₅;"Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15";Tinggi;26–35;25,5;35,49
+P₂O₅ tersedia (Bray-1);ppm P₂O₅;"Bray-1 (HCl 0,025 N + NH₄F 0,03 N), umumnya untuk tanah ber-pH < 5,5 (Juknis Edisi 3); batas lampiran Juknis dalam ppm P: < 4, 5–7, 8–10, 11–15, > 15";Sangat tinggi;> 35;35,5;
+P₂O₅ tersedia (Olsen);ppm P₂O₅;"Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20";Sangat rendah;< 10;;9,99
+P₂O₅ tersedia (Olsen);ppm P₂O₅;"Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20";Rendah;10–25;10;25,49
+P₂O₅ tersedia (Olsen);ppm P₂O₅;"Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20";Sedang;26–45;25,5;45,49
+P₂O₅ tersedia (Olsen);ppm P₂O₅;"Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20";Tinggi;46–60;45,5;60,49
+P₂O₅ tersedia (Olsen);ppm P₂O₅;"Olsen (NaHCO₃ pH 8,5), umumnya untuk tanah ber-pH > 5,5 (Juknis Edisi 3); lampiran Juknis menulis dalam ppm P: < 5, 5–10, 11–15, 16–20, > 20";Sangat tinggi;> 60;60,5;
+K₂O potensial;mg K₂O/100 g;Ekstrak HCl 25%;Sangat rendah;< 10;;9,99
+K₂O potensial;mg K₂O/100 g;Ekstrak HCl 25%;Rendah;10–20;10;20,49
+K₂O potensial;mg K₂O/100 g;Ekstrak HCl 25%;Sedang;21–40;20,5;40,49
+K₂O potensial;mg K₂O/100 g;Ekstrak HCl 25%;Tinggi;41–60;40,5;60,49
+K₂O potensial;mg K₂O/100 g;Ekstrak HCl 25%;Sangat tinggi;> 60;60,5;
+KTK (kapasitas tukar kation);cmol(+)/kg;Perkolasi NH₄OAc 1 N pH 7;Sangat rendah;< 5;;4,99
+KTK (kapasitas tukar kation);cmol(+)/kg;Perkolasi NH₄OAc 1 N pH 7;Rendah;5–16;5;16,49
+KTK (kapasitas tukar kation);cmol(+)/kg;Perkolasi NH₄OAc 1 N pH 7;Sedang;17–24;16,5;24,49
+KTK (kapasitas tukar kation);cmol(+)/kg;Perkolasi NH₄OAc 1 N pH 7;Tinggi;25–40;24,5;40,49
+KTK (kapasitas tukar kation);cmol(+)/kg;Perkolasi NH₄OAc 1 N pH 7;Sangat tinggi;> 40;40,5;
+K dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat rendah;< 0,1;;0,099
+K dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Rendah;0,1–0,3;0,1;0,349
+K dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sedang;0,4–0,5;0,35;0,549
+K dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Tinggi;0,6–1,0;0,55;1,049
+K dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat tinggi;> 1,0;1,05;
+Ca dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat rendah;< 2;;1,99
+Ca dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Rendah;2–5;2;5,49
+Ca dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sedang;6–10;5,5;10,49
+Ca dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Tinggi;11–20;10,5;20,49
+Ca dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat tinggi;> 20;20,5;
+Mg dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat rendah;< 0,3;;0,349
+Mg dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Rendah;0,4–1,0;0,35;1,049
+Mg dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sedang;1,1–2,0;1,05;2,049
+Mg dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Tinggi;2,1–8,0;2,05;8,049
+Mg dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat tinggi;> 8,0;8,05;
+Na dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat rendah;< 0,1;;0,099
+Na dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Rendah;0,1–0,3;0,1;0,349
+Na dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sedang;0,4–0,7;0,35;0,749
+Na dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Tinggi;0,8–1,0;0,75;1,049
+Na dapat ditukar;cmol(+)/kg;NH₄OAc 1 N pH 7;Sangat tinggi;> 1,0;1,05;
+Kejenuhan basa;%;(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100;Sangat rendah;< 20;;19,99
+Kejenuhan basa;%;(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100;Rendah;20–40;20;40,49
+Kejenuhan basa;%;(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100;Sedang;41–60;40,5;60,49
+Kejenuhan basa;%;(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100;Tinggi;61–80;60,5;80,49
+Kejenuhan basa;%;(K + Ca + Mg + Na dapat ditukar) ÷ KTK × 100;Sangat tinggi;> 80;80,5;
+Kejenuhan aluminium;%;"Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N";Sangat rendah;< 5;;4,99
+Kejenuhan aluminium;%;"Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N";Rendah;5–10;5;10,49
+Kejenuhan aluminium;%;"Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N";Sedang;11–20;10,5;20,49
+Kejenuhan aluminium;%;"Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N";Tinggi;21–40;20,5;40,49
+Kejenuhan aluminium;%;"Al-dd ÷ KTK efektif (basa dd + Al-dd + H-dd) × 100; Al-dd diekstrak KCl 1 N";Sangat tinggi;> 40;40,5;
+Salinitas (DHL);dS/m;"Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m";Sangat rendah;< 1;;0,99
+Salinitas (DHL);dS/m;"Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m";Rendah;1–2;1;2
+Salinitas (DHL);dS/m;"Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m";Sedang;2–3;2,001;3
+Salinitas (DHL);dS/m;"Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m";Tinggi;3–4;3,001;4
+Salinitas (DHL);dS/m;"Konduktometer; Juknis Edisi 3 mengukur suspensi tanah : air 1 : 5 (10 g tanah + 50 ml air) dan melaporkan dS/m";Sangat tinggi;> 4;4,001;

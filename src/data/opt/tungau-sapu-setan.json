@@ -1,0 +1,59 @@
+{
+  "slug": "tungau-sapu-setan",
+  "nama": "Tungau sapu setan",
+  "nama_lain": ["tungau eriofid kelengkeng", "longan eriophyid mite"],
+  "nama_ilmiah": "Eriophyes dimocarpi",
+  "penulis_takson": "Kuang, 1997",
+  "kategori": "hama",
+  "golongan": "tungau",
+  "taksonomi": "Trombidiformes: Eriophyidae",
+  "tanaman_inang": ["kelengkeng"],
+  "bagian_diserang": ["tunas", "pucuk", "daun muda", "malai bunga"],
+  "fase_rentan": "Masa bertunas dan keluarnya malai bunga; bibit sambungan atau entres dari pohon bergejala membawa masalah sejak awal.",
+  "ringkas": "Tungau mikroskopis pada tunas dan malai kelengkeng yang dikaitkan dengan sapu setan: tunas tumbuh bergerombol seperti sapu, daun kecil menggulung, dan bunga gugur sehingga panen turun tajam.",
+  "gejala": [
+    "Tunas tumbuh pendek dan bergerombol rapat menyerupai sapu; daunnya kecil, sempit, menggulung atau keriting, dan pucat.",
+    "Malai bunga berubah menjadi gumpalan rapat yang tidak normal; bunga tidak membentuk buah, gugur, atau mati.",
+    "Buah yang sempat terbentuk pada ranting sakit dapat gugur.",
+    "Gejala muncul lagi pada tunas dan malai baru bila bagian sakit tidak dipangkas, sehingga produksi pohon terus menurun."
+  ],
+  "tanda": "Tungau eriofid berbentuk seperti cacing kecil dengan dua pasang kaki di bagian depan tubuh, berukuran mikroskopis, hidup di kuncup, tunas, dan bagian bunga yang muda. Tidak terlihat tanpa kaca pembesar kuat atau mikroskop.",
+  "bioekologi": "Tungau hidup dan berkembang biak di dalam kuncup dan jaringan tunas muda. Penelitian di Guangdong, Tiongkok, yang memadukan survei, mikroskop elektron, penyambungan, inokulasi tungau, dan pemangkasan menyimpulkan bahwa sapu setan kelengkeng disebabkan tungau ini, bukan oleh virus atau penggerek ranting. Penelitian di Vietnam juga berhasil memunculkan gejala pada bibit sehat dengan menginfestasikan tungau. Tungau dapat terbawa bahan tanaman, sehingga entres dan bibit dari pohon bergejala berisiko membawa masalah ke kebun baru. Kepekaan varietas berbeda nyata: di Vietnam ada varietas yang sangat peka, sementara varietas lain jarang terserang.",
+  "faktor_pemicu": [
+    "Bibit sambungan atau entres yang diambil dari pohon bergejala",
+    "Varietas yang peka",
+    "Ranting dan malai bergejala tidak dipangkas sehingga menjadi sumber tungau"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit dan entres dari pohon induk sehat yang tidak pernah bergejala sapu setan.",
+      "Pilih varietas yang terbukti jarang bergejala di daerah setempat; tanyakan pengalaman penangkar dan petani sekitar.",
+      "Periksa pohon saat tunas baru dan malai muncul, dan tandai pohon yang bergejala.",
+      "Pada pohon dari varietas yang sangat peka, petani di Vietnam menyambung ulang dengan varietas yang jarang terserang; bila cara ini dipakai, ambil entres hanya dari pohon sehat."
+    ],
+    "hayati": [
+      "Hindari pestisida berspektrum luas agar tungau predator dan musuh alami lain tetap ada di kebun."
+    ],
+    "mekanis_fisik": [
+      "Pangkas dan musnahkan semua ranting dan malai bergejala, lalu kendalikan tungau pada tunas yang tumbuh kemudian; di Guangdong cara terpadu ini menurunkan kejadian sapu setan dari 71–96% menjadi 3–12% dalam dua tahun.",
+      "Jangan membawa ranting hasil pangkasan ke kebun lain; musnahkan di tempat."
+    ],
+    "kimia": {
+      "catatan": "Setelah pemangkasan, semprot tunas baru dengan akarisida yang terdaftar untuk tungau pada tanaman buah, misalnya berbahan belerang. Ikuti dosis dan batas waktu sebelum panen di label, dan rotasi kelompok cara kerja (IRAC). Sebagian bahan aktif yang dipakai dalam penelitian lama di Tiongkok tidak lagi dianjurkan atau tidak terdaftar di Indonesia, jadi jangan meniru resep campuran dari pustaka asing.",
+      "bahan_aktif": ["belerang"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kelengkeng di Tiongkok dan Vietnam (dikaitkan dengan sapu setan)"],
+  "sebaran": "Dilaporkan di Tiongkok (Guangdong, Fujian, dan Guangxi), Vietnam, dan Kamboja. Sumber yang dirujuk belum memuat laporan resmi keberadaannya di Indonesia; waspadai gejala sapu setan pada bibit kelengkeng, terutama yang berasal dari daerah sebaran tersebut.",
+  "terkait": ["tungau-karat-jeruk"],
+  "halaman_terkait": ["/hortikultura/kelengkeng/", "/budidaya/perbanyakan-vegetatif/"],
+  "catatan": "Penyebab sapu setan kelengkeng masih diperdebatkan. Selain tungau ini, sebagian peneliti mengaitkannya dengan fitoplasma, dan dari tanaman bergejala juga ditemukan virus baru famili Potyviridae, longan witches' broom-associated virus (LWBaV), walaupun perannya sebagai penyebab belum dibuktikan. Karena itu pengendalian sebaiknya memadukan pemangkasan bagian sakit, pengendalian tungau, dan penggunaan bibit dari pohon induk sehat. Gejala serupa juga dilaporkan pada rambutan.",
+  "sumber": [
+    { "judul": "Occurrence, cause and control of longan witches' broom in Guangdong", "penerbit": "Acta Horticulturae 558: 407–412, ISHS (He, D.P., Zeng, M.L., Zhou, B.P., Lin, S.X., Peng, J.X., Li, J.Y., dan Huang, W.M.)", "tahun": 2001, "url": "https://doi.org/10.17660/ActaHortic.2001.558.65" },
+    { "judul": "Complete genome sequence of longan witches' broom-associated virus, a novel member of the family Potyviridae", "penerbit": "Archives of Virology 162(9): 2885–2889 (Seo, J.K., Kim, M.K., Kwak, H.R., Kim, J.S., dan Choi, H.S.)", "tahun": 2017, "url": "https://doi.org/10.1007/s00705-017-3405-2" },
+    { "judul": "Flower & fruit abortion, longan, Cambodia (diskusi pakar tentang penyebab dan pengendalian sapu setan kelengkeng)", "penerbit": "PestNet", "tahun": 2021, "url": "https://pestnet.org/?p=1484" }
+  ],
+  "diperbarui": "2026-11-19"
+}

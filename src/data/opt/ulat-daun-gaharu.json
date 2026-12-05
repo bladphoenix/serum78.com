@@ -1,0 +1,73 @@
+{
+  "slug": "ulat-daun-gaharu",
+  "nama": "Ulat daun gaharu",
+  "nama_lain": ["ulat gaharu", "ulat penggundul gaharu", "agarwood defoliator"],
+  "nama_ilmiah": "Heortia vitessoides",
+  "penulis_takson": "(Moore, 1885)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["gaharu"],
+  "inang_lain": "Berbagai pohon penghasil gaharu, antara lain _Aquilaria malaccensis_ dan _A. microcarpa_.",
+  "bagian_diserang": ["daun", "pucuk"],
+  "fase_rentan": "Semai dan tanaman muda, terutama yang ditanam di tempat terbuka; serangan memuncak pada musim kemarau sampai awal musim hujan.",
+  "ringkas": "Ulat yang hidup berkelompok dan dapat menghabiskan seluruh daun pohon gaharu dalam waktu singkat; penggundulan berulang membuat tanaman muda kerdil dan mati. Hama terpenting gaharu.",
+  "gejala": [
+    "Daun dimakan sampai tinggal tulang daun; serangan berat membuat seluruh tajuk gundul.",
+    "Kerusakan muncul cepat pada satu pohon karena satu koloni ulat makan bersama-sama.",
+    "Pohon yang sama dapat diserang berulang, umumnya 2–3 kali setahun (Kuntadi dkk., 2016).",
+    "Setelah penggundulan berulang, tanaman tumbuh kerdil dan dapat mati, terutama semai (Kuntadi & Irianto, 2018).",
+    "Di bawah pohon yang terserang tampak banyak kotoran ulat."
+  ],
+  "tanda": "Ulat hidup berkelompok dalam satu koloni yang berisi berbagai instar; pada pohon yang terserang umumnya hanya ditemukan satu koloni (Kuntadi dkk., 2016).",
+  "bioekologi": "Ulat _Heortia vitessoides_ disebut hama paling serius tanaman gaharu karena menggunduli daun. Serangannya di Indonesia tercatat sejak 2005 dan telah merusak serta mematikan tanaman di beberapa daerah (Kuntadi & Irianto, 2018). Di Hutan Penelitian Carita, Banten, ulat ditemukan sepanjang tahun dengan serangan tertinggi pada musim kemarau. Selama pengamatan April 2012–Maret 2015, pohon yang tergunduli setiap bulan berkisar 30–70%, puncaknya pada Juni–Desember, dan penggundulan berat terutama terjadi pada semai (Kuntadi dkk., 2016; Kuntadi & Irianto, 2018). Di Lombok, serangan dipengaruhi dominansi dan keragaman vegetasi di sekitarnya, ketinggian tempat, dan kelembapan udara, sedangkan suhu dan curah hujan tidak berpengaruh nyata (Rahayu & Maharani, 2012). Di Kalimantan Selatan, populasi ulat pada _A. microcarpa_ mencapai 121,53 ekor per pohon dan intensitas serangan rata-rata tertinggi 21–22,9%, naik turun mengikuti ketersediaan daun dan kondisi tempat tumbuh (Lestari & Rahmanto, 2022).",
+  "faktor_pemicu": [
+    "Penanaman gaharu secara monokultur (Ngatiman & Erwin, 2020)",
+    "Tanaman muda di tempat terbuka dengan sedikit semak dan tumbuhan bawah (Kuntadi dkk., 2016)",
+    "Musim kemarau sampai awal musim hujan",
+    "Pemantauan yang terlambat sehingga koloni ulat sempat menggunduli banyak pohon"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam gaharu bercampur dengan jenis pohon lain yang bermanfaat, bukan monokultur (Ngatiman & Erwin, 2020).",
+      "Pertahankan semak dan tumbuhan bawah secukupnya di sekitar tanaman; serangan lebih berat di tempat terbuka yang tumbuhan bawahnya jarang (Kuntadi dkk., 2016).",
+      "Periksa tanaman secara rutin, terutama semai dan tanaman muda pada musim kemarau, agar koloni ulat ditemukan dan dikendalikan sejak dini (Kuntadi & Irianto, 2018).",
+      "Pelihara tanaman dengan baik agar cepat bertunas kembali setelah terserang."
+    ],
+    "hayati": [
+      "Semprot insektisida hayati berbahan aktif _Bacillus thuringiensis_ (Bt) pada koloni ulat; dalam uji di Kalimantan Selatan, Bt mematikan seluruh ulat dalam 2–3 hari, baik di laboratorium maupun di lapangan (Lestari & Suryanto, 2012).",
+      "Ekstrak buah makasar (_Brucea javanica_) bersifat racun bagi ulat ini: dalam uji, ekstrak buah kering mematikan semua ulat dalam 3 hari, ekstrak buah matang dan kering menekan jumlah daun yang dimakan 68–70%, dan kurang dari 10% ulat yang diberi ekstrak berhasil menjadi kepompong (Hariri, 2012).",
+      "Lestarikan musuh alami seperti burung pemakan ulat, laba-laba, dan tabuhan parasitoid dengan tidak memakai insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Petik daun atau potong ranting yang dihuni koloni ulat lalu musnahkan; karena ulat hidup berkelompok, satu koloni dapat dibuang sekaligus.",
+      "Pada semai dan tanaman rendah, kumpulkan ulat dengan tangan pada pagi atau sore hari."
+    ],
+    "kimia": {
+      "catatan": "Insektisida kimia hanya bila serangan meluas dan cara lain tidak cukup, terutama untuk menyelamatkan semai. Utamakan Bt. Pakai insektisida yang terdaftar untuk ulat pemakan daun pada tanaman sasaran, ikuti dosis dan cara pakai pada label, dan hindari penyemprotan berulang yang membunuh musuh alami.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Bacillus thuringiensis_ (bakteri patogen ulat)",
+    "Burung pemakan ulat",
+    "Laba-laba dan tabuhan parasitoid"
+  ],
+  "status": ["OPT utama gaharu"],
+  "sebaran": "Tercatat di Banten (Carita), Nusa Tenggara Barat (Lombok), Kalimantan Selatan (Hulu Sungai Selatan dan Hulu Sungai Tengah), dan Kalimantan Timur (Kutai Kartanegara).",
+  "terkait": ["ulat-daun-jabon"],
+  "halaman_terkait": ["/kehutanan/gaharu/"],
+  "catatan": "Nama ilmiahnya sering ditulis _Heortia vitessoides_ Moore. Daun gaharu yang habis juga dapat disebabkan ulat lain, tetapi ulat _Heortia_ khas hidup berkelompok dalam satu koloni per pohon dan dapat menggunduli pohon dalam waktu singkat.",
+  "sumber": [
+    { "judul": "Dinamika Serangan Ulat Heortia vitessoides Moore (Lepidoptera: Crambidae) pada Tanaman Gaharu di Hutan Penelitian Carita, Propinsi Banten", "penerbit": "Kuntadi, R.S.B. Irianto & L. Andadari — Jurnal Penelitian Hutan Tanaman 13(2)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/573183" },
+    { "judul": "The Impact of Leaf-Eating Caterpillars (Heortia vitessoides) Infestation on Agar Trees in Carita Forest Research Station, Province of Banten", "penerbit": "Kuntadi & R.S.B. Irianto — Jurnal Penelitian Kehutanan Wallacea 7(1)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3549785" },
+    { "judul": "Efikasi Bacillus thuringiensis terhadap Hama Ulat Daun Gaharu Heortia vitessoides", "penerbit": "F. Lestari & E. Suryanto — Jurnal Penelitian Hutan Tanaman 9(4)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/173231" },
+    { "judul": "Parameter Ekologi Serangan Hama Ulat Daun (Heortia vitessoides Moore) pada Tanaman Gaharu", "penerbit": "A.A.D. Rahayu & D. Maharani — Jurnal Penelitian Hutan dan Konservasi Alam 9(4)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/434697" },
+    { "judul": "Kematian Tanaman Gaharu akibat Serangan Heortia vitessoides Moore di Muara Kembang, Kutai Kertanegara", "penerbit": "Ngatiman & Erwin — ULIN: Jurnal Hutan Tropis 4(2), Universitas Mulawarman", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2126523" },
+    { "judul": "Kelimpahan Populasi dan Serangan Ulat Heortia vitessoides pada Tanaman Penghasil Gaharu (Aquilaria microcarpa) di Kalimantan Selatan", "penerbit": "F. Lestari & B. Rahmanto — Jurnal Pemuliaan Tanaman Hutan 16(1)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2828507" },
+    { "judul": "Mortalitas, Penghambatan Makan dan Pertumbuhan Hama Daun Gaharu Heortia vitessoides Moore oleh Ekstrak Buah Brucea javanica (L.) Merr.", "penerbit": "A.M. Hariri — Jurnal Hama dan Penyakit Tumbuhan Tropika 12(2)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482164" }
+  ],
+  "diperbarui": "2026-11-19"
+}

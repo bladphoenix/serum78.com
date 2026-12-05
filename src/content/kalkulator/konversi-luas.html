@@ -1,0 +1,69 @@
+<!--meta
+{
+  "title": "Konversi Satuan Luas Lahan dan Hasil Panen (ha, are, m², bata, tumbak, bau)",
+  "summary": "Ubah luas lahan antara hektare, are, meter persegi, dan satuan lokal seperti bata, tumbak, ru, bau, dan rante, serta ubah hasil panen antara ton per hektare, kuintal per hektare, kg per m², dan kg per satuan lokal.",
+  "group": "Konversi",
+  "order": 1,
+  "tags": ["konversi luas", "1 hektar berapa meter", "bata", "tumbak", "bau", "rante", "ton per hektar ke kg per meter", "kuintal per hektar"],
+  "updated": "2026-11-19",
+  "related": ["/budidaya/satuan-luas-lahan/", "/kalkulator/kebutuhan-tanam/", "/kalkulator/ubinan/"],
+  "sources": [
+    { "title": "Data satuan luas lahan Serum78 (/data/satuan.json)", "publisher": "Serum78 — satuan baku SI dan satuan lokal yang dihimpun dari berbagai sumber daerah", "note": "Nilai satuan lokal dapat berbeda antarwilayah" }
+  ]
+}
+-->
+<p>Di banyak desa, luas sawah dan kebun masih disebut dengan satuan lokal: bata atau tumbak di Jawa Barat, ru di Jawa Tengah dan Jawa Timur, bau di Jawa, rante di Sumatera Utara, dan masih banyak lagi. Padahal anjuran pupuk dan hasil panen biasanya ditulis per hektare. Kalkulator ini menerjemahkan keduanya.</p>
+
+<div data-widget="kalkulator" data-kalkulator="konversi-luas">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan tabel di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li>Isi luas dan pilih satuan asalnya. Tabel menampilkan nilai yang sama dalam semua satuan, lengkap dengan daerah pemakaian satuan lokal.</li>
+  <li>Isi hasil panen per luas (misalnya 6 t/ha) untuk melihat padanannya dalam kuintal per hektare, kilogram per m², dan kilogram per satuan lokal.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Nilai tujuan = nilai asal × (m² per satuan asal) ÷ (m² per satuan tujuan)
+1 ha = 100 are = 10.000 m²;  1 km² = 100 ha
+1 t/ha = 1.000 kg ÷ 10.000 m² = 0,1 kg/m² = 100 g/m² = 10 kw/ha
+Hasil per satuan lokal (kg) = hasil (kg/m²) × luas satuan lokal (m²)</div>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator: luas <strong>1 hektare</strong> dan hasil <strong>6 t/ha</strong>.</p>
+<table>
+  <caption>1 hektare dalam satuan baku</caption>
+  <thead><tr><th scope="col">Satuan</th><th scope="col" class="num">Nilai</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Meter persegi (m²)</th><td class="num">10.000</td></tr>
+    <tr><th scope="row">Are</th><td class="num">100</td></tr>
+    <tr><th scope="row">Kilometer persegi (km²)</th><td class="num">0,01</td></tr>
+  </tbody>
+</table>
+<table>
+  <caption>Hasil 6 t/ha dalam satuan lain</caption>
+  <thead><tr><th scope="col">Satuan hasil</th><th scope="col" class="num">Nilai</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">kuintal per hektare (kw/ha)</th><td class="num">60</td></tr>
+    <tr><th scope="row">kilogram per hektare (kg/ha)</th><td class="num">6.000</td></tr>
+    <tr><th scope="row">kilogram per are</th><td class="num">60</td></tr>
+    <tr><th scope="row">kilogram per m²</th><td class="num">0,6</td></tr>
+    <tr><th scope="row">gram per m²</th><td class="num">600</td></tr>
+  </tbody>
+</table>
+<p>Untuk satuan lokal, kalkulator memakai nilai di basis data satuan Serum78. Misalnya bila 1 bata = 14 m², maka 1 ha = 10.000 ÷ 14 = 714,3 bata, dan hasil 6 t/ha setara 0,6 × 14 = 8,4 kg per bata.</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Satuan lokal tidak baku: luas satu bau, satu tumbak, atau satu rante bisa berbeda antardesa. Pastikan padanan yang berlaku di tempat Anda kepada perangkat desa atau penyuluh.</li>
+  <li>Satu kuintal (kw) = 100 kg, sehingga 1 t/ha = 10 kw/ha.</li>
+  <li>Untuk menghitung bibit dan pupuk langsung dalam satuan lokal, gunakan kalkulator kebutuhan tanam: kolom luasnya menerima satuan lokal yang sama.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/budidaya/satuan-luas-lahan/">Satuan luas lahan di Indonesia</a></li>
+  <li><a class="chip" href="/kalkulator/kebutuhan-tanam/">Kebutuhan tanam per luas</a></li>
+  <li><a class="chip" href="/kalkulator/ubinan/">Kalkulator ubinan</a></li>
+</ul>

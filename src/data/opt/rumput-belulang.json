@@ -1,0 +1,70 @@
+{
+  "slug": "rumput-belulang",
+  "nama": "Rumput belulang",
+  "nama_lain": ["lulangan", "rumput sambau (Melayu)", "goosegrass"],
+  "nama_ilmiah": "Eleusine indica",
+  "penulis_takson": "(L.) Gaertn.",
+  "kategori": "gulma",
+  "golongan": "rumput",
+  "taksonomi": "Poaceae",
+  "tanaman_inang": ["padi-gogo", "jagung", "kedelai", "kacang-tanah", "kelapa-sawit"],
+  "inang_lain": "Tumbuh di tegalan, kebun sayur, pembibitan dan piringan perkebunan, pematang, tepi jalan, dan halaman; tahan tanah padat dan terinjak.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Awal pertumbuhan tanaman semusim lahan kering (sekitar bulan pertama), serta bibit di pembibitan dan tanaman muda perkebunan.",
+  "ringkas": "Rumput semusim berakar kuat yang tumbuh rapat di lahan kering dan perkebunan; banyak populasinya di Indonesia sudah kebal glifosat, sebagian juga parakuat, sehingga perlu pengendalian terpadu.",
+  "ciri": [
+    "Rumput semusim yang tumbuh merumpun dan menyebar rendah; pangkal batang pipih, berwarna putih keperakan atau pucat.",
+    "Akar serabut sangat banyak dan kuat mencengkeram tanah sehingga sulit dicabut, terutama di tanah padat.",
+    "Daun berbentuk pita, licin, sering terlipat di bagian tengah; lidah daun berupa selaput pendek.",
+    "Bunga berupa beberapa bulir ramping yang tersusun menjari di ujung tangkai, kadang ditambah satu-dua bulir di bawahnya.",
+    "Berkembang biak dengan biji yang dihasilkan sepanjang tahun dalam jumlah besar dan tersebar lewat air, alat, dan ternak."
+  ],
+  "dampak": "Rumput belulang bersaing merebut air dan hara pada awal pertumbuhan tanaman lahan kering serta mengganggu bibit dan piringan perkebunan. Masalah terbesarnya adalah kekebalan herbisida: biotipe dari kebun kelapa sawit di Sumatra Utara kebal glifosat 7 kali dan parakuat 56 kali dibanding populasi peka (Lubis dkk., 2012), dan dari 176 populasi asal lahan jagung di Jawa Tengah dan Jawa Timur, 64 populasi (36,3%) kebal glifosat dan 94 populasi (53,4%) agak kebal (Ramadhanu dkk., 2018).",
+  "bioekologi": "Rumput belulang hanya berbiak dengan biji. Biji berkecambah serempak setelah hujan atau pengolahan tanah, terutama di tanah terbuka yang terkena cahaya penuh, dan tanaman cepat berbunga sehingga dalam setahun terjadi beberapa generasi. Sebagai tumbuhan C4, rumput ini tumbuh cepat pada suhu tinggi dan tahan kekeringan serta tanah padat. Penyemprotan herbisida yang sama berulang-ulang menyeleksi individu yang kebal; biji individu itu lalu menyebar sehingga populasi kebal makin luas.",
+  "faktor_pemicu": [
+    "Tanah terbuka tanpa mulsa atau penutup tanah",
+    "Penyemprotan herbisida dengan cara kerja yang sama berulang-ulang, terutama glifosat dan parakuat",
+    "Penyiangan terlambat sehingga gulma sempat berbiji",
+    "Tanah padat di jalan kebun, pematang, dan piringan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tutup tanah dengan mulsa jerami atau mulsa plastik pada tanaman semusim, dan dengan tanaman kacangan penutup tanah di gawangan perkebunan.",
+      "Gunakan jarak tanam dan pemupukan yang membuat tajuk tanaman cepat menutup.",
+      "Cegah gulma berbiji: siangi sebelum berbunga, termasuk di pematang dan tepi lahan.",
+      "Bersihkan alat dan mesin dari tanah dan biji gulma sebelum pindah lahan."
+    ],
+    "hayati": [
+      "Belum ada agens hayati khusus untuk rumput belulang; tanaman penutup tanah dan tanaman sela yang rapat merupakan cara biologis paling praktis untuk menekan perkecambahannya."
+    ],
+    "mekanis_fisik": [
+      "Siangi dengan kored atau cangkul pada periode kritis persaingan di awal pertumbuhan, umumnya dua kali sebelum tajuk tanaman menutup, dan sebelum rumput belulang berbunga.",
+      "Cabut rumpun yang tersisa beserta akarnya sebelum berbunga.",
+      "Di perkebunan, babat gawangan dan kored piringan secara berkala."
+    ],
+    "kimia": {
+      "catatan": "Banyak populasi rumput belulang di Indonesia sudah kebal glifosat dan sebagian juga kebal parakuat, sehingga penyemprotan berulang dengan herbisida yang sama tidak lagi efektif. Gilir kelompok cara kerja herbisida (kode HRAC) dan padukan dengan cara nonkimia. Biotipe yang kebal glifosat dan parakuat dari kebun sawit masih terkendali baik oleh glufosinat-amonium (Lubis dkk., 2012). Pakai herbisida terdaftar sesuai tanaman, semprot saat gulma masih muda, dan ikuti dosis label.",
+      "bahan_aktif": ["glufosinat-amonium"]
+    }
+  },
+  "vektor": null,
+  "status": ["Gulma penting lahan kering dan perkebunan"],
+  "sebaran": "Seluruh Indonesia, terutama lahan kering, kebun sayur, dan perkebunan. Populasi kebal herbisida telah dilaporkan dari kebun kelapa sawit di Sumatra Utara serta lahan jagung di Jawa Tengah dan Jawa Timur.",
+  "terkait": ["teki", "alang-alang", "jajagoan", "babadotan"],
+  "halaman_terkait": [
+    "/budidaya/gulma-dan-pengendaliannya/",
+    "/pangan/jagung/",
+    "/pangan/kedelai/",
+    "/pangan/padi-gogo/",
+    "/perkebunan/kelapa-sawit/"
+  ],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Eleusine indica (ELEIN)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ELEIN" },
+    { "judul": "Respons dosis biotip Eleusine indica resisten-glifosat terhadap glifosat, parakuat, dan glufosinat (L.A. Lubis, E. Purba, R. Sipayung)", "penerbit": "Jurnal Agroekoteknologi 1(1), Universitas Sumatera Utara", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1428777" },
+    { "judul": "Skrining populasi Eleusine indica resisten glifosat berasal dari lahan jagung di Provinsi Jawa Timur dan Jawa Tengah (R. Ramadhanu, E. Purba, J. Ginting)", "penerbit": "Jurnal Pertanian Tropik 5(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2965777" },
+    { "judul": "A Practical Field Guide to Weeds of Rice in Asia, edisi kedua (B.P. Caton, M. Mortimer, J.E. Hill, D.E. Johnson)", "penerbit": "International Rice Research Institute (IRRI)", "tahun": 2010 }
+  ],
+  "diperbarui": "2026-11-19"
+}

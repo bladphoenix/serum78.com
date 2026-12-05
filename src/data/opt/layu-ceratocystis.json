@@ -1,0 +1,65 @@
+{
+  "slug": "layu-ceratocystis",
+  "nama": "Layu Ceratocystis",
+  "nama_lain": ["layu dan kanker Ceratocystis", "Ceratocystis wilt and canker", "Ceratocystis wilt"],
+  "nama_ilmiah": "Ceratocystis manginecans",
+  "penulis_takson": "M. van Wyk, Al-Adawi & M.J. Wingf., 2007",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Ceratocystidaceae",
+  "tanaman_inang": ["akasia"],
+  "inang_lain": "Pertama kali dideskripsikan sebagai penyebab layu mangga di Oman dan Pakistan; nama spesiesnya berarti pembunuh mangga. Di Indonesia jamur ini terutama merusak _Acacia mangium_; dalam uji inokulasi, _A. crassicarpa_ juga dapat terinfeksi.",
+  "bagian_diserang": ["batang", "cabang", "pembuluh kayu"],
+  "fase_rentan": "Tanaman muda sampai pohon siap panen; risiko tertinggi setelah pohon terluka, misalnya sesudah pemangkasan cabang atau penunggalan batang.",
+  "ringkas": "Penyakit jamur yang masuk melalui luka dan merusak pembuluh kayu akasia: tajuk layu mendadak, kayu bergaris cokelat kehitaman, kulit batang retak berkanker, lalu pohon mati.",
+  "gejala": [
+    "Tajuk layu mendadak; daun menguning lalu cokelat, dan sering tetap tergantung di ranting setelah kering.",
+    "Kayu di bawah kulit bergaris atau berbercak cokelat sampai kehitaman yang memanjang searah batang dari luka tempat infeksi; ini tanda paling khas.",
+    "Kulit batang menghitam, retak, atau cekung membentuk kanker, dan kadang mengeluarkan getah dari bagian yang sakit.",
+    "Lubang-lubang kecil gerekan kumbang beserta serbuk gereknya sering ditemukan pada batang yang sakit.",
+    "Pohon yang terserang dapat mati dalam waktu singkat; bila batang dibelah, perubahan warna kayu meluas jauh di atas dan di bawah luka."
+  ],
+  "tanda": "Jamur tidak tampak dengan mata telanjang di lapangan. Diagnosis dipastikan di laboratorium dari potongan kayu bergaris gelap, misalnya dengan umpan irisan wortel yang akan memunculkan tubuh buah berleher panjang khas _Ceratocystis_ disertai aroma seperti buah.",
+  "bioekologi": "_Ceratocystis manginecans_ menginfeksi melalui luka segar pada batang dan cabang, misalnya bekas pemangkasan dan penunggalan batang, luka alat, patahan karena angin, atau luka akibat satwa. Jamur tumbuh di dalam pembuluh kayu sehingga aliran air terhambat dan pohon layu. Aroma jamur menarik serangga: kumbang kecil seperti kumbang nitidulid dan kumbang ambrosia membawa spora dari pohon sakit ke luka pada pohon sehat, dan serbuk gerek kumbang yang mengandung spora dapat terbawa angin. Jamur juga membentuk spora berdinding tebal yang tahan lama di dalam kayu sakit dan di tanah. Penyakit ini dilaporkan sebagai penyakit baru pada hutan tanaman _A. mangium_ di Indonesia oleh Tarigan dkk. (2011). Mereka mengidentifikasi jamur dari akasia yang layu sebagai _C. manginecans_ dan spesies baru _C. acaciivora_; keduanya menimbulkan luka nyata pada _A. mangium_ dan _A. crassicarpa_ dalam uji inokulasi, dan _C. acaciivora_ paling patogenik.",
+  "faktor_pemicu": [
+    "Luka pemangkasan dan penunggalan batang",
+    "Kerusakan oleh angin, alat berat, atau satwa yang mengelupas kulit batang",
+    "Alat pangkas yang tidak dibersihkan setelah dipakai pada pohon sakit",
+    "Banyak kumbang penggerek di sekitar pohon sakit",
+    "Jenis atau klon akasia yang rentan ditanam dalam hamparan luas"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Kurangi luka: pangkas dan tunggalkan batang selagi cabang masih kecil, gunakan alat tajam agar luka bersih, dan hindari melukai batang saat pemeliharaan atau penjarangan.",
+      "Bersihkan alat pangkas dengan disinfektan (misalnya alkohol) setelah dipakai, terutama sebelum berpindah dari pohon sakit ke pohon sehat.",
+      "Pantau dan petakan gejala layu secara rutin agar pusat serangan ditemukan sejak dini.",
+      "Gunakan jenis, provenans, atau klon akasia yang lebih toleran, atau ganti dengan jenis lain di lokasi serangan berat.",
+      "Cegah kerusakan kulit batang oleh satwa dan alat."
+    ],
+    "hayati": [
+      "Bakteri endofit sedang diteliti sebagai agen pengendali hayati, tetapi belum tersedia rekomendasi untuk lapangan."
+    ],
+    "mekanis_fisik": [
+      "Tebang pohon yang sakit dan keluarkan kayunya dari tegakan atau musnahkan, agar tidak menjadi sumber spora dan tempat berkembang biak kumbang.",
+      "Jangan menumpuk kayu atau potongan batang dari pohon sakit di dekat tegakan sehat."
+    ],
+    "kimia": {
+      "catatan": "Belum ada fungisida yang efektif dan praktis untuk mengobati pohon yang sudah terinfeksi di hutan tanaman. Bila luka pangkas pada pohon bernilai tinggi perlu dilindungi, gunakan bahan penutup luka atau fungisida yang terdaftar sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kumbang kecil seperti kumbang nitidulid (kumbang cairan) dan kumbang ambrosia membawa spora dari pohon sakit ke luka segar; serbuk gerek yang mengandung spora juga dapat terbawa angin.",
+  "status": ["OPT utama akasia"],
+  "sebaran": "Pertama kali dideskripsikan dari mangga di Oman dan Pakistan. Pada akasia ditemukan di hutan tanaman di Sumatra dan Kalimantan, dan menjadi masalah serius di hutan tanaman _A. mangium_ di Asia Tenggara.",
+  "terkait": ["jamur-akar-merah", "jamur-akar-cokelat", "busuk-thielaviopsis"],
+  "halaman_terkait": ["/kehutanan/akasia/", "/kehutanan/pemeliharaan-tegakan/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Batas spesies dalam marga _Ceratocystis_ masih diperdebatkan, dan sebagian peneliti memasukkan _C. manginecans_ ke dalam kompleks _C. fimbriata_. Penelitian seleksi ketahanan akasia di Indonesia umumnya memakai nama _C. manginecans_ (Nasution dkk., 2022). Garis gelap pada kayu juga dilaporkan pada busuk batang _Ceratocystis_ di persemaian _Eucalyptus pellita_ (Safitri dkk., 2026), tetapi spesies penyebabnya tidak disebutkan.",
+  "sumber": [
+    { "judul": "A new wilt and die-back disease of Acacia mangium associated with Ceratocystis manginecans and C. acaciivora sp. nov. in Indonesia", "penerbit": "South African Journal of Botany 77: 292–304 (Tarigan, M., Roux, J., Van Wyk, M., Tjahjono, B., Wingfield, M.J.)", "tahun": 2011, "url": "https://doi.org/10.1016/j.sajb.2010.08.006" },
+    { "judul": "Ceratocystis wilt and canker – a disease that compromises the growing of commercial Acacia-based plantations in the tropics", "penerbit": "Australian Forestry 82: 80–93 (Nasution, A., Glen, M., Beadle, C., Mohammed, C.)", "tahun": 2019, "url": "https://doi.org/10.1080/00049158.2019.1595347", "catatan": "Tinjauan biologi, taksonomi, penyebaran, dan pengelolaan; bakteri endofit sebagai calon agen hayati" },
+    { "judul": "Phyllode inoculation provides a rapid protocol for preliminary screening of Acacia species for tolerance to Ceratocystis wilt and canker disease", "penerbit": "European Journal of Plant Pathology 163: 321–339 (Nasution, A., Indrayadi, H., Glen, M., dkk.)", "tahun": 2022, "url": "https://doi.org/10.1007/s10658-022-02479-w" },
+    { "judul": "Leaf blight and stem rot disease infection on eucalyptus (Eucalyptus pellita)", "penerbit": "Jurnal Lahan Suboptimal 15(1): 51–58 (Safitri, A., Apriliansyah, G., Harvianti, Y.)", "tahun": 2026, "url": "https://doi.org/10.36706/jlso.15.1.2026.792" }
+  ],
+  "diperbarui": "2026-11-19"
+}

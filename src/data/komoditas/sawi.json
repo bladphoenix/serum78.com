@@ -1,0 +1,80 @@
+{
+  "slug": "sawi",
+  "nama": "Sawi dan pakcoy",
+  "nama_latin": "Brassica rapa L. (caisim, pakcoy, petsai) dan Brassica juncea (L.) Czern. (sawi pahit, sawi hijau untuk asinan)",
+  "famili": "Brassicaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran daun",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/sawi-dan-pakcoy/",
+  "ringkas": "Sayuran daun kubis-kubisan berumur pendek (caisim, pakcoy, sawi putih, sawi hijau) yang disemai lalu ditanam rapat di bedengan dan dipanen 1–1,5 bulan setelah tanam.",
+  "umur_panen": { "min": 30, "max": 50, "satuan": "hari", "keterangan": "setelah pindah tanam; caisim 40–50 hari, pakcoy lebih cepat di dataran rendah" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [5, 1200],
+    "suhu_c": [15, 30],
+    "ph": [6.0, 7.0],
+    "kelembapan_persen": [80, 90],
+    "penyinaran": "Sinar matahari cukup; naungan ringan masih ditoleransi",
+    "drainase": "Baik; genangan membuat akar busuk dan tanaman mudah sakit",
+    "tanah_cocok": ["andosol", "regosol", "latosol", "aluvial"],
+    "catatan": "Pakcoy tumbuh optimum pada 100–500 m dpl dan suhu 19–21 °C; makin tinggi tempat, makin lama umur panennya. Curah hujan sesuai ±200 mm/bulan; kelembapan tanah 50–70%. Sawi putih (petsai) lebih menyukai 15–20 °C, tanah liat berlempung pH 6,0–7,5, dan curah hujan 1.000–1.500 mm/tahun (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-5baris-20x20", "nama": "Bedengan 100 cm + parit 30 cm, 5 baris 20 × 20 cm", "tipe": "baris-ganda", "jarak_cm": [20, 20], "lorong_cm": 50, "baris_per_unit": 5, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Lima baris melintang bedengan berjarak 20 cm, 20 cm dalam baris (caisim dan pakcoy kecil). Unit bedengan + parit 130 cm, populasi efektif ±192.300 tanaman/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-100-4baris-25x25", "nama": "Bedengan 100 cm + parit 30 cm, 4 baris 25 × 25 cm", "tipe": "baris-ganda", "jarak_cm": [25, 25], "lorong_cm": 55, "baris_per_unit": 4, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Untuk pakcoy berukuran besar dan sawi putih (petsai) muda; ±123.100 tanaman/ha." },
+    { "id": "rata-20x20", "nama": "Tanpa parit 20 × 20 cm (polybag, pekarangan, petak kecil)", "tipe": "persegi", "jarak_cm": [20, 20], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "25 tanaman per m² bidang tanam." }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [0.5, 0.75],
+    "persemaian": "Semai di bedeng persemaian atau baki semai; bibit dipindah setelah berdaun 3–4 helai (±2–3 minggu setelah semai). Caisim juga dapat ditabur langsung di larikan lalu dijarangkan.",
+    "keterangan": "Siapkan bibit cadangan untuk sulaman. Persemaian beratap mencegah bibit rusak terkena hujan."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 25 (sayuran daun: bayam, kangkung, caisim, daun bawang, seledri, pakcoy) — rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "Dibagi 3 kali: pupuk dasar, 7–10 HST, dan 20–25 HST" },
+      { "pupuk": "sp-36", "dosis": [38, 63], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 38, sedang 50, rendah 63 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (K tinggi 75, sedang 100, rendah 125 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea untuk status P dan K sedang (Tabel 25)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [325, 325], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [100, 100], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Dicampur ke bedengan 1 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; menaikkan pH juga menekan penyakit akar gada — takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "±1 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + seluruh KCl + 1/3 urea diaduk ke bedengan." },
+      { "waktu": "7–10 HST", "rincian": "1/3 urea ditabur di antara baris lalu disiram, atau dilarutkan dan dikocorkan." },
+      { "waktu": "20–25 HST", "rincian": "Sisa urea; jangan memupuk N kurang dari 10 hari sebelum panen." }
+    ],
+    "keterangan": "Sayuran daun membutuhkan nitrogen paling banyak; kebutuhan N pakcoy disebut sekitar 80 kg N/ha. Contoh status sedang per ha: urea 200 + SP-36 50 + KCl 100 kg, atau NPK 15-10-12 325 + urea 100 kg. Sawi bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Siram 1–2 kali sehari saat kemarau atau bila tidak hujan; tanah lembap tetapi tidak tergenang.",
+    "kritis": "Sepanjang umur karena yang dipanen daun; kekurangan air membuat daun liat, pahit, dan cepat berbunga."
+  },
+  "hasil": { "potensi": [15, 25], "satuan": "t/ha", "bentuk": "tanaman segar", "rata_nasional": { "nilai": 9.93, "satuan": "t/ha", "bentuk": "tanaman segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, petsai/sawi, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Ulat daun kubis (Plutella xylostella)", "Ulat krop (Crocidolomia pavonana)", "Ulat grayak (Spodoptera litura)", "Kumbang daun (Phyllotreta spp.)", "Kutu daun"],
+    "penyakit": ["Akar gada (Plasmodiophora brassicae)", "Busuk lunak bakteri", "Bercak daun Alternaria", "Rebah kecambah di persemaian"]
+  },
+  "varietas": [
+    { "nama": "Caisim (sawi hijau/sawi bakso)", "keterangan": "Daun hijau, tangkai panjang; dipanen 40–50 hari" },
+    { "nama": "Pakcoy", "keterangan": "Tangkai daun lebar dan tebal, roset pendek" },
+    { "nama": "Sawi putih (petsai)", "keterangan": "Membentuk krop lonjong; lebih cocok di dataran tinggi" },
+    { "nama": "Sawi pahit, sawi keriting, sawi monumen", "keterangan": "Jenis lain untuk asinan dan pasar khusus" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab caisim, sawi putih, pakcoy dan Tabel 25)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Pengenalan dan Pengendalian OPT Kubis", "penerbit": "Pertanian Press, Kementerian Pertanian (Khairia dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/36" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas petsai/sawi 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

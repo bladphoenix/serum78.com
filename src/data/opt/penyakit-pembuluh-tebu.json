@@ -1,0 +1,59 @@
+{
+  "slug": "penyakit-pembuluh-tebu",
+  "nama": "Penyakit pembuluh tebu",
+  "nama_lain": ["RSD", "ratoon stunting disease", "penyakit kerdil keprasan"],
+  "nama_ilmiah": "Leifsonia xyli subsp. xyli",
+  "penulis_takson": "(Davis et al., 1984) Evtushenko et al., 2000",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Actinomycetota: Microbacteriaceae",
+  "tanaman_inang": ["tebu"],
+  "bagian_diserang": ["pembuluh batang", "batang", "rumpun keprasan"],
+  "fase_rentan": "Tanaman keprasan (ratoon); kerugian paling besar bila tanaman kekurangan air.",
+  "ringkas": "Bakteri penghuni pembuluh tebu yang menular lewat bibit dan pisau pemotong; tidak ada gejala luar yang khas, tetapi tebu keprasan tumbuh kerdil dan hasilnya turun. Dicegah dengan bibit hasil perawatan air panas.",
+  "gejala": [
+    "Tidak ada gejala luar yang khas; pertumbuhan tebu keprasan merana, batang lebih kecil dan pendek, dan pertumbuhan dalam satu petak tidak merata.",
+    "Penurunan pertumbuhan lebih nyata bila tanaman kekurangan air.",
+    "Bila buku batang tua dibelah membujur, berkas pembuluh di dalam buku tampak berwarna jingga kemerahan berupa titik atau garis pendek.",
+    "Gejalanya mirip kekurangan hara atau air sehingga penyakit sering tidak disadari; kepastiannya memerlukan uji laboratorium."
+  ],
+  "tanda": "Bakteri berbentuk batang yang sangat kecil di dalam cairan pembuluh kayu (xilem); hanya terdeteksi dengan mikroskop, uji serologi, atau PCR.",
+  "bioekologi": "Bakteri hidup di dalam pembuluh kayu (xilem) tebu. Penularan terjadi melalui bibit dari tanaman sakit dan melalui nira batang sakit yang menempel pada pisau pemotong bibit dan alat tebang (Permentan 53/2015); penyakit ini tidak ditularkan serangga. Varietas yang peka mengandung populasi bakteri paling tinggi di dalam nira, sehingga jumlah bakteri dapat dipakai untuk menilai ketahanan varietas. Perawatan air panas pada bibit dapat mengembalikan hasil yang hilang sekitar 10% (Permentan 53/2015). Bakteri penyebabnya pertama kali berhasil diisolasi dan dibiakkan pada 1980 (Davis dkk., 1980).",
+  "faktor_pemicu": [
+    "Bibit dari kebun yang tidak diberi perawatan air panas",
+    "Pisau bibit dan alat tebang tidak didesinfeksi",
+    "Keprasan berulang",
+    "Kekurangan air atau kemarau panjang",
+    "Varietas yang peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit dari kebun bibit berjenjang yang sehat; benih di kebun bibit diberi perawatan air panas 50 °C selama 2 jam.",
+      "Desinfeksi pisau pemotong bibit dan alat tebang, misalnya dengan larutan lisol 20% atau alkohol 80%, setiap 3–4 kali pemotongan.",
+      "Tanam varietas yang lebih tahan, yaitu yang populasi bakterinya di dalam nira rendah.",
+      "Lakukan bongkar ratoon bila tebu sudah dikepras lebih dari 3 kali atau tidak lagi menguntungkan.",
+      "Cukupi kebutuhan air tanaman pada musim kemarau agar kerugian tidak bertambah."
+    ],
+    "mekanis_fisik": [
+      "Tebang petak yang sehat lebih dulu sebelum petak yang dicurigai sakit, dan bersihkan alat sebelum pindah petak.",
+      "Bongkar pertanaman keprasan yang terinfeksi berat lalu ganti dengan bibit sehat."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada bakterisida yang dapat mengendalikan bakteri di dalam pembuluh tebu. Bahan kimia hanya dipakai sebagai desinfektan alat potong.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting tebu"],
+  "sebaran": "Tersebar di sentra tebu Indonesia dan di hampir semua negara penghasil tebu; Permentan 53/2015 menggolongkannya sebagai salah satu penyakit penting tebu.",
+  "terkait": ["luka-api", "penggerek-batang-tebu", "penggerek-pucuk-tebu", "kutu-bulu-putih"],
+  "halaman_terkait": ["/perkebunan/tebu/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "Nama lama bakteri ini _Clavibacter xyli_ subsp. _xyli_.",
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 53 Tahun 2015 tentang Pedoman Budidaya Tebu Giling yang Baik", "penerbit": "Kementerian Pertanian (Berita Negara 2015 Nomor 1602)", "tahun": 2015, "url": "https://peraturan.go.id/files/bn1602-2015.pdf" },
+    { "judul": "Ratoon stunting disease of sugarcane: isolation of the causal bacterium", "penerbit": "M.J. Davis, A.G. Gillaspie, R.W. Harris & R.H. Lawson — Science 210", "tahun": 1980 },
+    { "judul": "Leifsonia poae gen. nov., sp. nov., isolated from nematode galls on Poa annua, and reclassification of 'Corynebacterium aquaticum' Leifson 1962 as Leifsonia aquatica (ex Leifson 1962) gen. nov., nom. rev., comb. nov. and Clavibacter xyli Davis et al. 1984 with two subspecies as Leifsonia xyli (Davis et al. 1984) gen. nov., comb. nov.", "penerbit": "L.I. Evtushenko dkk. — International Journal of Systematic and Evolutionary Microbiology 50", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

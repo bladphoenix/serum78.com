@@ -1,0 +1,58 @@
+{
+  "slug": "rayap-macrotermes",
+  "nama": "Rayap Macrotermes",
+  "nama_lain": ["rayap tanah", "rayap gundukan"],
+  "nama_ilmiah": "Macrotermes gilvus",
+  "penulis_takson": "(Hagen, 1858)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Blattodea (Isoptera): Termitidae",
+  "tanaman_inang": ["kayu-putih"],
+  "inang_lain": "Juga memakan akar sonokeling (_Dalbergia_) di Jawa, tetapi kerusakannya tidak berarti (Intari dkk., 1995 dalam Nair & Sumardi, 2000); selebihnya memakan kayu mati, tunggak, dan serasah.",
+  "bagian_diserang": ["akar", "pangkal batang", "kulit batang", "kayu batang"],
+  "fase_rentan": "Bibit stump (bibit yang batang dan akarnya dipangkas pendek sebelum ditanam) yang baru ditanam sampai tanaman berumur sekitar 2 tahun; serangan rayap tanah dapat berlanjut sampai umur 6 tahun.",
+  "ringkas": "Rayap tanah pembuat gundukan yang memakan kulit, kayu, dan akar tanaman kayu putih muda; batang pecah dan tanaman mati sehingga di Jawa sering perlu penanaman ulang berkali-kali.",
+  "gejala": [
+    "Pangkal batang dan batang tanaman muda tertutup lapisan atau lorong tanah buatan rayap, dan di bawahnya kulit serta kayu dimakan.",
+    "Batang yang kulit dan kayunya rusak menjadi pecah atau retak.",
+    "Tanaman yang akarnya diserang layu, menguning, lalu mati; bibit stump yang baru ditanam paling sering mati.",
+    "Tanaman mati sering mengelompok di sekitar gundukan sarang rayap, sehingga perlu penyulaman berulang."
+  ],
+  "tanda": "Rayap pekerja berwarna putih pucat dan prajurit berkepala cokelat besar dengan rahang kuat. Koloni tinggal di gundukan tanah (sarang) yang di dalamnya terdapat kebun jamur.",
+  "bioekologi": "_Macrotermes gilvus_ adalah rayap tanah yang membangun gundukan sarang dan memelihara jamur sebagai sumber makanan di dalamnya. Di Jawa, terutama Jawa Barat, tanaman kayu putih muda diserang rayap tanah _M. gilvus_, _M. insperatus_, dan _Odontotermes grandiceps_: rayap memakan kulit dan kayu sehingga batang pecah, dan tanaman yang akarnya diserang dapat mati. Sampai 50% tanaman dapat rusak sebelum berumur 2 tahun, bibit stump yang baru ditanam paling parah, dan sering diperlukan 5–6 kali penanaman ulang untuk mengganti tanaman yang mati (PROSEA). Laporan lain menyebut rayap tanah menyerang tanaman kayu putih sampai umur 6 tahun dengan kematian hingga 80% (Intari, 1979; Intari & Wiriadinata, 1984 dalam Nair & Sumardi, 2000).",
+  "faktor_pemicu": [
+    "Sisa kayu, tunggak, dan serasah tebal di lahan tanam yang menjadi pakan dan tempat rayap",
+    "Bibit stump yang luka atau lemah",
+    "Gundukan sarang rayap yang aktif di dalam atau dekat petak tanam"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Bersihkan lahan dari sisa kayu, tunggak, dan potongan akar sebelum tanam karena menjadi pakan dan tempat bersarang rayap.",
+      "Gunakan bibit yang sehat dan kuat, dan tangani bibit stump dengan hati-hati agar tidak luka.",
+      "Pantau tanaman sejak awal tanam, terutama sampai umur 2 tahun, dan sulam segera tanaman yang mati.",
+      "Petakan gundukan sarang rayap di dalam dan di sekitar petak tanam agar pemantauan terarah."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Bersihkan lorong tanah rayap dari batang tanaman muda dan periksa pangkal batang secara rutin.",
+      "Cabut dan musnahkan tanaman mati yang penuh rayap, lalu sulam dengan bibit sehat."
+    ],
+    "kimia": {
+      "catatan": "Perlakuan tanah dengan insektisida di sekitar tanaman muda sudah dibakukan dan efektif untuk mengendalikan rayap tanah pada kayu putih (Nair & Sumardi, 2000). Pakai hanya termitisida yang terdaftar untuk sasaran ini, ikuti dosis dan cara aplikasi pada label, dan jauhkan dari sumber air.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kayu putih (tanaman muda)"],
+  "sebaran": "Tersebar luas di Asia Tenggara; serangan berat pada kayu putih tercatat di Jawa, terutama Jawa Barat, antara lain di Urug, Tasikmalaya.",
+  "terkait": ["rayap-coptotermes", "inger-inger"],
+  "halaman_terkait": ["/kehutanan/kayu-putih/", "/kehutanan/penanaman-pohon/"],
+  "catatan": "Serangan rayap pada kayu putih biasanya melibatkan beberapa jenis rayap tanah sekaligus (_Macrotermes gilvus_, _M. insperatus_, _Odontotermes grandiceps_); pengendaliannya sama. Berbeda dengan rayap _Coptotermes_ yang sering bersarang di dalam batang pohon hidup, _Macrotermes_ bersarang di gundukan tanah.",
+  "sumber": [
+    { "judul": "Melaleuca cajuputi (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Melaleuca_cajuputi_(PROSEA)" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Termite community in cayeput plantation at Urug, Tasikmalaya", "penerbit": "S.E. Intari — Laporan Lembaga Penelitian Hutan No. 311, Bogor", "tahun": 1979 }
+  ],
+  "diperbarui": "2026-11-19"
+}

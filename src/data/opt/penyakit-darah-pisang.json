@@ -1,0 +1,73 @@
+{
+  "slug": "penyakit-darah-pisang",
+  "nama": "Penyakit darah pisang",
+  "nama_lain": ["penyakit darah", "layu bakteri pisang", "BDB", "blood disease bacterium", "banana blood disease"],
+  "nama_ilmiah": "Ralstonia syzygii subsp. celebesensis",
+  "penulis_takson": "Safni et al., 2014",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Burkholderiaceae",
+  "tanaman_inang": ["pisang"],
+  "inang_lain": "Hanya pisang (_Musa_ spp.), termasuk pisang liar; dalam uji di Indonesia bakteri ini tidak menginfeksi tomat, terung, dan cabai.",
+  "bagian_diserang": ["buah", "jantung", "tangkai tandan", "batang semu", "bonggol", "daun"],
+  "fase_rentan": "Saat berbunga dan bertandan, karena bantalan bunga jantan yang terbuka menjadi pintu masuk bakteri yang dibawa serangga; anakan dari rumpun sakit juga sudah membawa bakteri.",
+  "ringkas": "Penyakit bakteri yang membuat daging buah pisang busuk merah kecokelatan seperti darah, jantung layu menghitam, dan rumpun layu. Ditularkan serangga pengunjung bunga, alat, dan bibit.",
+  "gejala": [
+    "Daging buah busuk kering berwarna merah kecokelatan, sering tanpa tanda dari luar sehingga baru diketahui setelah buah dibuka.",
+    "Jantung (bunga jantan) dan tangkai tandan berubah warna, layu, dan mengerut.",
+    "Daun tua menguning lalu layu, mengering, dan patah; daun muda menguning cerah sebelum mengering. Anakan juga dapat layu dan mati.",
+    "Berkas pembuluh batang semu, bonggol, dan tangkai tandan berwarna merah kecokelatan; potongannya mengeluarkan lendir bakteri berwarna merah kecokelatan.",
+    "Tandan dari rumpun sakit tidak dapat dijual ataupun dimakan."
+  ],
+  "tanda": "Lendir (ooze) bakteri berwarna merah kecokelatan keluar dari potongan batang semu, tangkai tandan, atau bantalan bunga jantan.",
+  "bioekologi": "Bakteri terutama masuk melalui bantalan bunga jantan yang dikunjungi serangga, lalu menyebar ke seluruh pembuluh tanaman, termasuk ke anakan. Lendir bakteri muncul pada bantalan bunga jantan sekitar 15–25 hari setelah infeksi dan diisap serangga seperti lebah tanpa sengat (_Trigona_ spp.), tawon, dan lalat, yang lalu menularkannya ke bunga tanaman sehat; di beberapa daerah penyebaran oleh serangga tercatat lebih dari 25 km per tahun (Blomme dkk., 2017). Di Sumatera Barat, pengunjung bunga yang dominan adalah _Trigona_ spp. dan _Drosophila_ sp. (Mairawita dkk., 2012a), dan bakteri ditemukan di luar maupun di dalam tubuh _Trigona_ serta pada polen dan nektarnya (Mairawita dkk., 2012b). Bakteri juga menular melalui pisau dan alat lain, tanah, sisa tanaman, serta bibit dan buah yang dipindahkan antardaerah, dan dapat bertahan dalam sisa tanaman di tanah sedikitnya satu tahun. Penyakit ini diduga berasal dari Pulau Selayar, Sulawesi Selatan, pada awal abad ke-20, lalu menyebar ke sebagian besar pulau besar Indonesia dan kini ke Semenanjung Malaysia. Pisang olahan, terutama Kepok, termasuk yang paling berat terserang. Kehilangan hasil rata-rata sering lebih dari 35%, dan di Sulawesi Selatan 70–80% kebun pisang rusak (Blomme dkk., 2017).",
+  "faktor_pemicu": [
+    "Jantung pisang tidak dipotong sehingga bantalan bunga jantan terbuka bagi serangga",
+    "Kultivar olahan peka seperti Kepok yang jantungnya menarik banyak serangga",
+    "Pisau dan alat dipakai bergantian pada rumpun sakit dan sehat tanpa disterilkan",
+    "Bibit anakan dari kebun terserang",
+    "Rumpun sakit dibiarkan berdiri di kebun"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat, sebaiknya bibit kultur jaringan, dan jangan memindahkan anakan, bonggol, atau tandan dari daerah terserang.",
+      "Di daerah serangan, tanam kultivar yang tidak berjantung seperti Kepok Tanjung, karena tanpa bunga jantan serangga penular tidak mendapat tempat masuk.",
+      "Sterilkan pisau, parang, dan alat lain setiap selesai dipakai pada satu rumpun, misalnya dengan larutan pemutih.",
+      "Kendalikan bersama dalam satu hamparan atau desa agar sumber penularan tidak tersisa di kebun tetangga."
+    ],
+    "hayati": [
+      "Bakteri endofit antagonis sedang dikembangkan untuk meningkatkan ketahanan pisang; pada planlet Kepok Kuning, inokulasi bakteri endofit antagonis menurunkan intensitas penyakit sampai 0% dalam percobaan (Wibowo dkk., 2010).",
+      "Fungi mikoriza arbuskula dan bakteri antagonis dari mikroorganisme lokal bonggol pisang juga diteliti sebagai pengendali hayati."
+    ],
+    "mekanis_fisik": [
+      "Potong jantung segera setelah sisir terakhir terbentuk, sebelum bantalan bunga jantan pertama terbuka; gunakan tongkat kayu bercabang, bukan pisau, agar tidak ikut menularkan bakteri.",
+      "Bungkus tandan dengan kantong plastik atau karung untuk mengurangi kunjungan serangga.",
+      "Bongkar rumpun sakit beserta anakannya, cacah, lalu musnahkan di tempat, misalnya dengan dibakar.",
+      "Jangan menanam pisang lagi di bekas rumpun sakit selama beberapa waktu."
+    ],
+    "kimia": {
+      "catatan": "Belum ada bakterisida yang efektif; penyuntikan bahan kimia dan perlakuan tanah terbukti tidak mengendalikan penyakit ini. Kendalikan dengan pemotongan jantung, sanitasi alat, bibit sehat, dan pemusnahan rumpun sakit.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Serangga pengunjung bunga, terutama lebah tanpa sengat (_Trigona_ spp.), tawon, dan lalat (_Drosophila_ sp.), yang membawa bakteri secara mekanis dari bunga sakit ke bunga sehat.",
+  "musuh_alami": ["Bakteri endofit antagonis", "Fungi mikoriza arbuskula"],
+  "status": ["OPT utama pisang"],
+  "sebaran": "Tersebar luas di Indonesia, yaitu Sulawesi, Jawa, Sumatera, Kalimantan, Nusa Tenggara, dan Papua (EPPO), serta di Semenanjung Malaysia. Penyakit ini sudah ditemukan di sebagian besar provinsi walaupun dahulu diatur dengan karantina.",
+  "terkait": ["layu-fusarium-pisang", "layu-bakteri", "bakteri-pembuluh-kayu-cengkeh", "penggerek-bonggol-pisang"],
+  "halaman_terkait": ["/hortikultura/pisang/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Dalam pustaka Indonesia bakteri ini sering disebut _Ralstonia solanacearum_ filotipe IV atau blood disease bacterium (BDB); nama lamanya _Pseudomonas celebensis_. Kerabat dekatnya, _R. syzygii_ subsp. _syzygii_, menyebabkan penyakit pembuluh kayu cengkeh.",
+  "sumber": [
+    { "judul": "Bacterial Diseases of Bananas and Enset: Current State of Knowledge and Integrated Approaches Toward Sustainable Management", "penerbit": "G. Blomme, M. Dita, K.S. Jacobsen dkk. — Frontiers in Plant Science 8: 1290", "tahun": 2017, "url": "https://doi.org/10.3389/fpls.2017.01290" },
+    { "judul": "Polyphasic taxonomic revision of the Ralstonia solanacearum species complex (usulan Ralstonia syzygii subsp. celebesensis untuk bakteri penyakit darah pisang)", "penerbit": "I. Safni dkk. — International Journal of Systematic and Evolutionary Microbiology 64", "tahun": 2014, "url": "https://doi.org/10.1099/ijs.0.066712-0" },
+    { "judul": "Ralstonia syzygii subsp. celebesensis (RALSSC): distribution", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RALSSC/distribution" },
+    { "judul": "Karakterisasi dan Deteksi Cepat Bakteri Penyebab Penyakit Darah pada Pisang", "penerbit": "N. Edy, S. Subandiyah, C. Sumardiyono & J. Widada — Jurnal Perlindungan Tanaman Indonesia 17(1)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/406961" },
+    { "judul": "Potensi serangga pengunjung bunga sebagai vektor penyakit darah bakteri (Ralstonia solanacearum Phylotipe IV) pada pisang di Sumatera Barat (Mairawita dkk., 2012a)", "penerbit": "Mairawita, T. Habazar, A. Hasyim, N. Nasir & Suswati — Jurnal Entomologi Indonesia 9(1)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944446" },
+    { "judul": "Potensi Trigona spp. sebagai Agen Penyebar Bakteri Ralstonia solanacearum Phylotipe IV Penyebab Penyakit Darah pada Tanaman Pisang (Mairawita dkk., 2012b)", "penerbit": "Mairawita, T. Habazar, A. Hasyim & N. Nasir — Jurnal Hama dan Penyakit Tumbuhan Tropika 12(1)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/481982" },
+    { "judul": "Peningkatan Ketahanan Tanaman Pisang Kepok Kuning terhadap Penyakit Darah melalui Variasi Somaklonal dan Simbiosis Endofitik", "penerbit": "A. Wibowo, T. Joko, S. Subandiyah dkk. — Jurnal Perlindungan Tanaman Indonesia 16(1)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/515245" },
+    { "judul": "Teknik Kultur Jaringan Pisang Kepok Tanjung (Musa sp., ABB) sebagai Alternatif Penyediaan Benih untuk Pengendalian Penyakit Darah/Layu Bakteri Ralstonia solanacearum", "penerbit": "C. Widodo & A. Sutanto — Jurnal Kelitbangan Pengembangan dan Inovasi Iptek Kabupaten Pringsewu 1(1)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1798793" },
+    { "judul": "Potensi Bakteri Antagonis dari Mikroorganisme Lokal (MOL) Bonggol Pisang dalam Mengendalikan Penyakit Darah pada Tanaman Pisang", "penerbit": "I. Firmansyah, A.L. Abadi & L.Q. Aini — Jurnal HPT 5(2), Universitas Brawijaya", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2996021" }
+  ],
+  "diperbarui": "2026-11-19"
+}

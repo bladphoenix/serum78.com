@@ -1,0 +1,48 @@
+{
+  "slug": "latosol",
+  "nama": "Latosol",
+  "nama_lain": ["Tanah merah", "Latosol Coklat Kemerahan", "Tanah inceptisol merah"],
+  "klasifikasi": {
+    "usda": "Inceptisols (terutama Dystrudepts), sebagian Ultisols dan Oxisols",
+    "fao_wrb": "Cambisols, Nitisols, sebagian Ferralsols",
+    "nasional": "Latosol (Dudal-Soepraptohardjo; PPT 1983); tanah merah serupa yang berhorizon oksik dinamai Oksisol, yang berhorizon argilik antara lain Podsolik atau Nitosol"
+  },
+  "ringkas": "Tanah merah sampai cokelat yang dalam, berliat tinggi tetapi gembur, dengan warna seragam dan batas lapisan yang baur; berkembang dari batuan vulkanis di iklim tropika basah.",
+  "bahan_induk": "Tuf dan batuan vulkanis intermedier sampai basa, sebagian batuan sedimen, di daerah bercurah hujan tinggi",
+  "warna": "Merah, cokelat kemerahan, sampai cokelat kekuningan; seragam dari atas ke bawah",
+  "tekstur": "Liat (kadar liat 60% atau lebih) tetapi gembur, berstruktur remah sampai gumpal",
+  "ph": [4.5, 6.5],
+  "kesuburan": "Rendah sampai sedang; reaksi masam sampai agak masam (kelas pH 4,5–6,5), sebagian sangat masam",
+  "bahan_organik": "Rendah sampai sedang",
+  "ktk": "Rendah sampai sedang",
+  "kejenuhan_basa": "Kurang dari 50% menurut definisi nasional",
+  "drainase": "Baik; porositas tinggi",
+  "ciri": [
+    "Solum dalam, lebih dari 150 cm, dengan batas antarhorizon yang baur",
+    "Kadar liat 60% atau lebih tetapi tetap gembur dan mudah ditembus akar",
+    "Warna merah sampai cokelat yang seragam karena oksida besi",
+    "Liat didominasi kaolinit dan haloisit beserta oksida besi dan aluminium"
+  ],
+  "kendala": [
+    "Masam sampai agak masam; sebagian berkejenuhan Al sedang sampai tinggi",
+    "Fosfat diikat oksida besi dan aluminium",
+    "N, P, dan K tersedia rendah; basa mudah tercuci",
+    "Erosi di lahan berlereng bila tanah dibiarkan terbuka"
+  ],
+  "pengelolaan": [
+    "Bahan organik rutin dan tanaman penutup tanah",
+    "Kapur atau dolomit bila pH di bawah 5,5, dihitung dari Al-dd",
+    "Pupuk P ditempatkan dekat akar; N dan K dibagi beberapa kali",
+    "Teras dan tanam searah kontur pada lahan miring"
+  ],
+  "cocok_untuk": ["padi-sawah", "padi-gogo", "jagung", "kedelai", "kacang-tanah", "ubi-kayu", "ubi-jalar", "talas", "porang", "kopi-robusta", "kakao", "karet", "cengkeh", "lada", "pisang", "durian"],
+  "sebaran": ["Jawa Barat (Bogor, Sukabumi, Cianjur)", "Jawa Tengah dan Jawa Timur", "Sumatera (Lampung, Sumatera Barat, Sumatera Selatan)", "Bali", "Sulawesi", "Kalimantan"],
+  "halaman": "/tanah/latosol/",
+  "sumber": [
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam (A. Kasno)", "penerbit": "Jurnal Sumberdaya Lahan 13(1): 27–40", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Latosol)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 }
+  ]
+}

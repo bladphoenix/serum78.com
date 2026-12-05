@@ -1,0 +1,63 @@
+{
+  "slug": "nilam",
+  "nama": "Nilam",
+  "nama_latin": "Pogostemon cablin (Blanco) Benth.",
+  "famili": "Lamiaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Atsiri",
+  "tipe_tanaman": "semusim",
+  "halaman": "/perkebunan/nilam/",
+  "ringkas": "Semak penghasil minyak nilam (patchouli oil) dari daun dan batang mudanya; dipanen berulang setiap beberapa bulan lalu disuling.",
+  "umur_panen": { "min": 5, "max": 6, "satuan": "bulan", "keterangan": "setelah tanam untuk panen pertama; panen berikutnya setiap 3–4 bulan selama tanaman masih produktif" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 700],
+    "suhu_c": [24, 28],
+    "curah_hujan_mm_th": [2000, 3500],
+    "ph": [5.5, 7.0],
+    "penyinaran": "Penuh sampai naungan ringan",
+    "drainase": "Baik; tanah gembur, kaya bahan organik, tidak tergenang",
+    "tanah_cocok": ["latosol", "andosol", "aluvial", "regosol"],
+    "catatan": "Paling baik di dataran rendah sampai menengah dengan hujan merata dan kelembapan tinggi. Kemarau panjang menghambat pertumbuhan terna; genangan memicu busuk akar dan layu. Nilam menyerap banyak hara sehingga lahan cepat menurun kesuburannya bila tidak dipupuk dan dirotasi."
+  },
+  "pola_tanam": [
+    { "id": "100x50", "nama": "Baris 100 × 50 cm (1 setek/lubang)", "tipe": "persegi", "jarak_cm": [100, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak umum; lorong 1 m memudahkan panen dan perawatan" },
+    { "id": "60x60", "nama": "Persegi 60 × 60 cm", "tipe": "persegi", "jarak_cm": [60, 60], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Lebih rapat untuk tanah kurang subur" },
+    { "id": "100x100", "nama": "Persegi 100 × 100 cm", "tipe": "persegi", "jarak_cm": [100, 100], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Tanah subur, tanaman tumbuh rimbun" }
+  ],
+  "benih": {
+    "bahan_tanam": "setek",
+    "satuan_benih": "setek",
+    "sulam_persen": 10,
+    "persemaian": "Setek batang atau pucuk berbuku beberapa ruas dari tanaman induk sehat, disemai di polybag atau bedeng bernaungan sampai berakar (sekitar 3–4 minggu) sebelum ditanam.",
+    "keterangan": "Gunakan setek dari kebun induk varietas unggul yang bebas penyakit layu bakteri, budok, dan nematoda."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Prinsip umum pemupukan nilam; takaran anorganik ditetapkan dari uji tanah dan anjuran penyuluh setempat",
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Saat pengolahan tanah atau di lubang tanam; ditambah setelah beberapa kali panen" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang atau kompos di lubang tanam bersama pupuk P." },
+      { "waktu": "Sekitar 1 bulan setelah tanam", "rincian": "Pupuk N dan K pertama di samping tanaman, ditutup tanah saat penyiangan." },
+      { "waktu": "Setelah setiap panen", "rincian": "Pupuk N dan K susulan untuk memacu tunas baru, ditambah pupuk organik secara berkala." }
+    ],
+    "keterangan": "Nilam dipanen daunnya berulang kali sehingga kebutuhan nitrogen dan kaliumnya tinggi; pemupukan susulan setelah tiap panen menjaga hasil terna. Rotasikan lahan untuk mencegah penumpukan penyakit tanah."
+  },
+  "air": {
+    "kebutuhan": "Hujan merata 2.000–3.500 mm/tahun; tanah selalu lembap tetapi tidak tergenang.",
+    "kritis": "Setelah tanam dan setelah panen (tunas baru) peka kekeringan; siram bila kemarau."
+  },
+  "opt_utama": {
+    "hama": ["Ulat pemakan daun", "Belalang", "Kutu daun"],
+    "penyakit": ["Layu bakteri (Ralstonia solanacearum)", "Budok (Synchytrium pogostemonis)", "Nematoda parasit akar (Pratylenchus, Meloidogyne)", "Penyakit mosaik (virus)"]
+  },
+  "varietas": [
+    { "nama": "Tapak Tuan, Lhokseumawe, Sidikalang", "keterangan": "Varietas unggul nilam Aceh (Pogostemon cablin) yang dilepas Balittro" },
+    { "nama": "Patchoulina 1 dan Patchoulina 2", "keterangan": "Varietas unggul nilam generasi berikutnya" }
+  ],
+  "sumber": [
+    { "judul": "Rujukan umum: publikasi teknis budidaya dan penyulingan nilam Balai Penelitian Tanaman Rempah dan Obat (judul publikasi persis dan angka belum diverifikasi daring)", "penerbit": "Balai Penelitian Tanaman Rempah dan Obat (Balittro), Kementerian Pertanian" },
+    { "judul": "SNI 06-2385-2006 Minyak nilam", "penerbit": "Badan Standardisasi Nasional", "tahun": 2006 }
+  ]
+}

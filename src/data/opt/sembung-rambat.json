@@ -1,0 +1,65 @@
+{
+  "slug": "sembung-rambat",
+  "nama": "Sembung rambat",
+  "nama_lain": ["mikania", "capituheur", "mile-a-minute weed"],
+  "nama_ilmiah": "Mikania micrantha",
+  "penulis_takson": "Kunth",
+  "kategori": "gulma",
+  "golongan": "daun-lebar",
+  "taksonomi": "Asteraceae",
+  "tanaman_inang": ["karet", "teh", "akasia", "kelapa-sawit"],
+  "inang_lain": "Juga kebun kakao dan kelapa, hutan tanaman muda, tepi hutan, lahan bera, tepi sungai, dan lahan terbuka yang lembap.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Tanaman belum menghasilkan dan bibit di lapangan sebelum tajuk menutup; sembung rambat memanjat dan menyelimuti tanaman muda.",
+  "ringkas": "Gulma merambat invasif asal Amerika tropis yang tumbuh sangat cepat, membelit dan menyelimuti tanaman muda, serta menghambat pertumbuhan tanaman perkebunan dan hutan tanaman.",
+  "ciri": [
+    "Terna merambat tahunan dengan batang ramping yang membelit; dapat memanjat sampai ke tajuk pohon.",
+    "Daun tunggal berhadapan, berbentuk jantung sampai segitiga dengan pangkal berlekuk, tepi rata atau bergerigi jarang, dan bertangkai panjang.",
+    "Bunga sangat kecil berwarna putih sampai putih kehijauan dalam bongkol berisi empat bunga, tersusun dalam malai di ketiak daun dan ujung cabang.",
+    "Biji kecil berwarna hitam dengan rambut sikat (papus) putih sehingga mudah diterbangkan angin.",
+    "Berkembang biak dengan biji dan potongan batang: buku batang yang menyentuh tanah lembap dapat berakar dan tumbuh menjadi tanaman baru.",
+    "Tumbuh sangat cepat di tempat terbuka dan lembap, tetapi merana di bawah naungan rapat."
+  ],
+  "dampak": "Sembung rambat bersaing kuat dalam memperebutkan cahaya, air, dan hara, lalu membelit dan menutupi tajuk tanaman muda sehingga fotosintesis terhambat dan ranting dapat patah. Gulma ini juga mengeluarkan senyawa alelopati yang menghambat pertumbuhan tanaman lain. Di perkebunan kelapa sawit, karet, dan teh serta hutan tanaman muda, sembung rambat menghambat pertumbuhan tanaman pokok dan menaikkan biaya penyiangan, apalagi karena gulma ini cepat tumbuh kembali dari potongan batang.",
+  "bioekologi": "Gulma asal Amerika tropis yang kini menyebar luas di Asia Selatan, Asia Tenggara, dan Pasifik, dan tergolong salah satu spesies invasif paling merugikan di dunia. Sembung rambat menghasilkan biji dalam jumlah sangat banyak yang tersebar oleh angin, tetapi perbanyakan setempat yang paling cepat terjadi melalui potongan batang: pembabatan tanpa mengangkat sisa batang justru memperbanyak tanaman baru. Pucuknya tumbuh sangat cepat sehingga dalam bahasa Inggris dijuluki mile-a-minute. Gulma ini menyukai tanah lembap dan subur di tempat terbuka, misalnya celah tajuk, tepi kebun, dan lahan bekas tebangan.",
+  "faktor_pemicu": [
+    "Celah tajuk dan lahan terbuka setelah pembukaan atau peremajaan kebun",
+    "Pembabatan tanpa mengangkat potongan batang yang dapat berakar kembali",
+    "Tanah lembap dan subur dengan curah hujan tinggi",
+    "Tanaman penutup tanah yang belum rapat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam dan rawat tanaman penutup tanah kacang-kacangan, misalnya _Mucuna bracteata_, segera setelah pembukaan lahan agar sembung rambat tidak mendapat ruang.",
+      "Beri mulsa organik di piringan; dalam uji polibag oleh peneliti Universitas Riau, mulsa alang-alang, _Mucuna bracteata_, atau kompos pelepah kelapa sawit setebal 2,5–5 cm menekan perkecambahan dan pertumbuhan sembung rambat 97–100%.",
+      "Bersihkan alat, kendaraan, dan bibit dari potongan batang sembung rambat sebelum masuk ke kebun baru.",
+      "Percepat penutupan tajuk dengan jarak tanam dan pemeliharaan yang baik."
+    ],
+    "hayati": [
+      "Jamur karat _Puccinia spegazzinii_ telah dilepas sebagai agens hayati di beberapa negara Asia-Pasifik, antara lain India, Papua Nugini, dan Fiji; di Indonesia belum tersedia sebagai anjuran.",
+      "Tanaman penutup tanah yang rapat dan naungan tajuk merupakan penekan alami yang paling praktis."
+    ],
+    "mekanis_fisik": [
+      "Cabut sembung rambat sampai ke akarnya dan angkat seluruh potongan batang dari kebun, lalu keringkan atau komposkan; jangan biarkan potongan batang tertinggal di tanah lembap.",
+      "Lepaskan belitan dari tanaman pokok dengan hati-hati, terutama pada tanaman muda.",
+      "Siangi sebelum gulma berbunga dan ulangi secara berkala karena tunas baru cepat muncul."
+    ],
+    "kimia": {
+      "catatan": "Herbisida hanya pelengkap dan harus terdaftar untuk tanaman dan gulma sasaran. Di perkebunan, gulma merambat berdaun lebar ini dapat dikendalikan dengan herbisida sistemik dari HRAC Grup 4 (auksin sintetik), Grup 2 (penghambat ALS), atau Grup 9 (penghambat EPSPS) yang disemprotkan pada daun gulma, bukan pada tanaman pokok. Ikuti dosis label, hindari semprotan mengenai daun tanaman muda, dan gilir cara kerja agar tidak muncul gulma resisten.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT penting perkebunan dan hutan tanaman", "invasif"],
+  "sebaran": "Tersebar luas di Sumatra, Kalimantan, Jawa, dan pulau lain, terutama di perkebunan kelapa sawit dan karet, hutan tanaman muda, serta lahan terbuka yang lembap.",
+  "terkait": ["kirinyu", "alang-alang", "babadotan"],
+  "halaman_terkait": ["/budidaya/gulma-dan-pengendaliannya/", "/perkebunan/kelapa-sawit/", "/perkebunan/karet/", "/perkebunan/teh/", "/kehutanan/akasia/"],
+  "catatan": "Di Indonesia juga tumbuh kerabatnya, _Mikania cordata_, yang bentuknya mirip tetapi kurang agresif; cara pengendaliannya sama.",
+  "sumber": [
+    { "judul": "Biology and Impacts of Pacific Islands Invasive Species. 13. Mikania micrantha Kunth (Asteraceae)", "penerbit": "M.D. Day, D.R. Clements, C. Gile, W.K.A.D. Senaratne, S. Shen, L.A. Weston & F. Zhang — Pacific Science 70(3): 257–285", "tahun": 2016, "url": "https://doi.org/10.2984/70.3.1" },
+    { "judul": "Pemanfaatan Mulsa Organik Imperata cylindrica (L.), Mucuna bracteata DC. dan Kompos Pelepah Kelapa Sawit (Elaeis guineensis Jacq.) terhadap Penghambatan Perkecambahan dan Pertumbuhan Gulma Mikania micrantha H.B.K.", "penerbit": "S. Fatonah, Herman, S. Malinda & M.N. Isda — Dinamika Pertanian 30(3)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3947555" },
+    { "judul": "Mikania micrantha (MIKMI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/MIKMI" },
+    { "judul": "Mikania micrantha (mile-a-minute weed) — datasheet", "penerbit": "CABI Compendium" }
+  ],
+  "diperbarui": "2026-11-19"
+}

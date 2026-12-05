@@ -1,0 +1,71 @@
+{
+  "slug": "layu-fusarium-melon",
+  "nama": "Layu fusarium melon",
+  "nama_lain": ["layu Fusarium", "Fusarium wilt of melon"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. melonis",
+  "penulis_takson": "Snyder & Hansen",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["melon"],
+  "inang_lain": "Khusus melon (_Cucumis melo_), termasuk blewah. Semangka dan mentimun diserang forma spesialis lain (_F. oxysporum_ f. sp. _niveum_ dan f. sp. _cucumerinum_).",
+  "bagian_diserang": ["akar", "pangkal batang", "jaringan pembuluh", "daun"],
+  "fase_rentan": "Bibit sampai pembentukan buah; bibit yang terinfeksi dapat rebah, sedangkan tanaman yang terserang saat pembesaran buah menghasilkan buah kecil.",
+  "ringkas": "Jamur tular tanah yang menyumbat pembuluh melon: tanaman layu tiba-tiba mulai dari satu sulur, pangkal batang bergaris cokelat, lalu mati. Lahan bekas melon yang terserang tetap berisiko bertahun-tahun.",
+  "gejala": [
+    "Daun tua menguning dan layu, sering dimulai dari satu sisi tanaman atau satu sulur, kemudian seluruh tanaman layu dan mati.",
+    "Pada bibit, pangkal batang membusuk sehingga bibit rebah.",
+    "Pada pangkal batang dekat tanah muncul garis cokelat memanjang yang kadang retak dan mengeluarkan getah kecokelatan.",
+    "Bila batang dipotong melintang, jaringan pembuluhnya berwarna cokelat.",
+    "Tanaman yang bertahan hidup tumbuh kerdil dan buahnya kecil."
+  ],
+  "tanda": "Pada pangkal batang yang mati dalam cuaca lembap tampak miselium putih sampai merah muda.",
+  "bioekologi": "Jamur bertahan lama di tanah sebagai klamidospora dan pada sisa tanaman, sehingga lahan yang pernah terserang tetap menjadi sumber penyakit. Infeksi terjadi melalui akar, lalu jamur tumbuh di jaringan pembuluh dan menyumbat aliran air. Patogen menyebar melalui tanah yang menempel pada alat dan bibit, air irigasi, serta media tanam yang tercemar; penyakit ini juga menyerang melon hidroponik, misalnya 40% tanaman bergejala layu di sebuah rumah kaca di Sleman, DI Yogyakarta (Susanto dkk., 2023). Patogen memiliki beberapa ras, sehingga varietas yang tahan terhadap satu ras dapat tetap terserang ras lain. Di Malang, mulsa plastik hitam perak dan agens hayati _Trichoderma viride_ atau _T. harzianum_, sendiri-sendiri maupun bersama, menurunkan intensitas layu fusarium; kombinasi mulsa dengan _T. viride_ memberi intensitas penyakit terendah dan bobot buah tertinggi (Dewi dkk., 2014).",
+  "faktor_pemicu": [
+    "Menanam melon, semangka, atau mentimun berturut-turut di lahan yang sama",
+    "Tanah lembap berdrainase buruk dan suhu tanah hangat",
+    "Tanah masam",
+    "Luka akar saat pindah tanam atau akibat nematoda",
+    "Bibit, media semai, atau media hidroponik yang tercemar"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Hindari lahan yang baru saja ditanami melon, semangka, atau mentimun; gilir dengan tanaman bukan labu-labuan, misalnya padi atau jagung.",
+      "Tanam varietas yang tahan layu fusarium; perhatikan keterangan ketahanan pada label benih.",
+      "Gunakan bibit sehat dari media semai baru atau steril, dan bedengan tinggi berdrainase baik.",
+      "Di lahan yang sudah tertular, melon dapat disambung (grafting) pada batang bawah labu yang tahan.",
+      "Beri kapur bila tanah masam dan pupuk secara berimbang."
+    ],
+    "hayati": [
+      "Aplikasikan _Trichoderma_ spp. bersama pupuk kandang atau kompos ke lubang tanam, terutama bila dipadukan dengan mulsa plastik hitam perak.",
+      "Bakteri antagonis _Bacillus_ spp. dan _Streptomyces_ spp. juga diteliti di Indonesia untuk menekan layu fusarium melon."
+    ],
+    "mekanis_fisik": [
+      "Pasang mulsa plastik hitam perak pada bedengan.",
+      "Cabut tanaman layu beserta akarnya dan musnahkan di luar lahan; jangan ditumpuk di pinggir bedengan.",
+      "Bersihkan alat dan alas kaki dari tanah; pada sistem hidroponik, ganti atau sterilkan media dan larutan nutrisi setelah ada tanaman sakit."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak dapat menyembuhkan tanaman yang sudah layu. Bila dipakai, gunakan hanya fungisida yang terdaftar untuk layu fusarium pada melon sebagai pelindung bibit atau media, ikuti dosis label, dan padukan dengan rotasi, varietas tahan, serta agens hayati.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma viride_", "_Trichoderma harzianum_", "_Bacillus_ spp.", "_Streptomyces_ spp."],
+  "status": ["OPT penting melon"],
+  "sebaran": "Dijumpai di sentra melon di Indonesia, baik di lahan terbuka maupun pada budidaya hidroponik di rumah kaca; penelitian pengendaliannya antara lain dilakukan di Malang, Jawa Timur.",
+  "terkait": ["layu-fusarium-semangka", "busuk-batang-berblendok", "nematoda-puru-akar"],
+  "halaman_terkait": ["/hortikultura/melon/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/", "/budidaya/hidroponik/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Fusarium oxysporum f. sp. melonis (FUSAME)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/FUSAME" },
+    { "judul": "Penggunaan Mulsa Plastik Hitam Perak dan Trichoderma sp. untuk Menekan Penyakit Layu Fusarium pada Tanaman Melon", "penerbit": "N.M. Dewi, A. Cholil & L. Sulistyowati — Jurnal HPT 2(1), Universitas Brawijaya", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2995896" },
+    { "judul": "Potensi Bacillus spp sebagai Agen Biokontrol untuk Menekan Layu Fusarium (Fusarium oxysporum) pada Tanaman Melon (Cucumis melo L.)", "penerbit": "S.J. Suwarno & R. Masnilah — Jurnal Pengendalian Hayati 3(1)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1554961" },
+    { "judul": "Kajian Pemberian Streptomyces spp. terhadap Perkembangan Gejala Penyakit Layu Fusarium pada Tanaman Melon (Cucumis melo L.)", "penerbit": "P. Suryaminarsih, T. Mujoko & D. Anggraeni — Jurnal Pengendalian Hayati 1(1)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1379151" },
+    { "judul": "Kajian Penyakit Layu Fusarium oxysporum pada Tanaman Melon (Cucumis melo L.) Hidroponik di Greenhouse", "penerbit": "H.A. Susanto, A. Himawan & E.N. Kristalisasi — AGROISTA: Jurnal Agroteknologi 7(2)", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4285999" },
+    { "judul": "Pathogen profile update: Fusarium oxysporum", "penerbit": "C.B. Michielse & M. Rep — Molecular Plant Pathology 10(3): 311–324", "tahun": 2009, "url": "https://doi.org/10.1111/j.1364-3703.2009.00538.x" },
+    { "judul": "Grafting for Disease Resistance", "penerbit": "S.R. King, A.R. Davis, W. Liu & A. Levi — HortScience 43(6): 1673–1676", "tahun": 2008, "url": "https://doi.org/10.21273/HORTSCI.43.6.1673" }
+  ],
+  "diperbarui": "2026-11-19"
+}

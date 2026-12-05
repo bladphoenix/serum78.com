@@ -1,0 +1,79 @@
+{
+  "slug": "ulat-buah",
+  "nama": "Ulat buah",
+  "nama_lain": ["ulat buah tomat", "penggerek tongkol jagung", "penggerek polong", "cotton bollworm", "old world bollworm"],
+  "nama_ilmiah": "Helicoverpa armigera",
+  "penulis_takson": "(Hübner, 1808)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Noctuidae",
+  "tanaman_inang": ["jagung", "tomat", "cabai-merah", "cabai-rawit", "kedelai", "sorgum", "tembakau"],
+  "inang_lain": "Sangat polifag: juga kapas, kacang-kacangan, bunga matahari, tagetes, serta berbagai tanaman hias dan gulma.",
+  "bagian_diserang": ["buah", "tongkol", "polong", "bunga", "pucuk", "daun"],
+  "fase_rentan": "Berbunga sampai pembentukan buah, tongkol, dan polong; pada jagung saat rambut tongkol keluar.",
+  "ringkas": "Ulat polifag yang menggerek buah tomat dan cabai, ujung tongkol jagung, dan polong kedelai; satu ulat bisa merusak beberapa buah. Pada tomat, kehilangan hasil dapat mencapai 52%.",
+  "gejala": [
+    "Buah tomat atau cabai berlubang bulat, sering di dekat tangkai, berisi ulat atau kotoran; buah busuk dan gugur.",
+    "Ujung tongkol jagung, yaitu rambut dan biji di ujung, dimakan dan berisi ulat serta kotoran basah; luka gerekan memudahkan busuk tongkol.",
+    "Polong kedelai berlubang dan bijinya dimakan.",
+    "Pucuk, kuncup bunga, dan daun muda berlubang; pada tembakau daun pucuk rusak.",
+    "Satu ulat berpindah dari buah ke buah sehingga banyak buah rusak walau populasinya rendah."
+  ],
+  "tanda": "Telur bulat kecil kuning keputihan berusuk halus, diletakkan satu per satu pada pucuk, bunga, atau rambut tongkol. Ulat berwarna bervariasi (hijau, kuning, cokelat sampai kehitaman) dengan garis-garis memanjang di sisi tubuh. Ngengat cokelat kekuningan dengan bercak gelap berbentuk ginjal pada sayap depan dan pita gelap di tepi sayap belakang.",
+  "bioekologi": "Ngengat aktif malam hari, mampu terbang jauh, dan meletakkan ratusan telur satu per satu pada bagian tanaman yang muda. Ulat muda makan pucuk atau bunga lalu masuk ke buah, tongkol, atau polong; ulat tua berkepompong di dalam tanah. Daur hidupnya sekitar satu bulan sehingga terjadi beberapa generasi per tahun, terlebih bila tanaman inang seperti jagung, tomat, kedelai, dan tembakau tersedia bergantian sepanjang tahun. Ulat buah dikenal cepat kebal terhadap insektisida, terutama bila disemprot berulang dengan golongan yang sama.",
+  "faktor_pemicu": [
+    "Tanaman inang ditanam bergantian sepanjang tahun di satu kawasan",
+    "Tanam tidak serempak",
+    "Penyemprotan insektisida berulang dengan golongan yang sama",
+    "Musuh alami berkurang karena insektisida spektrum luas"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Atur pola tanam agar tanaman inang tidak tersedia sepanjang tahun, dan tanam serempak.",
+      "Tanam tanaman perangkap seperti tagetes (_Tagetes erecta_) atau jagung di antara atau di sekeliling tomat; di Rancaekek, keduanya menekan serangan ulat buah (Setiawati dkk., 2002).",
+      "Gunakan varietas tomat yang lebih tahan bila tersedia.",
+      "Olah tanah setelah panen untuk mematikan kepompong di dalam tanah."
+    ],
+    "hayati": [
+      "Virus HaNPV (_Helicoverpa armigera nucleopolyhedrovirus_): tumpang sari tomat dengan tagetes ditambah aplikasi HaNPV menekan serangan hingga 58,04% (Setiawati dkk., 2002).",
+      "Bioinsektisida _Bacillus thuringiensis_ efektif terhadap ulat muda sebelum masuk ke buah.",
+      "Lestarikan parasitoid telur _Trichogramma_ spp., parasitoid larva, serta predator seperti laba-laba dan kepik predator."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan buah, tongkol, atau polong yang terserang beserta ulatnya.",
+      "Pasang perangkap feromon seks atau lampu perangkap untuk memantau kedatangan ngengat."
+    ],
+    "kimia": {
+      "catatan": "Insektisida terdaftar untuk ulat buah dipakai bila pengamatan menemukan banyak telur atau ulat muda, dan disemprotkan sebelum ulat masuk ke buah, tongkol, atau polong. Gilir kelompok cara kerja (IRAC) karena ulat buah cepat kebal, utamakan bahan yang aman bagi musuh alami, dan patuhi batas waktu sebelum panen, terutama pada tomat dan cabai yang dipanen berkali-kali.",
+      "bahan_aktif": ["emamektin benzoat", "klorantraniliprol"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Virus HaNPV",
+    "_Bacillus thuringiensis_ (bakteri patogen serangga)",
+    "Parasitoid telur _Trichogramma_ spp.",
+    "Laba-laba dan kepik predator"
+  ],
+  "status": ["OPT utama tomat dan jagung", "OPT penting cabai, kedelai, dan tembakau"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["penggerek-batang-jagung", "ulat-grayak-jagung", "ulat-grayak", "penggerek-polong-kedelai", "penggerek-buah-terung"],
+  "halaman_terkait": [
+    "/hortikultura/tomat/",
+    "/pangan/jagung/",
+    "/hortikultura/cabai-merah/",
+    "/hortikultura/cabai-rawit/",
+    "/pangan/kedelai/",
+    "/perkebunan/tembakau/",
+    "/budidaya/pestisida-nabati/"
+  ],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Penggunaan tanaman perangkap Tagetes erecta, Zea mays, dan virus HaNPV untuk mengendalikan hama Helicoverpa armigera Hbn. pada tanaman tomat (W. Setiawati, T.S. Uhan, E. Purwati, S. Sastrosiswojo)", "penerbit": "Jurnal Hortikultura 12(4)", "tahun": 2002, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185112" },
+    { "judul": "Aplikasi Bacillus thuringiensis, Beauveria bassiana dan Steinernema carpocapsae sebagai pengendali hayati hama penggerek buah tomat (Helicoverpa armigera) (D.N. Erawati)", "penerbit": "Jurnal Pengendalian Hayati 1(2)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1379160" },
+    { "judul": "Helicoverpa armigera (HELIAR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/HELIAR" },
+    { "judul": "The Pests of Crops in Indonesia (L.G.E. Kalshoven, direvisi P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

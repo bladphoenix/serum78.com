@@ -1,0 +1,73 @@
+{
+  "slug": "wereng-mangga",
+  "nama": "Wereng mangga",
+  "nama_lain": ["wereng daun mangga", "mango hopper", "mango leafhopper"],
+  "nama_ilmiah": "Idioscopus spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Cicadellidae",
+  "tanaman_inang": ["mangga"],
+  "inang_lain": "Hampir hanya mangga (_Mangifera indica_) dan kerabat dekatnya; populasi bertahan di pohon mangga sepanjang tahun.",
+  "bagian_diserang": ["malai bunga", "tangkai bunga", "tunas muda", "daun muda", "buah muda"],
+  "fase_rentan": "Saat pohon bertunas dan terutama saat malai bunga keluar sampai pembentukan buah muda.",
+  "ringkas": "Serangga kecil berbentuk baji yang mengisap cairan malai bunga dan tunas mangga sehingga bunga kering dan rontok, buah muda gugur, dan daun tertutup embun jelaga hitam.",
+  "gejala": [
+    "Malai dan tangkai bunga layu, berubah cokelat, mengering, lalu bunga rontok sehingga buah yang jadi sangat sedikit.",
+    "Buah muda menguning dan gugur, terutama bila serangan terjadi saat bunga baru mekar.",
+    "Daun, malai, dan ranting lengket oleh cairan manis (embun madu) yang dikeluarkan wereng, kemudian ditumbuhi jamur hitam (embun jelaga) yang menghalangi cahaya.",
+    "Tunas dan daun muda yang diisap tumbuh kurang sempurna; jaringan tempat telur diletakkan tampak bekas luka kecil.",
+    "Bila ranting digoyang, banyak serangga kecil meloncat dan terbang menyamping dari malai dan daun."
+  ],
+  "tanda": "Imago kecil berbentuk baji, kepala lebar, warna cokelat keemasan sampai kehijauan dengan bercak gelap atau bintik pucat menurut jenisnya. Nimfa tidak bersayap, bergerombol pada tangkai bunga dan tunas, dan bergerak menyamping bila diganggu.",
+  "bioekologi": "Betina menyisipkan telur ke dalam jaringan tangkai bunga, tulang daun muda, dan tunas. Nimfa dan imago mengisap cairan tanaman dan mengeluarkan embun madu. Populasi naik cepat ketika banyak tunas muda dan malai bunga, lalu turun setelah buah terbentuk; di luar musim bunga, imago bersembunyi di celah kulit batang, cabang, dan balik daun tua di tajuk yang rimbun. Pengamatan pada mangga Gadung Klonal 21 di Pasuruan, Jawa Timur, menemukan dua jenis, yaitu _Idioscopus nitidulus_ yang dominan (548 individu) dan _I. clypealis_ (13 individu); serangan menimbulkan embun jelaga, bunga kering, dan malai rusak, serta meningkat seiring munculnya tunas muda dan fase berbunga (Irsyadillah dkk., 2026).",
+  "faktor_pemicu": [
+    "Fase bertunas dan berbunga, terutama pembungaan yang tidak serempak dalam satu kebun",
+    "Tajuk rimbun, lembap, dan teduh karena jarang dipangkas",
+    "Jarak tanam rapat sehingga tajuk antarpohon bersentuhan",
+    "Insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pangkas cabang yang rapat, tunas air, dan ranting mati setelah panen agar tajuk terbuka, terang, dan tidak menjadi tempat persembunyian wereng.",
+      "Atur jarak tanam agar tajuk antarpohon tidak saling menutup.",
+      "Usahakan pembungaan dalam satu kebun berlangsung serempak sehingga masa rawan lebih singkat.",
+      "Amati malai dan tunas sejak tunas bunga mulai muncul, sedikitnya seminggu sekali, dengan menggoyang beberapa malai di setiap sisi pohon.",
+      "Pupuk berimbang; hindari pupuk N berlebihan yang memacu tunas muda terus-menerus."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti laba-laba, kumbang koksi, larva _Chrysoperla_ (lalat sayap jala), dan semut rangrang, serta parasitoid telur dan nimfa.",
+      "Semprotkan jamur entomopatogen _Beauveria bassiana_ atau _Metarhizium anisopliae_ pada tajuk saat udara lembap, misalnya sore hari.",
+      "Hindari insektisida berspektrum luas di luar masa rawan agar musuh alami tetap ada."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap lekat kuning di tajuk untuk memantau kedatangan dan kepadatan imago.",
+      "Buang tunas air dan ranting rimbun yang menjadi tempat persembunyian imago di luar musim bunga."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila pengamatan menunjukkan wereng banyak pada malai yang baru muncul. Semprotkan sebelum bunga mekar penuh agar lebah dan serangga penyerbuk lain tidak terbunuh, dan jangan menyemprot saat bunga sedang mekar. Pakai insektisida yang terdaftar untuk wereng mangga, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Laba-laba (predator nimfa dan imago)",
+    "Kumbang koksi (Coccinellidae)",
+    "Larva _Chrysoperla_ spp. (predator)",
+    "Parasitoid telur famili Mymaridae",
+    "Jamur _Beauveria bassiana_ dan _Metarhizium anisopliae_"
+  ],
+  "status": ["OPT penting mangga"],
+  "sebaran": "Terdapat di sentra mangga Indonesia, terutama Jawa; di Pasuruan, Jawa Timur, _I. nitidulus_ dominan dan _I. clypealis_ juga ditemukan (Irsyadillah dkk., 2026).",
+  "terkait": ["embun-tepung-mangga", "antraknosa-buah", "lalat-buah"],
+  "halaman_terkait": ["/hortikultura/mangga/", "/budidaya/pengendalian-hama-terpadu/"],
+  "catatan": "Pustaka lama menyebut wereng mangga dengan nama genus _Idiocerus_. Bunga mangga yang kering dan rontok juga dapat disebabkan embun tepung (lapisan putih seperti tepung pada malai) dan antraknosa (bercak hitam pada tangkai bunga); pada serangan wereng, malai lengket dan berjelaga serta banyak serangga yang meloncat.",
+  "sumber": [
+    { "judul": "Identifikasi Wereng Mangga (Idioscopus spp.) pada Mangga Gadung 21 di Oro-Oro Ombo Wetan, Pasuruan", "penerbit": "M.R. Irsyadillah, N. Rahmadhini & R.M. Kusuma — Agroteknika 9(3)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6781912" },
+    { "judul": "Idioscopus clypealis (mango leafhopper)", "penerbit": "CABI Compendium", "tahun": 2017, "url": "https://doi.org/10.1079/cabicompendium.28470" },
+    { "judul": "Idioscopus nitidulus (mango leafhopper)", "penerbit": "CABI Compendium", "tahun": 2017, "url": "https://doi.org/10.1079/cabicompendium.28472" },
+    { "judul": "Idioscopus clypealis (IDIOCL)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/IDIOCL" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

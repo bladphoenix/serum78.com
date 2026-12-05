@@ -1,0 +1,16 @@
+﻿Unsur,Simbol,Kelompok,Diserap sebagai,Mobilitas,Gejala di,Sumber pupuk
+Fosfor,P,makro-primer,"H₂PO₄⁻ (dominan pada pH tanah umum), HPO₄²⁻ (meningkat bila pH naik)",Mobil,Daun tua lebih dulu,"SP-36, TSP (tripel superfosfat), Fosfat alam, DAP (diamonium fosfat), NPK bersubsidi 15-10-12 (NPK Phonska), NPK Phonska 15-15-15, NPK 16-16-16, Pupuk kandang"
+Kalium,K,makro-primer,K⁺,Mobil,Tepi dan ujung daun tua,"KCl, ZK (kalium sulfat), KNO₃ (kalium nitrat), NPK bersubsidi 15-10-12 (NPK Phonska), NPK Phonska 15-15-15, NPK 16-16-16"
+Nitrogen,N,makro-primer,"NO₃⁻ (nitrat), NH₄⁺ (amonium)",Mobil,Daun tua (bagian bawah) lebih dulu,"Urea, ZA (amonium sulfat), NPK bersubsidi 15-10-12 (NPK Phonska), NPK Phonska 15-15-15, NPK 16-16-16, DAP (diamonium fosfat), KNO₃ (kalium nitrat), Pupuk kandang, Kompos"
+Belerang (sulfur),S,makro-sekunder,"SO₄²⁻ (sulfat), SO₂ dari udara (sedikit, lewat daun)",Agak mobil,Daun muda lebih dulu,"ZA (amonium sulfat), ZK (kalium sulfat), Gipsum, Kieserit, SP-36, NPK Phonska 15-15-15, NPK bersubsidi 15-10-12 (NPK Phonska)"
+Kalsium,Ca,makro-sekunder,Ca²⁺,Imobil,"Titik tumbuh, daun muda, ujung akar, dan buah","Kaptan (kapur pertanian), Dolomit, Gipsum, TSP (tripel superfosfat), Fosfat alam"
+Magnesium,Mg,makro-sekunder,Mg²⁺,Mobil,"Daun tua, di antara tulang daun","Dolomit, Kieserit"
+Besi,Fe,mikro,"Fe²⁺, Fe-khelat (lebih sedikit; Fe³⁺ direduksi dulu di permukaan akar)",Imobil,Daun muda,"Pupuk kandang, Kompos"
+Boron,B,mikro,"H₃BO₃ (asam borat tak terurai), H₂BO₃⁻",Imobil,"Titik tumbuh, daun muda, bunga, dan buah",Borat (boraks)
+Klor (klorin),Cl,mikro,Cl⁻ (klorida),,Daun muda (kekurangan); ujung dan tepi daun (keracunan),KCl
+Mangan,Mn,mikro,Mn²⁺,Imobil,Daun muda,
+Molibdenum,Mo,mikro,MoO₄²⁻ (molibdat),Agak mobil,Daun tengah dan daun tua,
+Nikel,Ni,mikro,Ni²⁺,,Jarang terlihat di lapangan,
+Seng (zink),Zn,mikro,Zn²⁺,Imobil,Daun muda dan tengah; pada padi bercak karat di daun bawah,
+Tembaga,Cu,mikro,"Cu²⁺, Cu⁺",Imobil,Daun muda dan pucuk,
+Silikon (silika),Si,bermanfaat,Si(OH)₄ (asam monosilikat tak terurai),Imobil,Daun dewasa (padi),

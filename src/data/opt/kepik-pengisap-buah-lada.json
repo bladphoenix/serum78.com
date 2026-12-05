@@ -1,0 +1,61 @@
+{
+  "slug": "kepik-pengisap-buah-lada",
+  "nama": "Kepik pengisap buah lada",
+  "nama_lain": ["hama pengisap buah lada", "kepik buah lada", "pepper bug"],
+  "nama_ilmiah": "Dasynus piperis",
+  "penulis_takson": "China, 1928",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Coreidae",
+  "tanaman_inang": ["lada"],
+  "inang_lain": "Terutama lada (_Piper nigrum_).",
+  "bagian_diserang": ["buah"],
+  "fase_rentan": "Sejak buah terbentuk sampai buah setengah masak; buah muda paling rentan.",
+  "ringkas": "Kepik yang nimfa dan imagonya mengisap cairan buah lada sehingga buah berbercak hitam, kosong (hampa), dan gugur; salah satu hama utama lada, terutama di Bangka Belitung.",
+  "gejala": [
+    "Bekas tusukan berupa titik hitam pada kulit buah lada muda.",
+    "Buah yang terserang berubah hitam, mengerut, lalu kosong (hampa) dan mudah gugur.",
+    "Untaian buah menjadi jarang karena banyak buah rontok atau hampa.",
+    "Lada hasil panen ringan dan banyak berisi biji hampa sehingga bobot dan mutu turun."
+  ],
+  "tanda": "Kepik berbadan memanjang dengan sungut panjang; nimfa dan imago dijumpai pada untaian buah dan mengeluarkan bau khas bila diganggu.",
+  "bioekologi": "Kepik ini tergolong hama utama lada dan tersebar luas di pertanaman lada Indonesia; tingkat serangannya bervariasi menurut cara budi daya. Telur diletakkan berkelompok pada tanaman, lalu nimfa dan imago mengisap cairan buah. Survei sepanjang 2002 di enam kecamatan di Pulau Bangka menunjukkan populasi dan serangan relatif sama pada masa berbunga, sesudah berbunga, dan sesudah panen; perbedaan terutama terjadi antardaerah, dengan buah terserang di sebagian besar kecamatan sekitar 14–37% dan tingkat kerusakan buah 3–9%. Telurnya diparasit oleh tawon _Anastatus dasyni_ (Eupelmidae), yang paling menyukai telur berumur 1–2 hari dan berkembang dari telur sampai dewasa dalam sekitar 15,6 hari, serta oleh _Ooencyrtus malayensis_ (Encyrtidae).",
+  "faktor_pemicu": [
+    "Kebun lada kurang terawat dan bergulma lebat",
+    "Buah muda tersedia hampir sepanjang tahun",
+    "Penyemprotan insektisida berspektrum luas yang membunuh parasitoid telur"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Sanitasi kebun: bersihkan gulma di sekitar tanaman dan pangkas tajar serta cabang lada secara teratur agar tajuk tidak terlalu lembap.",
+      "Lakukan pengamatan rutin sejak tanaman berbunga sampai buah setengah masak dan tangani serangan sejak dini.",
+      "Rawat tanaman dengan pemupukan berimbang agar pembuahan sehat.",
+      "Panen tepat waktu dan musnahkan buah rusak atau hampa yang tertinggal."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid telur _Anastatus dasyni_ dan _Ooencyrtus malayensis_ dengan menghindari insektisida berspektrum luas.",
+      "Gunakan insektisida nabati minyak serai wangi: dalam uji lapangan di Bangka Tengah keefektifannya sekitar 89%, serangan buah di bawah 10%, dan kehilangan hasil hanya sekitar 4%; minyak cengkeh juga diuji."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan kelompok telur, nimfa, dan imago yang terlihat pada untaian buah.",
+      "Buang dan musnahkan untaian buah yang terserang berat."
+    ],
+    "kimia": {
+      "catatan": "Insektisida sintetis dipakai hanya bila serangan tinggi pada masa pembentukan buah. Pakai insektisida terdaftar untuk lada, ikuti dosis label, dan patuhi masa henti sebelum panen agar residu pada lada tidak melampaui batas pasar ekspor. Insektisida nabati berbahan minyak serai wangi lebih aman bagi parasitoid telur.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Anastatus dasyni_ (parasitoid telur, Eupelmidae)", "_Ooencyrtus malayensis_ (parasitoid telur, Encyrtidae)"],
+  "status": ["OPT utama lada"],
+  "sebaran": "Tersebar luas di pertanaman lada Indonesia, terutama Bangka Belitung.",
+  "terkait": ["pengisap-bunga-lada", "penggerek-batang-lada", "kepik-helopeltis"],
+  "halaman_terkait": ["/perkebunan/lada/", "/budidaya/pestisida-nabati/"],
+  "sumber": [
+    { "judul": "Tingkat kerusakan dan serangan hama buah lada, Dasynus piperis China pada pertanaman lada di Bangka", "penerbit": "I.W. Laba, D. Kilin & I.M. Trisawa — Jurnal Entomologi Indonesia 1(1): 34", "tahun": 2004, "url": "https://doi.org/10.5994/jei.1.1.34" },
+    { "judul": "Biology of Anastatus dasyni Ferr (Hymenoptera: Eupelmidae) on Egg of Dasynus piperis China (Hemiptera: Coreidae)", "penerbit": "I.M. Trisawa, A. Rauf & U. Kartosuwondo — HAYATI Journal of Biosciences 14(3): 81", "tahun": 2007, "url": "https://doi.org/10.4308/hjb.14.3.81" },
+    { "judul": "Efektivitas Insektisida Minyak Serai Wangi dan Cengkeh terhadap Hama Pengisap Buah Lada (Dasynus piperis China)", "penerbit": "Rohimatun & I.W. Laba — Buletin Penelitian Tanaman Rempah dan Obat 24(1)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185549" },
+    { "judul": "Biologi Ooencyrtus malayensis Ferr. Parasitoid Telur Dasynus piperis China pada Inang Alternatif Nezara viridula L.", "penerbit": "A. Alwi & D. Soetopo — Jurnal Penelitian Tanaman Industri 6(3)", "tahun": 2000, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/611665" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,455 @@
+{
+ "slug": "cabai-besar-provinsi",
+ "judul": "Luas panen dan produksi cabai besar menurut provinsi 2025",
+ "deskripsi": "Luas panen, produksi, dan produktivitas cabai besar (cabai besar/TW/teropong dan cabai keriting) di 38 provinsi pada 2025 menurut Basis Data Statistik Pertanian Kementan, diurutkan dari produksi terbesar, dengan luas panen dan produksi 2023–2024 sebagai pembanding.",
+ "sumber": {
+  "nama": "Pusat Data dan Sistem Informasi Pertanian, Kementerian Pertanian",
+  "judul": "Basis Data Statistik Pertanian (BDSP): Hortikultura, Cabe Besar — luas panen dan produksi menurut provinsi, 2023–2025",
+  "url": "https://bdsp2.pertanian.go.id/bdsp/id/lokasi",
+  "diakses": "2026-11-19"
+ },
+ "tahun": [
+  2023,
+  2024,
+  2025
+ ],
+ "catatan": "Angka diambil dari Basis Data Statistik Pertanian (BDSP) Kementan, menu Lokasi: subsektor Hortikultura, komoditas Cabe Besar (kode 01133), indikator Luas Panen (ha) dan Produksi (ton), level Provinsi, 2023–2025. Cabai besar di sini adalah kelompok cabai besar menurut BPS dan Ditjen Hortikultura, yaitu cabai besar/TW/teropong ditambah cabai keriting. Tabel BPS menyajikan keduanya dalam kolom terpisah (Cabai Besar/TW/Teropong dan Cabai Keriting). Untuk setiap provinsi pada 2024 dan 2025, luas panen dan produksi Cabe Besar di BDSP sama dengan jumlah Cabe Teropong dan Cabe Keriting di BDSP. Komponen 2025: cabai besar/TW/teropong 38.185,03 ha dan 387.116,45 ton, cabai keriting 98.651,19 ha dan 1.327.912,73 ton. BDSP menyimpan satu angka per tahun; pilihan status angka di formulirnya tidak mengubah hasil, sehingga status angka 2025 tidak terbaca dari BDSP. BPS sudah menerbitkan tabel 2025 (dibuat 25 Mei 2026) dan Statistik Hortikultura 2025 (12 Juni 2026). Saat diakses pada 19 November 2026, semua nilai di tabel BPS tampil \"...\" (data tidak tersedia) dan halaman publikasi BPS tampil \"Publikasi tidak tersedia\", jadi total nasional dan sebagian besar angka provinsi 2025 belum dapat dicocokkan langsung dengan BPS. Pemeriksaan silang yang berhasil: (1) Tahun 2023: tabel dinamis BPS \"Produksi Tanaman Sayuran\" (38 provinsi, ton; belum memuat 2024–2025) sama dengan BDSP di semua provinsi yang berdata (selisih ≤ 0,5 ton karena pembulatan) dan pada total nasional 1.554.498 ton, jadi \"Cabai Besar\" BPS memang = cabai besar/TW/teropong + cabai keriting. (2) Luas panen 2024 di 38 provinsi untuk cabai besar/TW/teropong dan cabai keriting sama persis dengan arsip tabel BPS 2024 di Internet Archive (18 Februari 2026); tanda \"-\" (nihil) di tabel BPS = 0 di BDSP. (3) Tahun 2025, DI Yogyakarta: tabel BPS Provinsi DI Yogyakarta yang dikutip GoodStats (15 September 2026) mencatat cabai keriting 451,71 ribu kuintal dan cabai besar/teropong 28,07 ribu kuintal; BDSP 451.717,72 dan 28.075,18 kuintal (jumlah 47.979,29 ton). (4) Tahun 2025, Sumatera Barat (tanpa luas panen cabai besar/teropong): publikasi BPS Provinsi Sumatera Barat yang dikutip GoodStats (25 Agustus 2026) mencatat cabai keriting 1,21 juta kuintal, naik 75 ribu kuintal dari 2024; BDSP 1.217.572,9 kuintal, naik 75.875 kuintal. GoodStats memotong angka, tidak membulatkannya. Angka 2023–2024 juga sama dengan berkas Data Prioritas 2025 Ditjen Hortikultura. Satuan: BPS dan Ditjen Hortikultura menyajikan produksi dalam kuintal (1 ton = 10 kuintal, jadi angka kuintal ÷ 10 = angka di sini). BDSP menyajikan Cabe Besar dalam ton dan hektare, jadi tidak ada konversi lain. Total nasional 2025: luas panen 136.836,22 ha, produksi 1.715.029,18 ton (17.150.291,8 kuintal), produktivitas 12,53 t/ha. Jumlah 38 provinsi = 136.836,22 ha dan 1.715.029,22 ton (selisih karena pembulatan). Total nasional 2024: luas panen 138.334,19 ha, produksi 1.469.325,12 ton (jumlah provinsi 1.469.325,13 ton). Produksi 2025 naik 16,72% dari 2024. Produktivitas dihitung Serum78 = produksi ÷ luas panen. Angka produktivitas Cabe Besar di BDSP tidak dipakai karena BDSP menjumlahkan produktivitas kedua jenis (misalnya Aceh 2025: 27,03 + 178,96 = 205,99 ku/ha), bukan membagi produksi dengan luas panen. Angka disimpan dengan dua desimal seperti di sumber dan ditampilkan dibulatkan. Angka berikut sesuai sumber walaupun mencolok. Jambi 33,89 t/ha (2024: 27,21 t/ha), jauh di atas rata-rata nasional (12,53 t/ha pada 2025; 10,62 t/ha pada 2024); angka ini berasal dari Kabupaten Kerinci (96,8% produksi provinsi, 39,51 t/ha). Kalimantan Utara 22,94 t/ha: 85,4% produksinya dari Kota Tarakan, yang tercatat 28,1–28,6 t/ha setiap tahun pada 2022–2025 walaupun luas panennya naik dari 144 ha menjadi 266 ha; tanpa Tarakan 11,04 t/ha, dan pada 2018–2020 provinsi ini 6,8–7,9 t/ha. Aceh naik dari 69.423,51 ton (2024) menjadi 184.224,27 ton. Bengkulu 15,94 t/ha, hampir dua kali 2024 (8,63 t/ha), karena luas panen turun 59% (5.396,25 menjadi 2.215,78 ha) sedangkan produksi hanya turun 24%; sekitar 94% penurunan luas itu berasal dari Kabupaten Rejang Lebong (3.909 menjadi 911 ha, dengan produktivitas sekitar 7,4 t/ha pada 2022–2024 lalu 20,6 t/ha). DKI Jakarta hanya 0,25 ha dan 0,10 ton. Produktivitas sangat rendah tercatat di Papua Pegunungan (0,26 t/ha), Papua Barat (0,33), DKI Jakarta (0,40), Papua (0,96), dan Sulawesi Barat (1,16 t/ha dari 2.363,95 ha; 86,8% luas panennya di Kabupaten Mamuju, yang tercatat 0,35–0,55 t/ha pada 2022–2025, dengan produksi 2022 cabai besar dan cabai rawit sama persis, 1.465 ton; tanpa Mamuju 5,14 t/ha). Produksi 2024 Papua Pegunungan bernilai 0: BDSP mencatat 0 ha dan 0 ton, dan arsip tabel BPS 2024 mengisi luas panen kedua jenis cabai di provinsi itu dengan \"-\" (nihil). Kolom 2023 dan 2024 berasal dari kueri BDSP yang sama (level provinsi) dan cocok persis dengan unduhan kedua yang dibuat terpisah. Di peta potensi Serum78, produktivitas yang dipakai untuk skor klaster adalah produktivitas gabungan 2023–2025, yaitu jumlah produksi tiga tahun dibagi jumlah luas panen tiga tahun (nasional 11,27 t/ha; Bengkulu 9,85 t/ha, Jambi 26,79 t/ha), agar lonjakan satu tahun tidak menentukan klaster.",
+ "kolom": [
+  {
+   "id": "provinsi",
+   "label": "Provinsi",
+   "tipe": "teks"
+  },
+  {
+   "id": "luas_panen",
+   "label": "Luas panen 2025",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi",
+   "label": "Produksi 2025",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produktivitas",
+   "label": "Produktivitas 2025",
+   "satuan": "t/ha",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "produksi_sebelumnya",
+   "label": "Produksi 2024",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "luas_panen_sebelumnya",
+   "label": "Luas panen 2024",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "produksi_2023",
+   "label": "Produksi 2023",
+   "satuan": "ton",
+   "tipe": "angka",
+   "desimal": 0
+  },
+  {
+   "id": "luas_panen_2023",
+   "label": "Luas panen 2023",
+   "satuan": "ha",
+   "tipe": "angka",
+   "desimal": 0
+  }
+ ],
+ "baris": [
+  {
+   "provinsi": "Jawa Barat",
+   "luas_panen": 23706.83,
+   "produksi": 358949.89,
+   "produktivitas": 15.14,
+   "produksi_sebelumnya": 324228.51,
+   "luas_panen_sebelumnya": 24608.28,
+   "produksi_2023": 324968.43,
+   "luas_panen_2023": 23098.48
+  },
+  {
+   "provinsi": "Jawa Tengah",
+   "luas_panen": 24892.4,
+   "produksi": 217521.13,
+   "produktivitas": 8.74,
+   "produksi_sebelumnya": 201806.08,
+   "luas_panen_sebelumnya": 22394.05,
+   "produksi_2023": 236920.53,
+   "luas_panen_2023": 24953.92
+  },
+  {
+   "provinsi": "Sumatera Utara",
+   "luas_panen": 16371.82,
+   "produksi": 214873.86,
+   "produktivitas": 13.12,
+   "produksi_sebelumnya": 194593.04,
+   "luas_panen_sebelumnya": 16666.64,
+   "produksi_2023": 217917.27,
+   "luas_panen_2023": 17656.55
+  },
+  {
+   "provinsi": "Jambi",
+   "luas_panen": 6333.4,
+   "produksi": 214628.83,
+   "produktivitas": 33.89,
+   "produksi_sebelumnya": 171457.07,
+   "luas_panen_sebelumnya": 6300.52,
+   "produksi_2023": 157856.45,
+   "luas_panen_2023": 7672.42
+  },
+  {
+   "provinsi": "Aceh",
+   "luas_panen": 10334.76,
+   "produksi": 184224.27,
+   "produktivitas": 17.83,
+   "produksi_sebelumnya": 69423.51,
+   "luas_panen_sebelumnya": 7418.76,
+   "produksi_2023": 97914.91,
+   "luas_panen_2023": 8237.88
+  },
+  {
+   "provinsi": "Jawa Timur",
+   "luas_panen": 14200.76,
+   "produksi": 140200.31,
+   "produktivitas": 9.87,
+   "produksi_sebelumnya": 118561.6,
+   "luas_panen_sebelumnya": 13481.86,
+   "produksi_2023": 114652.58,
+   "luas_panen_2023": 12935
+  },
+  {
+   "provinsi": "Sumatera Barat",
+   "luas_panen": 9411.4,
+   "produksi": 121757.29,
+   "produktivitas": 12.94,
+   "produksi_sebelumnya": 114169.78,
+   "luas_panen_sebelumnya": 9367.27,
+   "produksi_2023": 127450.52,
+   "luas_panen_2023": 11246.49
+  },
+  {
+   "provinsi": "DI Yogyakarta",
+   "luas_panen": 3246.53,
+   "produksi": 47979.29,
+   "produktivitas": 14.78,
+   "produksi_sebelumnya": 48397.5,
+   "luas_panen_sebelumnya": 3708.21,
+   "produksi_2023": 46622.17,
+   "luas_panen_2023": 3922.74
+  },
+  {
+   "provinsi": "Bengkulu",
+   "luas_panen": 2215.78,
+   "produksi": 35309.23,
+   "produktivitas": 15.94,
+   "produksi_sebelumnya": 46576.49,
+   "luas_panen_sebelumnya": 5396.25,
+   "produksi_2023": 55875.5,
+   "luas_panen_2023": 6380.47
+  },
+  {
+   "provinsi": "Sulawesi Selatan",
+   "luas_panen": 3196.86,
+   "produksi": 25342.73,
+   "produktivitas": 7.93,
+   "produksi_sebelumnya": 23254.21,
+   "luas_panen_sebelumnya": 2820.04,
+   "produksi_2023": 16511.61,
+   "luas_panen_2023": 2489.54
+  },
+  {
+   "provinsi": "Sumatera Selatan",
+   "luas_panen": 3527.62,
+   "produksi": 24535.14,
+   "produktivitas": 6.96,
+   "produksi_sebelumnya": 17588.46,
+   "luas_panen_sebelumnya": 4000.96,
+   "produksi_2023": 15270.21,
+   "luas_panen_2023": 3728.12
+  },
+  {
+   "provinsi": "Lampung",
+   "luas_panen": 3547.51,
+   "produksi": 24038.56,
+   "produktivitas": 6.78,
+   "produksi_sebelumnya": 27218.02,
+   "luas_panen_sebelumnya": 3825.92,
+   "produksi_2023": 29017.53,
+   "luas_panen_2023": 3575.37
+  },
+  {
+   "provinsi": "Nusa Tenggara Barat",
+   "luas_panen": 1383.34,
+   "produksi": 14331.25,
+   "produktivitas": 10.36,
+   "produksi_sebelumnya": 16147.91,
+   "luas_panen_sebelumnya": 1628.43,
+   "produksi_2023": 15945.31,
+   "luas_panen_2023": 1763.96
+  },
+  {
+   "provinsi": "Kalimantan Selatan",
+   "luas_panen": 1408.4,
+   "produksi": 11719.43,
+   "produktivitas": 8.32,
+   "produksi_sebelumnya": 11083.06,
+   "luas_panen_sebelumnya": 1392.63,
+   "produksi_2023": 8763.34,
+   "luas_panen_2023": 1122.54
+  },
+  {
+   "provinsi": "Kalimantan Utara",
+   "luas_panen": 381.94,
+   "produksi": 8760.79,
+   "produktivitas": 22.94,
+   "produksi_sebelumnya": 8207.01,
+   "luas_panen_sebelumnya": 371.43,
+   "produksi_2023": 6628.75,
+   "luas_panen_2023": 317.76
+  },
+  {
+   "provinsi": "Riau",
+   "luas_panen": 1071.62,
+   "produksi": 7996.17,
+   "produktivitas": 7.46,
+   "produksi_sebelumnya": 9046.71,
+   "luas_panen_sebelumnya": 1315.81,
+   "produksi_2023": 9878.83,
+   "luas_panen_2023": 1473.97
+  },
+  {
+   "provinsi": "Banten",
+   "luas_panen": 891.18,
+   "produksi": 7842.9,
+   "produktivitas": 8.8,
+   "produksi_sebelumnya": 3380.71,
+   "luas_panen_sebelumnya": 495.4,
+   "produksi_2023": 5129.72,
+   "luas_panen_2023": 579.2
+  },
+  {
+   "provinsi": "Maluku Utara",
+   "luas_panen": 1026.54,
+   "produksi": 7074.34,
+   "produktivitas": 6.89,
+   "produksi_sebelumnya": 5580.79,
+   "luas_panen_sebelumnya": 784.92,
+   "produksi_2023": 5420.33,
+   "luas_panen_2023": 748.66
+  },
+  {
+   "provinsi": "Sulawesi Utara",
+   "luas_panen": 795.35,
+   "produksi": 5881.85,
+   "produktivitas": 7.4,
+   "produksi_sebelumnya": 4884.21,
+   "luas_panen_sebelumnya": 746.01,
+   "produksi_2023": 8027.18,
+   "luas_panen_2023": 875.8
+  },
+  {
+   "provinsi": "Bali",
+   "luas_panen": 428.82,
+   "produksi": 5544.72,
+   "produktivitas": 12.93,
+   "produksi_sebelumnya": 7616.26,
+   "luas_panen_sebelumnya": 484.39,
+   "produksi_2023": 7082.64,
+   "luas_panen_2023": 446.92
+  },
+  {
+   "provinsi": "Sulawesi Tengah",
+   "luas_panen": 899.12,
+   "produksi": 5362.21,
+   "produktivitas": 5.96,
+   "produksi_sebelumnya": 9488,
+   "luas_panen_sebelumnya": 940.37,
+   "produksi_2023": 9129.95,
+   "luas_panen_2023": 1147.8
+  },
+  {
+   "provinsi": "Kepulauan Bangka Belitung",
+   "luas_panen": 505.22,
+   "produksi": 4916.42,
+   "produktivitas": 9.73,
+   "produksi_sebelumnya": 7774.53,
+   "luas_panen_sebelumnya": 542.86,
+   "produksi_2023": 7270.03,
+   "luas_panen_2023": 558.94
+  },
+  {
+   "provinsi": "Kalimantan Timur",
+   "luas_panen": 678.58,
+   "produksi": 4423.97,
+   "produktivitas": 6.52,
+   "produksi_sebelumnya": 4786.38,
+   "luas_panen_sebelumnya": 839.91,
+   "produksi_2023": 4830.05,
+   "luas_panen_2023": 819.74
+  },
+  {
+   "provinsi": "Kalimantan Barat",
+   "luas_panen": 827.57,
+   "produksi": 3795.36,
+   "produktivitas": 4.59,
+   "produksi_sebelumnya": 3110.36,
+   "luas_panen_sebelumnya": 853.85,
+   "produksi_2023": 3082.59,
+   "luas_panen_2023": 946.72
+  },
+  {
+   "provinsi": "Kepulauan Riau",
+   "luas_panen": 272.77,
+   "produksi": 3500.61,
+   "produktivitas": 12.83,
+   "produksi_sebelumnya": 4508.45,
+   "luas_panen_sebelumnya": 308.29,
+   "produksi_2023": 3428.99,
+   "luas_panen_2023": 341.15
+  },
+  {
+   "provinsi": "Nusa Tenggara Timur",
+   "luas_panen": 573.7,
+   "produksi": 3082.21,
+   "produktivitas": 5.37,
+   "produksi_sebelumnya": 2695.58,
+   "luas_panen_sebelumnya": 723.64,
+   "produksi_2023": 3192.99,
+   "luas_panen_2023": 763.03
+  },
+  {
+   "provinsi": "Sulawesi Tenggara",
+   "luas_panen": 744.73,
+   "produksi": 2755.49,
+   "produktivitas": 3.7,
+   "produksi_sebelumnya": 3332.25,
+   "luas_panen_sebelumnya": 908.15,
+   "produksi_2023": 3449.01,
+   "luas_panen_2023": 1003.12
+  },
+  {
+   "provinsi": "Sulawesi Barat",
+   "luas_panen": 2363.95,
+   "produksi": 2735.73,
+   "produktivitas": 1.16,
+   "produksi_sebelumnya": 3159.41,
+   "luas_panen_sebelumnya": 4440.98,
+   "produksi_2023": 4025.36,
+   "luas_panen_2023": 4925.18
+  },
+  {
+   "provinsi": "Maluku",
+   "luas_panen": 493.19,
+   "produksi": 1976.63,
+   "produktivitas": 4.01,
+   "produksi_sebelumnya": 2143.3,
+   "luas_panen_sebelumnya": 573.45,
+   "produksi_2023": 1861.58,
+   "luas_panen_2023": 527.94
+  },
+  {
+   "provinsi": "Papua Tengah",
+   "luas_panen": 268,
+   "produksi": 1044.6,
+   "produktivitas": 3.9,
+   "produksi_sebelumnya": 2175.7,
+   "luas_panen_sebelumnya": 255,
+   "produksi_2023": 0,
+   "luas_panen_2023": 0
+  },
+  {
+   "provinsi": "Kalimantan Tengah",
+   "luas_panen": 216.21,
+   "produksi": 935.81,
+   "produktivitas": 4.33,
+   "produksi_sebelumnya": 1009.11,
+   "luas_panen_sebelumnya": 223.74,
+   "produksi_2023": 999.46,
+   "luas_panen_2023": 209.03
+  },
+  {
+   "provinsi": "Papua Selatan",
+   "luas_panen": 78.37,
+   "produksi": 786.31,
+   "produktivitas": 10.03,
+   "produksi_sebelumnya": 247.96,
+   "luas_panen_sebelumnya": 33.03,
+   "produksi_2023": 0,
+   "luas_panen_2023": 0
+  },
+  {
+   "provinsi": "Papua Barat Daya",
+   "luas_panen": 67.3,
+   "produksi": 539.37,
+   "produktivitas": 8.01,
+   "produksi_sebelumnya": 471.78,
+   "luas_panen_sebelumnya": 95.52,
+   "produksi_2023": 0,
+   "luas_panen_2023": 0
+  },
+  {
+   "provinsi": "Gorontalo",
+   "luas_panen": 89.5,
+   "produksi": 469.42,
+   "produktivitas": 5.24,
+   "produksi_sebelumnya": 577.05,
+   "luas_panen_sebelumnya": 107.75,
+   "produksi_2023": 1246.93,
+   "luas_panen_2023": 156
+  },
+  {
+   "provinsi": "Papua",
+   "luas_panen": 106.38,
+   "produksi": 102.64,
+   "produktivitas": 0.96,
+   "produksi_sebelumnya": 462.98,
+   "luas_panen_sebelumnya": 224.8,
+   "produksi_2023": 2811.16,
+   "luas_panen_2023": 392.22
+  },
+  {
+   "provinsi": "Papua Barat",
+   "luas_panen": 243.02,
+   "produksi": 80.99,
+   "produktivitas": 0.33,
+   "produksi_sebelumnya": 149.18,
+   "luas_panen_sebelumnya": 51.77,
+   "produksi_2023": 1316.25,
+   "luas_panen_2023": 195.04
+  },
+  {
+   "provinsi": "Papua Pegunungan",
+   "luas_panen": 35.5,
+   "produksi": 9.37,
+   "produktivitas": 0.26,
+   "produksi_sebelumnya": 0,
+   "luas_panen_sebelumnya": 0,
+   "produksi_2023": 0,
+   "luas_panen_2023": 0
+  },
+  {
+   "provinsi": "DKI Jakarta",
+   "luas_panen": 0.25,
+   "produksi": 0.1,
+   "produktivitas": 0.4,
+   "produksi_sebelumnya": 12.18,
+   "luas_panen_sebelumnya": 3.3,
+   "produksi_2023": 0.19,
+   "luas_panen_2023": 0.66
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "kumbang-janur-kelapa",
+  "nama": "Kumbang janur kelapa",
+  "nama_lain": ["kumbang daun kelapa", "kumbang pucuk kelapa", "coconut leaf beetle", "coconut hispid"],
+  "nama_ilmiah": "Brontispa longissima",
+  "penulis_takson": "(Gestro, 1885)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Chrysomelidae",
+  "tanaman_inang": ["kelapa"],
+  "inang_lain": "Juga beberapa palma lain, termasuk palma hias yang sering menjadi jalan penyebarannya.",
+  "bagian_diserang": ["daun muda (janur)", "pucuk"],
+  "fase_rentan": "Bibit dan kelapa muda paling rentan dan dapat mati; kelapa dewasa yang terserang berulang mengalami penurunan produksi.",
+  "ringkas": "Kumbang pipih kecil yang larva dan imagonya hidup di dalam janur yang masih menguncup dan memakan permukaan daun, sehingga janur kering kecokelatan seperti terbakar; berbahaya bagi bibit dan kelapa muda.",
+  "gejala": [
+    "Garis-garis memanjang berwarna cokelat sejajar tulang daun pada anak daun janur yang masih menguncup.",
+    "Setelah janur membuka, anak daun tampak kering, keriting, dan kecokelatan seperti terbakar.",
+    "Serangan berulang membuat tajuk tampak kering dan luas daun berkurang sehingga produksi buah turun.",
+    "Bibit dan tanaman muda yang terserang berat dapat mati."
+  ],
+  "tanda": "Kumbang pipih memanjang berukuran sekitar 1 cm, berwarna jingga kemerahan dan hitam; larva pipih kekuningan dengan sepasang kait di ujung perut. Keduanya bersembunyi di sela lipatan janur dan menghindari cahaya.",
+  "bioekologi": "Seluruh hidupnya berlangsung di dalam janur yang masih menguncup: telur diletakkan pada permukaan anak daun janur, larva dan imago memakan jaringan permukaan daun, dan kepompong juga terbentuk di dalam janur. Di laboratorium, waktu dari telur sampai imago pertama kali bertelur sekitar 74 hari, sehingga di lapangan dapat terjadi sekitar empat generasi setahun; stadium larva dan imago yang merusak dapat berlangsung sampai 231 hari. Tanpa pengendalian, populasi cenderung terus meningkat dari generasi ke generasi. Penyebaran jarak jauh terutama melalui pengangkutan bibit kelapa dan palma hias yang terinfestasi. Di Minahasa, Sulawesi Utara, populasi memuncak antara Juni dan September.",
+  "faktor_pemicu": [
+    "Pengangkutan bibit kelapa dan palma hias dari daerah serangan",
+    "Bibit dan tanaman muda di pembibitan yang tidak diamati",
+    "Rendahnya musuh alami di kebun"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat dan periksa janur bibit sebelum ditanam atau dipindahkan; jangan membawa bibit kelapa atau palma hias dari daerah serangan.",
+      "Amati janur bibit dan kelapa muda secara rutin, terutama di pembibitan dan pada kelapa genjah.",
+      "Rawat dan pupuk tanaman agar cepat tumbuh dan pulih dari serangan."
+    ],
+    "hayati": [
+      "Lestarikan dan perbanyak parasitoid _Tetrastichus brontispae_ (Eulophidae) yang menyerang larva dan kepompong; di Minahasa kelimpahan musuh alami dan tingkat parasitisasinya rendah (0,3–14,5%) sehingga perlu ditambah.",
+      "Manfaatkan cocopet (_Chelisoches morio_) sebagai pemangsa larva; serangga ini dapat diperbanyak dan dilepas.",
+      "Semprotkan jamur _Metarhizium anisopliae_ ke dalam janur; jamur ini menginfeksi larva dan imago dan juga ditemukan secara alami di kebun kelapa.",
+      "Nematoda entomopatogen _Heterorhabditis_ sp. juga patogenik terhadap kumbang janur."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan janur yang terserang berat pada bibit dan tanaman muda.",
+      "Pada bibit, buka lipatan janur dan musnahkan larva serta kumbang yang ditemukan."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya untuk bibit dan tanaman muda yang terserang berat bila cara lain tidak cukup; gunakan insektisida terdaftar untuk sasaran ini, arahkan ke janur, dan ikuti dosis label. Hindari penyemprotan luas yang membunuh parasitoid dan cocopet.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Tetrastichus brontispae_ (parasitoid, Eulophidae)", "Cocopet (_Chelisoches morio_)", "Jamur _Metarhizium anisopliae_", "Nematoda _Heterorhabditis_ sp."],
+  "status": ["OPT penting kelapa"],
+  "sebaran": "Tersebar di banyak sentra kelapa, antara lain Sulawesi Utara (Minahasa), Sulawesi Tenggara (Konawe Selatan), dan Kalimantan Barat.",
+  "terkait": ["kumbang-badak", "kumbang-sagu", "belalang-pedang"],
+  "halaman_terkait": ["/perkebunan/kelapa/"],
+  "catatan": "Hama ini telah menyebar ke berbagai negara di Pasifik, Asia Tenggara, dan Asia Timur, terutama melalui palma hias, sehingga pemeriksaan karantina bibit palma penting.",
+  "sumber": [
+    { "judul": "Biologi dan Tabel Hidup Hama Brontispa longissima var. longissima Gestro (Coleoptera: Chrysomelidae) pada Tanaman Kelapa (Cocos nucifera)", "penerbit": "Rahma & J.C. Alouw — Buletin Palma 15(1)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1671614" },
+    { "judul": "Kelimpahan Brontispa longissima Gestro (Coleoptera: Chrysomelidae) dan Musuh Alami pada Tanaman Kelapa", "penerbit": "N.T.E. Lumentut, S. Karindah & M.L.A. Hosang — Buletin Palma 19(1)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1671558" },
+    { "judul": "Pola Sebaran dan Intensitas Serangan Hama Brontispa longissima pada Pembibitan Kelapa (Cocos nucifera L.) di Kabupaten Konawe Selatan", "penerbit": "E.A. Johan dkk. — Jurnal HPT (Hama Penyakit Tumbuhan) 14(1)", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6115592" },
+    { "judul": "Patogenisitas Nematoda Heterorhabditis sp. terhadap Kumbang Daun Kelapa Brontispa longissima Gestro", "penerbit": "Wiratno & Rohimatun — Jurnal Penelitian Tanaman Industri 18(4)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454129" },
+    { "judul": "Preferensi dan Respons Fungsional Chelisoches morio terhadap Larva Brontispa longissima di Laboratorium Balai Proteksi Tanaman Perkebunan Pontianak", "penerbit": "G.Y. Prasaja, T.H. Ramadha & E. Syahputra — Perkebunan dan Lahan Tropika 4(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1532046" },
+    { "judul": "Brontispa longissima (BRONLO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/BRONLO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

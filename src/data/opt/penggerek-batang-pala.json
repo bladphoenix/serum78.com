@@ -1,0 +1,60 @@
+{
+  "slug": "penggerek-batang-pala",
+  "nama": "Penggerek batang pala",
+  "nama_lain": ["kumbang sungut panjang pala", "nutmeg stem borer"],
+  "nama_ilmiah": "Batocera hercules",
+  "penulis_takson": "Boisduval, 1835",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Cerambycidae",
+  "tanaman_inang": ["pala"],
+  "inang_lain": "Terutama pala (_Myristica fragrans_).",
+  "bagian_diserang": ["batang", "cabang"],
+  "fase_rentan": "Pohon pala produktif; di Pulau Watubela serangan lebih berat pada pala tipe Onin dan Banda dibanding tipe silangan.",
+  "ringkas": "Kumbang sungut panjang besar yang larvanya menggerek batang dan cabang pala; lubang gerekan melemahkan pohon, cabang mati, dan serangan berat dapat mematikan pohon.",
+  "gejala": [
+    "Lubang gerekan pada batang dan cabang dengan serbuk kayu dan kotoran yang keluar dan menumpuk di bawahnya.",
+    "Satu pohon dapat memiliki beberapa lubang gerek; di kebun yang terserang di Pulau Watubela rata-rata sekitar 2 lubang per pohon.",
+    "Cabang di atas lorong gerekan layu dan mati, daun menguning, dan produksi buah menurun.",
+    "Pohon yang terserang berat merana, mudah patah, dan dapat mati."
+  ],
+  "tanda": "Larva besar berwarna putih kekuningan tidak berkaki di dalam lorong kayu; imago berupa kumbang besar bersungut sangat panjang (famili Cerambycidae).",
+  "bioekologi": "Seperti kumbang sungut panjang lain, betina meletakkan telur pada kulit batang, lalu larva menggerek di bawah kulit dan masuk ke kayu sambil membuat lorong, berkepompong di dalam kayu, dan kumbang dewasa keluar melalui lubang bulat yang besar. Di Kecamatan Wakate, Pulau Watubela (Maluku), tingkat serangan 19,19% dengan rata-rata 2,08 lubang gerek; serangan tertinggi pada pala tipe Onin (30,28%) dan Banda (23,01%), sedangkan tipe silangan hanya 4,28%, yang diduga berkaitan dengan cara budi daya dan iklim setempat. Di Kecamatan Kauditan, Minahasa Utara, pohon terserang di satu desa mencapai rata-rata 60%. Di Kecamatan Leihitu, Pulau Ambon, intensitas kerusakan rata-rata 9,66% (ringan), tetapi luas serangannya 45,24% (sedang).",
+  "faktor_pemicu": [
+    "Kebun pala tua dan kurang terawat",
+    "Pohon mati atau cabang terserang yang dibiarkan menjadi sumber kumbang",
+    "Pemeriksaan batang yang jarang",
+    "Tipe pala yang lebih rentan, seperti tipe Onin dan Banda di Pulau Watubela"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa batang dan cabang secara rutin untuk menemukan lubang gerek baru, serbuk kayu, dan kotoran.",
+      "Rawat kebun dengan sanitasi, pemupukan, dan pemangkasan cabang mati agar pohon kuat.",
+      "Tebang dan musnahkan pohon mati serta cabang yang terserang berat karena menjadi tempat berkembang biak."
+    ],
+    "hayati": [
+      "Belum ada agens hayati yang dianjurkan khusus untuk penggerek batang pala; jamur entomopatogen (_Metarhizium_, _Beauveria_) yang menekan penggerek batang cengkeh dapat dijajaki."
+    ],
+    "mekanis_fisik": [
+      "Matikan larva di dalam lubang gerek aktif dengan menusukkan kawat, lalu tutup lubang dengan tanah liat.",
+      "Tangkap dan musnahkan kumbang dewasa yang besar dan mudah terlihat pada batang.",
+      "Potong cabang yang terserang berat dan musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Bila serangan tinggi, insektisida terdaftar dapat dimasukkan ke dalam lubang gerek aktif lalu lubangnya ditutup, sesuai label dan petunjuk petugas perlindungan tanaman. Penyemprotan tajuk tidak efektif karena larva berada di dalam kayu.",
+      "bahan_aktif": []
+    }
+  },
+  "status": ["OPT utama pala"],
+  "sebaran": "Sentra pala di Maluku (antara lain Pulau Watubela dan Pulau Ambon) dan Sulawesi Utara (Minahasa Utara).",
+  "terkait": ["kumbang-gudang-pala", "busuk-buah-pala", "penggerek-batang-cengkeh", "penggerek-batang-merah"],
+  "halaman_terkait": ["/perkebunan/pala/"],
+  "catatan": "Data biologi rinci (lama tiap stadium) _Batocera hercules_ pada pala belum banyak dilaporkan; uraian siklus hidup di atas mengikuti pola umum kumbang sungut panjang.",
+  "sumber": [
+    { "judul": "Kerusakan Tanaman Pala Akibat Serangan Hama Penggerek Batang (Batocera hercules)", "penerbit": "A. Umasangaji, J.A. Patty & A.A. Rumakamar — Agrologia 1(2), Universitas Pattimura", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1008834" },
+    { "judul": "Populasi dan Serangan Larva Batocera hercules Boisduv (Coleoptera: Cerambycidae) pada Tanaman Pala di Kecamatan Kauditan Kabupaten Minahasa Utara", "penerbit": "R.D.L. Mamonto, M.F. Dien & J. Rimbing — Cocos 9(5), Universitas Sam Ratulangi", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3654324" },
+    { "judul": "Intensitas Serangan Hama Penggerek Batang Pala (Batocera hercules Boisduv) di Kecamatan Leihitu Pulau Ambon, Kabupaten Maluku Tengah", "penerbit": "S.J. Kapitan Hitu, R.Y. Rumthe & S.H. Noya — Jurnal Pertanian Kepulauan 9(2), Universitas Pattimura", "tahun": 2025, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5416477" }
+  ],
+  "diperbarui": "2026-11-19"
+}

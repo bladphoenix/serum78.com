@@ -1,0 +1,76 @@
+{
+  "slug": "layu-bakteri",
+  "nama": "Layu bakteri",
+  "nama_lain": ["bacterial wilt", "layu Ralstonia", "busuk cokelat kentang (brown rot)", "Granville wilt (tembakau)"],
+  "nama_ilmiah": "Ralstonia solanacearum",
+  "penulis_takson": "(Smith, 1896) Yabuuchi et al., 1996",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Burkholderiaceae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit", "tomat", "terung", "kentang", "kacang-tanah", "jahe", "temulawak", "tembakau", "nilam", "jati"],
+  "inang_lain": "Kisaran inangnya sangat luas, lebih dari 250 spesies tumbuhan dari 54 famili, termasuk kunyit dan banyak gulma seperti ranti (_Solanum nigrum_) yang dapat menyimpan bakteri tanpa menunjukkan gejala.",
+  "bagian_diserang": ["akar", "pembuluh batang", "rimpang", "umbi", "seluruh tanaman"],
+  "fase_rentan": "Semua fase; tanaman muda setelah pindah tanam serta tanaman yang mulai berbunga dan berbuah sering paling cepat layu. Pada kacang tanah gejala mulai tampak sekitar tiga minggu setelah tanam.",
+  "ringkas": "Penyakit bakteri tular tanah yang menyumbat pembuluh sehingga tanaman layu mendadak walau tanah basah dan daun masih hijau. Menyerang cabai, tomat, terung, kentang, kacang tanah, jahe, tembakau, nilam, dan jati.",
+  "gejala": [
+    "Daun muda layu pada siang hari yang panas dan segar kembali pada sore atau malam hari; dalam beberapa hari tanaman layu permanen dan mati, sering dengan daun yang masih hijau.",
+    "Bila pangkal batang dibelah, pembuluh kayu berwarna cokelat. Potongan batang yang dicelupkan ke dalam gelas berisi air bening mengeluarkan aliran lendir putih susu seperti asap (uji lendir).",
+    "Tembakau: daun layu sebelah lebih dulu, lalu seluruh tanaman layu.",
+    "Kentang: umbi yang dibelah menunjukkan cincin pembuluh cokelat yang mengeluarkan lendir keabuan; lendir juga dapat keluar dari mata umbi sehingga tanah menempel di sana.",
+    "Jahe dan temulawak: daun menggulung dan layu lalu menguning dari bawah; pangkal batang semu dan rimpang busuk basah dan mengeluarkan lendir putih susu yang berbau.",
+    "Kacang tanah, nilam, dan jati: tanaman layu mendadak lalu mati, pangkal batang dan akar membusuk kecokelatan; pada jati terutama menyerang bibit dan tanaman muda."
+  ],
+  "tanda": "Lendir bakteri putih susu sampai keabuan yang keluar dari pembuluh batang, rimpang, atau umbi yang dipotong, terutama bila potongannya dicelupkan ke dalam air bening.",
+  "bioekologi": "Bakteri tular tanah dan tular air ini masuk ke akar terutama melalui luka, misalnya akibat pengolahan tanah, penyiangan, atau serangan nematoda puru akar, lalu berkembang di pembuluh kayu. Lendir dan lapisan bakteri (biofilm) menyumbat aliran air sehingga tanaman layu. Bakteri bertahan bertahun-tahun pada sisa tanaman di tanah yang basah dan pada akar gulma inang yang tidak bergejala, dan terbawa air irigasi atau drainase, tanah yang menempel pada alat, serta bahan tanam yang terinfeksi, seperti umbi bibit kentang, rimpang jahe dan kunyit, setek, dan bibit. Alat pangkas dan pengambilan setek juga dapat menularkannya. Penyakit paling parah pada suhu 24–35 °C dan tanah yang lembap atau basah, sehingga di Indonesia dapat terjadi dari dataran rendah sampai dataran tinggi. Infeksi laten pada umbi bibit kentang yang tidak bergejala sering lolos dari pemeriksaan visual. Pada kacang tanah, kehilangan hasil mencapai 15–35% dan dapat melebihi 65% pada varietas rentan (Rahayu, 2012).",
+  "faktor_pemicu": [
+    "Menanam tanaman inang (cabai, tomat, terung, kentang, jahe, kacang tanah, tembakau) berturut-turut di lahan yang sama",
+    "Benih, umbi bibit, rimpang, setek, atau bibit dari pertanaman yang sakit",
+    "Tanah becek, drainase buruk, dan air irigasi yang mengalir dari petak sakit",
+    "Luka akar akibat nematoda, pengolahan tanah, atau penyiangan",
+    "Suhu tanah tinggi pada musim hujan",
+    "Tanah masam dan miskin bahan organik"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih, umbi bibit, rimpang, setek, atau bibit sehat dari pertanaman yang bebas layu bakteri; umbi bibit kentang sebaiknya bersertifikat karena infeksi laten tidak tampak.",
+      "Gilir lahan sedikitnya dua tahun dengan tanaman bukan inang, misalnya padi sawah atau jagung.",
+      "Tanam varietas tahan bila tersedia, misalnya varietas kacang tanah yang tahan layu bakteri, atau sambung tomat pada batang bawah yang tahan.",
+      "Perbaiki drainase dan buat bedengan tinggi; jangan mengalirkan air dari petak sakit ke petak sehat.",
+      "Tambahkan bahan organik matang, dan beri kapur pertanian pada tanah masam.",
+      "Kendalikan nematoda puru akar, dan hindari melukai akar saat penyiangan dan pembumbunan.",
+      "Bersihkan gulma inang dan tanaman inang yang tumbuh sendiri di sekitar lahan."
+    ],
+    "hayati": [
+      "Gunakan bakteri antagonis _Pseudomonas fluorescens_. Pada kacang tanah, isolat dari rizosfer kacang-kacangan menghambat bakteri layu (Rahayu, 2012); pada nilam, formula campuran isolat Pf19 dan Pf101 yang diberikan pada benih (setek) dan bibit menekan layu bakteri di lahan endemis di Pasaman Barat (Nasrun & Burhanuddin, 2016).",
+      "Pada jahe gajah di Bali, perendaman rimpang bibit dalam suspensi _Bacillus_ sp. yang dipadukan dengan vermikompos, abu kayu bakar, dan mikoriza saat tanam menekan penyakit layu di lahan endemis (Sudana & Lotrini, 2005).",
+      "Ekstrak akar serai dan teki menunjukkan efek menekan layu bakteri kacang tanah (Rahayu, 2012)."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman yang layu beserta akar dan tanah di sekitarnya, masukkan ke dalam karung, lalu musnahkan jauh dari lahan; jangan dibuang ke saluran air.",
+      "Bersihkan cangkul, pisau, dan gunting pangkas dengan disinfektan setelah dipakai di petak sakit, dan bersihkan tanah yang menempel pada alas kaki.",
+      "Pada jahe, perlakuan udara panas pada rimpang bibit dilaporkan menurunkan infeksi."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada bakterisida yang dapat menyembuhkan tanaman yang sudah layu; pengendalian bertumpu pada bahan tanam sehat, rotasi, sanitasi, dan agens hayati. Bila memakai bakterisida untuk perlakuan bibit atau tanah, pilih produk yang terdaftar untuk layu bakteri pada tanaman tersebut, ikuti label, dan jangan mengandalkannya sebagai satu-satunya cara.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Pseudomonas fluorescens_ (bakteri antagonis)", "_Bacillus_ spp. (bakteri antagonis)", "Cendawan mikoriza arbuskular"],
+  "status": ["OPT utama cabai, tomat, terung, dan kentang", "OPT utama jahe, kacang tanah, tembakau, dan nilam", "OPT penting jati (bibit dan tanaman muda)"],
+  "sebaran": "Tersebar di seluruh Indonesia dari dataran rendah sampai dataran tinggi. Pada kacang tanah, penyakit ini dilaporkan di Sumatera Utara, Sumatera Barat, Lampung, Jawa Barat, Jawa Tengah, Jawa Timur, Bali, Sulawesi Utara, dan Sulawesi Selatan (Rahayu, 2012). Indonesia juga merupakan daerah asal filotipe IV dari kompleks bakteri ini.",
+  "terkait": ["penyakit-darah-pisang", "bakteri-pembuluh-kayu-cengkeh", "layu-fusarium-tomat", "layu-fusarium-cabai", "nematoda-puru-akar", "busuk-rimpang-jahe", "busuk-lunak"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/hortikultura/tomat/", "/hortikultura/terung/", "/hortikultura/kentang/", "/pangan/kacang-tanah/", "/hortikultura/jahe/", "/hortikultura/temulawak/", "/perkebunan/tembakau/", "/perkebunan/nilam/", "/kehutanan/jati/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/", "/opt/gejala-dan-diagnosis-opt/"],
+  "catatan": "Menurut taksonomi terbaru, bakteri ini adalah kompleks spesies yang terdiri atas _R. solanacearum_ (filotipe II), _R. pseudosolanacearum_ (filotipe I dan III), dan _R. syzygii_ (filotipe IV) dengan tiga subspesies: _indonesiensis_ (layu pada berbagai tanaman), _celebesensis_ (penyakit darah pisang), dan _syzygii_ (penyakit pembuluh kayu cengkeh). Banyak pustaka lama menyebutnya _Pseudomonas solanacearum_. Layu bakteri dibedakan dari layu fusarium dengan uji lendir: layu fusarium menunjukkan pembuluh cokelat tanpa lendir.",
+  "sumber": [
+    { "judul": "Polyphasic taxonomic revision of the Ralstonia solanacearum species complex: proposal to emend the descriptions of Ralstonia solanacearum and Ralstonia syzygii and reclassify current R. syzygii strains as Ralstonia syzygii subsp. syzygii subsp. nov., R. solanacearum phylotype IV strains as Ralstonia syzygii subsp. indonesiensis subsp. nov., banana blood disease bacterium strains as Ralstonia syzygii subsp. celebesensis subsp. nov. and R. solanacearum phylotype I and III strains as Ralstonia pseudosolanacearum sp. nov.", "penerbit": "I. Safni, I. Cleenwerck, P. De Vos, M. Fegan, L. Sly & U. Kappler — International Journal of Systematic and Evolutionary Microbiology 64: 3087–3103", "tahun": 2014, "url": "https://doi.org/10.1099/ijs.0.066712-0" },
+    { "judul": "Ralstonia solanacearum species complex (RALSSO), datasheet", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RALSSO/datasheet", "catatan": "Kisaran inang, cara bertahan dan menyebar, suhu, infeksi laten pada umbi bibit, filotipe, dan pengendalian. Diakses 19 November 2026" },
+    { "judul": "Penyakit Layu Ralstonia solanacearum pada Kacang Tanah dan Strategi Pengendalian Ramah Lingkungan", "penerbit": "M. Rahayu — Buletin Palawija No. 24, Balai Penelitian Tanaman Aneka Kacang dan Umbi", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185520" },
+    { "judul": "Evaluasi Efikasi Formula Pseudomonas fluorescens untuk Pengendalian Penyakit Layu Bakteri (Ralstonia solanacearum) Nilam", "penerbit": "Nasrun & Burhanuddin — Buletin Penelitian Tanaman Rempah dan Obat 27(1)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454674" },
+    { "judul": "Pengendalian Terpadu Penyakit Layu (Ralstonia solanacearum Smith) dan Nematoda Puru Akar (Meloidogyne spp.) pada Tanaman Jahe Gajah", "penerbit": "M. Sudana & M. Lotrini — Jurnal Hama dan Penyakit Tumbuhan Tropika 5(2)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482019" },
+    { "judul": "Pengendalian Penyakit Layu Bakteri (Ralstonia solanacearum) pada Tanaman Tomat dengan Penyambungan Batang Bawah Tahan", "penerbit": "A. Choiriyah & S.D. Nurcahyanti — Jurnal Bioindustri 2(1)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1452456" },
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)", "catatan": "Menyebut Pseudomonas solanacearum sebagai salah satu penyebab penyakit jati" }
+  ],
+  "diperbarui": "2026-11-19"
+}

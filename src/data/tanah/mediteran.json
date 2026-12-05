@@ -1,0 +1,49 @@
+{
+  "slug": "mediteran",
+  "nama": "Mediteran",
+  "nama_lain": ["Mediteran Merah Kuning", "Tanah merah kapur", "Terra rossa"],
+  "klasifikasi": {
+    "usda": "Alfisols (sebagian Inceptisols)",
+    "fao_wrb": "Luvisols, Lixisols",
+    "nasional": "Mediteran (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah merah sampai cokelat dengan lapisan bawah yang lebih berliat (horizon argilik) dan kejenuhan basa tinggi; umum di perbukitan kapur dan daerah bermusim kemarau panjang.",
+  "bahan_induk": "Batu kapur (gamping), napal, dan batuan vulkanis basa sampai intermedier di daerah beriklim agak kering",
+  "warna": "Merah, cokelat kemerahan, sampai cokelat kekuningan",
+  "tekstur": "Lempung berdebu sampai liat; lapisan bawah lebih berliat daripada lapisan atas",
+  "kesuburan": "Sedang sampai tinggi; reaksi umumnya tidak masam (kejenuhan basa 50% atau lebih)",
+  "bahan_organik": "Rendah sampai sedang",
+  "ktk": "Sedang sampai tinggi",
+  "kejenuhan_basa": "Tinggi (50% atau lebih menurut sistem nasional)",
+  "drainase": "Sedang sampai baik",
+  "ciri": [
+    "Horizon B argilik: liat tercuci dari lapisan atas dan menumpuk di lapisan bawah",
+    "Kejenuhan basa tinggi sehingga tidak semasam Podsolik Merah Kuning",
+    "Mineral liat dominan tipe 1:1 yang tidak mengembang-mengerut",
+    "Sering dijumpai bersama singkapan batu kapur di perbukitan karst"
+  ],
+  "kendala": [
+    "Kekeringan: air tersedia cepat habis pada musim kemarau",
+    "Peka erosi di lereng; solum menipis dan batuan tersingkap",
+    "Bahan organik rendah dan permukaan mudah memadat",
+    "Pada Mediteran berkapur, P, Fe, dan Zn kurang tersedia"
+  ],
+  "pengelolaan": [
+    "Panen air hujan (embung, rorak) dan tanam di awal musim hujan",
+    "Mulsa dan pupuk kandang atau kompos untuk menahan lengas tanah",
+    "Teras, tanaman pagar, dan agroforestri di lereng",
+    "Tidak perlu dikapur; pupuk berimbang sesuai uji tanah"
+  ],
+  "cocok_untuk": ["jagung", "kacang-tanah", "kedelai", "kacang-hijau", "sorgum", "ubi-kayu", "porang", "jambu-mete", "mangga", "tebu"],
+  "sebaran": ["DI Yogyakarta (Gunungkidul)", "Jawa Tengah (Wonogiri)", "Jawa Timur (Pacitan, Tuban, Lamongan)", "Madura", "Bali dan Nusa Tenggara", "Sulawesi Selatan"],
+  "halaman": "/tanah/mediteran/",
+  "sumber": [
+    { "judul": "Retensi Air Tanah pada Jenis Tanah dan Penggunaan Lahan di Kabupaten Lamongan (Zuhdi, Wahjunie, Tarigan)", "penerbit": "Jurnal Tanah dan Iklim 46(1): 13–21", "tahun": 2022, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3295/3333" },
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Mediteran: horizon argilik, KB ≥ 50%)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Genesis Tanah Batuan pada Formasi Wuni dan Wonosari Punung di Girisubo Gunungkidul (O. Indrawati)", "penerbit": "Skripsi, Universitas Gadjah Mada", "tahun": 2016, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/96945" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" }
+  ]
+}

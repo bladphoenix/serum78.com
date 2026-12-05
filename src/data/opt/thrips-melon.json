@@ -1,0 +1,72 @@
+{
+  "slug": "thrips-melon",
+  "nama": "Thrips melon",
+  "nama_lain": ["trips palmi", "melon thrips", "southern yellow thrips"],
+  "nama_ilmiah": "Thrips palmi",
+  "penulis_takson": "Karny, 1925",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Thysanoptera: Thripidae",
+  "tanaman_inang": ["melon", "semangka", "mentimun", "terung", "kentang"],
+  "inang_lain": "Polifag: labu dan zukini, kemangi (_Ocimum_ sp.), katuk (_Sauropus androgynus_), stroberi, kecubung (_Datura metel_), serta banyak gulma berbunga dan tanaman hias.",
+  "bagian_diserang": ["daun", "pucuk", "bunga", "buah"],
+  "fase_rentan": "Fase vegetatif sampai pembungaan dan awal pembentukan buah; tanaman muda paling cepat rusak.",
+  "ringkas": "Thrips kuning kecil yang mengisap bawah daun, pucuk, bunga, dan buah labu-labuan, terung, dan kentang; daun keperakan dan keriting, tanaman kerdil, buah bergores. Juga penular tospovirus.",
+  "gejala": [
+    "Bercak keperakan atau kecokelatan di permukaan bawah daun, terutama di sepanjang ibu tulang dan tulang daun.",
+    "Daun muda melengkung ke atas, kerdil, dan berubah bentuk; pucuk tumbuh tidak normal.",
+    "Pada serangan berat daun mengering cokelat dan tanaman kerdil, terutama pada tanaman muda.",
+    "Buah muda bergores atau berkerak, bentuknya cacat, dan dapat gugur sebelum waktunya."
+  ],
+  "tanda": "Imago bersayap, ramping, berwarna kuning, panjang sekitar 1 mm; nimfa kuning pucat. Banyak ditemukan di permukaan bawah daun dekat tulang daun dan di dalam bunga.",
+  "bioekologi": "Telur diletakkan di dalam jaringan daun muda, bunga, dan buah, lalu menetas dalam 3–4 hari. Nimfa melewati dua instar yang aktif makan, kemudian dua tahap tidak makan (prapupa dan pupa) di dalam tanah. Dari telur sampai dewasa diperlukan 10–12 hari pada suhu 30 °C dan 14–16 hari pada 25 °C, sedangkan imago dapat hidup 30–90 hari, sehingga populasi naik sangat cepat. Thrips tertarik pada gulma berbunga dan berpindah antarpertanaman yang ditanam bertumpang tindih. Herbisida yang disemprotkan saat tanam dapat mendorong thrips dari gulma yang mati ke tanaman muda.",
+  "faktor_pemicu": [
+    "Cuaca panas dan kering",
+    "Penanaman tanaman inang bertumpang tindih (beda umur) dalam satu hamparan",
+    "Gulma berbunga di sekitar lahan",
+    "Herbisida yang mematikan gulma tepat saat tanaman baru ditanam",
+    "Insektisida berspektrum luas yang memicu resistensi dan membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Hindari menanam tanaman inang secara bertumpang tindih; beri jeda antarpertanaman dan musnahkan sisa tanaman setelah panen.",
+      "Bersihkan gulma di dalam dan sekitar lahan sebelum dan selama musim tanam.",
+      "Letakkan persemaian jauh dari pertanaman lain, bebas gulma, dan lindungi dengan kasa antiserangga.",
+      "Gunakan mulsa plastik perak untuk mengurangi kedatangan thrips.",
+      "Amati permukaan bawah daun dan bunga seminggu sekali."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti kepik _Orius_ spp., tungau predator, dan larva lacewing; di beberapa negara _Orius_ dilepas untuk mengendalikan thrips.",
+      "Jamur entomopatogen _Beauveria bassiana_ dapat dipakai sebagai agens hayati.",
+      "Mimba mengurangi aktivitas makan dan bertelur imago."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap lekat biru atau kuning untuk memantau dan menangkap imago.",
+      "Musnahkan sisa tanaman dan sampah tanaman setelah panen.",
+      "Cabut tanaman yang menunjukkan gejala virus agar tidak menjadi sumber penularan."
+    ],
+    "kimia": {
+      "catatan": "Minyak hortikultura atau sabun insektisida yang terdaftar dapat menekan populasi bila disemprotkan beberapa kali ke permukaan bawah daun dan pucuk, sebaiknya sore hari. Bila populasi tetap tinggi, gunakan insektisida yang terdaftar untuk thrips pada tanaman tersebut, ikuti label, dan rotasi kelompok cara kerja (IRAC). Hindari pemakaian berulang insektisida berspektrum luas seperti piretroid sintetis karena lebih banyak membunuh musuh alami dan memicu resistensi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Kepik _Orius_ spp. (predator)",
+    "Tungau predator (Phytoseiidae)",
+    "Larva lacewing (Chrysopidae)",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT penting labu-labuan, terung, dan kentang", "Penular tospovirus"],
+  "sebaran": "Tersebar di Asia termasuk Indonesia; spesies ini dideskripsikan dari spesimen asal Sumatera. Di Jawa tercatat antara lain di Bogor, Cianjur, dan Bandung pada mentimun, terung, dan tomat (Sartiami dan Mound, 2013).",
+  "terkait": ["thrips-cabai", "thrips-bawang", "thrips-kacang", "thrips-burik-manggis"],
+  "halaman_terkait": ["/hortikultura/melon/", "/hortikultura/semangka/", "/hortikultura/mentimun/", "/hortikultura/terung/", "/hortikultura/kentang/"],
+  "catatan": "Selain inang di atas, _T. palmi_ juga menyerang cabai, tomat, buncis, dan kubis. Sebagai penular tospovirus, thrips hanya perlu makan sebentar untuk menularkan virus, sehingga perlindungan harus dimulai sejak persemaian.",
+  "sumber": [
+    { "judul": "Melon thrips (lembar fakta no. 106)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G. dan Mua, M.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/melon_thrips_106.htm" },
+    { "judul": "Identification of the terebrantian thrips (Insecta, Thysanoptera) associated with cultivated plants in Java, Indonesia", "penerbit": "ZooKeys 306: 1–21 (Sartiami, D. dan Mound, L.A.)", "tahun": 2013, "url": "https://doi.org/10.3897/zookeys.306.5455" },
+    { "judul": "Thrips palmi (THRIPL)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/THRIPL" }
+  ],
+  "diperbarui": "2026-11-19"
+}

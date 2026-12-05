@@ -1,0 +1,51 @@
+{
+  "slug": "laterit",
+  "nama": "Laterit",
+  "nama_lain": ["Tanah laterit", "Tanah lateritik", "Oksisol", "Tanah merah besi"],
+  "klasifikasi": {
+    "usda": "Oxisols (mis. Hapludox, Eutrudox, Acrudox; berplintit: Plinthic)",
+    "fao_wrb": "Ferralsols; Plinthosols bila kaya plintit",
+    "nasional": "Oksisol (PPT 1983; Klasifikasi Tanah Nasional 2016, mis. Oksisol Eutrik); dahulu dikenal sebagai tanah lateritik"
+  },
+  "ringkas": "Tanah sangat tua dan lapuk lanjut yang kaya oksida besi dan aluminium: merah, dalam, gembur, tetapi miskin hara; sebagian mengandung plintit yang mengeras menjadi batu laterit.",
+  "bahan_induk": "Batuan beku dan sedimen yang lapuk sangat lanjut (granit, granodiorit, batuan ultrabasa seperti peridotit dan serpentinit) di iklim tropika basah",
+  "warna": "Merah tua, merah marun, sampai merah kekuningan (hue 2,5YR–10R)",
+  "tekstur": "Liat, tetapi gembur dan berstruktur remah halus; bisa bercampur konkresi atau kerikil besi",
+  "ph": [4.0, 6.0],
+  "kesuburan": "Rendah sampai sangat rendah; umumnya masam (contoh Panyipatan pH 4,1–4,9; tanah dari batuan ultrabasa Sulawesi pH 3,9–7,0)",
+  "bahan_organik": "Rendah sampai sedang",
+  "ktk": "Sangat rendah sampai rendah (KTK liat 16 cmol(+)/kg atau kurang)",
+  "kejenuhan_basa": "Umumnya rendah; tanah dari batuan ultrabasa dapat lebih dari 35%",
+  "drainase": "Baik; air cepat meresap, tetapi daya simpan hara rendah",
+  "ciri": [
+    "Horizon B oksik: liat beraktivitas rendah (kaolinit, goetit, hematit, gibsit) dengan KTK liat 16 cmol(+)/kg atau kurang",
+    "Mineral mudah lapuk hampir habis; fraksi pasir didominasi kuarsa dan mineral resisten",
+    "Solum sangat dalam dengan batas horizon yang baur",
+    "Sebagian mengandung plintit, bercak merah kaya besi yang mengeras tak balik menjadi batu laterit bila tersingkap",
+    "Pada tanah sangat lapuk, muatan bersihnya bisa positif (pH KCl lebih tinggi dari pH H₂O)"
+  ],
+  "kendala": [
+    "Miskin N, P, K, dan basa; hara pupuk mudah tercuci",
+    "Fosfat diikat kuat oleh oksida besi dan aluminium",
+    "Masam dengan kejenuhan Al tinggi pada sebagian besar Oksisol",
+    "Lapisan plintit atau batu laterit menghambat akar; tanah dari batuan ultrabasa berkadar nikel dan kromium tinggi"
+  ],
+  "pengelolaan": [
+    "Bahan organik dan biochar rutin untuk menaikkan KTK",
+    "Kapur atau dolomit sesuai Al-dd; pupuk N dan K diberikan bertahap",
+    "Pupuk P ditempatkan dekat akar; fosfat alam reaktif untuk tanah masam",
+    "Tanah dari batuan ultrabasa diarahkan untuk tanaman yang tidak dimakan langsung dan pH dinaikkan untuk menekan logam berat"
+  ],
+  "cocok_untuk": ["karet", "kelapa-sawit", "nanas", "ubi-kayu", "jagung", "padi-gogo", "lada"],
+  "sebaran": ["Kalimantan Selatan (Panyipatan, Tanah Laut)", "Sumatera (antara lain Sitiung)", "Sulawesi Selatan, Tenggara, dan Tengah (batuan ultrabasa)", "Kalimantan dan Sumatera lainnya"],
+  "luas": { "nilai": 14.2, "satuan": "juta ha", "sumber": "luas Oxisol, Hidayat dan Mulyani 2005" },
+  "halaman": "/tanah/laterit/",
+  "sumber": [
+    { "judul": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam (A. Kasno)", "penerbit": "Jurnal Sumberdaya Lahan 13(1): 27–40", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "judul": "Tanah-tanah dari Batuan Ultrabasik di Sulawesi: Kandungan Logam Berat dan Arahan Pengelolaan untuk Pertanian (E. Suryani dan S. Ritung)", "penerbit": "Jurnal Tanah dan Iklim 42(2): 111–124", "tahun": 2018, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3220/3255" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Ferralsols dan Plinthosols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e08a.htm" }
+  ]
+}

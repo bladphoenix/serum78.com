@@ -1,0 +1,62 @@
+{
+  "slug": "bercak-daun-pestalotiopsis",
+  "nama": "Bercak daun Pestalotiopsis",
+  "nama_lain": ["gray leaf spot", "leaf blight"],
+  "nama_ilmiah": "Pestalotiopsis palmarum",
+  "penulis_takson": "(Cooke) Steyaert",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Sporocadaceae",
+  "tanaman_inang": ["kelapa", "aren"],
+  "inang_lain": "Berbagai jenis palem lain.",
+  "bagian_diserang": ["daun", "anak daun"],
+  "fase_rentan": "Bibit di pembibitan dan tanaman muda yang baru dipindahkan, tetapi tanaman dewasa juga dapat terserang; pada aren bercak muncul pada daun yang agak tua.",
+  "ringkas": "Penyakit jamur pada daun kelapa dan aren: bercak membesar, cokelat kekuningan sampai kelabu pada kelapa atau kuning keputihan pada aren, dengan bintik hitam di permukaannya; paling merugikan di pembibitan.",
+  "gejala": [
+    "Bercak tembus cahaya pada anak daun yang kemudian berubah cokelat kekuningan sampai kelabu.",
+    "Bercak-bercak bersatu membentuk bercak yang lebih besar dengan bintik-bintik hitam (aservulus jamur) di permukaannya.",
+    "Pada serangan berat anak daun mengering seperti terbakar (hawar daun) sehingga bibit merana.",
+    "Pada aren, bercak membesar sampai berdiameter 2–3 cm, berwarna kuning keputihan dengan bintik-bintik hitam di tengahnya, dan tampak di permukaan atas maupun bawah daun yang agak tua. Di pembibitan aren penyakit ini sering ditemukan bersama bercak daun _Helminthosporium_ sp. dan dapat mematikan bibit.",
+    "Penyakit dapat menyerang tanaman muda maupun dewasa."
+  ],
+  "tanda": "Bintik-bintik hitam kecil (aservulus) pada bercak yang berisi konidium bersekat dengan rambut halus (apendiks) di ujungnya; pengamatan dengan mikroskop membantu memastikan penyebabnya.",
+  "bioekologi": "Jamur bertahan pada daun sakit dan sisa tanaman. Spora mudah berkembang pada daun yang basah, terlebih bila aliran udara di sekitar tanaman tidak lancar. Lingkungan yang lembap, drainase kebun yang kurang baik, serta tajuk yang terlalu rimbun tanpa pemangkasan mendukung munculnya penyakit ini.",
+  "faktor_pemicu": [
+    "Kelembapan tinggi dan daun lama basah",
+    "Drainase kebun yang buruk",
+    "Tajuk terlalu rimbun dan sirkulasi udara buruk",
+    "Bibit terlalu rapat di pembibitan"
+  ],
+  "ambang": { "teks": "Pada aren, pengendalian dianjurkan bila bercak sudah menutupi 25% luas permukaan daun.", "sumber": "Pedoman Budidaya Aren yang Baik, Lampiran Permentan No. 133/Permentan/OT.140/12/2013" },
+  "pengendalian": {
+    "pencegahan": [
+      "Atur jarak bibit di pembibitan dan hindari penyiraman berlebihan agar daun cepat kering.",
+      "Perbaiki drainase kebun dan pangkas pelepah tua yang terlalu rimbun agar sirkulasi udara lancar.",
+      "Pupuk berimbang agar bibit tumbuh kuat dan hindari nitrogen berlebihan; pada aren juga dianjurkan pupuk yang mengandung klorida, seperti KCl."
+    ],
+    "hayati": [
+      "Bakteri endofit asal tanaman palem sedang diteliti sebagai agens hayati; isolat terbaik menghambat _Pestalotiopsis_ sp. sampai 64% pada uji antagonis di laboratorium."
+    ],
+    "mekanis_fisik": [
+      "Di pembibitan, potong daun yang sakit lalu bakar agar penyakit tidak meluas."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipakai terutama di pembibitan, pada benih, atau pada tanaman muda yang baru dipindahkan bila penyakit meluas. Pakai fungisida yang terdaftar, ikuti dosis pada label, dan semprotkan merata pada daun. Pada aren, pedoman budidaya Kementan menganjurkan penyemprotan fungisida berbahan tembaga setelah ambang tercapai.",
+      "bahan_aktif": ["mankozeb", "klorotalonil"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kelapa dan aren"],
+  "sebaran": "Pembibitan dan pertanaman kelapa di Indonesia, termasuk kelapa kopyor. Pada aren, penelitian Balai Penelitian Tanaman Palma mencatat bercak daun ini di antara hama dan penyakit aren yang ditemukan di Sulawesi Utara, Kalimantan Timur, dan Banten.",
+  "terkait": ["gugur-daun-pestalotiopsis", "busuk-phytophthora-palmivora", "kumbang-janur-kelapa", "busuk-tandan"],
+  "halaman_terkait": ["/perkebunan/kelapa/", "/perkebunan/aren/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Bercak daun kelapa juga dapat disebabkan jamur lain, seperti _Helminthosporium_ sp. dan _Curvularia maculans_, yang sering ditemukan bersama; pemeriksaan laboratorium membantu memastikan penyebabnya. Pada aren, pedoman budidaya Kementan hanya menyebut penyebabnya _Pestalotiopsis_ tanpa nama spesies; tinjauan pustaka Siregar (2016) menyebutnya _P. palmarum_ (dalam naskahnya tertulis palvarium), tetapi abstraknya hanya menyebut _Pestalotia_ sp. Penelitian di Indonesia yang memastikan spesies penyebabnya pada aren belum ditemukan.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Kelapa", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/195" },
+    { "judul": "Penapisan dan potensi bakteri endofit asal tanaman Arecaceae sebagai agens pengendali hayati cendawan Pestalotiopsis sp. penyebab penyakit bercak daun pada kelapa kopyor (Cocos nucifera)", "penerbit": "Menara Perkebunan 85(1) (D. Eris, A. Munif, B.P.W. Soekarno, A. Purwantara)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/945233" },
+    { "judul": "Host Resistance in Coconut Leaves Against Leaf Blight Disease Caused by Pestalotiopsis palmarum (Cooke) Stey", "penerbit": "CORD 13(2), International Coconut Community (A. Karthikeyan, R. Bhaskaran)", "tahun": 1997, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1745168" },
+    { "judul": "Lampiran Peraturan Menteri Pertanian Nomor 133/Permentan/OT.140/12/2013 tentang Pedoman Budidaya Aren (Arenga pinnata Merr.) yang Baik", "penerbit": "Kementerian Pertanian (JDIH BPK RI)", "tahun": 2013, "url": "https://peraturan.bpk.go.id/Download/152999/Lamp.%20Permentan%20Nomor%20133%20Tahun%202013.pdf" },
+    { "judul": "Inventarisasi Serangga Penyerbuk, Hama dan Penyakit Dominan pada Aren", "penerbit": "A.Z. Siregar — Jurnal Pertanian Tropik 3(2): 170–176, Universitas Sumatera Utara", "tahun": 2016, "url": "https://idjpcr.usu.ac.id/jpt/article/view/2969" }
+  ],
+  "diperbarui": "2026-11-19"
+}

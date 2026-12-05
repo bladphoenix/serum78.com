@@ -1,0 +1,70 @@
+{
+  "slug": "layu-fusarium-bawang",
+  "nama": "Layu fusarium bawang",
+  "nama_lain": ["moler", "busuk pangkal umbi", "busuk umbi fusarium", "Fusarium basal rot"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. cepae",
+  "penulis_takson": "(H.N. Hansen) W.C. Snyder & H.N. Hansen, 1940",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["bawang-merah", "bawang-putih"],
+  "inang_lain": "Bawang bombay, bawang daun, dan bawang-bawangan (_Allium_) lain.",
+  "bagian_diserang": ["akar", "dasar umbi (cakram)", "umbi", "daun"],
+  "fase_rentan": "Sejak tanam sampai pembentukan umbi; umbi juga dapat terus membusuk di penyimpanan.",
+  "ringkas": "Penyakit jamur tular tanah dan tular umbi bibit: daun bawang menguning dan terpelintir (moler), akar dan dasar umbi busuk sehingga tanaman mudah dicabut. Juga membusukkan umbi bawang putih.",
+  "gejala": [
+    "Daun menguning mulai dari ujung lalu layu; pada bawang merah daun sering terpelintir atau meliuk (moler).",
+    "Akar membusuk kecokelatan dan dasar umbi (cakram) busuk, sehingga tanaman mudah dicabut.",
+    "Dasar umbi yang busuk ditumbuhi miselium putih, krem, sampai keunguan.",
+    "Bawang putih: akar dan pangkal umbi busuk, tanaman layu, daun menguning dari ujung, dan umbi membusuk.",
+    "Umbi yang tampak sehat saat panen dapat membusuk selama penyimpanan dan menjadi sumber penyakit bila dipakai sebagai bibit."
+  ],
+  "tanda": "Miselium putih, krem, sampai keunguan pada dasar umbi yang busuk; di bawah mikroskop tampak makrokonidia berbentuk bulan sabit bersekat 2–3 dan mikrokonidia lonjong.",
+  "bioekologi": "Jamur tular tanah dan tular umbi bibit. Patogen bertahan bertahun-tahun di tanah sebagai klamidospora dan pada sisa tanaman, lalu masuk melalui akar, dasar umbi, atau luka akibat serangga tanah, nematoda, dan alat. Umbi bibit dari pertanaman yang sakit membawa jamur ke lahan baru. Penyakit berkembang pada tanah yang hangat dan lembap atau becek, sehingga sering berat pada musim hujan dan di lahan yang ditanami bawang terus-menerus. Ketahanan kultivar berbeda-beda: dalam uji di rumah kaca, kultivar Tiron tergolong tahan moler (Kaeni dkk., 2014).",
+  "faktor_pemicu": [
+    "Umbi bibit dari pertanaman yang sakit atau umbi yang terluka",
+    "Menanam bawang terus-menerus di lahan yang sama",
+    "Tanah becek, drainase buruk, dan musim hujan",
+    "Luka pada akar dan umbi akibat serangga tanah, nematoda, atau alat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit sehat yang tidak luka dari pertanaman yang bebas moler; buang umbi yang dasarnya busuk saat seleksi bibit.",
+      "Pilih kultivar yang lebih tahan sesuai kondisi setempat, misalnya Tiron yang tergolong tahan dalam uji rumah kaca (Kaeni dkk., 2014).",
+      "Gilir dengan padi sawah; penggenangan membantu menekan jamur di dalam tanah.",
+      "Buat bedengan tinggi dengan saluran pembuangan yang baik agar tanah tidak becek."
+    ],
+    "hayati": [
+      "Semprotkan bakteri antagonis _Pseudomonas fluorescens_ P60. Dalam uji lapang, agens ini menekan moler sampai sekitar 42% dan populasi akhir patogen sampai sekitar 81%, sedangkan _Trichoderma harzianum_ dan _T. koningii_ kurang efektif pada percobaan tersebut (Santoso dkk., 2007).",
+      "Pada bawang putih di Tawangmangu, mikoriza dan pupuk organik menekan layu dan busuk umbi: kombinasi mikoriza, kompos, dan arang sekam menekan layu paling tinggi (sekitar 26%), sedangkan mikoriza dan kompos menekan busuk umbi sekitar 35% (Supyani dkk., 2023).",
+      "_Trichoderma_ yang diberikan ke tanah atau bersama pupuk kandang juga banyak diuji di Indonesia dengan hasil yang beragam, sehingga sebaiknya dipadukan dengan cara lain."
+    ],
+    "mekanis_fisik": [
+      "Rendam umbi bibit dalam air panas sebelum tanam. Suhu dan lama terbaik bergantung kultivar, misalnya 50 °C selama 15 menit untuk kultivar Kuning dan Crok, serta 45 °C selama 15 menit untuk Trisula (Kaeni dkk., 2014).",
+      "Cabut tanaman yang menguning dan terpelintir beserta umbinya, lalu musnahkan jauh dari lahan.",
+      "Keringkan dan sortir umbi hasil panen dengan baik sebelum disimpan; buang umbi yang busuk."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak dapat menyembuhkan umbi atau tanaman yang sudah terinfeksi. Bila diperlukan, perlakuan umbi bibit dengan fungisida yang terdaftar untuk sasaran ini dapat dipadukan dengan umbi bibit sehat, rotasi, dan agens hayati. Ikuti dosis dan cara pakai pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Pseudomonas fluorescens_ P60 (bakteri antagonis)", "_Trichoderma harzianum_ (jamur antagonis)", "Cendawan mikoriza arbuskular"],
+  "status": ["OPT utama bawang merah", "OPT penting bawang putih"],
+  "sebaran": "Tersebar di sentra bawang merah dan bawang putih Indonesia, antara lain Enrekang (Sulawesi Selatan), dataran tinggi Karo (Sumatera Utara), Pulau Lakor (Maluku Barat Daya), dan Tawangmangu (Jawa Tengah).",
+  "terkait": ["embun-bulu-bawang", "bercak-ungu", "antraknosa-bawang", "ulat-bawang", "layu-fusarium-cabai", "layu-fusarium-tomat"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/hortikultura/bawang-putih/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/"],
+  "catatan": "Istilah moler dipakai petani untuk gejala daun bawang merah yang terpelintir dan menguning. Daun terpelintir juga dapat ditimbulkan antraknosa (_Colletotrichum_), jadi pastikan penyebabnya dengan memeriksa akar dan dasar umbi: pada layu fusarium akar dan dasar umbi busuk.",
+  "sumber": [
+    { "judul": "Penekanan Hayati Penyakit Moler pada Bawang Merah dengan Trichoderma harzianum, Trichoderma koningii, dan Pseudomonas fluorescens P60", "penerbit": "S.E. Santoso, L. Soesanto & T.A.D. Haryanto — Jurnal Hama dan Penyakit Tumbuhan Tropika 7(1)", "tahun": 2007, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482138" },
+    { "judul": "Efektivitas Suhu dan Lama Perendaman Bibit Empat Kultivar Bawang Merah (Allium cepa L. Kelompok Aggregatum) pada Pertumbuhan dan Daya Tanggapnya terhadap Penyakit Moler", "penerbit": "E. Kaeni, Toekidjo & S. Subandiyah — Vegetalika 3(1), Universitas Gadjah Mada", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1334174" },
+    { "judul": "Evaluasi Efektivitas Mikoriza dan Pupuk Organik terhadap Pengendalian Serangan Fusarium oxysporum f.sp. cepae pada Bawang Putih", "penerbit": "Supyani, D.N. Septariani, Z.T. Haqiki & Hadiwiyono — Agrosains: Jurnal Penelitian Agronomi 25(2), Universitas Sebelas Maret", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4628513" },
+    { "judul": "Identifikasi Cendawan Penyebab Penyakit Moler pada Tanaman Bawang Merah (Allium ascalonicum L.) di Kabupaten Enrekang", "penerbit": "Hikmahwati, M.R. Auliah, Ramlah & Fitrianti — AGROVITAL: Jurnal Ilmu Pertanian 5(2)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2111226" },
+    { "judul": "The Effect of Shallot Bulbs Storage Duration and Paclobutrazol Treatments to Disease Attacks on Shallot Plant in Karo Highlands", "penerbit": "R. Tarigan, F. Manik & S. Barus — JERAMI: Indonesian Journal of Crop Science 1(2)", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/924073", "catatan": "Layu fusarium termasuk penyakit yang ditemukan pada bawang merah di dataran tinggi Karo" },
+    { "judul": "Kejadian Penyakit pada Tanaman Bawang Merah (Allium cepa) di Pulau Lakor Kabupaten Maluku Barat Daya", "penerbit": "K. Kaary, W. Rumahlewang & G.N.C. Tuhumury — Kalwedo Sains 3(1), Universitas Pattimura", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4112155" },
+    { "judul": "Fusarium oxysporum f. sp. cepae (FUSACE)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/FUSACE" }
+  ],
+  "diperbarui": "2026-11-19"
+}

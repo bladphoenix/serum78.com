@@ -1,0 +1,65 @@
+{
+  "slug": "kutu-hijau",
+  "nama": "Kutu hijau",
+  "nama_lain": ["kutu tempurung hijau", "green coffee scale", "green scale"],
+  "nama_ilmiah": "Coccus viridis",
+  "penulis_takson": "(Green, 1889)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Coccidae",
+  "tanaman_inang": ["kopi-arabika", "kopi-robusta"],
+  "inang_lain": "Polifag: juga jeruk, jambu biji, mangga, dan banyak tanaman berkayu lain.",
+  "bagian_diserang": ["daun muda", "pucuk", "ranting hijau", "tangkai buah"],
+  "fase_rentan": "Bibit di pembibitan dan tanaman muda, serta pucuk dan cabang muda pada tanaman dewasa.",
+  "ringkas": "Kutu tempurung hijau pipih yang menempel berderet di balik daun muda, pucuk, dan tangkai buah kopi; mengisap cairan tanaman, memicu embun jelaga, dan dapat mematikan bibit.",
+  "gejala": [
+    "Kutu pipih lonjong berwarna hijau pucat menempel berderet di sepanjang tulang daun di permukaan bawah daun muda, pada pucuk, dan ranting hijau.",
+    "Daun dan buah tertutup embun madu yang lengket lalu ditumbuhi embun jelaga hitam.",
+    "Daun menguning, pertumbuhan pucuk terhambat, dan buah muda dapat gugur.",
+    "Bibit yang terserang berat tumbuh kerdil dan dapat mati.",
+    "Banyak semut berkeliaran pada tanaman yang terserang."
+  ],
+  "tanda": "Kutu betina dewasa berbentuk lonjong pipih berwarna hijau kekuningan dengan garis gelap berbentuk huruf U di punggung, panjang sekitar 2–3 mm; nimfa muda bergerak aktif mencari tempat menempel.",
+  "bioekologi": "Kutu hijau berkembang biak terutama tanpa kawin; telur diletakkan di bawah tubuh induk dan segera menetas. Nimfa muda menyebar dengan merayap atau terbawa angin, semut, dan bibit, lalu menetap dan mengisap cairan daun serta ranting muda. Semut yang memakan embun madu melindungi kutu dari musuh alaminya sehingga populasi cepat meningkat. Di rumah kaca Puslitbang Perkebunan, kutu hijau mendominasi (sekitar 81%) hama pengisap pada bibit kopi arabika dan populasinya terus naik selama lima bulan, tertinggi pada varietas Kartika yang cabangnya lentur dan ruasnya pendek.",
+  "faktor_pemicu": [
+    "Semut yang memelihara dan melindungi koloni kutu",
+    "Pembibitan yang rapat tanpa pengamatan rutin",
+    "Penyemprotan insektisida berspektrum luas yang membunuh musuh alami",
+    "Bibit yang sudah terinfestasi dari pembibitan lain"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa bibit di pembibitan secara rutin dan jangan menanam bibit yang terinfestasi.",
+      "Kendalikan semut yang memelihara kutu, misalnya dengan membongkar sarangnya atau memasang pita lengket di batang.",
+      "Pangkas tunas air dan cabang yang terserang berat, lalu musnahkan.",
+      "Pupuk berimbang dan atur naungan agar tanaman tumbuh sehat."
+    ],
+    "hayati": [
+      "Lestarikan jamur _Lecanicillium lecanii_ yang menyelimuti kutu dengan lapisan putih; jamur ini dapat menekan populasi secara alami pada cuaca lembap.",
+      "Lestarikan pemangsa seperti ulat _Eublemma_ sp., yang memangsa sekitar 97 ekor kutu per ulat dalam uji laboratorium di Bandar Lampung, serta kumbang koksi dan tawon parasitoid.",
+      "Ekstrak biji keben (_Barringtonia asiatica_) diuji sebagai insektisida nabati terhadap kutu hijau pada kopi di Papua."
+    ],
+    "mekanis_fisik": [
+      "Pada bibit dan tanaman kecil, sikat atau usap koloni kutu dari daun dan ranting.",
+      "Potong dan musnahkan ranting yang terserang berat."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila serangan berat dan cara lain tidak cukup, terutama pada bibit. Gunakan insektisida terdaftar untuk kutu tempurung pada kopi, ikuti dosis label, dan patuhi masa henti sebelum panen. Penyemprotan berspektrum luas membunuh jamur dan serangga musuh alami sehingga kutu dapat meledak kembali.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["Jamur _Lecanicillium lecanii_", "_Eublemma_ sp. (ulat pemangsa, Erebidae)", "Kumbang koksi (Coccinellidae)", "Tawon parasitoid"],
+  "status": ["OPT penting kopi"],
+  "sebaran": "Tersebar di sentra kopi Indonesia, antara lain Lampung, Sumatra Barat, dan Papua.",
+  "terkait": ["penggerek-buah-kopi", "penggerek-cabang-kopi", "karat-daun-kopi", "bercak-daun-kopi"],
+  "halaman_terkait": ["/perkebunan/kopi-arabika/", "/perkebunan/kopi-robusta/"],
+  "sumber": [
+    { "judul": "Dinamika Populasi Kutu Tempurung (Coccus viridis) dan Kutudaun (Aphis gossypii) pada Tiga Varietas Kopi Arabika (Coffea arabica)", "penerbit": "Rismayani, Rubiyo & M.S.D. Ibrahim — Jurnal Penelitian Tanaman Industri 19(4)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454157" },
+    { "judul": "Preliminary Study on Eublemma sp. (Eublemminae): A Lepidopteran Predator of Coccus viridis (Hemiptera: Coccidae) on Coffee Plants in Bandarlampung, Indonesia", "penerbit": "Indriyati & F.X. Susilo — Jurnal Hama dan Penyakit Tumbuhan Tropika 15(1): 10–16", "tahun": 2015, "url": "https://doi.org/10.23960/j.hptt.11510-16" },
+    { "judul": "Upaya Pemanfaatan Ekstrak Biji Keben Barringtonia asiatica (L.) Kurz terhadap Kematian Kutu Tempurung Hijau Coccus viridis pada Tanaman Kopi Coffea sp.", "penerbit": "M. Tuturop, D. Lantang & M. Kamarea — Jurnal Biologi Papua 1(2)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3396359" },
+    { "judul": "Tingkat Serangan Hama Kutu Hijau (Coccus viridis) pada Tanaman Kopi di PT PTL Coffee Bean di Kabupaten Solok Selatan", "penerbit": "A.F. Ramadhani, S. Heriza & M.P. Wisnubroto — Jurnal Ilmu-Ilmu Pertanian Indonesia 27(1)", "tahun": 2025, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5083686" },
+    { "judul": "Coccus viridis (COCCVI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/COCCVI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

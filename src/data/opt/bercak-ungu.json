@@ -1,0 +1,68 @@
+{
+  "slug": "bercak-ungu",
+  "nama": "Bercak ungu",
+  "nama_lain": ["trotol", "purple blotch", "bercak ungu Alternaria"],
+  "nama_ilmiah": "Alternaria porri",
+  "penulis_takson": "(Ellis) Cif.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pleosporaceae",
+  "tanaman_inang": ["bawang-merah", "bawang-putih"],
+  "inang_lain": "Bawang bombay, bawang daun, dan bawang prei.",
+  "bagian_diserang": ["daun", "tangkai bunga", "umbi"],
+  "fase_rentan": "Fase vegetatif lanjut sampai pembentukan umbi, terutama daun tua dan tanaman yang luka atau lemah.",
+  "ringkas": "Penyakit jamur bawang merah dan bawang putih: bercak lonjong keunguan bercincin pada daun yang meluas hingga daun patah dan mengering; berat pada musim hujan dan cuaca berembun.",
+  "gejala": [
+    "Bercak kecil melekuk berwarna putih sampai kelabu pada daun, lalu membesar dan bagian tengahnya berwarna ungu.",
+    "Bercak tua berbentuk lonjong, ungu kecokelatan dengan cincin-cincin konsentris; tepinya kemerahan atau keunguan dan dikelilingi zona kuning.",
+    "Bercak meluas dan menyatu sehingga daun patah, ujung daun mengering, dan seluruh daun mati.",
+    "Pada serangan berat umbi kecil; di penyimpanan umbi dapat membusuk berair mulai dari leher dengan warna kekuningan sampai merah kecokelatan.",
+    "Bercak serupa dapat muncul pada tangkai bunga sehingga tangkai patah."
+  ],
+  "tanda": "Lapisan seperti beludru cokelat kehitaman (konidia) pada pusat bercak saat lembap.",
+  "bioekologi": "Jamur bertahan sebagai miselium dan konidia pada sisa tanaman bawang, umbi, dan tanah. Konidia banyak terbentuk pada malam yang lembap dan disebarkan angin serta percikan air pada siang hari. Infeksi berlangsung bila daun basah oleh embun, hujan, atau kabut; daun tua dan luka akibat thrips atau hujan deras mempermudah infeksi. Penyakit paling berat pada musim hujan dan pada pertanaman yang rapat dengan pupuk N berlebih.",
+  "faktor_pemicu": [
+    "Musim hujan, embun, dan kelembapan tinggi",
+    "Daun luka akibat thrips atau hujan deras",
+    "Sisa tanaman sakit dan umbi bibit tertular",
+    "Pupuk N berlebih dan jarak tanam rapat",
+    "Penanaman bawang-bawangan terus-menerus di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit sehat dari pertanaman yang bebas penyakit.",
+      "Atur jarak tanam agar tidak terlalu rapat, terutama pada musim hujan, dan buat drainase yang baik.",
+      "Pupuk berimbang; hindari N berlebih dan cukupkan kalium.",
+      "Gilir dengan tanaman bukan bawang-bawangan dan bersihkan sisa tanaman sakit setelah panen.",
+      "Kendalikan thrips agar daun tidak luka.",
+      "Di sentra bawang merah, petani biasa menyiram tanaman segera setelah hujan untuk membilas spora dan percikan tanah yang menempel pada daun."
+    ],
+    "hayati": [
+      "Isolat lokal _Trichoderma_ sp. dari Sulawesi Tengah cukup efektif menekan pertumbuhan _A. porri_ dalam uji laboratorium (Muksin dkk., 2013); _Trichoderma_ dan bakteri antagonis seperti _Bacillus subtilis_ dapat dipakai sebagai pelengkap sanitasi dan kultur teknis di lapangan."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan daun yang bercak berat pada awal serangan.",
+      "Keringanginkan umbi dengan baik setelah panen dan simpan di tempat berventilasi; buang umbi yang busuk."
+    ],
+    "kimia": {
+      "catatan": "Fungisida diperlukan bila cuaca lembap berlangsung lama dan bercak mulai bertambah. Gunakan fungisida yang terdaftar untuk bercak ungu pada bawang merah atau bawang putih, ikuti dosis, interval, dan batas waktu sebelum panen di label, serta gilir kelompok cara kerja (FRAC). Hindari mencampur banyak fungisida dan insektisida sekaligus.",
+      "bahan_aktif": ["mankozeb", "klorotalonil", "difenokonazol"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus subtilis_ (bakteri antagonis)"],
+  "status": ["OPT utama bawang merah dan bawang putih"],
+  "sebaran": "Tersebar di seluruh sentra bawang merah dan bawang putih Indonesia, paling berat pada musim hujan.",
+  "terkait": ["antraknosa-bawang", "embun-bulu-bawang", "thrips-bawang", "layu-fusarium-bawang", "karat-bawang-putih"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/hortikultura/bawang-putih/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Bercak putih kecil pada awal serangan mirip gejala awal antraknosa; bercak ungu ditandai warna ungu dan lapisan beludru gelap, sedangkan antraknosa menunjukkan massa spora jingga. Embun bulu (_Peronospora destructor_) menimbulkan lapisan kelabu keunguan yang sering ditumbuhi _A. porri_ sebagai penyerang susulan.",
+  "sumber": [
+    { "judul": "Pengenalan Hama dan Penyakit pada Tanaman Bawang Merah dan Pengendaliannya (Panduan Teknis PTT Bawang Merah No. 2)", "penerbit": "Balai Penelitian Tanaman Sayuran, Lembang (Udiarto, B.K., W. Setiawati & E. Suryaningsih)", "tahun": 2005 },
+    { "judul": "Uji Antagonisme Trichoderma sp. terhadap Jamur Patogen Alternaria porri Penyebab Penyakit Bercak Ungu pada Bawang Merah secara In-Vitro", "penerbit": "R. Muksin, Rosmini & J. Panggeso — Agrotekbis 1(2), Universitas Tadulako", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/111540" },
+    { "judul": "Alternaria porri (purple blotch)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.4522" },
+    { "judul": "Alternaria porri (ALTEPO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ALTEPO" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "busuk-phytophthora-cabai",
+  "nama": "Busuk Phytophthora",
+  "nama_lain": ["busuk pangkal batang", "busuk batang Phytophthora", "hawar Phytophthora", "BPB lada", "Phytophthora blight", "foot rot (lada)"],
+  "nama_ilmiah": "Phytophthora capsici",
+  "penulis_takson": "Leonian",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit", "lada"],
+  "inang_lain": "Berinang luas: paprika, tomat, terung, mentimun, semangka, melon, labu, dan beberapa kacang-kacangan (Lamour dkk., 2012).",
+  "bagian_diserang": ["pangkal batang", "akar", "batang dan cabang", "daun", "buah", "sulur (lada)"],
+  "fase_rentan": "Cabai: sejak bibit sampai pembuahan, terutama setelah hujan lebat atau genangan. Lada: semua umur, paling sering pada musim hujan.",
+  "ringkas": "Penyakit oomisetes tular tanah dan air yang membusukkan pangkal batang, akar, daun, dan buah sehingga cabai dan lada layu mendadak lalu mati; penyakit terpenting lada (busuk pangkal batang).",
+  "gejala": [
+    "Cabai: pangkal batang dekat tanah busuk kebasahan, hijau gelap sampai hitam, dan menjalar ke atas; tanaman layu mendadak, tidak segar kembali, lalu mati.",
+    "Cabai: daun berbercak kebasahan hijau gelap yang cepat mengering cokelat seperti tersiram air panas; cabang dan ketiak cabang busuk menghitam.",
+    "Cabai: buah berbercak kebasahan, membusuk lunak, dan tertutup lapisan putih halus; buah kemudian mengering dan tetap menggantung.",
+    "Lada: pangkal batang di sekitar permukaan tanah busuk kehitaman; seluruh tanaman layu mendadak, daun menguning dan rontok, dan tanaman mati dalam waktu singkat.",
+    "Lada: pada musim hujan daun dekat tanah berbercak hitam dengan tepi bergerigi halus seperti berumbai; sulur yang menjalar di tanah dan akar ikut busuk.",
+    "Penyakit biasanya meluas mengikuti aliran air di dalam kebun, dari tanaman sakit ke tanaman di sekitarnya."
+  ],
+  "tanda": "Lapisan putih halus berupa sporangium pada buah dan bagian yang busuk saat lembap.",
+  "bioekologi": "_Phytophthora capsici_ adalah oomisetes (jamur air) yang bertahan di tanah dan sisa tanaman sebagai oospora berdinding tebal dan miselium. Saat tanah basah terbentuk sporangium yang melepaskan spora kembara (zoospora); spora ini berenang dalam air tanah dan terbawa aliran permukaan, genangan, percikan hujan, alat, sepatu, serta bibit dari pembibitan tertular. Hujan lebat, drainase buruk, dan suhu hangat memicu ledakan penyakit. Pada lada, sulur cacing (sulur yang menjalar di permukaan tanah) serta luka akar akibat penyiangan dengan cangkul atau serangan nematoda menjadi pintu masuk. Busuk pangkal batang menjadi kendala utama produktivitas lada dan dapat menurunkan hasil 10–15% setiap tahun (Harni dan Amaria, 2012). Virulensi patogen beragam dan keragaman genetik lada sempit, sehingga perakitan varietas lada yang tahan sekaligus berproduksi tinggi masih sulit (Wahyuno dkk., 2010).",
+  "faktor_pemicu": [
+    "Hujan lebat, genangan, dan drainase buruk",
+    "Penyiraman berlebihan dan air irigasi yang mengalir dari petak sakit",
+    "Penanaman cabai atau tanaman inang lain berturut-turut",
+    "Luka akar dan pangkal batang oleh alat atau nematoda",
+    "Bibit dari pembibitan yang tertular",
+    "Lada: sulur cacing di permukaan tanah dan kebun lembap tanpa saluran drainase"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Buat bedengan atau guludan tinggi dan saluran drainase agar air tidak tergenang; jangan mengalirkan air dari petak sakit ke petak sehat.",
+      "Gunakan bibit sehat dari persemaian bermedia bersih; bibit lada diambil dari kebun induk yang bebas penyakit.",
+      "Siram secukupnya di pangkal tanaman; mulsa plastik pada cabai mengurangi percikan tanah ke daun dan buah.",
+      "Gilir cabai dengan tanaman bukan inang seperti jagung atau padi; hindari menanam terung-terungan dan labu-labuan berturut-turut di lahan yang sama.",
+      "Lada: buat parit keliling dan parit antarbaris, pangkas sulur cacing dan cabang yang menyentuh tanah, dan siangi dengan tangan atau dibabat, bukan dicangkul, agar akar tidak luka.",
+      "Pada kebun lada, tanaman penutup tanah yang rendah mengurangi percikan tanah berspora ke batang dan daun bagian bawah.",
+      "Gunakan varietas atau genotipe yang lebih tahan bila tersedia; dari 22 genotipe cabai yang diuji, dua tergolong tahan dan tujuh agak tahan terhadap _P. capsici_ (Yunianti dkk., 2007)."
+    ],
+    "hayati": [
+      "Berikan _Trichoderma_ spp. bersama pupuk organik ke lubang tanam dan di sekitar pangkal tanaman secara berkala.",
+      "Bakteri kitinolitik menekan busuk pangkal batang lada di rumah kaca: intensitas serangan 34–44% dibanding 73% pada kontrol (Harni dan Amaria, 2012). Bakteri antagonis lain seperti _Bacillus_ spp. dan _Pseudomonas_ kelompok pendar-fluor serta jamur endofit juga berpotensi."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman cabai yang layu beserta akar dan tanah di sekitarnya, masukkan ke karung, dan musnahkan di luar lahan.",
+      "Lada: bongkar tanaman yang mati beserta akarnya lalu musnahkan, dan jangan segera menanam ulang di lubang bekas tanaman sakit.",
+      "Bersihkan alat dan sepatu setelah bekerja di bagian kebun yang sakit."
+    ],
+    "kimia": {
+      "catatan": "Fungisida untuk oomisetes dipakai sebagai pencegahan di lahan atau kebun yang pernah terserang, diberikan dengan penyiraman ke pangkal tanaman atau penyemprotan sesuai label, terutama pada awal musim hujan. Gunakan fungisida yang terdaftar untuk _Phytophthora_ pada cabai atau lada, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC), karena _P. capsici_ yang tahan metalaksil telah banyak dilaporkan (Lamour dkk., 2012). Tanaman yang sudah layu tidak dapat disembuhkan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "Bakteri kitinolitik dan _Bacillus_ spp.", "_Pseudomonas_ kelompok pendar-fluor", "Jamur endofit antagonis"],
+  "status": ["OPT utama lada (busuk pangkal batang)", "OPT penting cabai pada musim hujan"],
+  "sebaran": "Tersebar luas di sentra lada Indonesia, antara lain Bangka Belitung, Lampung, Kalimantan Barat, dan Sulawesi, serta di sentra cabai dataran rendah sampai tinggi.",
+  "terkait": ["layu-bakteri", "layu-fusarium-cabai", "busuk-phytophthora-palmivora", "kerdil-lada", "penggerek-batang-lada", "antraknosa-cabai"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/perkebunan/lada/", "/budidaya/irigasi-dan-pengairan/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pada cabai, bedakan dengan layu bakteri (_Ralstonia solanacearum_): pangkal batangnya tidak busuk hitam dari luar, dan potongan batang yang dicelupkan ke air mengeluarkan lendir putih susu; serta dengan layu fusarium yang layunya perlahan dengan pembuluh berwarna cokelat. Pada lada, penyakit kuning akibat nematoda dan jamur berkembang perlahan, sedangkan busuk pangkal batang mematikan tanaman secara mendadak.",
+  "sumber": [
+    { "judul": "The oomycete broad-host-range pathogen Phytophthora capsici", "penerbit": "K.H. Lamour, R. Stam, J. Jupe & E. Huitema — Molecular Plant Pathology 13(4): 329–337", "tahun": 2012, "url": "https://doi.org/10.1111/j.1364-3703.2011.00754.x" },
+    { "judul": "Potensi Bakteri Kitinolitik untuk Pengendalian Penyakit Busuk Pangkal Batang Lada (Phytophthora capsici)", "penerbit": "R. Harni & W. Amaria, Balai Penelitian Tanaman Industri dan Penyegar — Buletin Riset Tanaman Rempah dan Aneka Tanaman Industri 3(1)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185588" },
+    { "judul": "Pengembangan Varietas Unggul Lada Tahan Penyakit Busuk Pangkal Batang yang Disebabkan oleh Phytophthora capsici", "penerbit": "D. Wahyuno, D. Manohara, S.D. Ningsih & R.T. Setijono — Jurnal Penelitian dan Pengembangan Pertanian 29(3)", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/600880" },
+    { "judul": "Ketahanan 22 Genotipe Cabai (Capsicum spp.) terhadap Phytophthora capsici Leonian dan Keragaman Genetiknya", "penerbit": "R. Yunianti dkk. — Jurnal Agronomi Indonesia 35(2)", "tahun": 2007, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1309843" },
+    { "judul": "Phytophthora capsici (stem and fruit rot of Capsicum)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.40959" },
+    { "judul": "Phytophthora capsici (PHYTCP)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHYTCP" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

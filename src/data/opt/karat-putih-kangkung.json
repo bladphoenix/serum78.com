@@ -1,0 +1,60 @@
+{
+  "slug": "karat-putih-kangkung",
+  "nama": "Karat putih kangkung",
+  "nama_lain": ["karat putih", "white rust kangkung", "white blister"],
+  "nama_ilmiah": "Albugo ipomoeae-aquaticae",
+  "penulis_takson": "Sawada, 1922",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Albuginaceae",
+  "tanaman_inang": ["kangkung"],
+  "inang_lain": "Kangkung air dan kangkung darat (_Ipomoea aquatica_, termasuk bentuk yang dikenal sebagai _I. reptans_).",
+  "bagian_diserang": ["daun", "tangkai daun", "batang", "pangkal batang"],
+  "fase_rentan": "Sejak kotiledon dan daun bawah, terutama pada musim hujan; pertanaman yang sangat rapat paling cepat rusak.",
+  "ringkas": "Penyakit oomisetes kangkung: bintil putih di bawah daun dan bercak kuning di atasnya, daun berkerut, serta pembengkakan pada batang dan tangkai. Berat saat musim hujan dan pada pertanaman rapat.",
+  "gejala": [
+    "Bintik kecil kebasahan di permukaan bawah daun, terutama pada daun bawah atau kotiledon; 2–3 hari kemudian menjadi bintil putih kecil yang timbul.",
+    "Bintil menyatu menjadi bercak putih besar tidak beraturan, sering tersusun melingkar; permukaan atas daun di atasnya menguning, lalu jaringannya mati setelah spora lepas.",
+    "Daun yang terserang berat berkerut, terpuntir, layu, dan mati.",
+    "Kadang terjadi pembengkakan (puru) pada tangkai daun, ruas batang, dan pangkal batang dekat permukaan tanah.",
+    "Hasil panen tidak banyak berkurang, tetapi daun berbintil dan cacat sangat menurunkan harga jual."
+  ],
+  "tanda": "Massa spora putih seperti kapur (sporangium berantai) dari bintil yang pecah di bawah daun; oospora cokelat kekuningan di dalam jaringan batang yang membengkak.",
+  "bioekologi": "Patogen adalah oomisetes parasit obligat yang hanya hidup pada tanaman yang hidup. Sporangium terbentuk berantai di bawah kulit daun, lalu tersebar oleh percikan air dalam jarak dekat serta oleh angin dan serangga dalam jarak lebih jauh. Sporangium berkecambah langsung atau melepaskan zoospora yang masuk melalui mulut daun, sehingga sebagian besar infeksi terjadi di permukaan bawah daun. Daun yang basah lebih dari 2–3 jam diperlukan untuk perkecambahan spora dan infeksi, sehingga penyakit merebak pada musim hujan, saat gerimis, atau bila daun lama basah karena penyiraman. Patogen bertahan di tanah, sisa tanaman, dan benih yang terinfeksi; oospora terutama terbentuk di batang yang membengkak. Penanaman kangkung berulang di lahan yang sama memperbesar penumpukan penyakit.",
+  "faktor_pemicu": [
+    "Musim hujan, gerimis, dan kelembapan tinggi",
+    "Penyiraman yang membuat daun lama basah",
+    "Benih ditabur terlalu rapat",
+    "Benih dari pertanaman yang sakit",
+    "Menanam kangkung berulang di lahan yang sama"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat dari pertanaman yang bebas karat putih.",
+      "Lakukan rotasi tanaman yang cukup lama dan bersihkan sisa tanaman setelah panen.",
+      "Jangan menabur benih terlalu rapat; atur jarak tanam agar daun cepat kering dan semprotan dapat menjangkau bawah daun.",
+      "Siram pada pagi hari dan hindari penyiraman berlebihan yang membuat daun lama basah."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman yang bergejala berat, terutama yang batangnya membengkak, karena di bagian itulah banyak oospora terbentuk.",
+      "Keluarkan tanaman yang tidak layak jual dari lahan; jangan dibenamkan di bedengan yang akan ditanami kangkung lagi."
+    ],
+    "kimia": {
+      "catatan": "Di Thailand, perlakuan benih dengan metalaksil ditambah penyemprotan fungisida sejak awal serangan menekan karat putih kangkung; dalam uji lapang di pertanaman benih, campuran metalaksil-M + mankozeb termasuk yang paling efektif (Trakulsukrat dkk., 2018). Kangkung konsumsi dipanen sangat cepat, jadi utamakan benih sehat dan cara budi daya, pakai hanya produk yang terdaftar di Indonesia untuk sasaran ini, dan patuhi masa tunggu panen pada label.",
+      "bahan_aktif": ["metalaksil-M + mankozeb", "metalaksil (perlakuan benih)"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kangkung"],
+  "sebaran": "Umum dijumpai pada kangkung di Indonesia; penyebabnya dipastikan secara mikroskopis pada kangkung darat di Bogor (Putra & Amelya, 2020). Penyakit ini juga tersebar di Asia Tenggara dan Kepulauan Pasifik.",
+  "terkait": ["karat-putih-bayam", "ulat-grayak", "rebah-kecambah"],
+  "halaman_terkait": ["/hortikultura/kangkung/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Penamaan patogen belum seragam: penelitian di Bogor mengidentifikasinya sebagai _Albugo ipomoeae-aquaticae_ Sawada, sedangkan sebagian pustaka lain menyebut karat putih kangkung disebabkan _Albugo ipomoeae-panduratae_, spesies yang juga menyerang ubi jalar. Walaupun disebut karat, penyakit ini tidak berkerabat dengan jamur karat.",
+  "sumber": [
+    { "judul": "Mycological Characterization of White Pustule Symptom on Ipomoea reptans Poir. Leaves in Bogor-Indonesia", "penerbit": "I.P. Putra & M.P. Amelya — BIOSEL (Biology Science and Education) 9(1)", "tahun": 2020, "url": "https://jurnal.iainambon.ac.id/index.php/BS/article/view/1316" },
+    { "judul": "Foliar Pathogens in Guam: Albugo. Disease: White Rust (Technical Report TR 01-22)", "penerbit": "R.L. Schlub, J. Hudson & E. Hahn — Cooperative Extension & Outreach, University of Guam", "tahun": 2022, "url": "https://projects.sare.org/media/pdf/A/l/b/Albugo_10_19_2022.pdf", "catatan": "Gejala termasuk puru pada tangkai dan batang, cara bertahan, penyebaran, dan syarat daun basah 2–3 jam" },
+    { "judul": "Efficiency Test of Some Fungicides to Control White Rust of Morning Glory in Seed Production Field", "penerbit": "P. Trakulsukrat, O. Suwannachom & A. Praphet — Laporan penelitian Department of Agriculture, Thailand", "tahun": 2018, "url": "https://info.doa.go.th/research/pdf/2561/541_2561.pdf", "catatan": "Uji lapang di Sukhothai pada kangkung (Ipomoea aquatica) untuk produksi benih" }
+  ],
+  "diperbarui": "2026-11-19"
+}

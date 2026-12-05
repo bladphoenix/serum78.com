@@ -1,0 +1,73 @@
+{
+  "slug": "ulat-api",
+  "nama": "Ulat api",
+  "nama_lain": ["ulat siput", "nettle caterpillar", "slug caterpillar"],
+  "nama_ilmiah": "Setothosea asigna",
+  "penulis_takson": "(van Eecke, 1929)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Limacodidae",
+  "tanaman_inang": ["kelapa-sawit", "kelapa"],
+  "inang_lain": "Ulat api lain dari famili Limacodidae, seperti _Setora nitens_, _Darna trima_, dan _Parasa lepida_, juga menyerang kelapa sawit dan kelapa dengan gejala serupa.",
+  "bagian_diserang": ["daun (anak daun)"],
+  "fase_rentan": "Sejak bibit sampai tanaman menghasilkan; serangan dimulai dari pelepah bawah.",
+  "ringkas": "Ulat berduri penyengat yang memakan daun kelapa sawit hingga tinggal lidi; ledakan populasinya dapat menurunkan produksi lebih dari 40% pada tahun-tahun berikutnya.",
+  "gejala": [
+    "Ulat muda mengikis daging daun dari permukaan bawah sehingga tampak bercak tembus cahaya.",
+    "Ulat yang lebih besar memakan helai daun dari tepi sampai tinggal tulang daun (melidi).",
+    "Serangan dimulai dari pelepah bagian bawah lalu meluas ke atas; pada serangan berat tajuk tampak kering keabu-abuan seperti terbakar.",
+    "Daun kehilangan kemampuan berfotosintesis sehingga pada tahun pertama bobot tandan turun dan pada tahun kedua rasio bunga jantan meningkat."
+  ],
+  "tanda": "Ulat hijau kekuningan berbentuk seperti siput dengan duri-duri berbisa di punggung yang menimbulkan rasa gatal dan panas bila tersentuh. Kepompong berupa kokon bulat cokelat yang keras di tanah sekitar piringan atau di antara serasah.",
+  "bioekologi": "Ngengat aktif pada malam hari dan meletakkan telur di permukaan bawah anak daun. Ulat makan pada pelepah bagian bawah, lalu menjelang berkepompong turun dan membentuk kokon di tanah atau serasah di sekitar pangkal pokok. Siklus hidup yang relatif pendek dan daya berkembang biak yang tinggi membuat populasi dapat meledak dengan cepat bila pemantauan tidak berjalan baik. Ledakan ulat pemakan daun kelapa sawit sudah sering dilaporkan di sentra kelapa sawit Indonesia dan Malaysia.",
+  "faktor_pemicu": [
+    "Sensus tidak rutin sehingga ledakan populasi terlambat diketahui",
+    "Insektisida berspektrum luas yang membunuh parasitoid dan predator",
+    "Tidak ada tanaman berbunga sebagai sumber pakan musuh alami"
+  ],
+  "ambang": {
+    "teks": "Bila ditemukan lebih dari 5 ekor ulat api per pelepah contoh, populasi dianggap sudah kritis dan perlu dikendalikan.",
+    "sumber": "Direktorat Perlindungan Tanaman Perkebunan, dikutip dalam Mariana dkk., Jurnal Agrica Ekstensia 17(1) (2023)"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Lakukan sensus rutin: turunkan satu pelepah contoh (umumnya pelepah ke-17 atau ke-25) dari pokok contoh, lalu catat jenis, jumlah, dan ukuran ulat serta keberadaan telur dan kepompong.",
+      "Tanam tanaman berbunga di pinggir blok atau jalan, seperti bunga pukul delapan (_Turnera subulata_) dan air mata pengantin (_Antigonon leptopus_), sebagai sumber pakan dan tempat berlindung parasitoid dan predator.",
+      "Batasi insektisida berspektrum luas agar musuh alami tetap ada."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid ulat _Apanteles parasae_, parasitoid kepompong _Chaetexorista javana_, serta kepik predator _Eocanthecona furcellata_ dan _Sycanus_ spp.",
+      "Gunakan patogen serangga sesuai anjuran petugas: jamur _Beauveria bassiana_ dan _Cordyceps militaris_, virus patogen ulat api, atau bakteri _Bacillus thuringiensis_."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan kokon di piringan dan serasah, lalu musnahkan.",
+      "Pada tanaman muda, kumpulkan ulat dengan memakai sarung tangan karena durinya menyengat."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila populasi melewati titik kritis. Pada tanaman tinggi aplikasi dilakukan dengan pengabutan (fogging) atau penyemprotan insektisida kontak, atau dengan injeksi batang atau infus akar memakai insektisida sistemik yang terdaftar. Piretroid berspektrum luas menghentikan kunjungan kumbang penyerbuk _Elaeidobius kamerunicus_ ke bunga jantan sedikitnya 24 jam, sedangkan flubendiamida selektif terhadap ulat dan tidak mengganggu penyerbuk. Jangan menyemprot bunga jantan yang sedang mekar, ikuti dosis pada label, dan rotasi golongan cara kerja.",
+      "bahan_aktif": ["flubendiamida", "klorantraniliprol", "deltametrin", "lamda-sihalotrin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Parasitoid ulat _Apanteles parasae_",
+    "Parasitoid kepompong _Chaetexorista javana_",
+    "Kepik predator _Eocanthecona furcellata_",
+    "Kepik predator _Sycanus_ spp.",
+    "Jamur _Cordyceps militaris_",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT utama kelapa sawit"],
+  "sebaran": "Sentra kelapa sawit Indonesia; serangan tercatat antara lain di Sumatra Utara dan Riau. Ulat api juga menyerang kelapa sejak fase bibit sampai tanaman dewasa.",
+  "terkait": ["ulat-kantong", "tikus-pohon", "kumbang-badak", "busuk-pangkal-batang-ganoderma"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/perkebunan/kelapa/"],
+  "catatan": "Nama ulat api dipakai untuk beberapa spesies Limacodidae. Mengenali jenis ulat yang menyerang membantu memilih musuh alami dan cara pengendalian yang tepat; mintalah bantuan petugas bila ragu.",
+  "sumber": [
+    { "judul": "Efektivitas Flubendiamida dalam Pengendalian Ulat Api Setothosea asigna Van Eecke, Ulat Kantung Metisa plana Walker, dan Penggerek Tandan Tirathaba rufivena Walker serta Pengaruhnya terhadap Aktivitas Kumbang Penyerbuk Elaeidobius kamerunicus Faust", "penerbit": "Jurnal Penelitian Kelapa Sawit 26(3): 129–140, Pusat Penelitian Kelapa Sawit (H. Priwiratama, T.A.P. Rozziansha, A.E. Prasetyo)", "tahun": 2018, "url": "https://jurnalkelapasawit.iopri.org/index.php/jpks/article/view/63" },
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Kelapa", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/195" },
+    { "judul": "Keefektifan Pengendalian Hama Ulat Api Menggunakan Fogging pada Tanaman Kelapa Sawit di PT. Socfindo Kebun Matapao", "penerbit": "Jurnal Agrica Ekstensia 17(1): 9–16, Politeknik Pembangunan Pertanian Medan (M. Mariana, A. Puspitaningrum, W. Manullang)", "tahun": 2023, "url": "https://ejournal.polbangtanmedan.ac.id/index.php/agrica/article/download/130/68" },
+    { "judul": "Ulat Api, Ulat Kantung, Ulat Bulu (Seri Kelapa Sawit Populer 09)", "penerbit": "Pusat Penelitian Kelapa Sawit, Medan (A. Susanto dkk.)", "tahun": 2012 },
+    { "judul": "Setothosea asigna", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.53692" }
+  ],
+  "diperbarui": "2026-11-19"
+}

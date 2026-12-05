@@ -1,0 +1,59 @@
+{
+  "slug": "kudis-ubi-jalar",
+  "nama": "Kudis ubi jalar",
+  "nama_lain": ["kudis daun ubi jalar", "sweet potato scab"],
+  "nama_ilmiah": "Elsinoe batatas",
+  "penulis_takson": "Viégas & Jenkins",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Elsinoaceae",
+  "tanaman_inang": ["ubi-jalar"],
+  "inang_lain": "Terutama ubi jalar.",
+  "bagian_diserang": ["daun", "tulang daun", "tangkai daun", "batang"],
+  "fase_rentan": "Sepanjang pertumbuhan, terutama pada musim hujan; pucuk dan daun muda paling peka.",
+  "ringkas": "Penyakit jamur yang membuat bercak kecil berkerak (kudis) pada tulang daun, tangkai, dan batang ubi jalar; daun keriting dan mengecil, pertumbuhan terhambat sehingga umbi berkurang.",
+  "gejala": [
+    "Bercak kecil cokelat kemerahan sampai ungu kecokelatan pada tulang daun, terutama di permukaan bawah daun.",
+    "Bercak berubah menjadi kudis atau kerak bergabus yang menonjol; tulang daun yang sakit tidak tumbuh normal sehingga daun keriting, berkerut, dan mengecil.",
+    "Bercak memanjang dan berkerak juga muncul pada tangkai daun dan batang; bila menyatu, batang tampak kasar seperti kudis.",
+    "Serangan berat membuat ujung sulur kerdil dengan daun-daun kecil berkerut, sehingga pembentukan umbi berkurang."
+  ],
+  "tanda": "Spora jamur (tahap aseksual _Sphaceloma_) terbentuk di permukaan kudis saat lembap, tetapi hanya terlihat dengan mikroskop.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman dan pertanaman ubi jalar yang sakit, lalu terbawa ke lahan baru melalui setek dari tanaman sakit. Spora disebarkan percikan air hujan dan embun, sehingga penyakit berkembang cepat pada musim hujan dan kelembapan tinggi. Ketahanan kultivar berbeda-beda; pada kultivar tahan, kerapatan stomata daun lebih rendah dan masa inkubasi penyakit lebih panjang. Ciri anatomi daun seperti kutikula dan epidermis yang tebal juga berkaitan dengan rendahnya intensitas penyakit.",
+  "faktor_pemicu": [
+    "Setek diambil dari pertanaman yang sakit",
+    "Musim hujan dan kelembapan tinggi",
+    "Kultivar peka",
+    "Menanam ubi jalar terus-menerus di lahan yang sama dengan sisa tanaman sakit"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek pucuk dari tanaman sehat yang bebas kudis; jangan mengambil setek dari pertanaman yang bergejala.",
+      "Tanam kultivar tahan atau agak tahan. Uji di Indonesia menunjukkan Ciceh-5 tahan, sedangkan Malothok, Mlg 12538, dan Prambanan agak tahan; kultivar Cangkuang dan Sukuh juga tergolong tahan, sedangkan Cilembu dan Beta tidak tahan.",
+      "Rotasi dengan tanaman lain dan jangan menanam ubi jalar di samping pertanaman tua yang sakit.",
+      "Musnahkan sisa tanaman sakit setelah panen."
+    ],
+    "mekanis_fisik": [
+      "Pada awal serangan, potong dan musnahkan sulur atau tanaman yang bergejala agar tidak menjadi sumber spora."
+    ],
+    "kimia": {
+      "catatan": "Fungisida jarang menguntungkan secara ekonomi pada ubi jalar. Utamakan setek sehat dan kultivar tahan; bila fungisida dipakai, pilih yang terdaftar untuk sasaran ini dan ikuti dosis label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama ubi jalar"],
+  "sebaran": "Dijumpai di sentra ubi jalar dan berkembang terutama pada musim hujan; uji ketahanan kultivar di Indonesia antara lain dilakukan di Jawa Barat dan Jawa Tengah.",
+  "terkait": ["virus-belang-ubi-jalar", "hama-boleng"],
+  "halaman_terkait": ["/pangan/ubi-jalar/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Tahap aseksual jamur ini dikenal sebagai _Sphaceloma batatas_. Penyakit ini berbeda dari kudis pada umbi kentang yang disebabkan bakteri _Streptomyces_. Dalam seleksi genotipe ubi jalar madu, lebih dari separuh genotipe F1 menunjukkan ketahanan terhadap kudis, sehingga varietas tahan berpeluang terus dikembangkan.",
+  "sumber": [
+    { "judul": "Ketahanan Ubi Jalar terhadap Penyakit Kudis", "penerbit": "E.A. Martanto, H. Semangun & C. Sumardiyono — Jurnal Perlindungan Tanaman Indonesia 3(2)", "tahun": 1997, "url": "https://journal.ugm.ac.id/jpti/article/view/12959" },
+    { "judul": "Korelasi Karakter Anatomi Daun Ubi Jalar (Ipomoea batatas) Kultivar Tahan dan Tidak Tahan terhadap Intensitas Penyakit Kudis Daun", "penerbit": "A.W. Pradana, S. Samiyarsih & J.S. Muljowati — Scripta Biologica 4(1), Universitas Jenderal Soedirman", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/958503" },
+    { "judul": "Seleksi Ketahanan Ubi Jalar Madu Genotipe F1 terhadap Penyakit Kudis (Sphaceloma batatas)", "penerbit": "F. Widiantini dkk. — Agrikultura 26(1), Universitas Padjadjaran", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1549362" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia", "penerbit": "H. Semangun — Gadjah Mada University Press", "tahun": 2008 },
+    { "judul": "Elsinoë batatas (ELSIBA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ELSIBA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

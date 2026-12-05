@@ -1,0 +1,63 @@
+{
+  "slug": "cengkeh",
+  "nama": "Cengkeh",
+  "nama_latin": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+  "famili": "Myrtaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Rempah",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/cengkeh/",
+  "ringkas": "Pohon rempah asli Maluku yang kuncup bunganya dipanen untuk rokok kretek dan bumbu, sedangkan daun dan gagangnya disuling menjadi minyak cengkeh.",
+  "umur_panen": { "min": 5, "max": 7, "satuan": "tahun", "keterangan": "setelah tanam sampai mulai berbunga; produksi naik bertahap selama belasan tahun dan panen raya tidak terjadi setiap tahun" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 900],
+    "suhu_c": [22, 30],
+    "curah_hujan_mm_th": [1500, 3500],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Tanaman muda perlu naungan; pohon dewasa butuh cahaya penuh",
+    "drainase": "Baik; solum dalam, gembur, tidak tergenang",
+    "tanah_cocok": ["latosol", "andosol", "podsolik-merah-kuning"],
+    "catatan": "Hujan merata dengan musim kering pendek yang tegas untuk merangsang pembungaan. Lahan berangin kencang dan tanah dangkal atau berdrainase buruk tidak sesuai. Kisaran ini bersifat umum; cek kesesuaian lahan setempat."
+  },
+  "pola_tanam": [
+    { "id": "8x8", "nama": "Persegi 8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum kebun monokultur" },
+    { "id": "7x7", "nama": "Persegi 7 × 7 m", "tipe": "persegi", "jarak_m": [7, 7], "satuan_tanam": "pohon", "keterangan": "Tanah kurang subur atau tipe bertajuk kecil" },
+    { "id": "10x10", "nama": "Persegi 10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "satuan_tanam": "pohon", "keterangan": "Tanah subur atau kebun campuran" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Buah masak (polong) dari pohon induk produktif dikecambahkan, lalu dibesarkan di polybag atau bedeng bernaungan; bibit dipindah setelah cukup kuat, umumnya lebih dari setahun di pembibitan.",
+    "keterangan": "Biji cengkeh cepat kehilangan daya kecambah; semai segera setelah dipanen. Pilih pohon induk tipe Zanzibar yang produktif."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Prinsip umum pemupukan cengkeh; dosis anorganik ditetapkan menurut umur tanaman, analisis tanah, dan anjuran penyuluh setempat",
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [20, 40], "satuan": "kg/pohon/tahun", "waktu": "Pohon dewasa; awal musim hujan, dibenamkan dangkal di bawah tepi tajuk" }
+    ],
+    "jadwal": [
+      { "waktu": "Sebelum tanam", "rincian": "Pupuk kandang atau kompos dicampur tanah lapisan atas di lubang tanam yang dibuat beberapa bulan sebelumnya." },
+      { "waktu": "Awal musim hujan", "rincian": "Pupuk organik dan separuh pupuk NPK (urea, SP-36, KCl atau NPK majemuk) di alur melingkar di bawah tepi tajuk." },
+      { "waktu": "Akhir musim hujan", "rincian": "Separuh pupuk anorganik sisanya; hindari memupuk N berlebihan menjelang pembungaan." }
+    ],
+    "keterangan": "Takaran pupuk anorganik naik mengikuti umur dan lebar tajuk. Gunakan uji tanah untuk menentukan kebutuhan P, K, dan kapur; pada tanah masam tambahkan dolomit."
+  },
+  "air": {
+    "kebutuhan": "Hujan merata sepanjang tahun dengan musim kering pendek.",
+    "kritis": "Bibit dan tanaman muda sangat peka kekeringan dan sinar matahari langsung; kemarau panjang dapat mematikan pohon muda."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek batang dan cabang", "Kutu dan serangga pengisap daun muda"],
+    "penyakit": ["Bakteri pembuluh kayu cengkeh (BPKC)", "Cacar daun cengkeh (Phyllosticta)", "Jamur akar", "Mati ranting"]
+  },
+  "varietas": [
+    { "nama": "Tipe Zanzibar", "keterangan": "Tajuk lebat dan produktif; paling banyak dianjurkan" },
+    { "nama": "Tipe Sikotok, Siputih, dan Ambon", "keterangan": "Tipe lain yang dikenal di kebun rakyat; umumnya kurang produktif dibanding Zanzibar" }
+  ],
+  "sumber": [
+    { "judul": "Rujukan umum: publikasi teknis budidaya cengkeh Balai Penelitian Tanaman Rempah dan Obat (judul publikasi persis dan angka belum diverifikasi daring)", "penerbit": "Balai Penelitian Tanaman Rempah dan Obat (Balittro), Kementerian Pertanian" },
+    { "judul": "Rujukan umum: pedoman teknis budidaya cengkeh Direktorat Jenderal Perkebunan (judul publikasi persis belum diverifikasi daring)", "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian" }
+  ]
+}

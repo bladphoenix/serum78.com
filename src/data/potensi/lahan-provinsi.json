@@ -1,0 +1,917 @@
+{
+  "judul": "Kondisi tanah dan lahan pertanian per provinsi (indikatif)",
+  "metode": "Kelas kesuburan bersifat INDIKATIF tingkat provinsi: menggambarkan kesuburan alami tanah pertanian yang dominan, bukan produktivitas, dan menutupi keragaman lokal yang besar. Aturannya sama untuk semua provinsi: tinggi = lahan pertanian didominasi tanah vulkanik muda, aluvial, atau vertik yang kaya basa (Andisol, Inceptisol vulkanik, Vertisol, Alfisol, Mollisol, Entisol aluvial); sedang = campuran tanah subur dengan tanah masam atau berpembatas berat dalam proporsi yang sebanding; rendah = didominasi tanah tua masam dan miskin hara (Ultisol, Oxisol, Spodosol), gambut (Histosol), pasir kuarsa, atau lahan kering beriklim sangat kering. Bukti yang dipadukan: (1) luas ordo tanah nasional dan beberapa provinsi menurut data Atlas Sumberdaya Tanah Eksplorasi Indonesia 1:1.000.000 (Puslittanak 2000) sebagaimana dikutip Hakim (2019) dan Nursyamsi & Suprihati (2005); (2) luas gambut per provinsi 2011 (Ritung dkk. 2011 dalam Wahyunto dkk. 2014); (3) sebaran ordo tanah utama menurut Sudjadi & Effendi (1990; Ultisol ±37,5% daratan, Ultisol–Oxisol–Histosol ±55%) dan Subardja (2015), yang mencatat tanah lahan kering masam (Ultisol, Oxisol, Spodosol, sebagian Inceptisol dan Entisol) menempati sekitar 70% daratan, terutama di Sumatera, Kalimantan, Sulawesi, dan Papua; (4) kolom sebaran jenis tanah di data tanah Serum78; (5) panjang musim kemarau normal 1991–2020 per zona musim BMKG untuk pembatas iklim kering; dan (6) porsi lahan kering beriklim kering serta komposisi lahan pertanian di Nusa Tenggara (Hikmat dkk. 2022, dari Ritung dkk. 2015 dan data penggunaan lahan BPN 2020). Kriteria lahan kering beriklim kering dinilai pada lahan pertaniannya, bukan seluruh wilayah: NTT dikelaskan rendah karena ±87% lahan pertaniannya lahan kering (kebun dan tegalan), sedangkan NTB—wilayahnya lebih kering (±92,7% daratan berupa lahan kering beriklim kering; NTT ±73,5%) tetapi ±37% lahan pertaniannya sawah di dataran vulkanik dan aluvial—dikelaskan sedang. Urutan tanah_dominan adalah perkiraan dari yang terluas, bukan hasil hitung luas per provinsi, karena tabel luas ordo tanah per provinsi yang lengkap tidak tersedia daring; untuk tingkat kabupaten, BBSDLP telah menyusun peta tanah 1:50.000 untuk 511 kabupaten/kota (Mulyani dkk. 2020). tanah_situs memadankan ordo USDA dengan nama lama di halaman tanah Serum78: Inceptisol vulkanik → latosol, Inceptisol/Entisol endapan → aluvial, Entisol pasir/abu → regosol, Entisol dangkal berbatu → litosol, Ultisol → podsolik-merah-kuning, Oxisol → laterit, Andisol → andosol, Vertisol → grumusol, Alfisol → mediteran, Mollisol berkapur → renzina, Histosol → organosol, Spodosol → podsol. Iklim diringkas dari atribut 699 zona musim (ZOM) BMKG periode 1991–2020: pola hujan, porsi wilayah hujan sepanjang tahun, dan panjang musim kemarau normal (persentil 10–90 berbobot luas grid; 3 dasarian = 1 bulan). Sebelas ZOM dengan atribut musim yang tidak konsisten (panjang musim negatif atau jumlah musim lebih dari 36 dasarian) tidak dipakai; ZOM Papua dan Banten–DKI dipetakan ke provinsi menurut nama kabupaten di daftar penamaan ZOM; angka curah hujan tahunan ZOM tidak dikutip karena di sebagian ZOM tidak konsisten dengan tipe musimnya (mis. ZOM Lembah Palu bertipe kemarau sepanjang tahun tetapi tercatat ±1.960 mm/tahun). Luas baku sawah adalah penetapan Kementerian ATR/BPN 2024 (Kepmen No. 446.1/SK-PG.03.03/V/2024; 7.384.341 ha) dengan rincian per provinsi dari dataset Kementerian Pertanian; porsi kabupaten dalam keunggulan dihitung dari lembar kabupaten dataset yang sama. Status kesuburan sebidang lahan tetap harus diukur dengan uji tanah (metode Pusat Penelitian Tanah 1995).",
+  "diperbarui": "2026-11-19",
+  "catatan": "Luas baku sawah: jumlah 38 provinsi setelah pembulatan = 7.384.341 ha, sama dengan angka nasional Kepmen ATR/BPN No. 446.1/SK-PG.03.03/V/2024. Enam provinsi pemekaran Papua 2022 sudah berangka sendiri karena lahan baku sawah ditetapkan per kabupaten/kota dan dataset Kementan menjumlahkannya menurut 38 provinsi. Pemutakhiran parsial Pulau Jawa (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025; total nasional menjadi 7.346.473 ha menurut BPS) belum kami temukan rinciannya per provinsi dalam tabel resmi (pejabat ATR/BPN menyebut Jawa Timur 1.206.475 ha pada Mei 2026 tanpa menyebut dasar keputusannya), jadi enam provinsi Jawa tetap memakai angka penetapan 2024 agar jumlah 38 provinsi sama dengan angka nasional satu keputusan. Pembanding: penetapan 2019 (Kepmen No. 686/SK-PG.03.03/XII/2019, 7.463.948 ha) per provinsi tersedia di dataset Kementan berbasis LBS 2019. Data tanah: angka provinsi dari data Puslittanak (2000) memakai batas wilayah pada masa penyusunannya (Riau masih bersama Kepulauan Riau, Kalimantan Timur bersama Kalimantan Utara, Sulawesi Selatan bersama Sulawesi Barat, dan seluruh Papua masih satu provinsi; angka untuk Maluku kemungkinan juga masih mencakup Maluku Utara, yang menjadi provinsi pada Oktober 1999; Banten, Kepulauan Bangka Belitung, dan Gorontalo baru terbentuk pada akhir 2000), dan luas gambut 2011 memakai batas provinsi 2011 (Kalimantan Timur termasuk Kalimantan Utara; Papua dan Papua Barat sebelum pemekaran 2022).",
+  "sumber": [
+    {
+      "id": "atrbpn-lbs-2024",
+      "judul": "Keputusan Menteri ATR/Kepala BPN No. 446.1/SK-PG.03.03/V/2024 tanggal 31 Mei 2024 tentang Penetapan Luas Lahan Baku Sawah Nasional Tahun 2024 (7.384.341 ha), dikutip dalam BRS No. 16/02/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia 2025 (Angka Tetap), 2 Februari 2026",
+      "penerbit": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional; Badan Pusat Statistik",
+      "tahun": 2026,
+      "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-padi-pada-tahun-2025-mencapai-sekitar-11-32-juta-hektare-dengan-produksi-padi-sebanyak-60-21-juta-ton-gabah-kering-giling--gkg-.html",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "bps-brs-lbs-jawa-2025",
+      "judul": "BRS No. 109/11/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia (Hasil KSA Amatan September 2026), 2 November 2026 — penjelasan teknis: pemutakhiran lahan baku sawah parsial Pulau Jawa dengan Kepmen ATR/Kepala BPN No. 6734/SK-PG.03.03/XII/2025 (19 Desember 2025), total nasional 7.346.473 ha",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2026,
+      "url": "https://www.bps.go.id/id/pressrelease/2026/11/02/168572/luas-panen-padi-pada-september-2026-sebesar-0-91-juta-hektare-dengan-produksi-padi-sebanyak-4-88-juta-ton-gabah-kering-giling--gkg-.html",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "kementan-lbs-provinsi-2026",
+      "judul": "Persentase lahan baku sawah yang ditetapkan sebagai Lahan Pertanian Pangan Berkelanjutan (LP2B), Data Prioritas 2025 — lembar Provinsi: Capaian Penetapan LBS ke dalam LP2B Triwulan I Tahun 2026 menurut Provinsi (kolom LBS total = LBS 2024), dan lembar Kabupaten",
+      "penerbit": "Direktorat Jenderal Lahan dan Irigasi Pertanian, Kementerian Pertanian (Portal Satu Data Pertanian)",
+      "tahun": 2026,
+      "url": "https://satudata.pertanian.go.id/datasets/detail_data/518",
+      "berkas": "https://satudata.pertanian.go.id/assets/docs/metadata/64_Persentase_lahan_baku_sawah_yang_ditetapkan_sebagai_Lahan_Pertanian_Pangan_Berkelanjutan.xlsx",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "kementan-lbs-2019",
+      "judul": "Luas Lahan Pertanian Pangan Berkelanjutan (LP2B), Level Provinsi Berdasarkan LBS 2019 (Data Prioritas 2024) — kolom LBS 2019 per provinsi",
+      "penerbit": "Direktorat Jenderal Lahan dan Irigasi Pertanian, Kementerian Pertanian (Portal Satu Data Pertanian)",
+      "tahun": 2024,
+      "url": "https://satudata.pertanian.go.id/datasets/detail_data/397",
+      "berkas": "https://satudata.pertanian.go.id/assets/docs/metadata/30_307_Lahan_Baku_Sawah_LP2B.xlsx",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "wahyunto-2014-gambut",
+      "judul": "Perkembangan Pemetaan dan Distribusi Lahan Gambut di Indonesia (Wahyunto, K. Nugroho, F. Agus), Tabel 2: Lahan gambut di Sumatera, Kalimantan, dan Papua tahun 2011, diolah dari Ritung dkk. (2011)",
+      "penerbit": "Dalam F. Agus, M. Anda, A. Jamil, Masganti (ed.), Lahan Gambut Indonesia: Pembentukan, Karakteristik, dan Potensi Mendukung Ketahanan Pangan, Edisi Revisi. IAARD Press, Badan Litbang Pertanian",
+      "tahun": 2014,
+      "url": "https://luk.tsipil.ugm.ac.id/rawa/2014FahmuddinAgus-LahanGambutIndonesia.pdf",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "hakim-2019",
+      "judul": "Ensiklopedi Jenis Tanah di Dunia (D. L. Hakim): luas ordo tanah di Indonesia dan provinsi terluasnya menurut data Puslittanak (2000)",
+      "penerbit": "Uwais Inspirasi Indonesia (repositori Universitas Galuh)",
+      "tahun": 2019,
+      "url": "http://repository.unigal.ac.id/bitstream/handle/123456789/504/Ensiklopedia%20Tanah_Dani_B5_Final.pdf?sequence=1&isAllowed=y",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "puslittanak-2000",
+      "judul": "Atlas Sumberdaya Tanah Eksplorasi Indonesia skala 1:1.000.000",
+      "penerbit": "Pusat Penelitian Tanah dan Agroklimat, Badan Litbang Pertanian",
+      "tahun": 2000,
+      "catatan": "Tidak tersedia daring; angkanya dikutip melalui Hakim (2019) dan Nursyamsi & Suprihati (2005)"
+    },
+    {
+      "id": "nursyamsi-2005",
+      "judul": "Sifat-sifat Kimia dan Mineralogi Tanah serta Kaitannya dengan Kebutuhan Pupuk untuk Padi, Jagung, dan Kedelai (D. Nursyamsi dan Suprihati): Inceptisol 70,52 juta ha, Oxisol 14,11 juta ha, Vertisol 2,12 juta ha, Andisol 5,40 juta ha (Puslittanak 2000)",
+      "penerbit": "Buletin Agronomi 33(3): 40–47",
+      "tahun": 2005,
+      "url": "https://journal.ipb.ac.id/index.php/jurnalagronomi/article/download/1263/368",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "sudjadi-1990",
+      "judul": "Soil Fertility Constraints in Indonesia and Methods of Improvement (M. Sudjadi dan Suryatna Effendi)",
+      "penerbit": "Tropical Agriculture Research Series No. 24: 69–78, JIRCAS",
+      "tahun": 1990,
+      "url": "https://www.jircas.go.jp/en/publication/tars/24/69",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "subardja-2015",
+      "judul": "Pendekatan Pedologis dalam Pemanfaatan Lahan Suboptimal untuk Pengembangan Pertanian Berkelanjutan (Orasi Pengukuhan Profesor Riset, D. Subardja Sutaatmadja)",
+      "penerbit": "IAARD Press, Badan Litbang Pertanian",
+      "tahun": 2015,
+      "url": "https://kikp-pertanian.id/psekp/uploaded_files/temporary/DigitalCollection/ZGMxYTQ5ZWE2MDk3NjE5Yzk1Yjc3MGVlZmFkOTlmYjBiZTM0N2IyOA==.pdf",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "karolinoerita-2020",
+      "judul": "Salinisasi Lahan dan Permasalahannya di Indonesia (V. Karolinoerita dan W. Annisa)",
+      "penerbit": "Jurnal Sumberdaya Lahan 14(2): 91–99",
+      "tahun": 2020,
+      "url": "https://epublikasi.pertanian.go.id/berkala/jsl/article/view/3332",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "mulyani-2020",
+      "judul": "Pemanfaatan Data Sumberdaya Lahan untuk Pengembangan Komoditas Strategis di Indonesia (A. Mulyani, E. Suryani, Husnain)",
+      "penerbit": "Jurnal Sumberdaya Lahan 14(2): 79–89",
+      "tahun": 2020,
+      "url": "https://epublikasi.pertanian.go.id/berkala/jsl/article/view/3330",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "bmkg-zom9120",
+      "judul": "Pemutakhiran Zona Musim Indonesia Periode 1991–2020 (ZOM9120), Lampiran C (penamaan wilayah) dan Lampiran D (atribut ZOM)",
+      "penerbit": "Badan Meteorologi, Klimatologi, dan Geofisika",
+      "tahun": 2022,
+      "url": "https://iklim.bmkg.go.id/bmkgadmin/storage/buletin/Buku_ZOM9120_versi_cetak.pdf",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "hikmat-2022",
+      "judul": "Kajian Lahan Kering Berproduktivitas Tinggi di Nusa Tenggara untuk Pengembangan Pertanian (M. Hikmat, D. P. Hati, M. M. Pratamaningsih, Sukarman): lahan kering beriklim kering NTB 15.908,66 km² (92,7% daratan) dan NTT 33.375,22 km² (73,5%) menurut Ritung dkk. (2015); penggunaan lahan eksisting BPN 2020 (Tabel 1)",
+      "penerbit": "Jurnal Sumberdaya Lahan 16(2): 119–133",
+      "tahun": 2022,
+      "url": "https://epublikasi.pertanian.go.id/berkala/jsl/article/download/3311/3350",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "antara-2026-lbs-jatim",
+      "judul": "ATR/BPN perbarui data sawah di Jatim dukung swasembada pangan (pernyataan Dirjen Pengendalian dan Penertiban Tanah dan Ruang ATR/BPN: luas lahan baku sawah Jawa Timur 1.206.475 ha), 19 Mei 2026",
+      "penerbit": "Antara Jawa Timur",
+      "tahun": 2026,
+      "url": "https://jatim.antaranews.com/berita/1066985/atr-bpn-perbarui-data-sawah-di-jatim-dukung-swasembada-pangan",
+      "diakses": "2026-11-19"
+    },
+    {
+      "id": "serum78-tanah",
+      "judul": "Data jenis tanah Serum78: klasifikasi, kesuburan, dan sebaran (src/data/tanah/)",
+      "penerbit": "Serum78",
+      "tahun": 2026
+    }
+  ],
+  "provinsi": [
+    {
+      "provinsi": "aceh",
+      "kesuburan": "sedang",
+      "alasan": "Tanah aluvial dan vulkanik yang subur di dataran pantai timur–utara dan dataran tinggi Gayo bercampur dengan Ultisol masam yang luas di perbukitan dan pantai barat.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol", "Andisol"],
+      "tanah_situs": ["aluvial", "latosol", "podsolik-merah-kuning", "andosol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi di perbukitan dan pantai barat",
+        "Lereng curam di jalur Bukit Barisan",
+        "Gambut ±216 ribu ha (2011)",
+        "Salinitas sisa tsunami 2004 di sebagian lahan pesisir (masih terlalu tinggi bagi tanaman menurut kajian 2012)"
+      ],
+      "keunggulan": [
+        "Dataran aluvial Aceh Utara, Pidie, Aceh Besar, dan Aceh Timur memuat ±53% lahan baku sawah provinsi",
+        "Tanah vulkanik dataran tinggi Gayo untuk kopi arabika dan sayuran"
+      ],
+      "iklim": "Pola hujan ekuatorial. ±43% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 1–6 bulan (rerata ±3 bulan), terpanjang ±8 bulan di Aceh Besar bagian utara, Banda Aceh, dan Sabang.",
+      "luas_baku_sawah_ha": 202811,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "wahyunto-2014-gambut", "karolinoerita-2020", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sumatera-utara",
+      "kesuburan": "sedang",
+      "alasan": "Andisol ±1,06 juta ha (angka provinsi tertinggi yang dikutip dari data Puslittanak 2000) di dataran tinggi Karo–Toba dan aluvial pantai timur yang subur berdampingan dengan Ultisol masam di perbukitan serta gambut pantai timur.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Andisol", "Entisol", "Histosol"],
+      "tanah_situs": ["andosol", "latosol", "aluvial", "podsolik-merah-kuning", "organosol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi di perbukitan dan dataran bagian selatan–timur",
+        "Gambut ±261 ribu ha di pantai timur",
+        "Lereng curam dan peka erosi di sekitar Bukit Barisan dan Danau Toba",
+        "Retensi fosfat tinggi pada Andisol"
+      ],
+      "keunggulan": [
+        "Andisol dataran tinggi Karo–Simalungun untuk sayuran dan cabai",
+        "Dataran aluvial pantai timur: Deli Serdang, Serdang Bedagai, Simalungun, dan Langkat memuat ±35% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan ekuatorial. ±28% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 2–6 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 311834,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "sudjadi-1990", "wahyunto-2014-gambut", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sumatera-barat",
+      "kesuburan": "sedang",
+      "alasan": "Tanah vulkanik subur di dataran tinggi sekitar Marapi–Singgalang–Talang dan aluvial pesisir berdampingan dengan Ultisol–Oxisol masam di Dharmasraya–Sijunjung (Sitiung) serta gambut pesisir.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Andisol", "Oxisol", "Entisol"],
+      "tanah_situs": ["andosol", "latosol", "podsolik-merah-kuning", "laterit", "aluvial"],
+      "kendala": [
+        "Ultisol dan Oxisol masam, miskin P, dan berkejenuhan Al tinggi di Sitiung–Dharmasraya",
+        "Lereng curam dan rawan longsor di Bukit Barisan",
+        "Gambut ±101 ribu ha di Pesisir Selatan, Agam, dan Pasaman",
+        "Retensi fosfat tinggi pada Andisol"
+      ],
+      "keunggulan": [
+        "Sentra sawah Agam, Pesisir Selatan, Solok, dan Tanah Datar memuat ±48% lahan baku sawah provinsi",
+        "Dataran tinggi vulkanik yang sejuk untuk sayuran, cabai, dan bawang merah"
+      ],
+      "iklim": "Pola hujan ekuatorial, basah. ±46% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 2–4 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 188521,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "wahyunto-2014-gambut", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "riau",
+      "kesuburan": "rendah",
+      "alasan": "Lahan gambut ±3,87 juta ha (60% gambut Sumatera) mendominasi dataran pantai timur, sedangkan lahan kering didominasi Ultisol masam.",
+      "tanah_dominan": ["Histosol", "Ultisol", "Inceptisol", "Entisol"],
+      "tanah_situs": ["organosol", "podsolik-merah-kuning", "aluvial"],
+      "kendala": [
+        "Gambut tebal: subsidensi, kering tak balik, dan rawan kebakaran bila didrainase",
+        "Tanah sulfat masam (berpirit) di rawa pasang surut",
+        "Ultisol masam miskin hara di lahan kering"
+      ],
+      "keunggulan": [
+        "Rawa pasang surut Indragiri Hilir dan Rokan Hilir memuat ±51% lahan baku sawah provinsi dan dapat disawahkan dengan tata air mikro",
+        "Topografi datar memudahkan mekanisasi"
+      ],
+      "iklim": "Pola hujan ekuatorial. Musim kemarau normal 2–4 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 59181,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "jambi",
+      "kesuburan": "rendah",
+      "alasan": "Didominasi Ultisol masam di peneplain dan perbukitan serta gambut ±621 ribu ha di pantai timur; tanah vulkanik subur hanya di Kerinci.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Histosol", "Entisol"],
+      "tanah_situs": ["podsolik-merah-kuning", "organosol", "aluvial", "andosol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi dan miskin P",
+        "Gambut dan tanah sulfat masam di Tanjung Jabung",
+        "Banjir musiman di dataran Batanghari"
+      ],
+      "keunggulan": [
+        "Tanah vulkanik Kerinci — kabupaten dengan lahan baku sawah terluas di provinsi (±14 ribu ha) — juga sentra sayuran dan cabai",
+        "Rawa pasang surut Tanjung Jabung Timur untuk sawah dengan pengelolaan air"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 3–5 bulan (rerata ±4 bulan).",
+      "luas_baku_sawah_ha": 69961,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "sudjadi-1990", "subardja-2015", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sumatera-selatan",
+      "kesuburan": "rendah",
+      "alasan": "Rawa pasang surut dan lebak yang luas — termasuk gambut ±1,26 juta ha dan tanah sulfat masam — serta Ultisol masam di lahan kering mendominasi; tanah vulkanik hanya di sekitar Dempo–Pagar Alam.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Entisol", "Histosol"],
+      "tanah_situs": ["podsolik-merah-kuning", "aluvial", "organosol", "latosol"],
+      "kendala": [
+        "Tanah sulfat masam (berpirit) di rawa pasang surut",
+        "Gambut: subsidensi dan rawan kebakaran",
+        "Genangan dan banjir di rawa lebak",
+        "Ultisol masam miskin hara di lahan kering"
+      ],
+      "keunggulan": [
+        "Lahan baku sawah ±519 ribu ha (terluas kelima nasional); Banyuasin, Ogan Komering Ilir, dan Ogan Komering Ulu Timur memuat ±70%",
+        "Rawa pasang surut dan lebak yang datar dan luas"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 3–5 bulan (rerata ±4 bulan).",
+      "luas_baku_sawah_ha": 519484,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "bengkulu",
+      "kesuburan": "sedang",
+      "alasan": "Tanah vulkanik subur di jalur Bukit Barisan (Rejang Lebong, Kepahiang, Lebong) berpadu dengan Ultisol masam dan tanah berpasir di dataran pantai barat yang sempit.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Andisol", "Entisol"],
+      "tanah_situs": ["andosol", "latosol", "podsolik-merah-kuning", "regosol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi di perbukitan pantai",
+        "Lereng curam dan peka erosi",
+        "Hujan yang tinggi hampir sepanjang tahun mempercepat pencucian hara"
+      ],
+      "keunggulan": [
+        "Andisol dataran tinggi Rejang Lebong–Kepahiang untuk sayuran dan cabai",
+        "Bengkulu Selatan, Lebong, dan Seluma memuat ±51% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan ekuatorial dan monsunal, basah. ±55% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 1–2 bulan.",
+      "luas_baku_sawah_ha": 43547,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "lampung",
+      "kesuburan": "rendah",
+      "alasan": "Peneplain bagian tengah–timur didominasi Ultisol masam (Podsolik Merah Kuning) dan rawa pantai timur; tanah vulkanik subur terbatas di Lampung Barat, Tanggamus, dan sekitar Gunung Rajabasa.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Entisol", "Andisol"],
+      "tanah_situs": ["podsolik-merah-kuning", "latosol", "aluvial", "andosol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi, miskin P, peka pemadatan dan erosi",
+        "Musim kemarau normal 4–6 bulan pada lahan kering tadah hujan",
+        "Rawa dan tanah sulfat masam di pantai timur",
+        "Gambut ±49 ribu ha"
+      ],
+      "keunggulan": [
+        "Lampung Tengah, Lampung Timur, dan Tulang Bawang memuat ±51% lahan baku sawah provinsi",
+        "Lahan kering datar–berombak yang luas memudahkan mekanisasi"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 4–6 bulan (rerata ±5 bulan).",
+      "luas_baku_sawah_ha": 337284,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "subardja-2015", "wahyunto-2014-gambut", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kepulauan-bangka-belitung",
+      "kesuburan": "rendah",
+      "alasan": "Ultisol dan Spodosol berpasir kuarsa yang miskin hara mendominasi, ditambah lahan bekas tambang timah yang luas.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Entisol", "Spodosol"],
+      "tanah_situs": ["podsolik-merah-kuning", "podsol", "regosol"],
+      "kendala": [
+        "Pasir kuarsa: KTK dan daya simpan air sangat rendah",
+        "Lahan bekas tambang timah (tailing) rusak dan miskin hara",
+        "Tanah masam berkejenuhan Al tinggi"
+      ],
+      "keunggulan": [
+        "Bangka Selatan memuat ±68% lahan baku sawah provinsi",
+        "Drainase baik dan topografi datar–berombak"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 2–4 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 22561,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["subardja-2015", "wahyunto-2014-gambut", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kepulauan-riau",
+      "kesuburan": "rendah",
+      "alasan": "Pulau-pulau kecil bertanah tua yang masam dan miskin hara (Ultisol, Oxisol) serta berpasir; lahan sawah hanya ±883 ha.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Entisol", "Oxisol"],
+      "tanah_situs": ["podsolik-merah-kuning", "laterit", "regosol"],
+      "kendala": [
+        "Tanah masam, miskin hara, dan berpasir",
+        "Lahan bekas tambang (bauksit, timah, pasir) yang rusak",
+        "Pulau kecil dengan cadangan air tanah terbatas"
+      ],
+      "keunggulan": [
+        "Lahan sawah tersisa terpusat di Natuna dan Lingga (±76% lahan baku sawah provinsi)",
+        "Lahan kering datar–berombak untuk hortikultura dengan pembenah tanah"
+      ],
+      "iklim": "Pola hujan ekuatorial. ±42% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 1–4 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 883,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["subardja-2015", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) masih tergabung dengan Riau."
+    },
+    {
+      "provinsi": "dki-jakarta",
+      "kesuburan": "sedang",
+      "alasan": "Endapan aluvial pantai di utara dan Latosol (Inceptisol) dari kipas aluvial vulkanik di selatan berkesuburan alami sedang, tetapi hampir seluruh lahan sudah terbangun (sawah ±360 ha).",
+      "tanah_dominan": ["Inceptisol", "Entisol"],
+      "tanah_situs": ["aluvial", "latosol"],
+      "kendala": [
+        "Alih fungsi lahan: hampir seluruh wilayah terbangun",
+        "Genangan dan banjir di dataran pantai utara",
+        "Musim kemarau normal 5–8 bulan"
+      ],
+      "keunggulan": [
+        "Sawah tersisa terpusat di Jakarta Utara (±294 ha)",
+        "Tanah aluvial bertekstur halus untuk pertanian perkotaan skala kecil"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 5–8 bulan (rerata ±7 bulan).",
+      "luas_baku_sawah_ha": 360,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "bps-brs-lbs-jawa-2025", "serum78-tanah"],
+      "catatan": "Lahan baku sawah Pulau Jawa dimutakhirkan secara parsial pada Desember 2025 (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025), tetapi rincian resmi per provinsinya belum kami temukan; angka ini penetapan 2024."
+    },
+    {
+      "provinsi": "jawa-barat",
+      "kesuburan": "tinggi",
+      "alasan": "Didominasi tanah vulkanik (Latosol/Inceptisol dan Andisol ±0,5 juta ha) serta dataran aluvial pantai utara yang subur; Ultisol masam terdapat di bagian selatan dan barat.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Andisol", "Entisol"],
+      "tanah_situs": ["latosol", "andosol", "aluvial", "podsolik-merah-kuning"],
+      "kendala": [
+        "Lereng curam dan erosi di Priangan",
+        "Ultisol masam di bagian selatan dan barat",
+        "Salinitas sawah pesisir Indramayu (DHL > 6 dS/m pada puncak kemarau)",
+        "Alih fungsi sawah ke permukiman dan industri"
+      ],
+      "keunggulan": [
+        "Dataran aluvial Indramayu, Karawang, dan Subang memuat ±35% lahan baku sawah provinsi",
+        "Andisol dataran tinggi (Lembang, Pangalengan, Garut) untuk sayuran dan cabai"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 3–7 bulan (rerata ±5 bulan): terpendek di Garut–Tasikmalaya bagian selatan, terpanjang di pantai utara Bekasi–Karawang–Indramayu.",
+      "luas_baku_sawah_ha": 916798,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "nursyamsi-2005", "sudjadi-1990", "karolinoerita-2020", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "bps-brs-lbs-jawa-2025", "serum78-tanah"],
+      "catatan": "Lahan baku sawah Pulau Jawa dimutakhirkan secara parsial pada Desember 2025 (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025), tetapi rincian resmi per provinsinya belum kami temukan; angka ini penetapan 2024."
+    },
+    {
+      "provinsi": "jawa-tengah",
+      "kesuburan": "tinggi",
+      "alasan": "Tanah vulkanik (Inceptisol, Andisol ±0,45 juta ha, Entisol abu Merapi) dan tanah kaya basa (Vertisol Grobogan–Blora, Alfisol Wonogiri) mendominasi lahan pertanian.",
+      "tanah_dominan": ["Inceptisol", "Andisol", "Vertisol", "Alfisol", "Entisol"],
+      "tanah_situs": ["latosol", "aluvial", "grumusol", "andosol", "mediteran"],
+      "kendala": [
+        "Vertisol liat berat: retak saat kering, lengket saat basah",
+        "Lereng curam dan erosi di pegunungan (Dieng, Merapi–Merbabu, Lawu)",
+        "Musim kemarau sampai ±7 bulan di Pati–Rembang"
+      ],
+      "keunggulan": [
+        "Grobogan, Blora, Cilacap, dan Brebes memuat ±29% lahan baku sawah provinsi",
+        "Andisol dataran tinggi untuk sayuran; dataran aluvial Brebes untuk bawang merah"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 4–6 bulan (rerata ±5 bulan), terpendek di Cilacap–Banyumas dan sampai ±7 bulan di Pati–Rembang.",
+      "luas_baku_sawah_ha": 987468,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "bps-brs-lbs-jawa-2025", "serum78-tanah"],
+      "catatan": "Lahan baku sawah Pulau Jawa dimutakhirkan secara parsial pada Desember 2025 (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025), tetapi rincian resmi per provinsinya belum kami temukan; angka ini penetapan 2024."
+    },
+    {
+      "provinsi": "di-yogyakarta",
+      "kesuburan": "tinggi",
+      "alasan": "Regosol (Entisol) abu Merapi yang kaya cadangan mineral di Sleman–Bantul dan tanah berkapur kaya basa (Alfisol, Mollisol, Vertisol) di Gunungkidul mendominasi; pembatasnya tekstur pasir, kedalaman tanah, dan air, bukan kemasaman.",
+      "tanah_dominan": ["Entisol", "Alfisol", "Inceptisol", "Mollisol", "Vertisol"],
+      "tanah_situs": ["regosol", "mediteran", "renzina", "grumusol", "latosol"],
+      "kendala": [
+        "Tanah dangkal berbatu kapur dan kekurangan air di Gunungkidul",
+        "Regosol berpasir: daya simpan air dan hara rendah",
+        "Musim kemarau normal 5–6 bulan"
+      ],
+      "keunggulan": [
+        "Gunungkidul dan Sleman memuat ±64% lahan baku sawah provinsi",
+        "Lahan pasir pantai selatan (Bantul, Kulon Progo) untuk cabai dan bawang merah"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 5–6 bulan (rerata ±6 bulan).",
+      "luas_baku_sawah_ha": 67027,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "bps-brs-lbs-jawa-2025", "serum78-tanah"],
+      "catatan": "Lahan baku sawah Pulau Jawa dimutakhirkan secara parsial pada Desember 2025 (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025), tetapi rincian resmi per provinsinya belum kami temukan; angka ini penetapan 2024."
+    },
+    {
+      "provinsi": "jawa-timur",
+      "kesuburan": "tinggi",
+      "alasan": "Didominasi tanah vulkanik muda (Andisol ±0,73 juta ha, Inceptisol, Entisol) dan tanah kaya basa (Vertisol Ngawi–Bojonegoro–Lamongan, Alfisol, Mollisol kapur ±0,37 juta ha).",
+      "tanah_dominan": ["Inceptisol", "Alfisol", "Andisol", "Vertisol", "Entisol"],
+      "tanah_situs": ["aluvial", "grumusol", "mediteran", "andosol", "renzina"],
+      "kendala": [
+        "Musim kemarau normal 5–7 bulan, sampai ±9 bulan di Situbondo bagian utara",
+        "Vertisol liat berat sulit diolah",
+        "Tanah dangkal berkapur di Madura dan Pegunungan Kapur Utara",
+        "Lereng curam di Bromo–Tengger–Semeru dan Ijen"
+      ],
+      "keunggulan": [
+        "Lahan baku sawah terluas di Indonesia (±1,21 juta ha); Lamongan, Bojonegoro, Jember, dan Tuban memuat ±28%",
+        "Andisol dataran tinggi untuk sayuran dan hortikultura"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 5–7 bulan (rerata ±6 bulan): terpendek di Malang selatan–Lumajang, terpanjang ±9 bulan di Situbondo bagian utara.",
+      "luas_baku_sawah_ha": 1207977,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "bps-brs-lbs-jawa-2025", "antara-2026-lbs-jatim", "serum78-tanah"],
+      "catatan": "Lahan baku sawah Pulau Jawa dimutakhirkan secara parsial pada Desember 2025 (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025), tetapi rincian resmi per provinsinya belum kami temukan; angka ini penetapan 2024. Pada Mei 2026 Dirjen Pengendalian dan Penertiban Tanah dan Ruang ATR/BPN menyebut luas lahan baku sawah Jawa Timur 1.206.475 ha tanpa menyebut dasar keputusannya; angka itu belum dipakai."
+    },
+    {
+      "provinsi": "banten",
+      "kesuburan": "sedang",
+      "alasan": "Tanah vulkanik dan aluvial subur di Serang–Tangerang dan lereng Karang–Pulosari berdampingan dengan Ultisol masam yang luas di perbukitan Lebak dan Pandeglang bagian selatan.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol", "Andisol"],
+      "tanah_situs": ["latosol", "podsolik-merah-kuning", "aluvial", "andosol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi di Lebak dan Pandeglang bagian selatan",
+        "Lereng curam dan erosi di perbukitan selatan",
+        "Musim kemarau sampai ±9 bulan di pantai utara",
+        "Alih fungsi sawah di Tangerang–Serang"
+      ],
+      "keunggulan": [
+        "Pandeglang, Lebak, dan Serang memuat ±77% lahan baku sawah provinsi",
+        "Dataran aluvial pantai utara untuk sawah irigasi"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 3–9 bulan (rerata ±5 bulan), terpanjang di pantai utara Serang–Tangerang.",
+      "luas_baku_sawah_ha": 197845,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "bps-brs-lbs-jawa-2025", "serum78-tanah"],
+      "catatan": "Lahan baku sawah Pulau Jawa dimutakhirkan secara parsial pada Desember 2025 (Kepmen ATR/BPN No. 6734/SK-PG.03.03/XII/2025), tetapi rincian resmi per provinsinya belum kami temukan; angka ini penetapan 2024. Banten baru terbentuk pada akhir 2000, sehingga data tanah Puslittanak (2000) kemungkinan masih tergabung dengan Jawa Barat."
+    },
+    {
+      "provinsi": "bali",
+      "kesuburan": "tinggi",
+      "alasan": "Didominasi tanah vulkanik muda (Inceptisol dan Regosol/Entisol dari Agung–Batur–Bratan, Andisol di dataran tinggi) dengan tanah kapur kaya basa di Bukit dan Nusa Penida.",
+      "tanah_dominan": ["Inceptisol", "Entisol", "Andisol", "Mollisol"],
+      "tanah_situs": ["regosol", "latosol", "andosol", "renzina", "mediteran"],
+      "kendala": [
+        "Musim kemarau sampai ±8 bulan di Karangasem bagian timur dan Nusa Penida",
+        "Regosol berpasir peka kekeringan",
+        "Lahan baku sawah menyusut dari 70.996 ha (2019) menjadi 64.474 ha (2024)"
+      ],
+      "keunggulan": [
+        "Tabanan memuat ±29% lahan baku sawah provinsi; sawah bertanah vulkanik beririgasi subak",
+        "Andisol dataran tinggi (Bedugul, Kintamani) untuk sayuran"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 4–8 bulan (rerata ±6 bulan): terpendek di Bali tengah, terpanjang di Karangasem bagian timur dan Nusa Penida.",
+      "luas_baku_sawah_ha": 64474,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "kementan-lbs-2019", "serum78-tanah"]
+    },
+    {
+      "provinsi": "nusa-tenggara-barat",
+      "kesuburan": "sedang",
+      "alasan": "Tanahnya umumnya kaya basa — tanah vulkanik muda Rinjani di Lombok; Inceptisol, Entisol, Vertisol, dan Alfisol di Sumbawa — tetapi ±92,7% daratannya lahan kering beriklim kering dengan kemarau ±7–8 bulan. Kelasnya sedang karena ±37% lahan pertaniannya sawah di dataran vulkanik dan aluvial Lombok dan Sumbawa–Bima, jauh lebih besar daripada di NTT (±13%).",
+      "tanah_dominan": ["Inceptisol", "Entisol", "Vertisol", "Alfisol"],
+      "tanah_situs": ["regosol", "grumusol", "mediteran", "latosol"],
+      "kendala": [
+        "Lahan kering beriklim kering: musim kemarau normal 7–8 bulan",
+        "Tanah dangkal berbatu dan berlereng di Sumbawa",
+        "Vertisol liat berat: retak saat kering, lengket saat basah"
+      ],
+      "keunggulan": [
+        "Sumbawa, Lombok Tengah, Bima, dan Lombok Timur memuat ±79% lahan baku sawah provinsi",
+        "Tanah kaya basa jarang memerlukan kapur; kemarau panjang cocok untuk bawang merah (Bima)"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 7–8 bulan (rerata ±7 bulan), termasuk yang terpanjang di Indonesia.",
+      "luas_baku_sawah_ha": 237341,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "hikmat-2022", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "nusa-tenggara-timur",
+      "kesuburan": "rendah",
+      "alasan": "Lahan pertaniannya ±87% berupa lahan kering (kebun dan tegalan) di wilayah yang ±73,5% daratannya beriklim kering; Timor dan Sumba, berbeda dengan Flores, bukan pulau gunung api sehingga banyak bertanah dangkal berbatu dan berkapur (Entisol ±0,91 juta ha). Kimia tanahnya umumnya kaya basa — termasuk Mollisol ±1,05 juta ha yang sebagian besar di dataran rendah landai — tetapi air dan kedalaman tanah menjadi pembatas utama.",
+      "tanah_dominan": ["Inceptisol", "Mollisol", "Entisol", "Alfisol", "Vertisol"],
+      "tanah_situs": ["litosol", "renzina", "mediteran", "grumusol", "andosol"],
+      "kendala": [
+        "Musim kemarau normal 6–8 bulan dan sumber air terbatas",
+        "Tanah dangkal berbatu (litik) dan berlereng",
+        "Erosi tinggi pada lahan terbuka",
+        "Salinitas di sebagian dataran pantai beriklim kering (mis. Mbay, Flores)"
+      ],
+      "keunggulan": [
+        "Tanah berkapur kaya basa (pH netral) untuk jagung, kacang-kacangan, dan hijauan pakan",
+        "Sumba Timur, Manggarai Barat, dan Kupang memuat ±31% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 6–8 bulan (rerata ±7 bulan).",
+      "luas_baku_sawah_ha": 176693,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "hikmat-2022", "karolinoerita-2020", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kalimantan-barat",
+      "kesuburan": "rendah",
+      "alasan": "Ultisol masam mendominasi lahan kering, diselingi gambut ±1,68 juta ha di pantai barat dan hulu Kapuas serta Spodosol berpasir kuarsa.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Histosol", "Oxisol", "Spodosol"],
+      "tanah_situs": ["podsolik-merah-kuning", "organosol", "aluvial", "laterit", "podsol"],
+      "kendala": [
+        "Ultisol masam berkejenuhan Al tinggi, miskin P dan basa",
+        "Gambut tebal dan tanah sulfat masam di pesisir",
+        "Pasir kuarsa (Spodosol) sangat miskin hara",
+        "Genangan di dataran Kapuas"
+      ],
+      "keunggulan": [
+        "Sambas dan Kubu Raya memuat ±37% lahan baku sawah provinsi",
+        "Air melimpah sepanjang tahun"
+      ],
+      "iklim": "Basah. ±74% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 1–2 bulan. Pola hujan dominan monsunal, sebagian ekuatorial.",
+      "luas_baku_sawah_ha": 200499,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "sudjadi-1990", "subardja-2015", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kalimantan-tengah",
+      "kesuburan": "rendah",
+      "alasan": "Gambut ±2,66 juta ha (terluas di Kalimantan) dan Spodosol berpasir kuarsa di dataran selatan, Ultisol masam di bagian utara, serta Entisol (±1,54 juta ha) berupa endapan sungai dan pasir.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Histosol", "Entisol", "Spodosol"],
+      "tanah_situs": ["organosol", "podsol", "podsolik-merah-kuning", "aluvial"],
+      "kendala": [
+        "Gambut tebal: subsidensi, kebakaran, dan kering tak balik",
+        "Pasir kuarsa (Spodosol) sangat miskin hara",
+        "Tanah sulfat masam di rawa pasang surut",
+        "Ultisol masam berkejenuhan Al tinggi"
+      ],
+      "keunggulan": [
+        "Rawa Kapuas dan Pulang Pisau memuat ±62% lahan baku sawah provinsi",
+        "Air melimpah sepanjang tahun"
+      ],
+      "iklim": "Basah. ±29% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 1–3 bulan.",
+      "luas_baku_sawah_ha": 100963,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kalimantan-selatan",
+      "kesuburan": "rendah",
+      "alasan": "Sawah utama berada di rawa pasang surut dan lebak bertanah sulfat masam dan bergambut, sedangkan lahan kering didominasi Ultisol dan Oxisol masam (mis. Tanah Laut).",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Entisol", "Oxisol", "Histosol"],
+      "tanah_situs": ["podsolik-merah-kuning", "laterit", "aluvial", "organosol"],
+      "kendala": [
+        "Tanah sulfat masam (berpirit) dan genangan di rawa",
+        "Ultisol dan Oxisol masam, miskin hara, berkejenuhan Al tinggi",
+        "Gambut ±106 ribu ha"
+      ],
+      "keunggulan": [
+        "Lahan baku sawah ±343 ribu ha; Barito Kuala saja memuat ±34%",
+        "Rawa pasang surut yang datar dan luas"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 3–5 bulan (rerata ±4 bulan).",
+      "luas_baku_sawah_ha": 343373,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "nursyamsi-2005", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kalimantan-timur",
+      "kesuburan": "rendah",
+      "alasan": "Ultisol dan Inceptisol masam mendominasi perbukitan, dengan Oxisol, gambut pedalaman di DAS Mahakam, dan Mollisol karst setempat.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Oxisol", "Entisol", "Histosol"],
+      "tanah_situs": ["podsolik-merah-kuning", "aluvial", "laterit", "organosol"],
+      "kendala": [
+        "Tanah masam berkejenuhan Al tinggi dan miskin hara",
+        "Lahan bekas tambang batu bara",
+        "Gambut pedalaman dan rawa Mahakam (Kalimantan Timur dan Utara ±332 ribu ha, 2011)"
+      ],
+      "keunggulan": [
+        "Kutai Kartanegara dan Paser memuat ±61% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan monsunal. ±31% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 2–4 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 46640,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "wahyunto-2014-gambut", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "kalimantan-utara",
+      "kesuburan": "rendah",
+      "alasan": "Ultisol dan Inceptisol masam di perbukitan–pegunungan serta gambut pantai di sekitar Tarakan–Bulungan; lahan sawah sempit.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Entisol", "Histosol"],
+      "tanah_situs": ["podsolik-merah-kuning", "aluvial", "organosol"],
+      "kendala": [
+        "Tanah masam miskin hara",
+        "Lereng curam di pedalaman",
+        "Gambut dan rawa pantai"
+      ],
+      "keunggulan": [
+        "Bulungan dan Nunukan memuat ±77% lahan baku sawah provinsi",
+        "Air melimpah sepanjang tahun"
+      ],
+      "iklim": "Basah. ±98% wilayah hujan sepanjang tahun.",
+      "luas_baku_sawah_ha": 12148,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["wahyunto-2014-gambut", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) dan luas gambut 2011 masih tergabung dengan Kalimantan Timur."
+    },
+    {
+      "provinsi": "sulawesi-utara",
+      "kesuburan": "sedang",
+      "alasan": "Tanah vulkanik muda (Andisol, Inceptisol) di Minahasa dan Kepulauan Sangihe berpadu dengan tanah yang lebih tua dan masam di perbukitan Bolaang Mongondow.",
+      "tanah_dominan": ["Inceptisol", "Andisol", "Ultisol", "Entisol"],
+      "tanah_situs": ["andosol", "latosol", "podsolik-merah-kuning", "aluvial"],
+      "kendala": [
+        "Lereng curam di daerah gunung api",
+        "Retensi fosfat tinggi pada Andisol",
+        "Tanah masam di perbukitan Bolaang Mongondow"
+      ],
+      "keunggulan": [
+        "Bolaang Mongondow (dataran Dumoga) memuat ±44% lahan baku sawah provinsi",
+        "Andisol Minahasa untuk sayuran dan hortikultura"
+      ],
+      "iklim": "Pola hujan monsunal dan ekuatorial. Daratan bermusim kemarau normal ±4–5 bulan; Kepulauan Sangihe–Talaud berupa zona satu musim.",
+      "luas_baku_sawah_ha": 39768,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sulawesi-tengah",
+      "kesuburan": "sedang",
+      "alasan": "Sangat beragam: dataran aluvial kering Lembah Palu, tanah berkapur (Mollisol ±0,39 juta ha), Inceptisol dan Ultisol di pegunungan, serta tanah dari batuan ultrabasa yang miskin hara di bagian timur.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol", "Mollisol", "Oxisol"],
+      "tanah_situs": ["latosol", "podsolik-merah-kuning", "aluvial", "renzina", "laterit"],
+      "kendala": [
+        "Lembah Palu sangat kering (zona kemarau sepanjang tahun menurut BMKG)",
+        "Tanah dari batuan ultrabasa (Morowali–Banggai) miskin hara",
+        "Lereng curam di pegunungan"
+      ],
+      "keunggulan": [
+        "Parigi Moutong dan Banggai memuat ±43% lahan baku sawah provinsi",
+        "Tanah berkapur dan aluvial yang kaya basa"
+      ],
+      "iklim": "Pola hujan ekuatorial dan lokal. Musim kemarau normal 1–5 bulan (rerata ±3 bulan); Lembah Palu bertipe kemarau sepanjang tahun.",
+      "luas_baku_sawah_ha": 126985,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sulawesi-selatan",
+      "kesuburan": "sedang",
+      "alasan": "Dataran aluvial dan tanah kaya basa (Alfisol, Vertisol, tanah kapur) di lumbung padi barat–selatan–timur berdampingan dengan Ultisol masam dan tanah ultrabasa di Luwu Raya serta pegunungan Toraja–Enrekang.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Alfisol", "Entisol", "Vertisol"],
+      "tanah_situs": ["aluvial", "grumusol", "mediteran", "renzina", "podsolik-merah-kuning"],
+      "kendala": [
+        "Musim kemarau normal sampai ±6 bulan di pantai barat dan selatan",
+        "Vertisol liat berat sulit diolah",
+        "Ultisol masam dan tanah ultrabasa di Luwu Raya",
+        "Lereng curam di Toraja–Enrekang"
+      ],
+      "keunggulan": [
+        "Lahan baku sawah ±661 ribu ha, terluas di luar Jawa; Bone, Wajo, Sidenreng Rappang, dan Pinrang memuat ±49%",
+        "Dataran tinggi Enrekang untuk bawang merah dan sayuran"
+      ],
+      "iklim": "Pola hujan monsunal; pantai timur (Bone–Sinjai–Bulukumba) berpola lokal dengan puncak hujan sekitar Juni. Musim kemarau normal 1–6 bulan (rerata ±4 bulan).",
+      "luas_baku_sawah_ha": 660638,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sulawesi-tenggara",
+      "kesuburan": "rendah",
+      "alasan": "Daratan utama didominasi Ultisol dan tanah dari batuan ultrabasa (Oxisol) yang masam dan miskin hara; tanah yang lebih subur terbatas di dataran aluvial Konawe–Kolaka dan tanah kapur Muna–Buton.",
+      "tanah_dominan": ["Ultisol", "Inceptisol", "Oxisol", "Entisol"],
+      "tanah_situs": ["podsolik-merah-kuning", "laterit", "aluvial", "mediteran"],
+      "kendala": [
+        "Tanah masam miskin hara dan berkejenuhan Al tinggi",
+        "Tanah dari batuan ultrabasa (kawasan tambang nikel) miskin hara",
+        "Musim kemarau normal 3–5 bulan"
+      ],
+      "keunggulan": [
+        "Konawe dan Konawe Selatan memuat ±51% lahan baku sawah provinsi",
+        "Dataran aluvial Konawe untuk sawah irigasi"
+      ],
+      "iklim": "Pola hujan monsunal. Musim kemarau normal 3–5 bulan (rerata ±4 bulan).",
+      "luas_baku_sawah_ha": 89744,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "subardja-2015", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "gorontalo",
+      "kesuburan": "sedang",
+      "alasan": "Dataran aluvial Limboto–Paguyaman yang subur berdampingan dengan Inceptisol dan Ultisol di perbukitan; musim kemarau 4–7 bulan membatasi lahan kering.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol"],
+      "tanah_situs": ["aluvial", "latosol", "podsolik-merah-kuning"],
+      "kendala": [
+        "Musim kemarau normal 4–7 bulan",
+        "Lereng dan erosi pada lahan jagung di perbukitan",
+        "Tanah masam di perbukitan"
+      ],
+      "keunggulan": [
+        "Kabupaten Gorontalo memuat ±44% lahan baku sawah provinsi",
+        "Lahan kering yang luas untuk jagung"
+      ],
+      "iklim": "Pola hujan ekuatorial dan monsunal. Musim kemarau normal 4–7 bulan (rerata ±5 bulan).",
+      "luas_baku_sawah_ha": 32241,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "sulawesi-barat",
+      "kesuburan": "sedang",
+      "alasan": "Dataran aluvial pantai (Polewali Mandar, Mamuju) relatif subur, tetapi sebagian besar wilayah berupa perbukitan–pegunungan dengan Inceptisol dan Ultisol masam.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol"],
+      "tanah_situs": ["aluvial", "latosol", "podsolik-merah-kuning"],
+      "kendala": [
+        "Lereng curam dan rawan longsor",
+        "Tanah masam di perbukitan",
+        "Genangan di dataran pantai"
+      ],
+      "keunggulan": [
+        "Polewali Mandar memuat ±39% lahan baku sawah provinsi",
+        "Lembah Mamasa yang sejuk untuk sawah dan hortikultura"
+      ],
+      "iklim": "Pola hujan monsunal. ±32% wilayah (Mamuju Utara hingga Mamuju bagian barat) berupa zona satu musim; zona lain bermusim kemarau normal 2–5 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 42906,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "maluku",
+      "kesuburan": "sedang",
+      "alasan": "Pulau besar (Seram, Buru) bertanah Inceptisol dan Ultisol, sedangkan pulau berkapur di tenggara (Kei, Tanimbar) bertanah dangkal kaya basa; data Puslittanak (2000) mencatat Inceptisol ±4,0 juta ha dan Mollisol ±0,53 juta ha di Maluku.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol", "Mollisol"],
+      "tanah_situs": ["latosol", "podsolik-merah-kuning", "aluvial", "renzina"],
+      "kendala": [
+        "Lereng curam dan pulau-pulau kecil berbatuan kapur",
+        "Tanah masam di perbukitan Seram dan Buru",
+        "Lahan sawah sempit (±18 ribu ha)"
+      ],
+      "keunggulan": [
+        "Maluku Tengah (Seram) dan Buru memuat ±88% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan monsunal, lokal, dan ekuatorial; Ambon–Seram berpola lokal dengan puncak hujan sekitar Juni–Juli. ±20% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 2–6 bulan.",
+      "luas_baku_sawah_ha": 17960,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Angka Puslittanak (2000) untuk \"Maluku\" (Inceptisol ±4,0, Mollisol ±0,53, dan Andisol ±0,32 juta ha) kemungkinan masih mencakup Maluku Utara (provinsi sejak Oktober 1999): jumlahnya hampir menyamai seluruh daratan Provinsi Maluku sekarang, padahal Andisol terutama ada di pulau-pulau gunung api Maluku Utara. Sumber kutipan tidak menjelaskan batas wilayahnya."
+    },
+    {
+      "provinsi": "maluku-utara",
+      "kesuburan": "sedang",
+      "alasan": "Busur gunung api Ternate–Tidore–Halmahera Barat bertanah vulkanik subur (Andisol), sedangkan Halmahera bagian timur–tengah bertanah dari batuan ultrabasa yang miskin hara.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Andisol", "Oxisol"],
+      "tanah_situs": ["andosol", "latosol", "podsolik-merah-kuning", "laterit"],
+      "kendala": [
+        "Tanah ultrabasa miskin hara di Halmahera Timur–Tengah",
+        "Lereng curam di pulau gunung api",
+        "Lahan sawah sempit (±7 ribu ha)"
+      ],
+      "keunggulan": [
+        "Andisol pulau gunung api untuk tanaman pangan, pala, cengkih, dan sayuran",
+        "Halmahera Timur memuat ±51% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan ekuatorial. Musim kemarau normal 2–4 bulan (rerata ±3 bulan).",
+      "luas_baku_sawah_ha": 7187,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"]
+    },
+    {
+      "provinsi": "papua-barat",
+      "kesuburan": "sedang",
+      "alasan": "Campuran dataran aluvial (Prafi–Manokwari) dan tanah berkapur di Fakfak–Kaimana dengan Ultisol masam serta gambut di dataran rawa utara Teluk Bintuni dan Fakfak.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol", "Histosol", "Mollisol"],
+      "tanah_situs": ["aluvial", "podsolik-merah-kuning", "organosol", "latosol", "renzina"],
+      "kendala": [
+        "Gambut di dataran rawa Teluk Bintuni dan Fakfak (Papua Barat lama ±1,05 juta ha)",
+        "Lereng curam dan tanah dangkal berkapur",
+        "Lahan sawah sempit (±2,6 ribu ha)"
+      ],
+      "keunggulan": [
+        "Dataran aluvial Manokwari memuat ±59% lahan baku sawah provinsi"
+      ],
+      "iklim": "Pola hujan ekuatorial dan monsunal, basah. ±60% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 1–3 bulan.",
+      "luas_baku_sawah_ha": 2604,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "wahyunto-2014-gambut", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) masih untuk seluruh Papua (saat itu satu provinsi), sedangkan luas gambut 2011 untuk Papua Barat sebelum pemekaran Papua Barat Daya (2022); kelas diturunkan dari data itu dan sebaran per kabupaten. Lahan baku sawah 2024 sudah per provinsi baru."
+    },
+    {
+      "provinsi": "papua-barat-daya",
+      "kesuburan": "sedang",
+      "alasan": "Dataran Sorong dan lembah karst Maybrat bertanah Inceptisol dan tanah kapur, Raja Ampat berupa pulau berbatuan kapur dan ultrabasa, serta rawa di Sorong Selatan.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Mollisol", "Entisol"],
+      "tanah_situs": ["latosol", "podsolik-merah-kuning", "renzina", "aluvial"],
+      "kendala": [
+        "Pulau kecil berbatuan kapur dengan tanah dangkal",
+        "Tanah masam di perbukitan",
+        "Lahan sawah sangat sempit: ±472 ha pada 2024, turun dari ±3,5 ribu ha pada penetapan 2019"
+      ],
+      "keunggulan": [
+        "Dataran Sorong memuat ±54% lahan baku sawah provinsi"
+      ],
+      "iklim": "Basah. ±56% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal ±1 bulan. Pola hujan lokal, ekuatorial, dan monsunal.",
+      "luas_baku_sawah_ha": 472,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "kementan-lbs-2019", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) masih untuk seluruh Papua (saat itu satu provinsi), dan luas gambut 2011 masih tergabung dengan Papua Barat (provinsi lama); kelas diturunkan dari data itu dan sebaran per kabupaten. Lahan baku sawah 2019 dan 2024 sudah per provinsi baru."
+    },
+    {
+      "provinsi": "papua",
+      "kesuburan": "sedang",
+      "alasan": "Data Puslittanak (2000) untuk seluruh Papua (saat itu satu provinsi) menunjukkan Inceptisol (±15,5 juta ha), Mollisol (±5,8 juta ha), dan Entisol (±5,6 juta ha) lebih luas daripada tanah tua masam; di provinsi ini dataran aluvial Jayapura–Keerom berdampingan dengan rawa Mamberamo dan Ultisol perbukitan.",
+      "tanah_dominan": ["Inceptisol", "Ultisol", "Entisol", "Histosol"],
+      "tanah_situs": ["aluvial", "podsolik-merah-kuning", "organosol", "latosol"],
+      "kendala": [
+        "Rawa dan gambut pedalaman di lembah Mamberamo",
+        "Tanah masam di perbukitan",
+        "Lahan sawah sangat sempit (±1,8 ribu ha)"
+      ],
+      "keunggulan": [
+        "Dataran aluvial Keerom memuat ±51% lahan baku sawah provinsi"
+      ],
+      "iklim": "Basah. ±74% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal 2–5 bulan.",
+      "luas_baku_sawah_ha": 1807,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "wahyunto-2014-gambut", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) mencakup seluruh Papua (saat itu satu provinsi; kini enam provinsi), sedangkan luas gambut 2011 (Papua ±2,64 juta ha) mencakup Papua sebelum pemekaran 2022 (kini Papua, Papua Selatan, Papua Tengah, dan Papua Pegunungan); lahan baku sawah 2024 sudah per provinsi baru."
+    },
+    {
+      "provinsi": "papua-selatan",
+      "kesuburan": "sedang",
+      "alasan": "Lahan pertaniannya terpusat di dataran aluvial–marin Merauke yang datar dan bermusim kemarau tegas, sedangkan Asmat–Mappi–Boven Digoel didominasi rawa, gambut pantai di sekitar Agats, dan Ultisol.",
+      "tanah_dominan": ["Inceptisol", "Entisol", "Histosol", "Ultisol"],
+      "tanah_situs": ["aluvial", "organosol", "podsolik-merah-kuning"],
+      "kendala": [
+        "Rawa dan gambut di Asmat–Mappi",
+        "Genangan musiman di dataran rendah",
+        "Musim kemarau normal 5–6 bulan di Merauke"
+      ],
+      "keunggulan": [
+        "Merauke memuat ±99% lahan baku sawah provinsi (±42,6 ribu ha) pada dataran yang luas dan datar"
+      ],
+      "iklim": "Asmat–Mappi–Boven Digoel hujan sepanjang tahun (±63% wilayah); dataran Merauke bermusim kemarau normal 5–6 bulan.",
+      "luas_baku_sawah_ha": 43037,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "wahyunto-2014-gambut", "sudjadi-1990", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) masih untuk seluruh Papua (saat itu satu provinsi) dan luas gambut 2011 masih per Provinsi Papua sebelum pemekaran 2022; kelas diturunkan dari data itu dan sebaran per kabupaten. Lahan baku sawah 2024 sudah per provinsi baru."
+    },
+    {
+      "provinsi": "papua-tengah",
+      "kesuburan": "sedang",
+      "alasan": "Dataran aluvial Nabire, rawa dan gambut pantai (antara lain di timur laut Nabire dan dataran Mimika), serta pegunungan tengah bertanah Inceptisol–Entisol.",
+      "tanah_dominan": ["Inceptisol", "Entisol", "Histosol", "Ultisol"],
+      "tanah_situs": ["aluvial", "organosol", "litosol", "podsolik-merah-kuning"],
+      "kendala": [
+        "Hujan sepanjang tahun di ±96% wilayah menyulitkan pengeringan dan panen",
+        "Rawa dan gambut pantai, antara lain di timur laut Nabire",
+        "Lereng curam di pegunungan tengah"
+      ],
+      "keunggulan": [
+        "Dataran aluvial Nabire memuat ±90% lahan baku sawah provinsi"
+      ],
+      "iklim": "Sangat basah. ±96% wilayah hujan sepanjang tahun; pola hujan lokal dominan.",
+      "luas_baku_sawah_ha": 2370,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "wahyunto-2014-gambut", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) masih untuk seluruh Papua (saat itu satu provinsi) dan luas gambut 2011 masih per Provinsi Papua sebelum pemekaran 2022; kelas diturunkan dari data itu dan sebaran per kabupaten. Lahan baku sawah 2024 sudah per provinsi baru."
+    },
+    {
+      "provinsi": "papua-pegunungan",
+      "kesuburan": "sedang",
+      "alasan": "Lembah antarpegunungan (mis. Baliem) bertanah endapan yang cukup subur dikelilingi lereng curam bertanah dangkal (Entisol litik) dan tanah kapur.",
+      "tanah_dominan": ["Inceptisol", "Entisol", "Mollisol", "Histosol"],
+      "tanah_situs": ["litosol", "aluvial", "latosol", "renzina"],
+      "kendala": [
+        "Lereng curam dan tanah dangkal",
+        "Suhu rendah di dataran tinggi memperpanjang umur tanaman",
+        "Lahan sawah sangat sempit (±949 ha)"
+      ],
+      "keunggulan": [
+        "Jayawijaya (Lembah Baliem) memuat ±95% lahan baku sawah provinsi",
+        "Dataran tinggi sejuk untuk ubi jalar dan sayuran"
+      ],
+      "iklim": "±51% wilayah hujan sepanjang tahun; zona lain bermusim kemarau normal ±4 bulan; dataran tinggi bersuhu sejuk.",
+      "luas_baku_sawah_ha": 949,
+      "luas_baku_sawah_tahun": 2024,
+      "sumber_id": ["hakim-2019", "puslittanak-2000", "wahyunto-2014-gambut", "bmkg-zom9120", "atrbpn-lbs-2024", "kementan-lbs-provinsi-2026", "serum78-tanah"],
+      "catatan": "Data tanah Puslittanak (2000) masih untuk seluruh Papua (saat itu satu provinsi) dan luas gambut 2011 masih per Provinsi Papua sebelum pemekaran 2022; kelas diturunkan dari data itu dan sebaran per kabupaten. Lahan baku sawah 2024 sudah per provinsi baru."
+    }
+  ]
+}

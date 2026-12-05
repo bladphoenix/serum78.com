@@ -1,0 +1,54 @@
+{
+  "slug": "embun-tepung-mangga",
+  "nama": "Embun tepung mangga",
+  "nama_lain": ["powdery mildew mangga", "mango powdery mildew"],
+  "nama_ilmiah": "Oidium mangiferae",
+  "penulis_takson": "Berthet, 1914",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Erysiphaceae",
+  "tanaman_inang": ["mangga"],
+  "bagian_diserang": ["malai bunga", "tangkai malai", "buah muda", "daun muda"],
+  "fase_rentan": "Sejak malai bunga muncul sampai buah sebesar kacang; daun muda pada masa bertunas juga rentan.",
+  "ringkas": "Penyakit jamur yang melapisi malai bunga, buah muda, dan daun muda mangga dengan tepung putih; bunga kering dan rontok, buah muda gugur sebelum sebesar kacang. Berat pada musim bunga yang sejuk.",
+  "gejala": [
+    "Lapisan putih seperti tepung pada tangkai malai, bunga, dan buah muda; bunga yang terserang menjadi cokelat kehitaman, mengering, lalu rontok.",
+    "Buah muda yang terinfeksi berhenti tumbuh dan gugur sebelum mencapai sebesar kacang.",
+    "Daun muda tertutup tepung putih, terutama di permukaan bawah dan di sepanjang tulang daun, lalu melengkung dan berubah bentuk; pada serangan berat daun gugur.",
+    "Buah yang sempat bertahan dapat bercak atau berkulit kasar sehingga mutunya turun."
+  ],
+  "tanda": "Lapisan tepung putih keabu-abuan berupa miselium dan konidia jamur di permukaan bunga, buah muda, dan daun muda.",
+  "bioekologi": "Jamur parasit obligat yang hanya tumbuh pada jaringan hidup. Jamur bertahan dari musim ke musim sebagai miselium dorman pada daun yang terserang, lalu saat mangga berbunga membentuk konidia yang tersebar oleh angin ke malai di seluruh kebun. Infeksi tidak memerlukan air di permukaan tanaman: penyakit berkembang pada musim berbunga yang kering dengan malam sejuk, embun, dan kelembapan udara tinggi, sedangkan hujan lebat justru mencuci spora. Di Indonesia mangga umumnya berbunga pada musim kemarau (sekitar Juli–September), sehingga masa itulah yang paling rawan.",
+  "faktor_pemicu": [
+    "Musim berbunga dengan malam sejuk, embun, dan kelembapan udara tinggi",
+    "Tajuk rimbun yang tidak dipangkas",
+    "Daun dan malai sakit dari musim sebelumnya yang tertinggal di pohon",
+    "Varietas yang peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pangkas tajuk setelah panen agar terbuka dan terkena sinar matahari, serta buang ranting dan daun yang sakit.",
+      "Pantau malai sejak mulai muncul, terutama bila malam sejuk dan berembun.",
+      "Pupuk berimbang sesuai umur pohon agar tanaman sehat saat berbunga."
+    ],
+    "mekanis_fisik": [
+      "Potong dan musnahkan malai yang sudah tertutup tepung pada awal serangan agar tidak menjadi sumber spora bagi malai lain."
+    ],
+    "kimia": {
+      "catatan": "Pengendalian kimia paling efektif bila dimulai segera setelah malai muncul dan diulang sekitar dua minggu kemudian bila cuaca tetap mendukung. Belerang, baik sebagai serbuk halus maupun tepung yang dapat dilarutkan, adalah pilihan utama; fungisida sistemik yang terdaftar dipakai bergantian dengan kelompok cara kerja lain (FRAC). Gunakan produk yang terdaftar untuk embun tepung mangga dan ikuti dosis label.",
+      "bahan_aktif": ["belerang", "karbendazim"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting mangga"],
+  "sebaran": "Tersebar di daerah penanaman mangga di seluruh dunia, termasuk sentra mangga di Indonesia.",
+  "terkait": ["embun-tepung-rambutan", "antraknosa-buah", "wereng-mangga", "penyakit-diplodia", "lalat-buah"],
+  "halaman_terkait": ["/hortikultura/mangga/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "_Oidium mangiferae_ adalah nama fase aseksual. Beberapa kajian molekuler menunjukkan jamur ini berkerabat dekat dengan embun tepung _Erysiphe quercicola_, tetapi nama _O. mangiferae_ masih paling lazim dipakai. Wereng mangga dan thrips juga menyerang malai pada musim bunga, jadi periksa ketiganya saat pengamatan.",
+  "sumber": [
+    { "judul": "Crop Protection: Mango — Powdery mildew (Oidium mangiferae)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/crop_protection/mango_2.html", "catatan": "Gejala, bertahan sebagai miselium dorman, penyebaran konidia oleh angin, waktu aplikasi belerang, dan contoh fungisida" },
+    { "judul": "Oidium mangiferae (OIDIMA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/OIDIMA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

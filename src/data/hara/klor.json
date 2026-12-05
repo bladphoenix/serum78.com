@@ -1,0 +1,35 @@
+{
+  "slug": "klor",
+  "nama": "Klor (klorin)",
+  "simbol": "Cl",
+  "kelompok": "mikro",
+  "ringkas": "Unsur mikro yang diserap sebagai ion klorida; berperan dalam pelepasan oksigen saat fotosintesis dan menjaga tekanan osmotik sel. Kekurangan jarang terjadi di lapangan, sedangkan kelebihan Cl lebih sering menjadi masalah.",
+  "bentuk_diserap": ["Cl⁻ (klorida)"],
+  "lokasi_gejala": "Daun muda (kekurangan); ujung dan tepi daun (keracunan)",
+  "fungsi": [
+    "Terlibat dalam produksi oksigen pada fotosintesis",
+    "Menaikkan tekanan osmotik sel dan menjaga hidrasi jaringan",
+    "Sebagian peneliti menganggapnya esensial terutama bagi tanaman palma dan kiwi"
+  ],
+  "gejala_kekurangan": [
+    "Klorosis pada daun muda",
+    "Tanaman layu secara keseluruhan karena transpirasi terganggu"
+  ],
+  "gejala_kelebihan": [
+    "Ujung atau tepi daun terbakar, mulai dari ujung lalu merambat sepanjang tepi daun",
+    "Daun berwarna perunggu, menguning lebih awal, dan gugur",
+    "Pada tanaman peka gejala muncul bila daun mengandung 0,3–1,0% Cl (bobot kering)",
+    "Mutu bakar daun tembakau menurun"
+  ],
+  "penyebab_kekurangan": [
+    "Sangat jarang di lapangan; Cl tersedia dari air hujan, air irigasi, dan pupuk seperti KCl"
+  ],
+  "sumber_pupuk": ["kcl"],
+  "kadar_cukup_jaringan": "Kisaran umum 0,2–2% bahan kering (FAO 2006), tinggi untuk ukuran unsur mikro karena sering diserap berlebih; daun ke-17 kelapa sawit optimum 0,50–0,70%",
+  "halaman": "/hara/klor/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Water Quality for Agriculture (FAO Irrigation and Drainage Paper 29 Rev. 1), Bab 4: Toxicity problems — chloride", "penerbit": "FAO — Ayers, R.S. & Westcot, D.W.", "tahun": 1985, "url": "https://www.fao.org/4/t0234e/T0234E05.htm" },
+    { "judul": "Interpretation and Management of Oil Palm Leaf Analysis Data (Better Crops International 13(1): 48–51; Tabel 2–3 menurut von Uexküll & Fairhurst 1991)", "penerbit": "Fairhurst, T.H. & Mutert, E. — PPI/PPIC", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" }
+  ]
+}

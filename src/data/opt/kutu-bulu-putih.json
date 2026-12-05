@@ -1,0 +1,64 @@
+{
+  "slug": "kutu-bulu-putih",
+  "nama": "Kutu bulu putih",
+  "nama_lain": ["kutu bulu putih tebu", "KBP", "sugarcane woolly aphid"],
+  "nama_ilmiah": "Ceratovacuna lanigera",
+  "penulis_takson": "Zehntner, 1897",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Aphididae",
+  "tanaman_inang": ["tebu"],
+  "inang_lain": "Glagah (_Saccharum spontaneum_) dan beberapa rumput liar, misalnya jali (_Coix lacryma-jobi_) dan rumput Johnson (_Sorghum halepense_).",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Semua fase pertumbuhan; populasi berkembang cepat pada tajuk yang lebat.",
+  "ringkas": "Kutu daun berlapis lilin putih seperti kapas yang bergerombol di balik daun tebu; embun madunya memicu embun jelaga sehingga daun menguning, tebu merana, dan kadar gula turun.",
+  "gejala": [
+    "Koloni kutu berlapis lilin putih seperti kapas di permukaan bawah daun, terutama di sepanjang tulang daun.",
+    "Permukaan daun di bawah koloni tertutup cairan manis yang lengket (embun madu) yang kemudian ditumbuhi embun jelaga hitam.",
+    "Daun menguning dan mengering mulai dari ujung dan tepi; pada serangan berat banyak daun mati.",
+    "Pertumbuhan tebu terhambat dan kadar gula dapat turun sampai sekitar 15% pada serangan berat."
+  ],
+  "tanda": "Kutu kecil yang tertutup benang lilin putih; bentuk bersayap muncul bila koloni padat. Semut sering mendatangi koloni untuk mengambil embun madu.",
+  "bioekologi": "Kutu bulu putih pertama kali dideskripsikan dari pertanaman tebu di Jawa. Betina berkembang biak tanpa kawin dan melahirkan nimfa (tidak bertelur); pejantannya tidak diketahui. Nimfa yang tumbuh makin tertutup lilin putih. Bila koloni padat atau makanan berkurang, muncul kutu bersayap yang terbang atau terbawa angin ke tanaman lain; penyebaran jarak jauh terjadi melalui bibit, pucuk, dan potongan tebu dari kebun terserang. Selain merusak langsung, kutu ini dapat menularkan _Sugarcane yellow leaf virus_.",
+  "faktor_pemicu": [
+    "Pemupukan nitrogen berlebihan sehingga tajuk lebat dan lunak",
+    "Bibit atau potongan tebu dari kebun terserang",
+    "Gulma rumput inang di sekitar kebun",
+    "Penyemprotan insektisida yang membunuh pemangsa dan parasitoid",
+    "Semut yang melindungi koloni kutu"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit dari kebun yang bebas kutu bulu putih, dan jangan memindahkan pucuk atau potongan tebu dari kebun terserang.",
+      "Batasi pupuk nitrogen sesuai anjuran dan bersihkan gulma rumput di sekitar kebun.",
+      "Amati permukaan bawah daun secara rutin dan tangani titik serangan awal sebelum meluas.",
+      "Setelah panen, bersihkan sisa daun dari kebun yang terserang."
+    ],
+    "hayati": [
+      "Lestarikan pemangsa seperti ulat _Dipha aphidivora_, _Micromus igorotus_ (Hemerobiidae), dan kumbang koksi _Synonycha grandis_ dengan menghindari insektisida berspektrum luas.",
+      "Parasitoid _Encarsia flavoscutellum_ tercatat menyerang kutu ini di Indonesia.",
+      "Di India, _D. aphidivora_ dan _M. igorotus_ diperbanyak dan dilepas secara massal; jamur _Metarhizium anisopliae_ juga berpotensi."
+    ],
+    "mekanis_fisik": [
+      "Pangkas daun yang mulai dihuni koloni, masukkan ke kantong plastik, lalu musnahkan.",
+      "Musnahkan sarang semut yang melindungi koloni kutu."
+    ],
+    "kimia": {
+      "catatan": "Insektisida sintetis umumnya tidak praktis dan merugikan karena membunuh musuh alami yang menjadi andalan pengendalian. Bila perlu pada titik serangan, utamakan bahan nabati, larutan sabun, atau minyak hortikultura yang diarahkan ke permukaan bawah daun; insektisida sintetis yang dipakai harus terdaftar untuk tebu dan mengikuti dosis label.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Dipha aphidivora_ (Lepidoptera: Pyralidae)", "_Micromus igorotus_ (Neuroptera: Hemerobiidae)", "_Encarsia flavoscutellum_ (parasitoid, Aphelinidae)", "Kumbang koksi _Synonycha grandis_"],
+  "status": ["OPT penting tebu"],
+  "sebaran": "Pertama kali dideskripsikan dari Jawa; kini tersebar di sentra tebu Asia Selatan, Asia Tenggara, dan Pasifik, termasuk Indonesia.",
+  "terkait": ["penggerek-batang-tebu", "penggerek-pucuk-tebu", "luka-api", "penyakit-pembuluh-tebu"],
+  "halaman_terkait": ["/perkebunan/tebu/"],
+  "catatan": "Jangan tertukar dengan kutu putih (Pseudococcidae) yang hidup di pangkal ruas batang tebu; kutu bulu putih hidup di permukaan bawah daun dan tertutup benang lilin yang panjang.",
+  "sumber": [
+    { "judul": "The sugarcane woolly aphid, Ceratovacuna lanigera Zehntner (Hemiptera: Aphididae): its biology, pest status and control", "penerbit": "S. Joshi & C.A. Viraktamath — Current Science 87(3): 307–316", "tahun": 2004, "url": "https://www.currentscience.ac.in/Volumes/87/03/0307.pdf" },
+    { "judul": "Sugarcane woolly aphid (fact sheet 531)", "penerbit": "G. Jackson — Pacific Pests, Pathogens, Weeds & Pesticides (Lucidcentral)", "tahun": 2022, "url": "https://apps.lucidcentral.org/pppw_v11/text/web_full/entities/sugarcane_woolly_aphid_531.htm" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

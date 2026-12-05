@@ -1,0 +1,37 @@
+{
+  "slug": "sensus-pertanian-2023",
+  "judul": "Hasil Sensus Pertanian 2023 dibandingkan Sensus Pertanian 2013",
+  "deskripsi": "Jumlah usaha pertanian perorangan, rumah tangga usaha pertanian, perusahaan pertanian berbadan hukum, dan usaha pertanian lainnya menurut hasil pencacahan lengkap Sensus Pertanian 2023 (ST2023) Tahap I dan ST2013.",
+  "kategori": "lainnya",
+  "sumber": {
+    "nama": "Badan Pusat Statistik",
+    "judul": "Hasil Pencacahan Lengkap Sensus Pertanian 2023 – Tahap I, 4 Desember 2023",
+    "url": "https://www.bps.go.id/id/pressrelease/2023/12/04/2050/hasil-pencacahan-lengkap-sensus-pertanian-2023---tahap-i.html",
+    "diakses": "2026-11-19"
+  },
+  "tahun": [
+    2013,
+    2023
+  ],
+  "kolom": [
+    {"id": "kode", "label": "Kode", "tipe": "teks"},
+    {"id": "indikator", "label": "Indikator", "tipe": "teks"},
+    {"id": "st2013", "label": "ST2013", "tipe": "angka", "desimal": 0},
+    {"id": "st2023", "label": "ST2023", "tipe": "angka", "desimal": 0},
+    {"id": "perubahan_persen", "label": "Perubahan", "satuan": "%", "tipe": "angka", "desimal": 2},
+    {"id": "satuan", "label": "Satuan", "tipe": "teks"}
+  ],
+  "baris": [
+    {"kode": "UTP", "indikator": "Usaha pertanian perorangan", "st2013": 31705295, "st2023": 29342202, "perubahan_persen": -7.45, "satuan": "unit"},
+    {"kode": "RTUP", "indikator": "Rumah tangga usaha pertanian", "st2013": 26135469, "st2023": 28419398, "perubahan_persen": 8.74, "satuan": "rumah tangga"},
+    {"kode": "UPB", "indikator": "Perusahaan pertanian berbadan hukum", "st2013": 4209, "st2023": 5705, "perubahan_persen": 35.54, "satuan": "unit"},
+    {"kode": "UTL", "indikator": "Usaha pertanian lainnya", "st2013": 5982, "st2023": 12926, "perubahan_persen": 116.08, "satuan": "unit"}
+  ],
+  "grafik": {
+    "x": "kode",
+    "y": "perubahan_persen",
+    "judul": "Perubahan jumlah usaha pertanian ST2023 terhadap ST2013"
+  },
+  "halaman": "/riset/statistik-pertanian-indonesia/",
+  "catatan": "Hasil pencacahan lengkap ST2023 Tahap I (rilis 4 Desember 2023). Rasio UTP terhadap RTUP turun dari 1,21 (2013) menjadi 1,03 (2023). Petani milenial (umur 19–39 tahun) berjumlah 6.183.009 orang atau 21,93% petani, dan terdapat 13.019 UTP urban farming. Sepuluh komoditas yang paling banyak diusahakan UTP: padi sawah inbrida, ayam kampung biasa, sapi potong, kelapa, jagung hibrida, kambing potong, kelapa sawit, ubi kayu, karet, dan padi sawah hibrida."
+}

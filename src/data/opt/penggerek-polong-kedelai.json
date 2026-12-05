@@ -1,0 +1,63 @@
+{
+  "slug": "penggerek-polong-kedelai",
+  "nama": "Penggerek polong kedelai",
+  "nama_lain": ["penggerek polong Etiella", "lima-bean pod borer"],
+  "nama_ilmiah": "Etiella zinckenella",
+  "penulis_takson": "(Treitschke, 1832)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Pyralidae",
+  "tanaman_inang": ["kedelai"],
+  "inang_lain": "Kacang-kacangan lain dan orok-orok (_Crotalaria_); juga dilaporkan merusak polong kacang tanah di lapangan (Apriyanto dkk., 2009).",
+  "bagian_diserang": ["polong", "biji"],
+  "fase_rentan": "Pembentukan polong sampai pengisian biji.",
+  "ringkas": "Ulat kecil yang masuk ke polong kedelai dan memakan biji dari dalam; polong tampak utuh tetapi berisi kotoran. Serangan berat dapat menurunkan hasil hingga 80%.",
+  "gejala": [
+    "Lubang kecil bulat pada kulit polong, bekas jalan masuk atau keluar larva.",
+    "Bila polong dibuka, biji dimakan sebagian atau habis dan bercampur kotoran serta benang halus.",
+    "Polong muda yang terserang mengering atau tidak berisi.",
+    "Biji yang rusak bermutu rendah dan tidak layak dijadikan benih."
+  ],
+  "tanda": "Larva hijau pucat yang berubah kemerahan menjelang dewasa, berkepala cokelat, berada di dalam polong. Ngengat abu-abu kecokelatan dengan garis putih di sepanjang tepi depan sayap depan dan pita jingga melintang di dekat pangkalnya.",
+  "bioekologi": "Ngengat meletakkan telur pada polong muda atau kelopak bunga. Larva yang menetas segera masuk ke dalam polong dan memakan biji, dan satu larva dapat berpindah merusak lebih dari satu polong. Larva yang sudah besar keluar dari polong lalu berkepompong di dalam tanah. Di Indonesia, penggerek polong kedelai didominasi dua jenis, _Etiella zinckenella_ dan _E. hobsoni_, yang gejala dan pengendaliannya sama. Populasi bertahan pada kacang-kacangan liar seperti _Crotalaria_ di sekitar lahan.",
+  "faktor_pemicu": [
+    "Tanam tidak serempak dalam satu hamparan",
+    "Kedelai atau kacang-kacangan ditanam beruntun di lahan yang sama",
+    "Banyak orok-orok dan kacang-kacangan liar di sekitar lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan.",
+      "Gilir dengan tanaman bukan kacang-kacangan, misalnya padi atau jagung.",
+      "Gunakan varietas atau galur yang lebih tahan; penelitian di Indonesia menemukan galur kedelai yang tahan karena tidak disukai serangga ini (Kuswantoro dkk., 2017).",
+      "Bersihkan orok-orok dan kacang-kacangan liar di sekitar lahan."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid telur dan larva serta predator dengan menghindari penyemprotan insektisida spektrum luas tanpa dasar pengamatan.",
+      "Jamur entomopatogen seperti _Lecanicillium lecanii_ dan _Beauveria bassiana_ berpotensi menginfeksi larva."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan polong yang berlubang.",
+      "Olah tanah setelah panen untuk mematikan kepompong di dalam tanah."
+    ],
+    "kimia": {
+      "catatan": "Larva di dalam polong sulit dijangkau, sehingga insektisida terdaftar untuk penggerek polong diarahkan pada saat telur menetas dan polong mulai terbentuk, berdasarkan pengamatan ngengat dan telur. Ikuti dosis label, gilir kelompok cara kerja (IRAC), dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Jamur _Lecanicillium lecanii_", "Jamur _Beauveria bassiana_"],
+  "status": ["OPT utama kedelai"],
+  "sebaran": "Seluruh sentra kedelai Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["kepik-pengisap-polong", "penggerek-polong-kacang", "ulat-buah"],
+  "halaman_terkait": ["/pangan/kedelai/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Resistance of advanced soybean lines to pod borer (Etiella zinckenella) (H. Kuswantoro, M.S.Y.I. Bayu, Y. Baliadi, W. Tengkano)", "penerbit": "Biosaintifika 9(2), Universitas Negeri Semarang", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/767186" },
+    { "judul": "Hama, Penyakit, dan Masalah Hara pada Tanaman Kedelai: Identifikasi dan Pengendaliannya (Marwoto, S. Hardaningsih, A. Taufiq)", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Bogor", "tahun": 2006 },
+    { "judul": "Resistance of some groundnut cultivars to soybean pod borer, Etiella zinckenella Treit. (Lepidoptera: Pyralidae) (D. Apriyanto, E. Gunawan, T. Sunardi)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 9(1)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482103" },
+    { "judul": "Etiella zinckenella (ETIEZI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ETIEZI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

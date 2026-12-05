@@ -1,0 +1,67 @@
+{
+  "slug": "kirinyu",
+  "nama": "Kirinyu",
+  "nama_lain": ["kirinyuh", "tekelan", "kopasanda", "Siam weed", "Christmas bush"],
+  "nama_ilmiah": "Chromolaena odorata",
+  "penulis_takson": "(L.) R.M.King & H.Rob.",
+  "kategori": "gulma",
+  "golongan": "daun-lebar",
+  "taksonomi": "Asteraceae",
+  "tanaman_inang": ["jambu-mete", "cendana", "kelapa", "kelapa-sawit", "karet"],
+  "inang_lain": "Padang penggembalaan, lahan bera, tepi hutan, hutan tanaman muda, kebun kakao, serta lahan terbuka bekas tebangan atau kebakaran, dari dataran rendah sampai menengah.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Tanaman muda sebelum tajuknya menutup, misalnya bibit jambu mete dan cendana serta tanaman perkebunan belum menghasilkan.",
+  "ringkas": "Semak invasif asal Amerika tropis yang cepat membentuk belukar rapat, menaungi dan menekan tanaman muda, mendesak rumput pakan, dan mudah terbakar saat kemarau.",
+  "ciri": [
+    "Semak tahunan bercabang banyak setinggi sekitar 1–3 m, dapat memanjat lebih tinggi bila bersandar pada tumbuhan lain; batang muda berbulu halus.",
+    "Daun tunggal berhadapan, berbentuk segitiga sampai bulat telur dengan tepi bergerigi kasar dan tiga tulang daun utama dari pangkal; berbau menyengat bila diremas.",
+    "Bunga majemuk berupa bongkol kecil berwarna putih keunguan muda yang tersusun rapat di ujung cabang.",
+    "Biji kecil berambut sikat (papus) sehingga mudah terbawa angin, kendaraan, hewan, dan pakaian; satu rumpun menghasilkan biji sangat banyak.",
+    "Cepat bertunas kembali dari pangkal batang dan akar setelah dipangkas atau terbakar.",
+    "Menyukai tempat terbuka dan terang; merana di bawah naungan rapat."
+  ],
+  "dampak": "Kirinyu membentuk belukar rapat yang menaungi dan bersaing dengan tanaman muda dalam memperebutkan cahaya, air, dan hara, sehingga pertumbuhan bibit tanaman perkebunan dan kehutanan terhambat. Di padang penggembalaan, kirinyu mendesak rumput pakan dan tidak disukai ternak. Batang dan daun yang mengering pada musim kemarau mudah terbakar sehingga meningkatkan risiko kebakaran kebun dan lahan. Daunnya mengandung senyawa alelopati; ekstrak daun kirinyu bahkan diteliti sebagai bioherbisida pratumbuh untuk gulma lain di perkebunan kelapa sawit.",
+  "bioekologi": "Gulma asal Amerika tropis yang kini menyebar di daerah tropis Asia, Afrika, dan Pasifik, termasuk hampir seluruh Indonesia. Kirinyu menghasilkan biji yang sangat banyak; biji yang ringan tersebar oleh angin dan berkecambah di tanah terbuka saat cukup lembap. Semak yang dibabat atau terbakar cepat bertunas kembali dari pangkal batang, sehingga pembabatan saja tanpa mencabut pangkalnya hanya menunda pertumbuhan. Kirinyu cepat menguasai lahan bekas pembukaan, kebakaran, dan tanaman muda yang tajuknya belum menutup, tetapi merana di bawah naungan rapat.",
+  "faktor_pemicu": [
+    "Lahan terbuka bekas tebangan, kebakaran, atau pembukaan kebun",
+    "Tanaman muda dengan tajuk yang belum menutup",
+    "Penyiangan terlambat sehingga kirinyu sempat berbunga dan berbiji",
+    "Pembakaran lahan yang justru merangsang tunas baru"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Cegah kirinyu berbunga dan berbiji: babat atau cabut sebelum berbunga, termasuk di batas kebun, jalan, dan lahan bera di sekitarnya.",
+      "Segera tutup lahan terbuka dengan tanaman penutup tanah kacang-kacangan atau tanaman sela agar biji kirinyu tidak mendapat cahaya untuk tumbuh.",
+      "Percepat penutupan tajuk dengan jarak tanam yang tepat dan pemeliharaan yang baik, karena kirinyu tidak tahan naungan rapat.",
+      "Jangan membakar lahan untuk membersihkan kirinyu: semak cepat bertunas kembali dan api dapat merambat ke kebun."
+    ],
+    "hayati": [
+      "Lalat puru _Cecidochares connexa_ (Tephritidae), agens hayati asal Amerika tropis yang telah dilepas di Indonesia (antara lain di Bantimurung, Sulawesi Selatan, pada 1999), membentuk puru (bengkak) pada pucuk sehingga pertumbuhan dan pembungaan kirinyu tertekan; lalat ini kini dijumpai antara lain di Bogor, Lampung Selatan, dan Polewali Mandar.",
+      "Efektivitas lalat puru dapat berkurang karena diserang parasitoid lokal: di Polewali Mandar 23–29% puru terparasit, terutama oleh tawon famili Eulophidae, sehingga lalat puru perlu dipadukan dengan cara pengendalian lain."
+    ],
+    "mekanis_fisik": [
+      "Babat semak, lalu cabut tunggul dan pangkal akarnya dengan cangkul atau garpu agar tidak bertunas kembali; ulangi pada tunas yang muncul.",
+      "Siangi piringan tanaman muda secara berkala dan manfaatkan hasil pembabatan sebagai mulsa atau bahan kompos.",
+      "Pada lahan luas, babat sebelum kirinyu berbunga dan segera ikuti dengan penanaman tanaman penutup tanah."
+    ],
+    "kimia": {
+      "catatan": "Herbisida hanya pelengkap dan harus terdaftar untuk tanaman dan gulma sasaran. Untuk gulma semak berdaun lebar di perkebunan umumnya dipakai herbisida sistemik dari HRAC Grup 4 (auksin sintetik), Grup 2 (penghambat ALS), atau Grup 9 (penghambat EPSPS), sering disemprotkan pada tunas baru setelah pembabatan. Ikuti dosis label, lindungi tanaman pokok dari semprotan, dan gilir cara kerja agar tidak muncul gulma resisten.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Cecidochares connexa_ (lalat puru, Tephritidae)"],
+  "status": ["OPT penting perkebunan, hutan tanaman, dan padang penggembalaan", "invasif"],
+  "sebaran": "Hampir seluruh Indonesia, terutama lahan kering terbuka, kebun muda, tepi hutan, dan padang penggembalaan di Nusa Tenggara dan Sulawesi.",
+  "terkait": ["sembung-rambat", "alang-alang", "babadotan"],
+  "halaman_terkait": ["/budidaya/gulma-dan-pengendaliannya/", "/perkebunan/jambu-mete/", "/kehutanan/cendana/", "/kehutanan/kebakaran-hutan-dan-lahan/"],
+  "catatan": "Biomassa kirinyu kaya hara dan banyak dimanfaatkan petani sebagai bahan kompos atau pupuk hijau; manfaatkan hasil pembabatan untuk itu, tetapi jangan biarkan kirinyu tumbuh dan berbiji di kebun.",
+  "sumber": [
+    { "judul": "New association between Cecidochares connexa (M.) (Diptera: Tephritidae) and local parasitoids: Revisiting classical biological control", "penerbit": "M. Harianto, H. Triwidodo, N. Agus & D. Buchori — Jurnal Entomologi Indonesia 21(1): 63–75", "tahun": 2024, "url": "https://doi.org/10.5994/jei.21.1.63" },
+    { "judul": "Pengaruh lokasi terhadap serangan lalat puru Cecidochares connexa (Macquart) pada tumbuhan eksotik invasif Chromolaena odorata (L.) King & Robinson dan interaksinya dengan komunitas serangga lokal", "penerbit": "L. Lukvitasari, H. Triwidodo, A. Rizali & D. Buchori — Jurnal Entomologi Indonesia 18(2): 127", "tahun": 2021, "url": "https://doi.org/10.5994/jei.18.2.127" },
+    { "judul": "Ekstrak Gulma Kirinyuh (Chromolaena odorata) sebagai Bioherbisida Pra Tumbuh untuk Pengendalian Gulma di Perkebunan Kelapa Sawit", "penerbit": "V.I. Sari, R.A. Hafif & J. Soesatrijo — Jurnal Citra Widya Edukasi 9(1)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1291644" },
+    { "judul": "Chromolaena odorata (EUPOD)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/EUPOD" },
+    { "judul": "Chromolaena odorata (Siam weed) — datasheet", "penerbit": "CABI Compendium" }
+  ],
+  "diperbarui": "2026-11-19"
+}

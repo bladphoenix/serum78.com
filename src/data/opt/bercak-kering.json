@@ -1,0 +1,69 @@
+{
+  "slug": "bercak-kering",
+  "nama": "Bercak kering",
+  "nama_lain": ["early blight", "bercak konsentris", "bercak daun Alternaria"],
+  "nama_ilmiah": "Alternaria solani",
+  "penulis_takson": "Sorauer",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pleosporaceae",
+  "tanaman_inang": ["tomat", "kentang"],
+  "inang_lain": "Terung, cabai, dan gulma terung-terungan (Solanaceae) seperti leunca.",
+  "bagian_diserang": ["daun", "batang", "tangkai", "buah", "umbi"],
+  "fase_rentan": "Saat tanaman mulai berbuah atau berumbi dan menua; daun tua di bagian bawah terserang lebih dulu. Bibit tomat dapat terserang di pangkal batang.",
+  "ringkas": "Penyakit jamur tomat dan kentang: bercak cokelat bercincin konsentris seperti papan sasaran pada daun tua, daun menguning dan gugur; juga bercak cekung pada batang, buah tomat, dan umbi.",
+  "gejala": [
+    "Bercak cokelat tua pada daun tua bagian bawah, bulat atau bersudut, dengan cincin-cincin konsentris seperti papan sasaran dan lingkaran kuning di sekelilingnya.",
+    "Bercak membesar dan menyatu, daun menguning, mengering, dan gugur sehingga buah mudah terbakar matahari dan hasil turun.",
+    "Batang dan tangkai: bercak gelap memanjang bercincin; pada bibit tomat pangkal batang membusuk kering lalu bibit rebah.",
+    "Buah tomat: bercak gelap cekung berlapis beludru hitam, biasanya dekat tangkai; buah dapat gugur.",
+    "Umbi kentang: bercak gelap, agak cekung, berbatas jelas; daging umbi di bawahnya busuk kering cokelat seperti gabus."
+  ],
+  "tanda": "Lapisan seperti beludru hitam berisi konidia gelap berparuh pada bercak tua saat lembap.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman, tanah, benih tomat, umbi kentang, dan gulma terung-terungan. Konidia terbentuk pada bercak dan disebarkan angin, percikan air, alat, dan serangga. Infeksi memerlukan daun yang basah; pergantian malam berembun dengan siang yang hangat dan kering sangat mendukung pembentukan dan penyebaran spora. Pada tomat, jamur ini dapat menyerang bibit (busuk pangkal batang), daun, batang, dan buah; tanaman yang menua, berbuah lebat, atau kekurangan hara lebih rentan (Chaerani dan Voorrips, 2006). Dua puluh dua isolat dari tomat dan kentang di Jawa Barat dan Jawa Tengah lebih agresif daripada isolat impor dari Amerika Serikat dan keragaman genetiknya rendah, menandakan populasi klonal yang tersebar luas (Chaerani dkk., 2017).",
+  "faktor_pemicu": [
+    "Embun malam dan hujan yang diselingi hari panas",
+    "Tanaman tua, berbuah lebat, atau kekurangan N dan K",
+    "Sisa tanaman sakit dan gulma terung-terungan",
+    "Penanaman tomat atau kentang berturut-turut",
+    "Benih atau umbi bibit tertular"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih tomat dan umbi bibit kentang yang sehat.",
+      "Gilir dengan tanaman bukan terung-terungan dan jangan menanam tomat berdampingan dengan kentang.",
+      "Pupuk berimbang, terutama N dan K yang cukup, agar tanaman tidak cepat menua.",
+      "Atur jarak tanam, pasang ajir, buang daun bawah tomat yang menyentuh tanah, dan gunakan mulsa untuk mengurangi percikan tanah.",
+      "Pilih varietas yang lebih tahan; ketahanan bahan pemuliaan dari luar negeri perlu diuji terhadap isolat lokal yang lebih agresif (Chaerani dkk., 2017)."
+    ],
+    "hayati": [
+      "Kompos yang diperkaya mikroba antagonis serta agens hayati seperti _Trichoderma_ spp. dan _Bacillus_ spp. telah diteliti di Indonesia untuk menekan bercak kering; manfaatnya sebagai pelengkap kultur teknis."
+    ],
+    "mekanis_fisik": [
+      "Buang daun bawah yang bercak dan musnahkan di luar lahan.",
+      "Setelah panen, kumpulkan dan musnahkan sisa tanaman; jangan dibiarkan di bedengan.",
+      "Panen umbi kentang saat tanah kering, hindari luka, dan sortir umbi bercak sebelum disimpan."
+    ],
+    "kimia": {
+      "catatan": "Fungisida pelindung dipakai sejak bercak pertama terlihat pada daun bawah dalam cuaca lembap. Pakai fungisida yang terdaftar untuk bercak kering (_Alternaria solani_) pada tomat atau kentang, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC). Dalam uji lapangan pada tomat, semua fungisida yang diuji menurunkan intensitas penyakit, dan perlakuan terbaik memberi efikasi pengendalian 53–59% (Nuviani dkk., 2023). Penyemprotan fungisida kontak untuk busuk daun Phytophthora sering sekaligus menekan penyakit ini.",
+      "bahan_aktif": ["mankozeb", "klorotalonil", "difenokonazol"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting tomat dan kentang"],
+  "sebaran": "Tersebar di sentra tomat dan kentang Indonesia; isolat telah dikumpulkan dari daerah produksi utama di Jawa Barat dan Jawa Tengah (Chaerani dkk., 2017).",
+  "terkait": ["busuk-daun-kentang", "bercak-daun-wortel", "bercak-ungu", "bercak-daun-kubis"],
+  "halaman_terkait": ["/hortikultura/tomat/", "/hortikultura/kentang/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Kajian taksonomi terbaru menggabungkan penyebab bercak kering tomat, termasuk _A. tomatophila_, ke dalam _Alternaria linariae_ (Woudenberg dkk., 2014), sehingga bercak kering pada tomat tidak selalu disebabkan _A. solani_. Di Indonesia, _A. alternata_ juga diisolasi dari daun tomat di Jawa Barat dan Sumatera Utara, yang menunjukkan bercak kering dapat melibatkan lebih dari satu spesies _Alternaria_ (Chaerani dkk., 2017). Bedakan dengan busuk daun Phytophthora: bercaknya kebasahan, cepat meluas, tanpa cincin konsentris, dan berlapis putih di bawah daun saat lembap.",
+  "sumber": [
+    { "judul": "Tomato early blight (Alternaria solani): the pathogen, genetics, and breeding for resistance", "penerbit": "R. Chaerani & R.E. Voorrips — Journal of General Plant Pathology 72(6): 335–347", "tahun": 2006, "url": "https://doi.org/10.1007/s10327-006-0299-3" },
+    { "judul": "Variation in Aggressiveness and AFLP among Alternaria solani Isolates from Indonesia", "penerbit": "Chaerani dkk. — Indonesian Journal of Agricultural Science 18(2), Kementerian Pertanian", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/592203" },
+    { "judul": "Pengaruh Beberapa Fungisida terhadap Alternaria solani Penyebab Penyakit Bercak Kering pada Tanaman Tomat (Lycopersicum esculentum Mill.) di Lapangan", "penerbit": "E.P.I. Nuviani, M. Martosudiro & F.A. Choliq — Jurnal HPT 11(2)", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3568646" },
+    { "judul": "Large-spored Alternaria pathogens in section Porri disentangled", "penerbit": "J.H.C. Woudenberg, M. Truter, J.Z. Groenewald & P.W. Crous — Studies in Mycology 79: 1–47", "tahun": 2014, "url": "https://doi.org/10.1016/j.simyco.2014.07.003" },
+    { "judul": "Alternaria solani (early blight of potato and tomato)", "penerbit": "CABI Compendium", "tahun": 2019, "url": "https://doi.org/10.1079/cabicompendium.4528" },
+    { "judul": "Alternaria solani (ALTESO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ALTESO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

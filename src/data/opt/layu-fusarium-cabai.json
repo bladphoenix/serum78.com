@@ -1,0 +1,67 @@
+{
+  "slug": "layu-fusarium-cabai",
+  "nama": "Layu fusarium cabai",
+  "nama_lain": ["layu fusarium", "layu cendawan", "Fusarium wilt of pepper"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. capsici",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit"],
+  "inang_lain": "Forma spesialis ini khusus menyerang cabai dan paprika (_Capsicum_ spp.). Layu fusarium pada tomat, melon, semangka, pisang, dan bawang disebabkan forma spesialis lain yang masing-masing hanya menyerang kelompok tanamannya sendiri.",
+  "bagian_diserang": ["akar", "pangkal batang", "jaringan pembuluh", "daun"],
+  "fase_rentan": "Seluruh umur tanaman; gejala layu paling sering terlihat saat tanaman berbunga dan berbuah, ketika kebutuhan airnya tinggi.",
+  "ringkas": "Jamur tular tanah yang masuk lewat akar dan menyumbat pembuluh cabai: daun bawah menguning, tanaman layu lalu mati, pembuluh batang cokelat. Jamurnya bertahan bertahun-tahun di tanah.",
+  "gejala": [
+    "Daun bagian bawah menguning lalu layu; layu menjalar ke daun di atasnya dan tanaman akhirnya mati.",
+    "Pada awal serangan tanaman layu pada siang hari dan segar kembali pada sore atau malam hari; lama-kelamaan layu menjadi permanen.",
+    "Tulang daun muda dapat tampak bening (vein clearing) dan tangkai daun merunduk.",
+    "Bila pangkal batang atau akar dibelah, jaringan pembuluhnya berwarna cokelat; potongan batang yang dicelup ke air bening tidak mengeluarkan lendir putih seperti pada layu bakteri.",
+    "Tanaman sakit kerdil, bunganya sedikit, dan buahnya kecil atau rontok."
+  ],
+  "tanda": "Pada pangkal batang yang mati dalam cuaca lembap kadang tampak miselium putih sampai merah muda keunguan. Di laboratorium jamur dikenali dari mikrokonidium, makrokonidium berbentuk bulan sabit, dan klamidospora.",
+  "bioekologi": "Patogen tular tanah. Jamur bertahan bertahun-tahun di tanah dan sisa tanaman sebagai klamidospora (spora berdinding tebal) dan berkecambah bila ada akar cabai di dekatnya. Hifa masuk melalui ujung akar atau luka akar, misalnya luka pindah tanam atau luka akibat nematoda puru akar, lalu tumbuh di pembuluh kayu (xilem) dan menyumbat aliran air sehingga tanaman layu, menguning, dan kerdil. Jamur menyebar melalui tanah yang terbawa alat, alas kaki, dan air irigasi, serta melalui bibit dari persemaian yang tertular. Setiap forma spesialis _Fusarium oxysporum_ hanya menyerang kelompok tanaman tertentu. Di Bali, kejadian penyakit pada cabai rawit di petak percobaan lapangan tanpa perlakuan mencapai sekitar 80% (Mahartha dkk., 2013); dalam uji ketahanan beberapa varietas cabai, intensitas serangan berkisar 23–87% bergantung varietas (Alam dkk., 2014).",
+  "faktor_pemicu": [
+    "Lahan yang ditanami cabai terus-menerus tanpa rotasi",
+    "Tanah masam dan miskin bahan organik",
+    "Drainase buruk dan suhu tanah hangat",
+    "Luka akar akibat nematoda puru akar, pindah tanam, atau penyiangan",
+    "Pemupukan tidak berimbang",
+    "Bibit dari persemaian bermedia tanah yang tertular"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir tanam dengan tanaman bukan inang, misalnya padi sawah, jagung, atau kubis-kubisan; jangan menanam cabai berturut-turut di lahan yang pernah terserang.",
+      "Gunakan bibit sehat dari media semai bersih; jangan memakai tanah bekas pertanaman sakit untuk media semai.",
+      "Tanam varietas yang lebih tahan bila tersedia; dalam satu uji, varietas Kawat menunjukkan serangan paling rendah dan Gelora paling tinggi (Alam dkk., 2014).",
+      "Buat bedengan tinggi berdrainase baik dan beri kapur pertanian bila tanah masam.",
+      "Tambahkan bahan organik matang dan pupuk secara berimbang."
+    ],
+    "hayati": [
+      "Campurkan agens hayati _Trichoderma_ spp. dengan pupuk kandang atau kompos ke media semai dan lubang tanam sebelum tanam.",
+      "Beberapa isolat rizobakteri antagonis asal Bali menurunkan kejadian layu fusarium cabai rawit di lapangan dibanding tanpa perlakuan; gunakan hanya agens hayati yang jelas mutu dan asalnya, misalnya dari laboratorium agens hayati dinas pertanian."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman layu beserta akarnya sedini mungkin, masukkan ke karung, lalu musnahkan di luar lahan; jangan dibuang ke saluran air.",
+      "Bersihkan alat, alas kaki, dan roda kendaraan dari tanah sebelum berpindah dari petak sakit ke petak sehat.",
+      "Solarisasi tanah: tutup bedengan yang lembap dengan plastik bening selama beberapa minggu pada musim kemarau sebelum tanam untuk menurunkan populasi jamur di lapisan atas tanah."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak dapat menyembuhkan tanaman yang sudah layu karena jamur berada di dalam pembuluh. Fungisida hanya berperan sebagai pelindung, misalnya pada perlakuan media semai atau bibit; gunakan produk yang terdaftar untuk layu fusarium pada cabai dan ikuti dosis label. Utamakan rotasi, bibit sehat, dan agens hayati.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "Rizobakteri antagonis"],
+  "status": ["OPT penting cabai"],
+  "sebaran": "Tersebar di daerah penanaman cabai di Indonesia, terutama di lahan yang ditanami cabai terus-menerus; penelitian lapangannya antara lain dilakukan di Bali.",
+  "terkait": ["layu-bakteri", "layu-fusarium-tomat", "busuk-phytophthora-cabai", "nematoda-puru-akar"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/", "/opt/musuh-alami-dan-agens-hayati/"],
+  "catatan": "Untuk membedakannya dari layu bakteri, potong pangkal batang tanaman yang baru layu lalu celupkan ke gelas berisi air bening: layu bakteri mengeluarkan benang lendir keputihan, sedangkan layu fusarium tidak.",
+  "sumber": [
+    { "judul": "Pathogen profile update: Fusarium oxysporum", "penerbit": "C.B. Michielse & M. Rep — Molecular Plant Pathology 10(3): 311–324", "tahun": 2009, "url": "https://doi.org/10.1111/j.1364-3703.2009.00538.x" },
+    { "judul": "Uji Efektivitas Rizobakteri sebagai Agen Antagonis terhadap Fusarium oxysporum f.sp. capsici Penyebab Penyakit Layu Fusarium pada Tanaman Cabai Rawit (Capsicum frutescens L.)", "penerbit": "K.A. Mahartha, K. Khalimi & G.N.A.S. Wirya — E-Jurnal Agroekoteknologi Tropika 2(3), Universitas Udayana", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1375559" },
+    { "judul": "Uji Ketahanan Beberapa Varietas Cabai (Capsicum annum L.) terhadap Penyakit Layu Fusarium yang Disebabkan Cendawan Fusarium oxysporum f.sp capsici", "penerbit": "A.S. Alam, W. Sari & M. Achviana — Agroscience 4(1), Universitas Suryakancana", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1056296" }
+  ],
+  "diperbarui": "2026-11-19"
+}

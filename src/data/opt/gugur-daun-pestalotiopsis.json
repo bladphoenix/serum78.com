@@ -1,0 +1,59 @@
+{
+  "slug": "gugur-daun-pestalotiopsis",
+  "nama": "Gugur daun Pestalotiopsis",
+  "nama_lain": ["PGDP", "penyakit gugur daun karet baru", "Pestalotiopsis leaf fall"],
+  "nama_ilmiah": "Pestalotiopsis spp.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Sporocadaceae",
+  "tanaman_inang": ["karet"],
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Semua stadia, dari pembibitan sampai tanaman menghasilkan, pada hampir semua klon anjuran.",
+  "ringkas": "Penyakit gugur daun karet yang mewabah sejak sekitar 2017: bercak bulat pada daun lalu daun rontok serentak sampai 75–90%, tajuk menipis, dan produksi lateks turun 25–45%.",
+  "gejala": [
+    "Bercak bulat berwarna kecokelatan pada helai daun, berbeda dari pola tulang ikan pada gugur daun Corynespora.",
+    "Daun yang sakit rontok bersamaan sehingga gugur daun dapat mencapai 75–90% dan tajuk tampak menipis (Febbiyanti & Fairuzah, 2019).",
+    "Gugur daun terjadi di luar musim gugur daun alami dan dapat berulang pada daun yang baru tumbuh.",
+    "Pada bercak yang sudah tua dapat terlihat titik-titik hitam kecil, yaitu tubuh buah jamur (aservulus)."
+  ],
+  "tanda": "Titik hitam kecil (aservulus) pada bercak tua, berisi konidium bersekat dengan rambut-rambut halus di ujungnya; terlihat jelas dengan mikroskop.",
+  "bioekologi": "Penyakit ini dikenal sebagai penyakit gugur daun baru yang merusak karet di Indonesia sejak 2017 (Febbiyanti dkk., 2022). Penyebab utamanya adalah _Pestalotiopsis microspora_ (Kusdiana, 2020); identifikasi molekuler isolat dari Sembawa juga menemukan _Neopestalotiopsis cubana_ dan _Pseudopestalotiopsis cocos_, sehingga penyakit ini melibatkan kompleks jamur pestalotioid. Konidium disebarkan percikan air hujan dan angin. Pada 2019 serangan meliputi sekitar 382.000 ha dengan penurunan produksi lebih dari 30% (Febbiyanti dkk., 2020). Di Sembawa, gugur daun berulang dari Januari sampai Mei 2019 menghilangkan lebih dari 60% tajuk klon GT 1, dan produksi baru mulai pulih sekitar sebulan setelah daun baru terbentuk (Febbiyanti & Tistama, 2021).",
+  "faktor_pemicu": [
+    "Musim hujan dan kelembapan tinggi",
+    "Tanaman kekurangan hara sehingga lambat membentuk daun baru",
+    "Hamparan karet yang luas dengan klon seragam",
+    "Daun sakit yang gugur menumpuk di gawangan sebagai sumber spora"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pupuk secara teratur sesuai dosis anjuran dengan tambahan nitrogen sekitar 25% dari anjuran untuk mempercepat pemulihan tajuk; tambahan kalium juga membantu (Febbiyanti dkk., 2020; Ditjenbun, 2023).",
+      "Remajakan areal yang terserang berat dengan klon anjuran.",
+      "Gunakan klon anjuran terbaru; Pusat Penelitian Karet sedang menyeleksi calon klon unggul yang tahan penyakit gugur daun.",
+      "Laporkan serangan kepada petugas perlindungan perkebunan agar pengendalian dilakukan serentak di satu hamparan."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan daun sakit yang gugur serta sisa tanaman sakit yang dapat menjadi sumber penularan."
+    ],
+    "kimia": {
+      "catatan": "Pusat Penelitian Karet menganjurkan metil tiofanat yang disemprotkan ke daun gugur di permukaan tanah (sesudah gugur daun akibat penyakit dan sesudah gugur daun alami), serta propikonazol atau heksakonazol yang disemprotkan ke tajuk dengan mist blower, power sprayer, atau fogging saat 10–15% daun baru masih muda, lalu diulang 2–2,5 bulan kemudian (Ditjenbun, 2023). Ikuti dosis pada label. Uji laboratorium menunjukkan tebukonazol, trifloksistrobin, dan propineb juga menghambat jamur ini lebih dari 80% (Febbiyanti & Berlian, 2025).",
+      "bahan_aktif": ["metil tiofanat", "propikonazol", "heksakonazol"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama karet"],
+  "sebaran": "Dilaporkan di 12 provinsi: Aceh, Sumatera Utara, Sumatera Barat, Jambi, Bengkulu, Sumatera Selatan, Lampung, Kepulauan Bangka Belitung, Kepulauan Riau, Kalimantan Barat, Kalimantan Selatan, dan Kalimantan Timur (Ditjenbun, 2023). Penyakit ini juga merebak di negara penghasil karet lain di Asia Tenggara.",
+  "terkait": ["gugur-daun-corynespora", "bercak-daun-pestalotiopsis", "jamur-akar-putih", "jamur-upas"],
+  "halaman_terkait": ["/perkebunan/karet/", "/budidaya/penyakit-tanaman/", "/opt/resistensi-dan-rotasi-pestisida/"],
+  "catatan": "Penyakit ini berbeda dari bercak daun _Pestalotiopsis palmarum_ pada palem, yang dibahas di halaman tersendiri.",
+  "sumber": [
+    { "judul": "Identifikasi Penyebab Kejadian Luar Biasa Penyakit Gugur Daun Karet di Indonesia", "penerbit": "T.R. Febbiyanti & Z. Fairuzah — Jurnal Penelitian Karet 37(2), Pusat Penelitian Karet", "tahun": 2019, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/616" },
+    { "judul": "Peranan Pupuk dan Fungisida terhadap Pemulihan Tajuk akibat Penyakit Gugur Daun Pestalotiopsis pada Klon GT 1 di Kebun Percobaan Pusat Penelitian Karet Sembawa", "penerbit": "T.R. Febbiyanti, C.T. Stevanus & R. Tistama — Jurnal Penelitian Karet 38(2)", "tahun": 2020, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/705" },
+    { "judul": "Diagnosis Penyakit Gugur Daun Karet (Hevea brasiliensis Muell. Arg.)", "penerbit": "A.P.J. Kusdiana — Jurnal Penelitian Karet 38(2)", "tahun": 2020, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/728" },
+    { "judul": "Kondisi Fisiologis dan Produksi Tanaman Karet yang Terserang Pestalotiopsis dengan Pemberian Pupuk dan Aplikasi Fungisida", "penerbit": "T.R. Febbiyanti & R. Tistama — Jurnal Penelitian Karet 39(2)", "tahun": 2021, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/799" },
+    { "judul": "Karakterisasi Isolat Pestalotiopsis pada Karet (Hevea brasiliensis) Menggunakan Karakter Morfologi dan Molekuler", "penerbit": "T.R. Febbiyanti, R. Tistama & Y. Sarsono — Jurnal Penelitian Karet 40(1)", "tahun": 2022, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/798" },
+    { "judul": "Pengendalian Penyakit Gugur Daun Karet Demi Menjaga Produktivitas Karet", "penerbit": "Y. Astuti & R. Wibawanti — Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2023, "url": "https://ditjenbun.pertanian.go.id/pengendalian-penyakit-gugur-daun-karet-demi-menjaga-produktivitas-karet/" },
+    { "judul": "Pengujian Keefektifan Beberapa Fungisida terhadap Beberapa Patogen Gugur Daun Karet secara In Vitro", "penerbit": "T.R. Febbiyanti & I. Berlian — Jurnal Penelitian Karet 43(2)", "tahun": 2025, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/1171" }
+  ],
+  "diperbarui": "2026-11-19"
+}

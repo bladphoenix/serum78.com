@@ -1,0 +1,44 @@
+{
+  "slug": "kalsium",
+  "nama": "Kalsium",
+  "simbol": "Ca",
+  "kelompok": "makro-sekunder",
+  "ringkas": "Penyusun dinding sel dan membran; penting untuk pembelahan sel, ujung akar, dan buah. Tidak dapat dipindahkan lewat floem, sehingga gejala kekurangannya muncul di titik tumbuh dan buah.",
+  "bentuk_diserap": ["Ca²⁺"],
+  "mobilitas": "Imobil",
+  "lokasi_gejala": "Titik tumbuh, daun muda, ujung akar, dan buah",
+  "fungsi": [
+    "Penyusun arsitektur dinding sel dan membran",
+    "Diperlukan untuk pembelahan dan pertumbuhan sel serta pemanjangan akar",
+    "Mengaktifkan atau menghambat kerja sejumlah enzim",
+    "Kation yang dominan pada kompleks jerapan tanah subur; mendukung struktur tanah"
+  ],
+  "gejala_kekurangan": [
+    "Titik tumbuh dan daun termuda kecil, berkerut, melengkung seperti mangkuk, berwarna hijau tua, lalu mati",
+    "Ujung akar paling peka: pertumbuhan akar terhenti",
+    "Gangguan pada organ yang sedikit bertranspirasi seperti buah besar berdaging, misalnya busuk ujung buah pada tomat dan cabai",
+    "Pada kacang tanah polong kosong atau biji tidak berisi penuh"
+  ],
+  "gejala_kelebihan": [
+    "Jarang meracuni langsung; pengapuran berlebihan menaikkan pH dan dapat memicu kekurangan Fe, Mn, Zn, Cu, dan B"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah masam yang sangat tercuci di daerah tropika basah dan tanah gambut masam (Ca tersisa hanya 0,1–0,3%)",
+    "Kejenuhan Al tinggi sehingga Ca, Mg, dan K pada kompleks jerapan rendah",
+    "Serapan dan pengangkutan Ca di dalam tanaman tidak mencukupi, terutama ke organ yang sedikit bertranspirasi seperti buah besar berdaging",
+    "Pada tomat dan cabai: kekurangan air, tanah yang terlalu kering atau terlalu basah, dan pupuk N berlebihan, sehingga Ca lebih banyak mengalir ke daun daripada ke buah",
+    "Pemupukan hanya N-P-K tanpa kapur atau gipsum di tanah masam"
+  ],
+  "sumber_pupuk": ["kaptan", "dolomit", "gipsum", "tsp", "fosfat-alam"],
+  "kadar_cukup_jaringan": "Kisaran umum 0,2–1,0% bahan kering (FAO 2006); kisaran cukup daun atas kacang tanah saat berbunga 1,25–2,00%; daun ke-17 kelapa sawit menghasilkan optimum 0,50–0,75%",
+  "halaman": "/hara/kalsium/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika kalsium dan reaksi tanah)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam", "penerbit": "Kasno, A. — Jurnal Sumberdaya Lahan 13(1): 27–40, Balai Penelitian Tanah", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" },
+    { "judul": "Blossom-End Rot in Bell Pepper: Causes and Prevention (SL 284, revisi Desember 2024)", "penerbit": "Hochmuth, G.J. & Hochmuth, R.C. — UF/IFAS Extension, University of Florida", "tahun": 2024, "url": "https://ask.ifas.ufl.edu/publication/SS497/pdf" },
+    { "judul": "Blossom-end Rot of Tomatoes (FS 139, revisi 2024)", "penerbit": "MacSwan, I.C. — Oregon State University Extension Service", "tahun": 2024, "url": "https://extension.oregonstate.edu/catalog/fs-139-blossom-end-rot-tomatoes" },
+    { "judul": "Plant Analysis Handbook for Georgia — kisaran cukup hara daun kacang tanah", "penerbit": "Plank, C.O. & Kissel, D.E. — University of Georgia, Agricultural and Environmental Services Laboratories", "url": "https://aesl.ces.uga.edu/publications/plant/Peanuts.html" },
+    { "judul": "Interpretation and Management of Oil Palm Leaf Analysis Data (Better Crops International 13(1): 48–51; Tabel 3 menurut von Uexküll & Fairhurst 1991)", "penerbit": "Fairhurst, T.H. & Mutert, E. — PPI/PPIC", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" }
+  ]
+}

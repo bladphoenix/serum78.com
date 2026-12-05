@@ -1,0 +1,64 @@
+{
+  "slug": "lanas",
+  "nama": "Lanas",
+  "nama_lain": ["lanas tembakau", "black shank"],
+  "nama_ilmiah": "Phytophthora nicotianae",
+  "penulis_takson": "Breda de Haan",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["tembakau"],
+  "bagian_diserang": ["pangkal batang", "akar", "daun bawah", "bibit"],
+  "fase_rentan": "Bibit di persemaian dan tanaman muda sampai menjelang panen; bibit yang lebih muda lebih cepat menunjukkan gejala.",
+  "ringkas": "Penyakit tular tanah terpenting pada tembakau: pangkal batang busuk menghitam, tanaman layu mendadak, dan empulurnya kering bersekat-sekat; berkembang di lahan becek dan yang terus ditanami tembakau.",
+  "gejala": [
+    "Di persemaian, pangkal batang bibit busuk lalu bibit rebah.",
+    "Tanaman di lapangan layu mendadak; daun menguning dan terkulai, lalu tanaman mati.",
+    "Pangkal batang busuk berwarna cokelat tua sampai hitam, kadang meluas beberapa sentimeter ke atas dari permukaan tanah; akar ikut membusuk.",
+    "Bila batang dibelah, empulur kering, berwarna cokelat, dan bersekat-sekat seperti tumpukan piring.",
+    "Daun bawah yang terkena percikan tanah dapat menunjukkan bercak besar bulat kecokelatan."
+  ],
+  "tanda": "Tidak ada tanda yang mudah dilihat di lapangan; sporangium dan zoospora hanya terlihat dengan mikroskop.",
+  "bioekologi": "Patogen ini pertama kali dideskripsikan dari penyakit bibit tembakau Deli di Sumatra Utara (Breda de Haan, 1896). Ia bertahan bertahun-tahun di tanah sebagai spora berdinding tebal (klamidospora) dan di dalam sisa tanaman sakit. Dalam tanah yang basah, sporangium melepaskan zoospora yang berenang menuju akar dan pangkal batang, lalu menyebar melalui air permukaan, percikan hujan, tanah yang terbawa alat, dan bibit sakit. Lanas biasa muncul di lahan berdrainase buruk dan lahan yang tahun sebelumnya ditanami tembakau; sekali tanah tercemar, patogen sulit dihilangkan sehingga pengendalian harus terus-menerus dan terpadu. Dalam uji di Balittas, bibit yang lebih muda lebih rentan dan masa inkubasinya lebih cepat (4,5 hari) dibanding bibit yang lebih tua; kejadian penyakit tertinggi, 56,9%, terjadi pada bibit yang diinokulasi pada umur 5 minggu (Hidayah & Yulianti, 2010).",
+  "faktor_pemicu": [
+    "Drainase buruk dan air tergenang di gulud atau parit",
+    "Tembakau ditanam berturut-turut atau setelah tanaman sefamili (cabai, tomat, terung, kentang)",
+    "Hujan lebat serta tanah yang lembap dan hangat",
+    "Bibit dari persemaian yang tercemar",
+    "Luka akar akibat nematoda atau alat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Buat gulud tinggi dan parit drainase agar air hujan cepat terbuang, dan jangan mengairi berlebihan.",
+      "Lakukan pergiliran tanaman dengan tanaman bukan inang seperti jagung atau padi, dan hindari menanam tembakau setelah cabai, tomat, terung, atau kentang.",
+      "Gunakan bibit sehat dari persemaian dengan media bersih, dan tanam varietas yang tahan lanas sesuai anjuran setempat.",
+      "Cegah luka pada akar dan pangkal batang, dan kendalikan nematoda puru akar yang memperparah lanas."
+    ],
+    "hayati": [
+      "Aplikasikan agens hayati seperti _Trichoderma_ spp. pada media persemaian dan lubang tanam, terutama di lahan yang pernah terserang."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman sakit beserta akarnya, lalu musnahkan di luar lahan.",
+      "Bersihkan alat dan alas kaki dari tanah lahan yang tercemar sebelum masuk ke lahan lain."
+    ],
+    "kimia": {
+      "catatan": "Fungisida sistemik untuk oomisetes dapat dipakai di persemaian dan pada awal tanam di lahan endemis, hanya dengan produk yang terdaftar untuk tembakau dan sesuai label. Rotasi kelompok cara kerja (FRAC) karena _P. nicotianae_ dapat menjadi kebal terhadap metalaksil.",
+      "bahan_aktif": ["metalaksil"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama tembakau"],
+  "sebaran": "Sentra tembakau Indonesia, antara lain Temanggung (Jawa Tengah) dan Deli (Sumatra Utara), terutama di lahan berdrainase buruk.",
+  "terkait": ["layu-bakteri", "nematoda-puru-akar", "mosaik-tembakau", "patik-tembakau", "busuk-phytophthora-cabai", "busuk-phytophthora-palmivora"],
+  "halaman_terkait": ["/perkebunan/tembakau/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/", "/opt/resistensi-dan-rotasi-pestisida/"],
+  "catatan": "Spesies yang sama juga menjadi salah satu penyebab busuk pangkal batang jeruk dan busuk hati nanas; halaman ini membahas lanas pada tembakau. Di Temanggung dikenal pula penyakit lincat, yaitu kompleks penyakit akar yang melibatkan layu bakteri dan nematoda puru akar.",
+  "sumber": [
+    { "judul": "Pengaruh Waktu Inokulasi dan Jumlah Inokulum terhadap Patogenisitas Phytophthora nicotianae pada Bibit Tembakau", "penerbit": "N. Hidayah & T. Yulianti — Buletin Tanaman Tembakau, Serat & Minyak Industri 2(2), Balittas", "tahun": 2010, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454457" },
+    { "judul": "De bibitziekte in de Deli-tabak veroorzaakt door Phytophthora nicotianae", "penerbit": "J. van Breda de Haan — Mededeelingen uit 's Lands Plantentuin 15", "tahun": 1896 },
+    { "judul": "Compendium of Tobacco Diseases", "penerbit": "APS Press (H.D. Shew & G.B. Lucas, ed.)", "tahun": 1991 },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 },
+    { "judul": "Phytophthora nicotianae (PHYTNP)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHYTNP" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "kumbang-penggerek-propagul",
+  "nama": "Kumbang penggerek propagul",
+  "nama_lain": ["kumbang propagul bakau", "Poecilips fallax", "mangrove propagule borer"],
+  "nama_ilmiah": "Coccotrypes fallax",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae (Scolytinae)",
+  "tanaman_inang": ["mangrove"],
+  "inang_lain": "Terutama propagul bakau (_Rhizophora_ spp.); propagul tancang (_Bruguiera_) dan tengar (_Ceriops_) jauh lebih jarang diserang (Brook, 2001).",
+  "bagian_diserang": ["propagul (hipokotil)"],
+  "fase_rentan": "Propagul yang sudah jatuh dari pohon dan tergeletak di lantai hutan, serta propagul yang ditimbun lama sebelum ditanam.",
+  "ringkas": "Kumbang kecil yang melubangi propagul bakau; larvanya membuat ruang makan di dalam hipokotil sehingga propagul membusuk atau semainya mati. Sortir propagul sebelum ditanam.",
+  "gejala": [
+    "Lubang gerek kecil pada kulit propagul, kadang disertai serbuk halus.",
+    "Bagian dalam hipokotil berlorong dan membentuk ruang makan yang tidak beraturan berisi larva.",
+    "Propagul yang terserang menghitam, membusuk, atau gagal tumbuh setelah ditanam.",
+    "Propagul terserang kadang masih dapat berakar, tetapi semainya kemudian mati (Brook, 2001)."
+  ],
+  "tanda": "Kumbang sangat kecil (beberapa milimeter), silindris, berwarna cokelat gelap sampai hitam; larva putih tanpa kaki ditemukan di dalam hipokotil.",
+  "bioekologi": "Kumbang ini termasuk kumbang kulit kayu (Scolytinae) yang hidup dan berkembang biak di dalam propagul. Penelitian di Queensland, Australia, menunjukkan propagul _Rhizophora stylosa_ baru terserang setelah jatuh dari pohon. Serangan bersifat musiman, dan di beberapa lokasi seluruh propagul yang tertinggal di lantai hutan terserang. Larva menggerek hipokotil dan membentuk ruang makan yang tidak beraturan; propagul terserang dapat berakar tetapi tidak bertahan menjadi semai, dan jumlah semai di suatu lokasi menurun seiring tingginya serangan. Kumbang mati bila propagul terpapar suhu 45 °C selama 10 menit atau lebih, dan propagul yang terkena sinar matahari langsung (suhu di dalamnya dapat mencapai 55 °C) jarang berisi kumbang hidup (Brook, 2001). Di Asia Tenggara, PROSEA mencatat propagul bakau kadang diserang kumbang ini dengan nama lama _Poecilips fallax_.",
+  "faktor_pemicu": [
+    "Propagul dipungut dari lantai hutan setelah lama jatuh",
+    "Propagul ditimbun lama sebelum ditanam",
+    "Sumber propagul di bawah tajuk bakau yang rapat dan teduh"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Petik propagul yang sudah matang langsung dari pohon, atau pungut propagul yang baru jatuh, lalu tanam secepatnya.",
+      "Sortir sebelum ditanam: buang propagul yang berlubang, menghitam, lunak, atau keriput.",
+      "Jangan menimbun propagul terlalu lama sebelum ditanam; simpan sementara di tempat teduh dan lembap hanya untuk waktu singkat.",
+      "Ambil propagul dari beberapa lokasi sumber dan siapkan cadangan untuk penyulaman."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Musnahkan propagul yang terserang dengan membakar atau membenamkannya jauh dari persemaian agar kumbang tidak berkembang.",
+      "Perendaman propagul dalam air bersuhu 45 °C selama 10 menit atau lebih membunuh kumbang di dalamnya tanpa menurunkan daya tumbuh pada percobaan di Australia (Brook, 2001); cara ini belum dibakukan di Indonesia, jadi uji dulu pada sejumlah kecil propagul."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada insektisida yang dianjurkan; pengendalian cukup dengan pemilihan, sortasi, dan penanganan propagul. Hindari pestisida di lingkungan mangrove karena membahayakan ikan, udang, dan kepiting.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting propagul mangrove"],
+  "sebaran": "Mangrove Asia Tenggara, termasuk Indonesia, dan Australia bagian utara.",
+  "terkait": ["kepiting-pemakan-propagul", "teritip", "monyet-ekor-panjang", "penggerek-buah-kopi"],
+  "halaman_terkait": ["/kehutanan/mangrove/"],
+  "catatan": "Dalam pustaka lama dan pada halaman budidaya mangrove situs ini, kumbang ini disebut _Poecilips fallax_. Kerabatnya, _Coccotrypes rhizophorae_, merusak propagul bakau _Rhizophora mangle_ di Amerika. Kumbang ini sekerabat dengan penggerek buah kopi (_Hypothenemus hampei_). PROSEA juga mencatat kumbang Scolytidae yang merusak ujung akar bakau hitam sehingga akarnya cacat.",
+  "sumber": [
+    { "judul": "The effect of Coccotrypes fallax (Coleoptera; Scolytidae) on the recruitment of Rhizophora stylosa (Family Rhizophoraceae) in North Queensland mangroves (disertasi doktor, B.M. Brook)", "penerbit": "James Cook University", "tahun": 2001, "url": "https://researchonline.jcu.edu.au/91036" },
+    { "judul": "Rhizophora apiculata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_apiculata_(PROSEA)" },
+    { "judul": "Rhizophora mucronata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_mucronata_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

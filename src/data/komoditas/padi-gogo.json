@@ -1,0 +1,82 @@
+{
+  "slug": "padi-gogo",
+  "nama": "Padi gogo",
+  "nama_latin": "Oryza sativa L.",
+  "famili": "Poaceae",
+  "kelompok": "pangan",
+  "kategori": "Serealia",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/padi-gogo/",
+  "ringkas": "Padi yang ditanam di lahan kering (tegalan, ladang, sela tanaman perkebunan muda) dan sepenuhnya bergantung pada air hujan.",
+  "umur_panen": { "min": 105, "max": 125, "satuan": "hari", "keterangan": "setelah tanam benih (tugal/larikan), varietas Inpago; varietas lokal bisa lebih dari 130 hari" },
+  "syarat_tumbuh": {
+    "curah_hujan_mm_th": [1500, 2000],
+    "penyinaran": "Penuh; varietas Rindang 1 dan Rindang 2 Agritan dirakit toleran naungan untuk sela tanaman perkebunan/agroforestri",
+    "drainase": "Baik, tidak tergenang; tanah gembur dan cukup bahan organik",
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol", "regosol", "andosol"],
+    "catatan": "Butuh hujan ±200 mm/bulan selama 3–4 bulan masa tumbuh. Banyak ditanam di Ultisol (podsolik) yang masam dengan Al tinggi — pilih varietas toleran Al dan beri kapur bila pH < 5,5."
+  },
+  "pola_tanam": [
+    { "id": "largo-2-1", "nama": "Larikan gogo jajar legowo 2:1 (25 × 12,5 × 50 cm)", "tipe": "legowo", "jarak_cm": [25, 12.5], "lorong_cm": 50, "baris_per_unit": 2, "isi_per_lubang": [3, 5], "satuan_tanam": "rumpun", "populasi_ha": 213333, "default": true, "keterangan": "Ukuran baku jajar legowo 2:1 padi; paket Largo Super Balitbangtan memakai sistem tanam jajar legowo 2:1. Benih ditugal 3–5 butir per lubang" },
+    { "id": "tugal-25x25", "nama": "Tugal tegel 25 × 25 cm", "tipe": "persegi", "jarak_cm": [25, 25], "isi_per_lubang": [3, 5], "satuan_tanam": "rumpun", "keterangan": "Cara tugal konvensional" },
+    { "id": "legowo-20x10x40", "nama": "Jajar legowo 2:1 rapat (20 × 10 × 40 cm)", "tipe": "legowo", "jarak_cm": [20, 10], "lorong_cm": 40, "baris_per_unit": 2, "isi_per_lubang": [3, 5], "satuan_tanam": "rumpun", "keterangan": "Dipakai pada sebagian kajian lapang (mis. uji Inpago di Pidie Jaya, 2020); populasi sangat rapat" }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [25, 30],
+    "bobot_1000_butir_g": [25, 30],
+    "daya_tumbuh_min_persen": 80,
+    "keterangan": "Benih ditanam langsung (tanpa persemaian) dengan tugal 3–5 butir per lubang sedalam ±3 cm. Benih dapat diberi perlakuan fungisida terdaftar untuk mencegah blas dan penyakit tular benih. Cara larik (benih ditabur dalam alur) memerlukan benih lebih banyak."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Dosis menurut petunjuk budidaya yang dipakai pada kajian padi gogo (uji Inpago di Pidie Jaya, 2020: urea 200, SP-36 100, KCl 100 kg/ha); sesuaikan dengan PUTK atau analisis tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "3 kali: saat tanam s.d. 7 HST, ±25 HST, ±40 HST" },
+      { "pupuk": "sp-36", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "Saat tanam (dapat dibagi 2 kali)" },
+      { "pupuk": "kcl", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "2 kali: saat tanam dan ±40 HST" }
+    ],
+    "alternatif": [
+      { "nama": "Contoh dosis hasil PUTK pada kajian Largo Super di Bengkulu (2023): urea 200, SP-36 150, KCl 50 kg/ha", "anorganik": [
+        { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha" },
+        { "pupuk": "sp-36", "dosis": [150, 150], "satuan": "kg/ha" },
+        { "pupuk": "kcl", "dosis": [50, 50], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [2, 5], "satuan": "t/ha", "waktu": "Saat pengolahan tanah atau di lubang/larikan tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5 atau kejenuhan Al tinggi; takaran pasti dari Al-dd" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Sebar kapur (bila perlu) dan pupuk kandang, campur dengan tanah olah." },
+      { "waktu": "Saat tanam – 7 HST", "rincian": "1/3 urea + seluruh SP-36 + 1/2 KCl, dimasukkan ke larikan di samping baris lalu ditutup tanah." },
+      { "waktu": "±25 HST", "rincian": "1/3 urea, sesudah penyiangan pertama, saat tanah lembap." },
+      { "waktu": "±40 HST", "rincian": "1/3 urea + 1/2 KCl menjelang primordia." }
+    ],
+    "keterangan": "Pupuk di lahan kering harus dibenamkan atau ditutup tanah dan diberikan saat tanah lembap agar tidak menguap atau terbawa aliran permukaan."
+  },
+  "air": {
+    "kebutuhan": "Sepenuhnya dari hujan; tanam pada awal musim hujan setelah hujan mantap agar 3–4 bulan masa tumbuh mendapat ±200 mm/bulan.",
+    "kritis": "Fase primordia sampai pengisian gabah; kekeringan pada fase ini menyebabkan gabah hampa."
+  },
+  "hasil": { "potensi": [4, 6], "satuan": "t/ha", "bentuk": "GKG" },
+  "opt_utama": {
+    "hama": ["Lalat bibit", "Penggerek batang", "Walang sangit", "Wereng", "Tikus", "Burung"],
+    "penyakit": ["Blas daun dan leher malai", "Bercak cokelat", "Busuk pelepah"]
+  },
+  "varietas": [
+    { "nama": "Inpago 12 Agritan", "keterangan": "±111 hari; potensi 10,2 t/ha; toleran keracunan Al dan kekeringan, tahan blas ras 033" },
+    { "nama": "Inpago 9", "keterangan": "±109 hari; potensi 8,4 t/ha; agak toleran keracunan Al dan kekeringan, agak tahan blas ras 133 dan wereng batang cokelat biotipe 1" },
+    { "nama": "Inpago 8, Inpago 10, Inpago 11 Agritan", "keterangan": "Varietas gogo unggul yang banyak dipakai; pada uji di Pidie Jaya (2020) Inpago 8 menghasilkan 5,28 t/ha dan Inpago 11 4,20 t/ha" },
+    { "nama": "Rindang 1 Agritan, Rindang 2 Agritan", "keterangan": "Toleran naungan, untuk tumpang sari di sela kelapa, karet, atau tegakan; Rindang 2 Agritan berpotensi 7,39 t/ha dan toleran kekeringan serta keracunan Al" },
+    { "nama": "Situ Bagendit", "keterangan": "Dapat ditanam di lahan kering maupun sawah" }
+  ],
+  "sumber": [
+    { "judul": "Petunjuk Teknis Larikan Gogo Super (Largo Super) — jajar legowo 2:1 untuk padi gogo", "penerbit": "Badan Penelitian dan Pengembangan Pertanian, Kementerian Pertanian" },
+    { "judul": "Kementan: Inpago Jagonya Padi Gogo (Inpago 9, Inpago 12, Rindang 2 Agritan)", "penerbit": "JPNN", "tahun": 2018, "url": "https://www.jpnn.com/news/kementan-inpago-jagonya-padi-gogo" },
+    { "judul": "Pengembangan varietas tahan naungan untuk mendukung peningkatan produksi tanaman pangan (Rindang 1 dan 2 Agritan)", "penerbit": "Politeknik Negeri Lampung", "tahun": 2020, "url": "https://jurnal.polinela.ac.id/index.php/jps/article/view/1601" },
+    { "judul": "Budidaya padi gogo dengan teknologi Largo Super (jajar legowo 2:1, pupuk berdasarkan PUTK) di lahan kering masam Provinsi Bengkulu", "penerbit": "Buletin Agritek, Kementerian Pertanian", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/berkala/bulagritek/article/download/3530/3511/4993" },
+    { "judul": "Pertumbuhan dan hasil varietas Inpago 8, Inpago 9, dan Inpago 11 di lahan kering Pidie Jaya (urea 200, SP-36 100, KCl 100 kg/ha; legowo 2:1 20 × 10 × 40 cm)", "penerbit": "AGROSAMUDRA, Jurnal Penelitian, Universitas Samudra", "tahun": 2021, "url": "https://ejurnalunsam.id/index.php/jagrs/article/download/3490/2512/" }
+  ]
+}

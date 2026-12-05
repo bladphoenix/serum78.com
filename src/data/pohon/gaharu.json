@@ -1,0 +1,44 @@
+{
+  "slug": "gaharu",
+  "nama": "Gaharu",
+  "nama_latin": "Aquilaria malaccensis Lam.",
+  "famili": "Thymelaeaceae",
+  "nama_lain": ["karas", "agarwood (Inggris)", "Aquilaria microcarpa", "Gyrinops versteegii"],
+  "ringkas": "Pohon penghasil gaharu, kayu beresin wangi yang terbentuk sebagai respons terhadap luka dan infeksi jamur; dibudidayakan lalu diinokulasi untuk merangsang pembentukan gaharu.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 750],
+    "curah_hujan_mm_th": [1500, 6500],
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol"],
+    "catatan": "Di Semenanjung Malaysia tumbuh sampai 750 m dpl; di India timur laut sampai 1.000 m dpl, terbaik pada 200–700 m, dengan curah hujan 1.500–6.500 mm/tahun. Menyukai tanah berat dari batuan gneis dan batuan metamorf lain, juga tanah lempung berpasir dari batu pasir. Di hutan alam Semenanjung Malaysia dan India timur laut kerapatannya hanya sekitar 2,5 pohon/ha."
+  },
+  "jarak_tanam": [
+    { "id": "2.5x2.5", "nama": "2,5 × 2,5 m", "tipe": "persegi", "jarak_m": [2.5, 2.5], "default": true },
+    { "id": "6x2", "nama": "6 × 2 m", "tipe": "persegi", "jarak_m": [6, 2], "keterangan": "Jarak pada uji tanam di Malaysia; lorong lebar memudahkan tanaman sela dan inokulasi" }
+  ],
+  "kayu": {
+    "berat_jenis": [0.4, 0.4],
+    "kelas_kuat": "III–IV",
+    "keterangan": "Kayu tanpa gaharu (karas) ringan dan lunak, kering udara ±400 kg/m³; kelas kuat diturunkan dari berat jenis. Kayu yang mengandung resin gaharu lebih keras, rapuh, dan berat.",
+    "kegunaan": ["kotak dan konstruksi ringan (kayu karas)", "vinir"]
+  },
+  "benih": {
+    "keterangan": "Benih rekalsitran: hanya hidup sekitar 1 bulan; daya berkecambah ±65% bila segera disemai, 45% setelah disimpan 1 minggu, dan 5% setelah 3 minggu. Berkecambah 10–12 hari setelah semai dan selesai dalam ±1 bulan."
+  },
+  "kegunaan": [
+    "Gaharu untuk dupa dan setanggi",
+    "Minyak atsiri gaharu untuk parfum",
+    "Kulit bagian dalam untuk kain kulit kayu dan tali",
+    "Kayu karas untuk kotak dan konstruksi ringan"
+  ],
+  "perbanyakan": "Benih segar dari buah tua yang masih hijau, dikeringanginkan ±2 hari di tempat teduh, lalu disemai sedalam ±5 mm di bedeng bernaungan ringan; semai disapih 40–45 hari setelah berkecambah (tinggi 3–5 cm) dan ditanam pada umur 10–12 bulan (tinggi 30–35 cm).",
+  "hama_penyakit": [
+    "Ulat daun Heortia vitessoides yang dapat menggundulkan tanaman muda",
+    "Serangga penggerek batang, yang juga berperan memicu pembentukan gaharu alami"
+  ],
+  "halaman": "/kehutanan/gaharu/",
+  "sumber": [
+    { "judul": "Aquilaria malaccensis (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Aquilaria_malaccensis_(PROSEA)" },
+    { "judul": "Selection Pathogens for Eaglewood (Gaharu) Inoculation (ITTO PD425/06 Technical Report No. 3)", "penerbit": "Forestry Research and Development Agency (FORDA), Kementerian Kehutanan", "tahun": 2011, "url": "https://www.locjkt.or.id/application/docliblcjkt/upload/Technical%20Report%20No.%203.pdf" },
+    { "judul": "Species+: Aquilaria dan Gyrinops (CITES Apendiks II, anotasi #14)", "penerbit": "UNEP-WCMC dan Sekretariat CITES", "url": "https://speciesplus.net/api/v1/taxon_concepts/12597.json" }
+  ]
+}

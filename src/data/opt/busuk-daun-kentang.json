@@ -1,0 +1,68 @@
+{
+  "slug": "busuk-daun-kentang",
+  "nama": "Busuk daun",
+  "nama_lain": ["hawar daun", "lodoh", "busuk daun kentang", "late blight"],
+  "nama_ilmiah": "Phytophthora infestans",
+  "penulis_takson": "(Mont.) de Bary",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["kentang", "tomat"],
+  "inang_lain": "Inang utama kentang dan tomat; terung-terungan lain dan gulma Solanaceae hanya kadang-kadang terserang.",
+  "bagian_diserang": ["daun", "batang", "tangkai", "umbi", "buah tomat"],
+  "fase_rentan": "Seluruh fase pertumbuhan; paling merusak saat tajuk rimbun sampai pembesaran umbi pada musim hujan di dataran tinggi.",
+  "ringkas": "Penyakit terpenting kentang dan tomat di dataran tinggi: bercak kebasahan hitam kecokelatan yang cepat meluas, lapisan putih di bawah daun, dan tajuk hancur dalam beberapa hari; umbi ikut busuk.",
+  "gejala": [
+    "Bercak kebasahan hijau gelap pada ujung atau tepi daun yang cepat meluas menjadi cokelat kehitaman; tepi bercak tampak pucat kekuningan.",
+    "Pada pagi yang lembap, di permukaan bawah daun di tepi bercak tampak lapisan putih halus seperti tepung (sporangium).",
+    "Batang dan tangkai daun berbercak cokelat kehitaman dan mudah patah; pada cuaca sejuk berkabut seluruh tajuk dapat hancur dan berbau khas dalam beberapa hari.",
+    "Umbi kentang: bercak cokelat keunguan, agak cekung, dan tidak beraturan; daging umbi di bawahnya busuk kering cokelat kemerahan dan sering diikuti busuk lunak di gudang.",
+    "Buah tomat: bercak cokelat kehijauan yang tampak berminyak, keras, dan berkerut, biasanya mulai dari bagian atas buah; buah hijau maupun matang dapat terserang."
+  ],
+  "tanda": "Lapisan putih berupa sporangiofor dan sporangium di permukaan bawah daun pada batas bercak, terutama pada pagi hari yang lembap.",
+  "bioekologi": "_Phytophthora infestans_ adalah oomisetes (jamur air) yang di daerah tropis bertahan terutama pada jaringan hidup: umbi bibit tertular, kentang tumbuh liar, tumpukan umbi afkir, serta pertanaman kentang dan tomat di sekitarnya. Sporangium terbentuk pada malam yang lembap dan disebarkan angin serta percikan air hujan ke tanaman lain, bahkan ke lahan tetangga. Pada suhu sejuk, sporangium melepaskan spora kembara (zoospora) yang berenang di lapisan air pada daun lalu menginfeksi; pada suhu lebih hangat sporangium dapat langsung berkecambah. Satu siklus infeksi hanya beberapa hari sehingga pada musim hujan di dataran tinggi penyakit menyebar sangat cepat. Spora yang tercuci ke tanah menginfeksi umbi, terutama umbi yang dangkal atau terbuka. Di Kabupaten Karo, Sumatera Utara, intensitas penyakit pada varietas Granola mencapai sekitar 80% pada 70 hari setelah tanam dan hasilnya hanya 12,95 t/ha, sedangkan klon 0981-1085 paling rendah serangannya (64,45%) dan menghasilkan 31,89 t/ha (Winarto dan Haloho, 2009).",
+  "faktor_pemicu": [
+    "Musim hujan, kabut, dan embun di dataran tinggi",
+    "Suhu sejuk disertai kelembapan tinggi",
+    "Umbi bibit tertular, kentang tumbuh liar, dan tumpukan umbi afkir",
+    "Varietas rentan seperti Granola",
+    "Pertanaman tomat dan kentang yang berdampingan atau bertumpang tindih"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit sehat bersertifikat; jangan memakai umbi dari pertanaman yang terserang.",
+      "Tanam varietas atau klon yang lebih tahan; di Karo, klon 0981-1085 dan varietas Kikondo lebih tahan dan lebih menguntungkan daripada Granola (Winarto dan Haloho, 2009). Varietas yang lebih tahan tetap perlu dipantau.",
+      "Buat guludan tinggi dan bumbun dengan baik agar umbi tertutup tanah; atur jarak tanam dan drainase.",
+      "Musnahkan kentang tumbuh liar dan tumpukan umbi afkir; jangan menanam tomat berdampingan dengan kentang dan hindari tanam bertumpang tindih dalam satu hamparan.",
+      "Gilir dengan tanaman bukan terung-terungan.",
+      "Pada musim hujan, amati pertanaman sedikitnya dua kali seminggu dan perhatikan prakiraan cuaca agar tindakan dimulai sebelum penyakit meluas."
+    ],
+    "hayati": [
+      "Agens hayati seperti _Bacillus subtilis_ dan _Trichoderma_ spp. hanya membantu sebagai pelengkap; pada musim hujan cara ini tidak cukup untuk menahan penyakit sendirian."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman atau bagian tanaman yang menjadi sumber serangan awal.",
+      "Bila tajuk rusak berat menjelang panen, pangkas dan musnahkan tajuk, lalu tunda panen sampai kulit umbi mengeras agar umbi tidak tertular saat digali.",
+      "Panen saat tanah kering, sortir umbi yang bercak sebelum disimpan, dan simpan di gudang sejuk berventilasi."
+    ],
+    "kimia": {
+      "catatan": "Pada musim hujan di dataran tinggi, fungisida pelindung (kontak) perlu diberikan sebelum gejala muncul dan diulang sesuai interval label karena penyakit menyebar sangat cepat; fungisida sistemik atau translaminar dipakai bergiliran saat cuaca sangat mendukung penyakit. Pakai fungisida yang terdaftar untuk _P. infestans_ pada kentang atau tomat, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC). Populasi yang tahan metalaksil telah banyak dilaporkan di dunia, jadi jangan memakai satu golongan terus-menerus.",
+      "bahan_aktif": ["mankozeb", "propineb", "klorotalonil", "dimetomorf", "simoksanil + mankozeb"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Bacillus subtilis_ dan _Trichoderma_ spp. (antagonis, efeknya terbatas)"],
+  "status": ["OPT utama kentang", "OPT utama tomat dataran tinggi"],
+  "sebaran": "Tersebar di seluruh sentra kentang dataran tinggi Indonesia, antara lain Dieng, Pangalengan, dan Karo, serta pada tomat di dataran tinggi.",
+  "terkait": ["bercak-kering", "layu-bakteri", "busuk-lunak", "penggerek-umbi-kentang", "virus-daun-menggulung-kentang"],
+  "halaman_terkait": ["/hortikultura/kentang/", "/hortikultura/tomat/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Penyakit inilah penyebab bencana kelaparan di Irlandia pada tahun 1840-an. Bedakan dengan bercak kering (_Alternaria solani_): bercaknya kering, bercincin konsentris pada daun tua, tanpa lapisan putih di bawah daun, dan meluas lebih lambat.",
+  "sumber": [
+    { "judul": "Phytophthora infestans: the plant (and R gene) destroyer", "penerbit": "W. Fry — Molecular Plant Pathology 9(3): 385–402", "tahun": 2008, "url": "https://doi.org/10.1111/j.1364-3703.2007.00465.x" },
+    { "judul": "Kajian Ketahanan Varietas Kentang terhadap Serangan Penyakit Phytophthora infestans di Kabupaten Karo, Sumatera Utara", "penerbit": "L. Winarto & L. Haloho, BPTP Sumatera Utara — Jurnal Pengkajian dan Pengembangan Teknologi Pertanian 12(2)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/185130" },
+    { "judul": "Phytophthora infestans (Phytophthora blight)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.40970" },
+    { "judul": "Phytophthora infestans (PHYTIN)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHYTIN" }
+  ],
+  "diperbarui": "2026-11-19"
+}

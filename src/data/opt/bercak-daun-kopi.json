@@ -1,0 +1,61 @@
+{
+  "slug": "bercak-daun-kopi",
+  "nama": "Bercak daun kopi",
+  "nama_lain": ["bercak Cercospora", "brown eye spot", "Cercospora leaf spot", "berry blotch"],
+  "nama_ilmiah": "Cercospora coffeicola",
+  "penulis_takson": "Berk. & Cooke",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["kopi-arabika", "kopi-robusta"],
+  "inang_lain": "Tanaman kopi (_Coffea_ spp.); sekitar 40 spesies _Coffea_ diketahui dapat terserang.",
+  "bagian_diserang": ["daun", "buah"],
+  "fase_rentan": "Bibit di persemaian dan tanaman yang kekurangan hara atau tertekan; tunas dan daun muda yang tumbuh setelah pemangkasan lebih mudah terinfeksi.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak bulat cokelat berpusat putih kelabu pada daun kopi dan bercak cekung pada buah; serangan berat menggugurkan daun dan menurunkan mutu biji.",
+  "gejala": [
+    "Bercak bulat berwarna cokelat kemerahan sampai cokelat tua pada daun, berbatas jelas dan konsentris, umumnya berdiameter kurang dari 5 mm.",
+    "Bercak tua berpusat putih kelabu dengan serbuk hitam (konidium jamur) dan sering dikelilingi lingkaran kuning (halo) yang paling jelas terlihat dari permukaan atas daun.",
+    "Serangan berat menyebabkan daun rontok dan bibit merana.",
+    "Pada buah hijau terdapat bercak cokelat cekung yang memanjang; buah merah menghitam, masak sebelum waktunya, dan dapat gugur.",
+    "Infeksi yang mencapai biji membuat daging buah melekat pada kulit tanduk sehingga pengolahan sulit, biji berubah warna, dan mutu kopi turun."
+  ],
+  "tanda": "Serbuk konidium jamur berwarna gelap sampai keperakan di pusat bercak yang berwarna putih kelabu.",
+  "bioekologi": "Konidium jamur berkecambah pada suhu sedang sampai hangat (20–28 °C) dalam kondisi lembap. Di persemaian, penyakit menyebar melalui percikan air siraman, hujan, dan air irigasi. Jamur bertahan pada gulma serta sisa tanaman terinfeksi, termasuk sisa pangkasan, lalu menginfeksi tanaman baru. Tanaman yang kekurangan nitrogen dan kalium, kekeringan, atau terganggu nematoda dan busuk akar lebih mudah terserang. Infeksi buah biasanya dimulai dari ujung buah (bekas bunga) yang menampung air embun atau hujan.",
+  "faktor_pemicu": [
+    "Kekurangan hara, terutama nitrogen dan kalium",
+    "Kekeringan dan tanaman tertekan",
+    "Kelembapan tinggi dan daun lama basah, terutama di persemaian yang terlalu sering disiram",
+    "Sisa pangkasan dan daun sakit dibiarkan di kebun"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pupuk berimbang berdasarkan analisis tanah dan daun; kecukupan hara, terutama N dan K, adalah kunci pencegahan.",
+      "Di persemaian, atur kelembapan dengan mengurangi penyiraman dan menjarangkan atap naungan agar sinar matahari dapat masuk.",
+      "Di kebun, tanam kopi di bawah naungan sedang (sekitar 35–65%) dan pangkas tanaman agar sirkulasi udara baik.",
+      "Kurangi stres tanaman: perbaiki drainase, kendalikan gulma dan nematoda, dan jangan menanam bibit terlalu dalam.",
+      "Panen buah tepat waktu sebelum penyakit berkembang lebih jauh."
+    ],
+    "mekanis_fisik": [
+      "Gunting daun sakit di persemaian, lalu bakar atau benamkan ke dalam tanah.",
+      "Keluarkan sisa pangkasan dan daun sakit dari kebun; jangan menumpuknya di dekat tanaman.",
+      "Hindari bekerja di antara tanaman yang masih basah agar spora tidak terbawa."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipakai sebagai tindakan pencegahan di persemaian atau di kebun yang kondisinya sangat mendukung penyakit, misalnya untuk melindungi tunas baru setelah pemangkasan. Pakai fungisida yang terdaftar untuk bercak daun kopi, ikuti dosis pada label, dan semprotkan pada cuaca kering dan tidak berangin.",
+      "bahan_aktif": ["propineb", "tembaga hidroksida"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kopi"],
+  "sebaran": "Tersebar di persemaian dan pertanaman kopi arabika maupun robusta di Indonesia.",
+  "terkait": ["karat-daun-kopi", "penggerek-buah-kopi", "nematoda-luka-akar-kopi", "patik-tembakau", "bercak-daun-cabai"],
+  "halaman_terkait": ["/perkebunan/kopi-arabika/", "/perkebunan/kopi-robusta/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Buah yang sudah rusak oleh bercak Cercospora sering diserang lanjut oleh jamur antraknosa (_Colletotrichum_), sehingga penyakit ini kadang dikira antraknosa.",
+  "sumber": [
+    { "judul": "Buku Pedoman Pengenalan dan Pengendalian OPT Tanaman Penyegar dan Tahunan (Kakao, Kopi, dan Jambu Mete)", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Wibawanti dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/196" },
+    { "judul": "Cercospora Leaf Spot and Berry Blotch of Coffee (PD-41)", "penerbit": "University of Hawai'i, College of Tropical Agriculture and Human Resources (S.C. Nelson)", "tahun": 2008, "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/PD-41.pdf" },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 }
+  ],
+  "diperbarui": "2026-11-19"
+}

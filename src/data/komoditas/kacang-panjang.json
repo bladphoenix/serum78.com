@@ -1,0 +1,76 @@
+{
+  "slug": "kacang-panjang",
+  "nama": "Kacang panjang",
+  "nama_latin": "Vigna unguiculata (L.) Walp. subsp. sesquipedalis (L.) Verdc.",
+  "famili": "Fabaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Kacang sayur",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/kacang-panjang/",
+  "ringkas": "Kacang sayur merambat yang ditanam langsung dari benih di bedengan dengan ajir, dipanen polong mudanya setiap beberapa hari mulai sekitar 1,5–2 bulan setelah tanam.",
+  "umur_panen": { "min": 45, "max": 60, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai panen polong muda pertama; panen tiap 2–4 hari selama ±1–1,5 bulan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "suhu_c": [18, 32],
+    "curah_hujan_mm_th": [600, 2000],
+    "ph": [5.5, 6.5],
+    "penyinaran": "Penuh; banyak sinar matahari",
+    "drainase": "Baik; tanah gembur, dalam, dan mampu mengikat air",
+    "tanah_cocok": ["regosol", "andosol", "latosol"],
+    "catatan": "Tumbuh lebih baik dan paling banyak diusahakan di dataran rendah di bawah 600 m dpl; suhu optimal 25 °C. Tanah terlalu masam membuat tanaman kerdil karena keracunan aluminium. Tanah baik untuk sayuran mengandung pasir 50–60%, debu 25–35%, dan liat 15–25% (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-110-2baris-60x40", "nama": "Bedengan 110 cm + parit 40 cm, 2 baris 60 × 40 cm (2–3 benih per lubang)", "tipe": "baris-ganda", "jarak_cm": [60, 40], "lorong_cm": 90, "baris_per_unit": 2, "isi_per_lubang": [2, 3], "satuan_tanam": "lubang", "default": true, "keterangan": "Dua baris per bedengan berjarak 60 cm, lubang 40 cm dalam baris, 2–3 benih per lubang dan satu ajir per lubang. Unit bedengan + parit 150 cm, populasi efektif 33.333 lubang/ha (parit sudah diperhitungkan)." },
+    { "id": "rata-70x30", "nama": "Guludan/tanpa parit 70 × 30 cm (2 benih per lubang)", "tipe": "persegi", "jarak_cm": [70, 30], "isi_per_lubang": [2, 2], "satuan_tanam": "lubang", "keterangan": "Di lahan berdrainase baik atau pematang sawah; ±47.600 lubang/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [10, 15],
+    "sulam_persen": 10,
+    "persemaian": "Tidak disemai: 2–3 benih ditugal langsung per lubang sedalam ±3 cm.",
+    "keterangan": "Sulam lubang yang tidak tumbuh paling lambat 7 HST. Benih dari tanaman sehat bebas virus mosaik."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 26 (legum: kacang panjang, buncis, kacang merah, kapri) — rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [50, 50], "satuan": "kg/ha", "waktu": "Setengah saat tanam, setengah 3–4 minggu setelah tanam" },
+      { "pupuk": "sp-36", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 75, sedang 100, rendah 125 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [38, 63], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (K tinggi 38, sedang 50, rendah 63 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 tanpa urea untuk status P dan K sedang (Tabel 26)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [300, 300], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [5, 10], "satuan": "t/ha", "waktu": "Dicampur ke bedengan atau lubang tanam 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5 (tanah masam menyebabkan keracunan Al); takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + seluruh KCl dicampur ke bedengan." },
+      { "waktu": "Saat tanam", "rincian": "1/2 urea di samping lubang tanam, ditutup tanah." },
+      { "waktu": "3–4 minggu setelah tanam", "rincian": "Sisa urea sebelum berbunga, ditugal 5–7 cm dari tanaman." }
+    ],
+    "keterangan": "Urea sedikit karena kacang panjang menambat nitrogen udara lewat bintil akar (Rhizobium). Pada pilihan NPK 15-10-12, Kementan tidak menambahkan urea: status P rendah 350 kg, P sedang 300 kg, P tinggi 250–300 kg NPK per ha. Kacang panjang bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap; siram atau leb 2–3 hari sekali saat kemarau, terutama sejak berbunga.",
+    "kritis": "Pembungaan dan pembentukan polong; kekeringan membuat bunga rontok dan polong pendek."
+  },
+  "hasil": { "potensi": [10, 20], "satuan": "t/ha", "bentuk": "polong muda segar", "rata_nasional": { "nilai": 7.03, "satuan": "t/ha", "bentuk": "polong segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Kutu daun hitam (Aphis craccivora)", "Penggerek polong (Maruca vitrata)", "Lalat kacang (Ophiomyia phaseoli)", "Ulat grayak", "Thrips"],
+    "penyakit": ["Virus mosaik", "Karat daun (Uromyces)", "Antraknosa", "Layu fusarium", "Bercak daun Cercospora"]
+  },
+  "varietas": [
+    { "nama": "Lokal/bersari bebas", "keterangan": "Benih dapat diambil dari polong tua tanaman sehat" },
+    { "nama": "Hibrida dan varietas unggul produsen benih", "keterangan": "Polong lebih seragam dan panjang; pilih yang tahan virus" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab kacang panjang dan Tabel 26)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas kacang panjang 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

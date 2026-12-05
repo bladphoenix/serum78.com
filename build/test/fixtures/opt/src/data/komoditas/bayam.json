@@ -1,0 +1,13 @@
+{
+  "slug": "bayam",
+  "nama": "Bayam",
+  "nama_latin": "Amaranthus spp.",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran daun",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/bayam/",
+  "pola_tanam": [
+    { "id": "sebar-20x10", "nama": "Baris 20 × 10 cm", "tipe": "persegi", "jarak_cm": [20, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true }
+  ],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }]
+}

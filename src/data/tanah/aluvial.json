@@ -1,0 +1,50 @@
+{
+  "slug": "aluvial",
+  "nama": "Aluvial",
+  "nama_lain": ["Tanah endapan", "Tanah aluvium", "Tanah lumpur sungai"],
+  "klasifikasi": {
+    "usda": "Entisols (Fluvents, Aquents) dan Inceptisols (Aquepts, mis. Endoaquepts)",
+    "fao_wrb": "Fluvisols (bila selalu basah: Gleysols)",
+    "nasional": "Aluvial (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah muda dari endapan sungai, danau, atau laut di dataran rendah dan lembah; berlapis-lapis, umumnya dalam, dan menjadi tanah utama sawah di Indonesia.",
+  "bahan_induk": "Endapan baru (aluvium) sungai, danau (lakustrin), dan laut (marin)",
+  "warna": "Kelabu, cokelat kelabu, sampai cokelat; bercak karat besi pada lapisan yang sering tergenang",
+  "tekstur": "Beragam menurut lapisan: pasir di tanggul sungai, liat berat di dataran banjir dan rawa belakang",
+  "ph": [5.3, 8.6],
+  "kesuburan": "Sedang sampai tinggi; bergantung asal endapan",
+  "bahan_organik": "Rendah sampai sedang; kadarnya naik-turun tidak teratur menurut kedalaman",
+  "ktk": "Sedang sampai tinggi pada endapan liat",
+  "kejenuhan_basa": "Umumnya tinggi pada endapan dari daerah vulkanis atau marin",
+  "drainase": "Terhambat sampai baik; dataran banjir sering tergenang",
+  "ciri": [
+    "Terdiri atas lapisan-lapisan endapan yang berbeda tekstur, belum membentuk horizon yang jelas",
+    "Kadar bahan organik naik-turun tidak teratur dengan kedalaman karena setiap banjir membawa endapan baru",
+    "Solum umumnya dalam dan berada di lahan datar",
+    "Endapan dari daerah gunung api kaya mineral mudah lapuk sebagai cadangan hara",
+    "Endapan marin di pesisir dapat bergaram atau mengandung pirit"
+  ],
+  "kendala": [
+    "Banjir dan genangan di dataran rendah",
+    "Drainase terhambat pada endapan liat berat; tanah lengket saat basah dan retak saat kering",
+    "Salinitas di pesisir akibat endapan laut atau intrusi air laut",
+    "Pirit pada endapan marin rawa yang bila teroksidasi menjadi sangat masam"
+  ],
+  "pengelolaan": [
+    "Atur saluran irigasi dan pembuangan; buat guludan atau bedengan untuk palawija",
+    "Kembalikan jerami (±5 t/ha = ±0,5 kg/m²) dan tambahkan pupuk organik 2–5 t/ha",
+    "Tetapkan dosis N, P, K dengan uji tanah (PUTS) atau rekomendasi spesifik lokasi",
+    "Di pesisir: pilih varietas toleran salin dan tambahkan bahan organik; jaga lapisan berpirit tetap tergenang"
+  ],
+  "cocok_untuk": ["padi-sawah", "jagung", "kedelai", "kacang-hijau", "kacang-tanah", "sorgum", "ubi-jalar", "ubi-kayu", "talas", "bawang-merah", "cabai-merah", "tebu", "pisang", "kelapa"],
+  "sebaran": ["Pantai utara Jawa", "Lembah Bengawan Solo dan Brantas", "Pesisir timur Sumatera", "Lembah sungai besar Kalimantan", "Dataran pantai Sulawesi", "Dataran rendah Papua"],
+  "halaman": "/tanah/aluvial/",
+  "sumber": [
+    { "judul": "Karakteristik Tanah Sawah yang Terbentuk dari Bahan Endapan Aluvium dan Marin di DAS Cimanuk Hilir, Kabupaten Indramayu (Hikmat dan Yatno)", "penerbit": "Jurnal Tanah dan Iklim 46(1): 103–115", "tahun": 2022, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3288/3326" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Aluvial)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 }
+  ]
+}

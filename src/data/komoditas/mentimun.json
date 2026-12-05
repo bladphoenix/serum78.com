@@ -1,0 +1,78 @@
+{
+  "slug": "mentimun",
+  "nama": "Mentimun",
+  "nama_latin": "Cucumis sativus L.",
+  "famili": "Cucurbitaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran buah",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/mentimun/",
+  "ringkas": "Sayuran buah merambat berumur pendek yang ditanam langsung dari benih di bedengan dengan ajir, dipanen hampir setiap hari selama sekitar sebulan.",
+  "umur_panen": { "min": 30, "max": 45, "satuan": "hari", "keterangan": "setelah tanam (HST) sampai panen pertama; panen tiap 1–2 hari selama ±1 bulan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "suhu_c": [18, 30],
+    "ph": [5.5, 6.5],
+    "kelembapan_persen": [50, 85],
+    "penyinaran": "Penuh, 8–12 jam per hari",
+    "drainase": "Baik, tetapi tanah harus cukup air terutama saat berbunga",
+    "tanah_cocok": ["aluvial", "latosol", "andosol"],
+    "catatan": "Dapat tumbuh di hampir semua jenis tanah. Kisaran 18–30 °C disebut buku acuan sebagai suhu tanah yang sesuai; perkecambahan benih optimal pada 25–35 °C. Curah hujan optimum 200–400 mm/bulan; hujan terlalu tinggi saat pembungaan menggugurkan bunga (Widowati dkk., 2024)."
+  },
+  "pola_tanam": [
+    { "id": "bedengan-100-2baris-60x40", "nama": "Bedengan 100 cm + parit 50 cm, 2 baris 60 × 40 cm", "tipe": "baris-ganda", "jarak_cm": [60, 40], "lorong_cm": 90, "baris_per_unit": 2, "isi_per_lubang": [1, 2], "satuan_tanam": "lubang", "default": true, "keterangan": "Dua baris per bedengan berjarak 60 cm, lubang 40 cm dalam baris, 1–2 tanaman per lubang; unit bedengan + parit 150 cm sehingga populasi efektif 33.333 lubang/ha (parit sudah diperhitungkan)." },
+    { "id": "bedengan-110-2baris-70x50", "nama": "Bedengan 110 cm + parit 50 cm, 2 baris 70 × 50 cm", "tipe": "baris-ganda", "jarak_cm": [70, 50], "lorong_cm": 90, "baris_per_unit": 2, "isi_per_lubang": [1, 2], "satuan_tanam": "lubang", "keterangan": "Untuk varietas hibrida yang rimbun; unit 160 cm, 25.000 lubang/ha." }
+  ],
+  "benih": {
+    "bahan_tanam": "benih",
+    "satuan_benih": "benih",
+    "kebutuhan_kg_ha": [1, 1.5],
+    "sulam_persen": 10,
+    "persemaian": "Umumnya ditanam langsung 1–2 benih per lubang sedalam ±2 cm. Benih hibrida yang mahal dapat disemai dulu di baki semai dan dipindah umur 7–10 hari.",
+    "keterangan": "Benih direndam air hangat beberapa jam sebelum tanam agar cepat berkecambah. Sulam lubang kosong paling lambat 7 HST."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan/BSIP 2024 (Widowati dkk.), Rekomendasi Pupuk N, P, dan K Tanaman Hortikultura Edisi 2, Tabel 31 (sayuran buah: ketimun, labu siam, tomat) — rentang = status hara tinggi s.d. rendah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [250, 250], "satuan": "kg/ha", "waktu": "Dibagi 3 kali: pupuk dasar, ±2 minggu, dan awal berbunga" },
+      { "pupuk": "sp-36", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar (P tinggi 75, sedang 100, rendah 125 kg/ha)" },
+      { "pupuk": "kcl", "dosis": [75, 125], "satuan": "kg/ha", "waktu": "Setengah pupuk dasar, setengah saat awal berbunga (K tinggi 75, sedang 100, rendah 125 kg/ha)" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 + urea untuk status P dan K sedang (Tabel 31)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [425, 425], "satuan": "kg/ha" },
+        { "pupuk": "urea", "dosis": [125, 125], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 20], "satuan": "t/ha", "waktu": "Dicampur ke bedengan 1–2 minggu sebelum tanam" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; takaran pasti dari uji tanah" },
+    "jadwal": [
+      { "waktu": "1–2 minggu sebelum tanam", "rincian": "Pupuk kandang + seluruh SP-36 + 1/2 KCl + 1/3 urea dicampur ke bedengan." },
+      { "waktu": "±14 HST", "rincian": "1/3 urea di lubang tugal 7–10 cm dari tanaman atau dikocor." },
+      { "waktu": "Awal berbunga (±25–30 HST)", "rincian": "Sisa urea + 1/2 KCl." }
+    ],
+    "keterangan": "Umur mentimun pendek, jadi pupuk susulan jangan terlambat. Contoh status sedang per ha: urea 250 + SP-36 100 + KCl 100 kg, atau NPK 15-10-12 425 + urea 125 kg. Pupuk kandang kambing umumnya lebih kaya N dan K daripada kotoran sapi. Mentimun bukan komoditas sasaran pupuk bersubsidi (Permentan 15/2025 hanya untuk cabai, bawang merah, dan bawang putih), sehingga pilihan NPK dipenuhi dari NPK nonsubsidi yang setara haranya."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap terus; siram pagi atau sore, atau leb parit 2–3 hari sekali saat kemarau.",
+    "kritis": "Pembungaan dan pembesaran buah; kekurangan air membuat buah bengkok dan pahit."
+  },
+  "hasil": { "potensi": [15, 30], "satuan": "t/ha", "bentuk": "buah segar", "rata_nasional": { "nilai": 10.25, "satuan": "t/ha", "bentuk": "buah segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS" } },
+  "opt_utama": {
+    "hama": ["Kumbang daun oteng-oteng (Aulacophora spp.)", "Kutu daun (Aphis gossypii)", "Thrips", "Lalat buah (Bactrocera cucurbitae)", "Ulat daun (Diaphania indica)"],
+    "penyakit": ["Embun bulu (Pseudoperonospora cubensis)", "Embun tepung", "Antraknosa", "Layu fusarium", "Virus mosaik"]
+  },
+  "varietas": [
+    { "nama": "Mentimun lokal/bersari bebas", "keterangan": "Benih bisa diperbanyak sendiri; buah sedang, hijau muda bergaris" },
+    { "nama": "Hibrida F1", "keterangan": "Seragam, berbuah lebat; benih dibeli setiap musim" },
+    { "nama": "Mentimun jepang (kyuri)", "keterangan": "Buah panjang ramping hijau tua, untuk pasar modern" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Tanaman Hortikultura per Kabupaten, Edisi 2 (bab mentimun dan Tabel 31)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/download/96/105/981?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 3 ayat 3: komoditas hortikultura sasaran pupuk bersubsidi adalah cabai, bawang merah, dan bawang putih)", "penerbit": "Kementerian Pertanian, via pasal.id", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023 (luas panen, produksi, dan produktivitas mentimun 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian (bersama BPS)", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

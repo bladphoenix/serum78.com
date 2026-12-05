@@ -1,0 +1,63 @@
+{
+  "slug": "karat-kacang-tanah",
+  "nama": "Karat kacang tanah",
+  "nama_lain": ["karat daun kacang tanah", "groundnut rust", "peanut rust"],
+  "nama_ilmiah": "Puccinia arachidis",
+  "penulis_takson": "Speg., 1884",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Pucciniaceae",
+  "tanaman_inang": ["kacang-tanah"],
+  "inang_lain": "Hanya kacang tanah dan kerabat liarnya (_Arachis_ spp.).",
+  "bagian_diserang": ["daun", "tangkai daun", "batang"],
+  "fase_rentan": "Fase generatif, terutama saat pembentukan dan pengisian polong.",
+  "ringkas": "Penyakit jamur yang memunculkan bintil cokelat kemerahan berisi tepung spora di bawah daun kacang tanah; daun cepat mengering sehingga polong sedikit dan biji kecil. Sering muncul bersama bercak daun.",
+  "gejala": [
+    "Bintil (pustul) kecil, bulat, berwarna jingga sampai cokelat kemerahan, terutama di permukaan bawah daun; di permukaan atas tampak bercak kecil kekuningan.",
+    "Bintil pecah dan mengeluarkan tepung spora cokelat kemerahan seperti karat yang menempel bila daun diusap.",
+    "Bintil juga terbentuk pada tangkai daun dan batang.",
+    "Daun yang terserang berat menguning, mengering, lalu mati; bila bersamaan dengan bercak daun, daun cepat rontok.",
+    "Jumlah daun berkurang seiring naiknya intensitas penyakit; polong lebih sedikit, biji lebih kecil, dan tanaman sering terpaksa dipanen lebih awal."
+  ],
+  "tanda": "Tepung urediniospora berwarna cokelat kemerahan di dalam bintil yang pecah, terutama di permukaan bawah daun.",
+  "bioekologi": "Parasit obligat yang hanya hidup pada jaringan kacang tanah yang masih hidup. Spora diterbangkan angin dan percikan hujan, berkecambah pada daun yang basah, lalu masuk melalui mulut daun. Dalam uji inokulasi, gejala karat sudah tampak pada minggu pertama setelah inokulasi, jauh lebih cepat daripada bercak daun. Penyakit berkembang pada cuaca lembap dengan embun panjang dan berlanjut dari musim ke musim melalui pertanaman yang bertumpang tindih serta tanaman kacang tanah yang tumbuh sendiri. Dalam model peramalan di Jawa Barat, intensitas karat pada umur 7 minggu setelah tanam dapat dipakai untuk memperkirakan intensitas pada umur 10 minggu.",
+  "faktor_pemicu": [
+    "Cuaca lembap, hujan rintik, dan embun panjang",
+    "Varietas peka",
+    "Pertanaman bertumpang tindih dan tanaman kacang tanah yang tumbuh sendiri",
+    "Jarak tanam rapat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas yang lebih tahan; dalam uji Balitkabi, varietas Takar 1 dan Hypoma 3 bereaksi agak tahan karat pada 10 minggu setelah inokulasi.",
+      "Tanam serempak dalam satu hamparan dan beri jeda waktu tanpa kacang tanah agar spora dari pertanaman lama tidak menulari pertanaman baru.",
+      "Musnahkan tanaman kacang tanah yang tumbuh sendiri dan sisa tanaman setelah panen; rotasi dengan tanaman bukan kacang tanah.",
+      "Atur jarak tanam dan pemupukan berimbang agar tajuk tidak terlalu lembap."
+    ],
+    "hayati": [
+      "Belum ada agens hayati yang dapat diandalkan: dalam uji lapang, _Trichoderma_ sp. tidak berpengaruh nyata terhadap intensitas karat, jumlah polong, maupun bobot polong. Utamakan cara pencegahan."
+    ],
+    "mekanis_fisik": [
+      "Pantau permukaan bawah daun secara rutin sejak tanaman berbunga; pada petak kecil, petik dan musnahkan daun yang penuh bintil pada serangan awal."
+    ],
+    "kimia": {
+      "catatan": "Bila karat muncul sebelum atau saat pembentukan polong dan cuaca terus lembap, gunakan fungisida yang terdaftar untuk karat kacang tanah; banyak fungisida sekaligus menekan bercak daun. Ikuti dosis label, gilir kelompok cara kerja (FRAC), dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting kacang tanah"],
+  "sebaran": "Tersebar di sentra kacang tanah. Survei di Minahasa, Sulawesi Utara, mencatat insidensi rata-rata sekitar 20%; model peramalan dikembangkan dari data pertanaman di Purwakarta dan Subang, Jawa Barat.",
+  "terkait": ["bercak-daun-kacang-tanah", "busuk-batang-sclerotium", "karat-kedelai"],
+  "halaman_terkait": ["/pangan/kacang-tanah/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Karat dan bercak daun sering menyerang bersamaan. Bedakan bintil bertepung cokelat kemerahan di bawah daun (karat) dari bercak cokelat sampai hitam tanpa tepung karat (bercak daun).",
+  "sumber": [
+    { "judul": "Ketahanan Beberapa Genotipe Kacang Tanah terhadap Penyakit Karat (Puccinia arachidis) dan Bercak Daun (Cercosporidium personatum)", "penerbit": "E. Uge, J. Purnomo & E. Yusnawan — Buletin Palawija 18(2), Balai Penelitian Tanaman Aneka Kacang dan Umbi", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2152833" },
+    { "judul": "Pengembangan Model Peramalan Penyakit Karat (Puccinia arachidis) pada Tanaman Kacang Tanah", "penerbit": "A. Kurniati dkk. — Jurnal Agro Wiralodra 3(2)", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2121992" },
+    { "judul": "Insidensi Penyakit Karat (Puccinia arachidis) pada Tanaman Kacang Tanah di Kecamatan Tompaso dan Kawangkoan Kabupaten Minahasa", "penerbit": "R. Aneta, M.M. Ratulangi & G.S.J. Manengkey — COCOS 7(7)", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3654229" },
+    { "judul": "Efikasi Agensia Hayati Trichoderma sp. terhadap Karat Daun (Puccinia arachidis) pada Kacang Tanah", "penerbit": "M. Syarief, E. Prahitasari & R. Wardana — Agriprima 2(2)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1955041" },
+    { "judul": "Puccinia arachidis (PUCCAR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PUCCAR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "karat-bawang-putih",
+  "nama": "Karat bawang putih",
+  "nama_lain": ["karat daun bawang", "garlic rust"],
+  "nama_ilmiah": "Puccinia allii",
+  "penulis_takson": "(DC.) Rudolphi, 1829",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Pucciniaceae",
+  "tanaman_inang": ["bawang-putih"],
+  "inang_lain": "Bawang daun (_Allium fistulosum_), bawang bombay, bawang prei, kucai, dan _Allium_ liar. Bawang prei dan bawang merah relatif lebih tahan; bawang bombay biasanya hanya rusak bila ditanam berdampingan dengan kebun bawang putih yang terserang berat.",
+  "bagian_diserang": ["daun", "tangkai bunga"],
+  "fase_rentan": "Fase vegetatif sampai pembentukan umbi; daun tua terserang lebih dulu.",
+  "ringkas": "Penyakit jamur yang menimbulkan bintil jingga kecokelatan berisi tepung spora pada daun bawang putih; daun menguning dan mengering dari ujung sehingga umbi kecil. Berkembang saat cuaca sejuk dan lembap.",
+  "gejala": [
+    "Bintik kecil pucat yang membesar menjadi bintil (pustul) lonjong sampai berbentuk belah ketupat, berwarna jingga kemerahan sampai kecokelatan, terutama pada daun tua.",
+    "Bintil pecah dan mengeluarkan tepung spora berwarna jingga kemerahan yang menempel di jari bila diusap.",
+    "Pada tahap lanjut, bintil dapat tampak gelap karena terbentuk spora istirahat (teliospora) berwarna hitam.",
+    "Daun yang terserang berat menguning, mengering mulai dari ujung, lalu mati sebelum waktunya; ukuran dan mutu umbi menurun."
+  ],
+  "tanda": "Tepung urediniospora jingga kemerahan dari bintil yang pecah; teliospora gelap pada bintil tua.",
+  "bioekologi": "_Puccinia allii_ adalah jamur karat parasit obligat. Urediniospora tersebar terbawa angin dan menginfeksi daun bila kelembapan sangat tinggi. Jamur aktif pada suhu sekitar 14–24 °C; infeksi paling mudah terjadi pada suhu sekitar 15 °C dengan kelembapan 100% selama sedikitnya empat jam. Jamur bertahan pada pertanaman bawang putih, bawang yang tumbuh sendiri, dan _Allium_ liar yang menjadi sumber spora baru. Di Indonesia bawang putih banyak ditanam di dataran tinggi yang sejuk, sehingga kondisi tersebut sering terpenuhi pada musim hujan dan saat berkabut. Di Minahasa Selatan (Sulawesi Utara), karat ini ditemukan pada bawang daun dengan kejadian penyakit 100% dan keparahan 30–50% (Widodo dkk., 2017). Di Jawa Tengah, penyakit pada bawang daun berkembang paling baik pada ketinggian 980–1.980 m dpl (Prasetya, 2024); urediniosporanya berkecambah pada 10–20 °C dengan suhu optimum 15 °C, dan dalam uji kisaran inang jamur ini juga menginfeksi bawang putih dan kucai (Mantofani, 2024).",
+  "faktor_pemicu": [
+    "Cuaca sejuk dengan kabut, embun panjang, atau gerimis",
+    "Pertanaman rapat dan daun yang lama basah",
+    "Bawang yang tumbuh sendiri dan sisa tanaman _Allium_ di sekitar lahan",
+    "Menanam bawang-bawangan terus-menerus di lahan yang sama atau berdampingan",
+    "Varietas yang peka"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gilir lahan dengan tanaman bukan bawang-bawangan selama 2–3 tahun, pisahkan kebun bawang putih dari pertanaman _Allium_ lain, dan musnahkan bawang yang tumbuh sendiri.",
+      "Tanam di tanah yang drainasenya baik dan atur jarak tanam agar daun cepat kering, terutama pada musim hujan.",
+      "Gunakan umbi bibit sehat dan varietas yang lebih toleran bila tersedia; belum ada varietas bawang putih komersial yang benar-benar tahan.",
+      "Bersihkan sisa tanaman sakit setelah panen."
+    ],
+    "hayati": [
+      "_Trichoderma_ sp. yang disemprotkan ke daun atau diberikan ke tanah efektif menekan karat _P. allii_ pada bawang daun di Bolaang Mongondow, Sulawesi Utara (Sajangbati dkk., 2019)."
+    ],
+    "mekanis_fisik": [
+      "Petik daun tua yang sudah penuh bintil karat pada awal serangan dan musnahkan jauh dari lahan."
+    ],
+    "kimia": {
+      "catatan": "Fungisida bekerja paling baik sebagai pencegahan: mulai menyemprot saat cuaca mendukung penyakit atau saat gejala pertama terlihat, lalu ulangi sesuai label. Gilir fungisida kontak dengan fungisida sistemik dari kelompok cara kerja yang berbeda (FRAC). Gunakan produk yang terdaftar untuk karat pada bawang putih dan ikuti dosis label.",
+      "bahan_aktif": ["mankozeb", "propineb", "azoksistrobin", "tebukonazol"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ sp. (jamur antagonis)"],
+  "status": ["OPT penting bawang putih"],
+  "sebaran": "Tersebar di daerah penanaman bawang di seluruh dunia. Di Indonesia karat _P. allii_ dilaporkan pada bawang daun di Minahasa Selatan dan Bolaang Mongondow (Sulawesi Utara) serta di Banjarnegara, Karanganyar, Magelang, Purbalingga, dan Wonosobo (Jawa Tengah). Laporan serangan di pertanaman bawang putih di Indonesia belum banyak, tetapi bawang putih rentan sehingga kebun bawang putih di dataran tinggi perlu diwaspadai.",
+  "terkait": ["bercak-ungu", "layu-fusarium-bawang", "embun-bulu-bawang", "thrips-bawang", "karat-buncis"],
+  "halaman_terkait": ["/hortikultura/bawang-putih/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Temuan pada bawang daun di Minahasa Selatan pada Juni 2016 dilaporkan sebagai penyakit baru pada bawang daun (Widodo dkk., 2017). Menurut Prasetya (2024), _P. allii_ tergolong OPTK A2 dalam Permentan No. 25 Tahun 2020; periksa daftar OPTK yang berlaku dan laporkan temuan di daerah baru kepada petugas perlindungan tanaman atau karantina. Bintil karat berbeda dari bercak ungu (_Alternaria porri_) yang berupa bercak lonjong keunguan dengan lingkaran konsentris.",
+  "sumber": [
+    { "judul": "Onion and Garlic Pest Management Guidelines: Rust", "penerbit": "UC Statewide IPM Program, University of California Agriculture and Natural Resources (UC ANR Publication 3453)", "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/rust/", "catatan": "Gejala, inang, suhu dan kelembapan untuk infeksi, rotasi, dan contoh fungisida" },
+    { "judul": "Penyakit Karat Bawang Daun yang Disebabkan oleh Puccinia allii Rud.", "penerbit": "Widodo, G.T. Pamungkas, H. Susetyo, A. Setiawan & J. Wowor — Jurnal Fitopatologi Indonesia 13(1)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314897" },
+    { "judul": "Efektifitas Trichoderma sp dan Fungisida Propineb dalam Pengendalian Penyakit Karat (Puccinia allii) pada Bawang Daun di Desa Sinsingon Kecamatan Passi Timur Kabupaten Bolaang Mongondow", "penerbit": "F.C. Sajangbati, B.H. Assa & R.W. Tairas — COCOS 11(4), Universitas Sam Ratulangi", "tahun": 2019, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3654463" },
+    { "judul": "Distribusi Penyakit Karat Daun Bawang (Puccinia allii) di Jawa Tengah", "penerbit": "D. Prasetya — Skripsi S1 Ilmu Hama dan Penyakit Tumbuhan, Universitas Gadjah Mada", "tahun": 2024, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/246825", "catatan": "Sebaran di lima kabupaten Jawa Tengah, identifikasi molekuler, ketinggian 980–1.980 m dpl, dan status OPTK A2" },
+    { "judul": "Suhu Optimum untuk Perkecambahan Urediniospora dan Kisaran Inang Puccinia allii", "penerbit": "A.L. Mantofani — Skripsi S1 Ilmu Hama dan Penyakit Tumbuhan, Universitas Gadjah Mada", "tahun": 2024, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/246466", "catatan": "Suhu perkecambahan urediniospora dan uji kisaran inang (bawang daun, bawang putih, kucai)" },
+    { "judul": "Puccinia allii (PUCCAL)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PUCCAL" }
+  ],
+  "diperbarui": "2026-11-19"
+}

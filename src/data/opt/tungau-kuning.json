@@ -1,0 +1,63 @@
+{
+  "slug": "tungau-kuning",
+  "nama": "Tungau kuning",
+  "nama_lain": ["tungau teh kuning", "broad mite", "yellow tea mite"],
+  "nama_ilmiah": "Polyphagotarsonemus latus",
+  "penulis_takson": "(Banks, 1904)",
+  "kategori": "hama",
+  "golongan": "tungau",
+  "taksonomi": "Trombidiformes: Tarsonemidae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit"],
+  "inang_lain": "Sangat polifag: paprika, kapas, yute, dan berbagai tanaman hias.",
+  "bagian_diserang": ["pucuk", "daun muda", "bunga", "buah muda"],
+  "fase_rentan": "Fase vegetatif sampai pembungaan; serangan pada pucuk tanaman muda paling merugikan.",
+  "ringkas": "Tungau mikroskopis yang mengisap pucuk dan daun muda cabai sehingga daun menebal, kaku, mengilap seperti tembaga, dan melengkung ke bawah; bunga gugur dan buah cacat.",
+  "gejala": [
+    "Daun muda menebal, kaku, dan tepinya melengkung atau menggulung ke bawah; permukaan bawah daun mengilap kecokelatan seperti tembaga.",
+    "Daun pucuk menyempit seperti tali dan kadang belang hijau terang dan gelap sehingga mirip gejala virus.",
+    "Pucuk berhenti tumbuh lalu mati (mati pucuk); tanaman tampak kerdil dan menggerombol.",
+    "Bunga gugur dan buah yang terbentuk kecil atau cacat; serangan berat dapat mematikan tanaman."
+  ],
+  "tanda": "Tungau sangat kecil (kurang dari 0,25 mm); betina kuning kehijauan, jantan kuning kecokelatan. Berkumpul di kuncup dan permukaan bawah daun termuda dan tidak terlihat dengan mata telanjang; perlu kaca pembesar kuat atau mikroskop.",
+  "bioekologi": "Telur diletakkan satu per satu di permukaan bawah daun atau pada buah. Larva berkaki enam makan di sekitar tempat telur, sedangkan nimfa dan imago berkaki delapan pindah ke daun termuda di kuncup. Satu generasi selesai dalam seminggu atau kurang, sehingga populasi meledak dalam waktu singkat. Tungau berpindah dengan berjalan ke tanaman di sebelahnya, terbawa angin, dan menumpang pada tubuh serangga. Kerusakan sering parah pada pertanaman di rumah plastik atau rumah kasa.",
+  "faktor_pemicu": [
+    "Pertanaman di dekat atau di bawah arah angin dari pertanaman yang terserang",
+    "Serangga terbang seperti kutu kebul yang dapat membawa tungau",
+    "Pertanaman di rumah plastik atau rumah kasa",
+    "Insektisida berspektrum luas yang membunuh tungau predator"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jangan menanam cabai di samping atau di bawah arah angin dari pertanaman yang terserang.",
+      "Gunakan bibit sehat dari persemaian berkasa dan periksa pucuk bibit sebelum pindah tanam.",
+      "Periksa pucuk secara rutin dengan kaca pembesar, terutama bila mulai ada daun yang melengkung ke bawah.",
+      "Setelah panen cabut dan musnahkan sisa tanaman, lalu beri jeda satu sampai dua minggu sebelum menanam lagi."
+    ],
+    "hayati": [
+      "Lestarikan tungau predator (Phytoseiidae) yang di banyak negara terbukti mengendalikan tungau kuning.",
+      "Hindari insektisida berspektrum luas yang membunuh tungau predator.",
+      "Ekstrak bawang putih disebut-sebut efektif terhadap tungau, tetapi buktinya masih terbatas."
+    ],
+    "mekanis_fisik": [
+      "Cabut atau potong dan musnahkan tanaman yang mulai bergejala agar tidak menular ke tanaman di sebelahnya."
+    ],
+    "kimia": {
+      "catatan": "Bila gejala menyebar, semprot pucuk dan permukaan bawah daun muda dengan akarisida yang terdaftar untuk tungau pada cabai, misalnya berbahan belerang atau abamektin, atau dengan minyak hortikultura. Insektisida biasa tidak selalu efektif terhadap tungau. Ikuti dosis dan batas waktu sebelum panen di label, dan rotasi kelompok cara kerja (IRAC).",
+      "bahan_aktif": ["belerang", "abamektin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Tungau predator (Phytoseiidae)"],
+  "status": ["OPT utama cabai"],
+  "sebaran": "Kosmopolitan di daerah tropis dan subtropis, termasuk sentra cabai di Indonesia.",
+  "terkait": ["thrips-cabai", "tungau-laba-laba", "tungau-karat-jeruk", "virus-kuning-keriting", "kutu-kebul"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/"],
+  "catatan": "Nama lama: _Hemitarsonemus latus_. Gejalanya sering dikira serangan virus atau thrips: tungau kuning membuat daun melengkung ke bawah, menebal, dan kaku, sedangkan thrips membuat daun melengkung ke atas dengan bercak keperakan. Tungau ini juga menyerang tomat, terung, kentang, pepaya, mangga, alpukat, dan buncis, serta dikenal sebagai hama teh (yellow tea mite), karet (rubber leaf mite), dan jeruk (citrus silver mite).",
+  "sumber": [
+    { "judul": "Capsicum broad mite (lembar fakta no. 049)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Tsatsia, H. dan Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/capsicum_broad_mite_049.htm" },
+    { "judul": "Polyphagotarsonemus latus (HEMTLA)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/HEMTLA" },
+    { "judul": "Budi Daya Cabai di Dataran Tinggi: Standar Operasional Prosedur (SOP)", "penerbit": "Pertanian Press, Kementerian Pertanian (Rahmawati, N.L. dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/55" }
+  ],
+  "diperbarui": "2026-11-19"
+}

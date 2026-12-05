@@ -1,0 +1,54 @@
+{
+  "slug": "grumusol",
+  "nama": "Grumusol",
+  "nama_lain": ["Tanah liat hitam", "Tanah retak", "Tanah gerak", "Vertisol"],
+  "klasifikasi": {
+    "usda": "Vertisols",
+    "fao_wrb": "Vertisols",
+    "nasional": "Grumusol (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah liat berat yang mengembang saat basah dan mengerut serta retak lebar saat kering; subur secara kimia tetapi sulit diolah.",
+  "bahan_induk": "Napal, batu kapur, endapan liat, serta tuf atau abu vulkanis bersifat basa di daerah bermusim kemarau tegas",
+  "warna": "Kelabu gelap sampai hitam",
+  "tekstur": "Liat sampai liat berat (liat 30% atau lebih, sering lebih dari 50%)",
+  "ph": [6.0, 8.0],
+  "kesuburan": "Sedang sampai tinggi secara kimia; pembatas utama sifat fisik",
+  "bahan_organik": "Rendah sampai sedang walaupun warnanya gelap",
+  "ktk": "Tinggi (liat smektit/montmorilonit)",
+  "kejenuhan_basa": "Tinggi (umumnya lebih dari 50%, sering mendekati 100%); didominasi Ca dan Mg",
+  "drainase": "Terhambat saat basah; air sukar meresap setelah tanah mengembang",
+  "ciri": [
+    "Kadar liat 30% atau lebih sampai kedalaman sedikitnya 50 cm, dengan mineral liat 2:1 (smektit) yang mengembang-mengerut",
+    "Retak-retak lebar dan dalam pada musim kemarau (sedikitnya 1 cm pada kedalaman 50 cm), lengket dan liat pada musim hujan",
+    "Ada bidang kilir (slickenside) mengilap dan agregat berbentuk baji di lapisan bawah",
+    "Menahan air lebih lama daripada tanah Mediteran di sekitarnya",
+    "Gerakan mengembang-mengerut dapat merusak akar, jalan, dan bangunan"
+  ],
+  "kendala": [
+    "Rentang kelembapan olah sempit: terlalu keras saat kering, terlalu lengket saat basah",
+    "Retakan memutus akar dan membuat pupuk serta air irigasi hilang ke lapisan bawah",
+    "Tergenang dan kekurangan udara pada musim hujan",
+    "pH tinggi pada grumusol berkapur dapat menurunkan ketersediaan P, Fe, dan Zn"
+  ],
+  "pengelolaan": [
+    "Olah tanah pada kelembapan yang tepat; kurangi frekuensi olah",
+    "Buat bedengan dan saluran drainase untuk palawija; atur waktu tanam mengikuti hujan",
+    "Tambahkan bahan organik dan mulsa untuk memperbaiki struktur dan mengurangi retakan",
+    "Jangan dikapur; pada grumusol berkapur gunakan pupuk bereaksi masam seperti ZA dan uji P Olsen"
+  ],
+  "cocok_untuk": ["padi-sawah", "jagung", "kedelai", "kacang-hijau", "sorgum", "tebu"],
+  "sebaran": ["Jawa Tengah (Grobogan, Sragen, Blora)", "Jawa Timur (Ngawi, Bojonegoro, Lamongan)", "Madura", "Nusa Tenggara Timur", "Sulawesi Selatan"],
+  "luas": { "nilai": 2.12, "satuan": "juta ha", "sumber": "luas Vertisol, ±1,1% daratan; Atlas Sumberdaya Tanah Eksplorasi Indonesia, Puslittanak 2000, dikutip Nursyamsi dan Suprihati 2005" },
+  "halaman": "/tanah/grumusol/",
+  "sumber": [
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (kriteria Grumusol)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Sifat-sifat Kimia dan Mineralogi Tanah serta Kaitannya dengan Kebutuhan Pupuk untuk Padi, Jagung, dan Kedelai (D. Nursyamsi dan Suprihati): Vertisol 2,12 juta ha menurut Puslittanak 2000", "penerbit": "Buletin Agronomi 33(3): 40–47", "tahun": 2005, "url": "https://journal.ipb.ac.id/index.php/jurnalagronomi/article/download/1263/368" },
+    { "judul": "Pedogenesis of two pedons of Grumusol (Vertisols) developed from Mount Lawu volcanic materials near Ngawi and Karanganyar (H. Subagjo)", "penerbit": "Pemberitaan Penelitian Tanah dan Pupuk 2: 8–18", "tahun": 1983, "url": "https://agris.fao.org/search/en/records/6471bf8969d6cbfdd4a2b001" },
+    { "judul": "Retensi Air Tanah pada Jenis Tanah dan Penggunaan Lahan di Kabupaten Lamongan (Zuhdi, Wahjunie, Tarigan)", "penerbit": "Jurnal Tanah dan Iklim 46(1): 13–21", "tahun": 2022, "url": "https://epublikasi.pertanian.go.id/berkala/jti/article/download/3295/3333" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Vertisols — pH 6,0–8,0, kejenuhan basa > 50%", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e06.htm" }
+  ]
+}

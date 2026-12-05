@@ -1,0 +1,67 @@
+{
+  "slug": "kumbang-badak",
+  "nama": "Kumbang badak",
+  "nama_lain": ["kumbang tanduk", "kumbang kelapa", "kwangwung", "coconut rhinoceros beetle"],
+  "nama_ilmiah": "Oryctes rhinoceros",
+  "penulis_takson": "(Linnaeus, 1758)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Scarabaeidae",
+  "tanaman_inang": ["kelapa-sawit", "kelapa", "aren"],
+  "inang_lain": "Palma lain seperti sagu, nipah, pinang, dan palma hias. Larvanya tidak merusak tanaman karena hidup di bahan organik yang membusuk.",
+  "bagian_diserang": ["pucuk", "pelepah daun muda", "titik tumbuh"],
+  "fase_rentan": "Tanaman muda, terutama kelapa sawit belum menghasilkan di areal peremajaan dan kelapa muda; gerekan yang mencapai titik tumbuh dapat mematikan.",
+  "ringkas": "Kumbang hitam bercula yang menggerek pucuk palma sehingga daun yang membuka terpotong berbentuk huruf V atau kipas dan tanaman muda bisa mati; larvanya berkembang di batang lapuk dan tumpukan bahan organik.",
+  "gejala": [
+    "Lubang gerekan pada pangkal pelepah muda atau ketiak daun di sekitar pucuk, sering disertai serat kunyahan yang tersembul keluar.",
+    "Daun yang kemudian membuka tampak terpotong berbentuk segitiga, huruf V, atau seperti kipas.",
+    "Pelepah muda patah atau layu ketika membuka.",
+    "Pada tanaman muda, gerekan yang mencapai titik tumbuh mematikan tanaman; serangan berat berulang juga dapat mematikan palma dewasa.",
+    "Luas daun berkurang sehingga produksi buah turun."
+  ],
+  "tanda": "Imago berupa kumbang besar berwarna hitam mengilap dengan cula di kepala (cula jantan lebih panjang) yang terbang pada malam hari. Larva (uret) besar berwarna putih kekuningan dan melengkung seperti huruf C, ditemukan di batang lapuk, tunggul, tumpukan tandan kosong, serbuk gergaji, atau kompos.",
+  "bioekologi": "Betina bertelur di bahan organik yang sedang membusuk, misalnya batang dan tunggul palma lapuk, tumpukan tandan kosong kelapa sawit, serbuk gergaji, pupuk kandang, dan kompos; hanya bahan yang sudah cukup lapuk yang dipilih. Seekor betina dapat bertelur sampai sekitar 150 butir (rata-rata 90–100). Telur menetas setelah sekitar 1,5–2 minggu; larva melewati tiga instar selama sekitar 4–5 bulan sambil memakan bahan organik tersebut, lalu menjadi kepompong sekitar 3 minggu. Kumbang muda tinggal di tempat berkembang biak sekitar 3–4 minggu sebelum terbang mencari palma. Satu generasi berlangsung sekitar 7 bulan dan imago dapat hidup sampai sekitar 6 bulan. Imago menggerek pucuk untuk makan, lalu kembali ke tempat berkembang biak untuk bertelur. Populasi sering meledak di areal peremajaan yang meninggalkan banyak batang tumbang.",
+  "faktor_pemicu": [
+    "Batang dan tunggul palma hasil peremajaan yang dibiarkan membusuk di lapangan",
+    "Tumpukan tandan kosong kelapa sawit yang tebal, serbuk gergaji, sampah organik, dan kompos yang terbuka",
+    "Areal tanaman muda yang berbatasan dengan areal peremajaan",
+    "Lahan terbuka tanpa tanaman penutup tanah yang menutupi batang tumbang"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Sanitasi tempat berkembang biak: saat peremajaan, cacah batang dan tunggul lalu tebarkan agar cepat lapuk dan kering, atau segera tutup dengan tanaman penutup tanah kacang-kacangan.",
+      "Tebarkan tandan kosong kelapa sawit sebagai mulsa satu lapis dan jangan ditumpuk tebal; tutup atau olah kompos dan pupuk kandang agar tidak menjadi sarang larva.",
+      "Periksa tumpukan bahan organik secara berkala dan musnahkan larva serta kepompong yang ditemukan.",
+      "Tebang dan cacah palma mati yang masih berdiri di sekitar kebun."
+    ],
+    "hayati": [
+      "Aplikasikan jamur _Metarhizium_ (kelompok _M. anisopliae_ dan _M. majus_) ke tempat berkembang biak seperti tumpukan tandan kosong dan batang lapuk untuk mematikan larva.",
+      "Manfaatkan _Oryctes rhinoceros nudivirus_ (dahulu disebut _Baculovirus oryctes_), misalnya dengan melepaskan kumbang yang telah diinfeksi; virus ini memperpendek umur dan menurunkan kesuburan kumbang."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap feromon agregasi berbahan aktif etil-4-metiloktanoat untuk memantau dan menangkap kumbang; warna perangkap tidak berpengaruh nyata dan tangkapan didominasi betina (sekitar 65%).",
+      "Kait dan keluarkan kumbang dari lubang gerekan dengan kawat berujung kait, lalu musnahkan; cara ini umum dilakukan di kebun kelapa sawit muda.",
+      "Kumpulkan larva setiap kali membongkar tumpukan bahan organik."
+    ],
+    "kimia": {
+      "catatan": "Insektisida bukan cara utama karena tempat berkembang biak sulit dijangkau. Pada tanaman muda yang terserang berat, insektisida terdaftar untuk kumbang badak dapat diberikan pada ketiak pelepah di sekitar pucuk sesuai label. Utamakan sanitasi, perangkap feromon, dan agens hayati.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Oryctes rhinoceros nudivirus_ (OrNV)", "Jamur _Metarhizium_ spp."],
+  "status": ["OPT utama kelapa sawit", "OPT utama kelapa"],
+  "sebaran": "Seluruh Indonesia, di semua sentra kelapa, kelapa sawit, dan aren.",
+  "terkait": ["kumbang-sagu", "kumbang-janur-kelapa", "belalang-pedang", "ulat-api", "busuk-pangkal-batang-ganoderma"],
+  "halaman_terkait": ["/perkebunan/kelapa-sawit/", "/perkebunan/kelapa/", "/perkebunan/aren/"],
+  "catatan": "Luka gerekan kumbang badak menjadi pintu masuk kumbang sagu (_Rhynchophorus ferrugineus_), sehingga pengendalian kumbang badak juga mengurangi serangan kumbang sagu.",
+  "sumber": [
+    { "judul": "Biology and Management of Palm Dynastid Beetles: Recent Advances", "penerbit": "G.O. Bedford — Annual Review of Entomology 58: 353–372", "tahun": 2013, "url": "https://doi.org/10.1146/annurev-ento-120710-100547" },
+    { "judul": "Biology, Ecology, and Control of Palm Rhinoceros Beetles", "penerbit": "G.O. Bedford — Annual Review of Entomology 25: 309–339", "tahun": 1980, "url": "https://doi.org/10.1146/annurev.en.25.010180.001521" },
+    { "judul": "The Coconut Rhinoceros Beetle Oryctes rhinoceros (L) [Coleoptera: Scarabaeidae: Dynastinae]", "penerbit": "A. Catley — PANS Pest Articles & News Summaries 15(1): 18–30", "tahun": 1969, "url": "https://doi.org/10.1080/04345546909415075" },
+    { "judul": "Pengaruh Warna Perangkap Feromon terhadap Hasil Tangkapan Imago Oryctes rhinoceros di Perkebunan Kelapa Sawit", "penerbit": "I.S. Santi, B. Sumaryo & F.X. Wagiman — Jurnal Perlindungan Tanaman Indonesia 14(2)", "tahun": 2008, "url": "https://journal.ugm.ac.id/jpti/article/view/11890" },
+    { "judul": "Dinamika Populasi dan Tingkat Serangan Kumbang Badak (Oryctes rhinoceros L.) pada Perkebunan Kelapa Sawit Berbatasan dengan Areal Replanting", "penerbit": "S. Efendi, M.S. Landes & Yaherwandi — AgriPeat 26(2)", "tahun": 2025, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/5383663" },
+    { "judul": "Oryctes rhinoceros (ORYCRH)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ORYCRH" }
+  ],
+  "diperbarui": "2026-11-19"
+}

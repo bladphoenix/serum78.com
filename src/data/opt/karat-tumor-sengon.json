@@ -1,0 +1,70 @@
+{
+  "slug": "karat-tumor-sengon",
+  "nama": "Karat tumor sengon",
+  "nama_lain": ["karat puru", "penyakit tumor sengon", "gall rust", "falcataria gall rust", "Uromycladium falcatarium (ejaan dalam publikasi asli)", "Uromycladium tepperianum (salah identifikasi dalam pustaka lama)"],
+  "nama_ilmiah": "Uromycladium falcatariae",
+  "penulis_takson": "Doungsa-ard, McTaggart & R.G. Shivas, 2014",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Uromycladiaceae",
+  "tanaman_inang": ["sengon"],
+  "inang_lain": "Diduga khusus menyerang sengon (_Falcataria falcata_, sinonim _Paraserianthes falcataria_ dan _F. moluccana_). Kerabat dekatnya, _U. tepperianum_, adalah karat puru akasia di Australia dengan hampir 100 jenis inang.",
+  "bagian_diserang": ["daun", "tangkai daun", "pucuk", "cabang", "batang", "polong"],
+  "fase_rentan": "Semai di persemaian sampai pohon dewasa. Semai dan tanaman muda paling cepat mati, sedangkan pada pohon besar puru di batang menyebabkan cacat dan patah. Di lokasi rawan karat di Jawa Timur, daya hidup tanaman umur 18 bulan hanya 39%.",
+  "ringkas": "Penyakit jamur karat yang membentuk benjolan (puru) cokelat pada daun, pucuk, cabang, dan batang sengon; bagian terserang mati, batang cacat atau patah, dan bibit serta tanaman muda dapat mati.",
+  "gejala": [
+    "Pembengkakan (puru atau tumor) pada tangkai daun, daun, pucuk, cabang, batang, dan polong; puru muda berwarna hijau kecokelatan, lalu cokelat kemerahan.",
+    "Permukaan puru yang matang tertutup serbuk spora cokelat seperti karat yang mudah menempel di jari.",
+    "Puru tua mengering, menghitam, dan berongga, sering menjadi sarang serangga atau jamur lain; bagian tanaman di atas puru layu lalu mati.",
+    "Puru di batang dan cabang membuat batang cacat, mutu kayu turun, dan batang mudah patah.",
+    "Pada semai, infeksi awal sulit dikenali dengan mata telanjang sebelum puru dan serbuk spora muncul; semai yang terserang berat dapat mati."
+  ],
+  "tanda": "Serbuk spora berwarna cokelat karat menutupi permukaan puru yang matang. Pada puru tua sering terdapat lubang dan kotoran serangga.",
+  "bioekologi": "Karat tumor disebabkan jamur karat _Uromycladium falcatariae_, yang sebelumnya diidentifikasi sebagai _U. tepperianum_, karat puru akasia di Australia. Spora yang terbentuk di permukaan puru disebarkan angin dan menginfeksi jaringan muda (tunas, daun, dan ranting) yang permukaannya basah. Jamur lalu tumbuh di dalam jaringan dan merangsang pembengkakan sehingga terbentuk puru. Miselium jamur juga terdapat di dalam kayu di sekitar puru, sehingga puru yang dikerok dapat tumbuh kembali. Penyakit berkembang pesat pada cuaca lembap, terutama di lokasi yang sering berkabut. Penyebarannya cepat: dalam penelitian di Indonesia, lebih dari 53% pohon sengon di petak-petak yang berjarak sampai 500 m dari tegakan sakit sudah terinfeksi pada tahun pertama, dan tanaman penghalang alami tidak mampu mencegah penyebaran sejauh itu (Lelana dkk., 2024). Di Asia Tenggara, penyakit ini pertama kali dilaporkan di Filipina (1990), lalu di Sabah, Malaysia (1992). Di Indonesia, karat tumor dilaporkan di Seram, Maluku (1997), Jawa (2004), dan Bali (2006). Pada 1999 penyakit ini mewabah di Timor Timur (kini Timor-Leste) dan menyebar melalui daerah kebun kopi yang memakai sengon sebagai pohon penaung.",
+  "faktor_pemicu": [
+    "Cuaca lembap, hujan, dan kabut yang membuat permukaan tanaman lama basah",
+    "Tegakan rapat yang lembap dan kurang sinar matahari",
+    "Tegakan sengon sakit di sekitar lokasi tanam yang menjadi sumber spora",
+    "Hamparan sengon monokultur yang luas di daerah yang sudah terserang",
+    "Bibit berpuru dari persemaian yang tertular",
+    "Benih dari sumber benih yang rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih dari sumber benih atau provenans yang terbukti lebih tahan di lokasi rawan karat; uji keturunan di Jember dan Lumajang menunjukkan ketahanan berbeda nyata antarprovenans.",
+      "Gunakan bibit sehat; periksa dan buang bibit yang berpuru sebelum dikirim ke lapangan.",
+      "Atur jarak tanam lebih lebar dan lakukan penjarangan agar tegakan tidak lembap.",
+      "Di lokasi yang sudah terserang berat, jangan mengandalkan jarak atau tanaman penghalang karena spora dapat menjangkau paling tidak 500 m; hindari monokultur sengon yang luas dan ganti sebagian tanaman dengan jenis lain seperti jabon.",
+      "Periksa tanaman secara rutin, terutama pada musim hujan, agar puru ditemukan dan dibuang sebelum sporanya menyebar."
+    ],
+    "hayati": [
+      "Agen hayati untuk karat tumor masih dalam tahap penelitian, dan belum ada produk hayati yang terbukti efektif di lapangan."
+    ],
+    "mekanis_fisik": [
+      "Potong daun, ranting, dan cabang yang berpuru, masukkan ke dalam karung, lalu kubur atau musnahkan; jangan biarkan potongan berpuru tertinggal di lahan.",
+      "Tebang dan musnahkan tanaman muda atau pohon yang terserang berat, terutama yang batangnya penuh puru.",
+      "Pada batang yang berpuru, kerok puru sampai bersih lalu olesi bekas kerokan dengan ter. Pada uji di hutan rakyat, ter mencegah puru tumbuh kembali selama satu bulan, tetapi enam bulan tanpa pengolesan ulang puru muncul lagi, sehingga pengolesan perlu diulang secara berkala."
+    ],
+    "kimia": {
+      "catatan": "Fungisida terutama untuk melindungi semai di persemaian. Gunakan fungisida yang terdaftar untuk penyakit karat, ikuti dosis dan cara pakai pada label, dan gilir kelompok cara kerja (FRAC). Di tegakan, penyemprotan fungisida tidak praktis dan hanya pelengkap sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama sengon"],
+  "sebaran": "Filipina, Malaysia (Sabah), Timor-Leste, dan Indonesia. Di Indonesia dilaporkan di Maluku, Jawa, Bali, dan Sumatra (Bengkulu); sentra hutan rakyat di Jawa Timur seperti Jember dan Lumajang termasuk lokasi yang sangat rawan karat.",
+  "terkait": ["boktor-sengon", "ulat-kuning-sengon", "jamur-upas", "jamur-akar-merah"],
+  "halaman_terkait": ["/kehutanan/sengon/", "/kehutanan/hutan-rakyat/", "/kehutanan/persemaian-dan-pembibitan/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Pustaka Indonesia lama umumnya menyebut penyebab karat tumor sebagai _Uromycladium tepperianum_; analisis DNA kemudian menunjukkan bahwa jamur pada sengon adalah spesies tersendiri (Doungsa-ard dkk., 2015, terbit daring 2014). Nama itu semula dieja _U. falcatarium_ dan ejaan ini masih banyak dipakai; Species Fungorum dan peneliti Indonesia kini memakai ejaan _U. falcatariae_ (Lelana dkk., 2022). Saat ini karat tumor dianggap penyakit terpenting sengon di Indonesia.",
+  "sumber": [
+    { "judul": "Uromycladium falcatarium sp. nov., the cause of gall rust on Paraserianthes falcataria in south-east Asia", "penerbit": "Australasian Plant Pathology 44(1): 25–30 (Doungsa-ard, C., McTaggart, A.R., Geering, A.D.W., Dalisay, T.U., Ray, J., Shivas, R.G.)", "tahun": 2015, "url": "https://doi.org/10.1007/s13313-014-0301-z", "catatan": "Deskripsi spesies; terbit daring 20 Juni 2014" },
+    { "judul": "Phylogenetic and morphological characteristics of Uromycladium falcatariae, the fungal pathogen that causes gall rust epidemics of Falcataria moluccana in Indonesia", "penerbit": "Journal of Phytopathology 170(9): 598–604 (Lelana, N.E., Wiyono, S., Giyanto, Siregar, I.Z., Anggraeni, I.)", "tahun": 2022, "url": "https://doi.org/10.1111/jph.13123", "catatan": "Karat tumor sebagai penyakit terpenting sengon di Indonesia; isolat dari tiga provinsi di Jawa dan dari Bengkulu" },
+    { "judul": "Rapid spread and high prevalence of the gall rust pathogen Uromycladium falcatariae in stands of Falcataria falcata", "penerbit": "Forest Science and Technology 20(4): 309–315 (Lelana, N.E., Darmawan, U.W., Nuroniah, H.S., Puspitaningtyas, D.M., Irianto, R.S.B.)", "tahun": 2024, "url": "https://doi.org/10.1080/21580103.2024.2388607", "catatan": "Lebih dari 53% pohon terinfeksi pada tahun pertama; penyebaran sedikitnya 500 m; tanaman penghalang alami tidak efektif" },
+    { "judul": "Uromycladium tepperianum, the gall rust fungus from Falcataria moluccana in Malaysia and Indonesia", "penerbit": "Mycoscience 51(2): 149–153 (Rahayu, S., Lee, S.S., Shukor, N.A.A.)", "tahun": 2010, "url": "https://doi.org/10.1007/s10267-009-0022-2" },
+    { "judul": "Genetic Variation of Growth and Disease Resistance Traits in Open-Pollinated Provenance-Progeny Trials of Falcataria moluccana Growing on Two Rust-Affected Sites at Age-18 months", "penerbit": "Jurnal Manajemen Hutan Tropika 23(1): 1–7 (Baskorowati, L., Bush, D., Setiadi, D., Susanto, M.)", "tahun": 2017, "url": "https://journal.ipb.ac.id/jmht/article/view/16705", "catatan": "Uji di Jember dan Lumajang: daya hidup 39% pada umur 18 bulan, ketahanan berbeda antarprovenans" },
+    { "judul": "Uji Efektivitas Ter dalam Mengendalikan Penyakit Karat Tumor pada Batang Trubusan Sengon Umur 4 Tahun di Hutan Rakyat (skripsi)", "penerbit": "Fakultas Kehutanan Universitas Gadjah Mada (Sari, D.P.)", "tahun": 2013, "url": "https://etd.repository.ugm.ac.id/penelitian/detail/169049", "catatan": "Pengolesan ter pada bekas kerokan puru dan miselium di dalam kayu" },
+    { "judul": "Uromycladium falcatarium", "penerbit": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Uromycladium_falcatarium", "catatan": "Kronologi laporan pertama di Filipina, Sabah, Seram, Timor-Leste, Jawa, dan Bali" }
+  ],
+  "diperbarui": "2026-11-19"
+}

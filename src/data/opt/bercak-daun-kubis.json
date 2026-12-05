@@ -1,0 +1,66 @@
+{
+  "slug": "bercak-daun-kubis",
+  "nama": "Bercak daun kubis",
+  "nama_lain": ["bercak hitam", "bercak Alternaria", "black spot", "dark leaf spot", "grey leaf spot"],
+  "nama_ilmiah": "Alternaria brassicicola dan A. brassicae",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Pleosporaceae",
+  "tanaman_inang": ["kubis", "sawi"],
+  "inang_lain": "Semua kubis-kubisan: brokoli, kembang kol, petsai, pakcoy, caisin, lobak, dan gulma kubis-kubisan.",
+  "bagian_diserang": ["daun", "krop", "bunga (kembang kol dan brokoli)", "batang bibit", "polong biji"],
+  "fase_rentan": "Persemaian (bercak pada batang bibit dan rebah) serta tanaman tua menjelang panen; daun tua lebih rentan.",
+  "ringkas": "Penyakit jamur kubis-kubisan: bercak bulat cokelat sampai hitam berlingkar konsentris dengan lingkaran kuning pada daun, krop, dan bunga kol; terbawa benih dan berat pada cuaca lembap.",
+  "gejala": [
+    "Bercak kecil hitam pada daun yang membesar menjadi bercak bulat cokelat sampai hitam dengan lingkaran-lingkaran konsentris seperti papan sasaran, sering dikelilingi lingkaran kuning.",
+    "_A. brassicicola_ cenderung membuat bercak lebih kecil dan berwarna gelap kehitaman, sedangkan _A. brassicae_ membuat bercak lebih besar berwarna kelabu sampai cokelat muda.",
+    "Pusat bercak tua dapat rontok sehingga daun berlubang; daun yang banyak bercak menguning dan gugur.",
+    "Pada krop kubis dan bunga kembang kol atau brokoli timbul bercak cokelat kehitaman yang menurunkan mutu dan mempercepat busuk selama penyimpanan.",
+    "Bibit dari benih tertular menunjukkan bercak gelap pada batang dan keping biji, lalu rebah."
+  ],
+  "tanda": "Lapisan seperti beludru hitam pada bercak saat lembap, berupa konidia berantai yang mudah terbawa angin.",
+  "bioekologi": "Kedua jamur terbawa benih, bertahan pada sisa tanaman, dan pada gulma kubis-kubisan. Konidia disebarkan angin, percikan air, dan alat. Infeksi terjadi ketika daun basah dalam waktu lama oleh embun, hujan, atau siraman. _A. brassicicola_ menyukai suhu lebih hangat sehingga banyak dijumpai di daerah tropis, sedangkan _A. brassicae_ lebih menyukai suhu sejuk. Bercak pada bunga dan polong benih membuat benih tertular dan membawa penyakit ke persemaian berikutnya.",
+  "faktor_pemicu": [
+    "Benih tertular",
+    "Embun, hujan, dan siraman yang membuat daun basah lama",
+    "Sisa tanaman dan gulma kubis-kubisan",
+    "Tanaman tua atau kekurangan hara",
+    "Penanaman kubis-kubisan bertumpang tindih dalam satu hamparan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat bersertifikat; benih dapat diberi perlakuan air panas sesuai anjuran untuk jenisnya, yang sekaligus menekan bakteri busuk hitam.",
+      "Semai di media bersih dan buang bibit yang bercak.",
+      "Gilir dengan tanaman bukan kubis-kubisan dan musnahkan sisa tanaman setelah panen.",
+      "Atur jarak tanam, siram pada pagi hari di pangkal tanaman, dan pupuk berimbang.",
+      "Bersihkan gulma kubis-kubisan di sekitar lahan."
+    ],
+    "hayati": [
+      "Agens antagonis _Trichoderma_ spp. dan _Bacillus subtilis_ dapat dipakai sebagai pelengkap pada persemaian dan pertanaman."
+    ],
+    "mekanis_fisik": [
+      "Buang daun bawah yang banyak bercak dan musnahkan di luar lahan.",
+      "Panen krop dalam keadaan kering dan simpan di tempat sejuk berventilasi."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipertimbangkan bila bercak bertambah cepat pada cuaca lembap, terutama pada kembang kol, brokoli, dan pertanaman benih. Gunakan fungisida yang terdaftar untuk bercak daun Alternaria pada kubis-kubisan, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)", "_Bacillus subtilis_ (bakteri antagonis)"],
+  "status": ["OPT penting kubis-kubisan"],
+  "sebaran": "Terdapat di sentra kubis-kubisan Indonesia; _A. brassicicola_ umum di daerah tropis dan _A. brassicae_ di daerah yang lebih sejuk.",
+  "terkait": ["busuk-hitam-kubis", "akar-gada", "busuk-lunak", "bercak-kering"],
+  "halaman_terkait": ["/hortikultura/kubis/", "/hortikultura/sawi-dan-pakcoy/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "Penulis takson: _A. brassicicola_ (Schwein.) Wiltshire dan _A. brassicae_ (Berk.) Sacc. Bedakan dengan busuk hitam (_Xanthomonas campestris_ pv. _campestris_) yang bercaknya berbentuk huruf V dari tepi daun dengan tulang daun menghitam, bukan bercak bulat berlingkar konsentris.",
+  "sumber": [
+    { "judul": "Alternaria Black Spot of Crucifers: Symptoms, Importance of Disease, and Perspectives of Resistance Breeding", "penerbit": "M. Nowicki, M. Nowakowska, A. Niezgoda & E.U. Kozik — Vegetable Crops Research Bulletin 76: 5–19", "tahun": 2012, "url": "https://doi.org/10.2478/v10032-012-0001-6" },
+    { "judul": "Alternaria brassicicola (dark leaf spot of cabbage)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.4483" },
+    { "judul": "Alternaria brassicicola (ALTEBI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ALTEBI" },
+    { "judul": "Alternaria brassicae (ALTEBA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ALTEBA" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

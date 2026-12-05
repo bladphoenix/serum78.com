@@ -1,0 +1,69 @@
+{
+  "slug": "antraknosa-buah",
+  "nama": "Antraknosa buah",
+  "nama_lain": ["antraknosa", "antraknosa mangga", "antraknosa pepaya", "busuk buah antraknosa", "anthracnose"],
+  "nama_ilmiah": "Colletotrichum gloeosporioides",
+  "penulis_takson": "(Penz.) Penz. & Sacc.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["mangga", "alpukat", "pepaya", "buah-naga", "jambu-mete", "vanili"],
+  "inang_lain": "Kompleks _C. gloeosporioides_ berinang sangat luas, antara lain jeruk, rambutan, kelengkeng, jambu biji, kopi, karet, dan banyak tanaman hias.",
+  "bagian_diserang": ["daun muda", "tunas", "bunga", "buah", "ranting", "sulur (buah naga)", "polong (vanili)"],
+  "fase_rentan": "Daun muda dan pembungaan pada musim lembap; buah terinfeksi diam-diam (laten) sejak muda, dan gejalanya baru muncul saat buah matang atau dalam penyimpanan.",
+  "ringkas": "Penyakit jamur yang membuat bercak hitam cekung pada buah matang, mengeringkan daun muda dan bunga, dan menjadi penyebab utama busuk pascapanen mangga, pepaya, alpukat, dan buah naga.",
+  "gejala": [
+    "Daun muda: bercak cokelat sampai hitam tidak beraturan, sering di tepi atau ujung daun; bagian tengahnya mengering dan berlubang, daun berkerut dan gugur.",
+    "Bunga dan malai: bercak hitam kecil pada tangkai dan bunga; bunga mengering dan gugur sehingga buah yang jadi sedikit.",
+    "Buah muda: bercak hitam kecil lalu gugur; banyak infeksi tetap tersembunyi sampai buah matang.",
+    "Buah matang: bercak bulat cokelat kehitaman yang melekuk (cekung), meluas dan menyatu, dan daging buah di bawahnya busuk; pada mangga sering tampak pola seperti aliran air mata dari pangkal ke ujung buah.",
+    "Saat lembap, pusat bercak tertutup massa spora berwarna jingga atau merah muda yang kadang tersusun melingkar.",
+    "Buah naga, jambu mete, dan vanili: bercak cokelat cekung pada sulur dan kulit buah naga; bercak cokelat pada daun muda, bunga, dan buah jambu mete sehingga bunga gugur; bercak cokelat kebasahan pada daun dan polong vanili."
+  ],
+  "tanda": "Aservulus berupa titik-titik hitam kecil pada bercak yang menghasilkan massa konidia berlendir berwarna jingga sampai merah muda saat udara lembap.",
+  "bioekologi": "Jamur bertahan pada daun, ranting mati, mumi buah, dan sisa tanaman di kebun. Konidia terbentuk berlimpah saat lembap dan menyebar terutama oleh percikan air hujan dan embun, sehingga infeksi paling banyak terjadi pada musim hujan dan pada tajuk yang rapat. Spora berkecambah pada permukaan yang basah, menembus kulit buah muda, lalu diam (infeksi laten) sampai buah matang; perubahan kulit saat pematangan memicu jamur tumbuh kembali, sehingga buah yang tampak mulus saat dipetik dapat membusuk beberapa hari kemudian. Penyebabnya sebenarnya kompleks banyak spesies yang mirip; pada mangga Golek yang disimpan di gudang petani di Indramayu teridentifikasi _Colletotrichum asianum_ (Benatar dkk., 2023), sedangkan _C. siamense_ dan _C. fructicola_ juga sering ditemukan pada buah tropis (Weir dkk., 2012).",
+  "faktor_pemicu": [
+    "Hujan atau embun saat pembungaan dan pembentukan buah",
+    "Tajuk rimbun dan lembap karena jarang dipangkas",
+    "Buah busuk, ranting mati, dan daun sakit dibiarkan di kebun",
+    "Luka atau memar pada buah saat panen dan pengangkutan",
+    "Penyimpanan buah pada suhu hangat dan lembap"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pangkas cabang yang rapat, ranting mati, dan bagian yang sakit agar tajuk terbuka dan cepat kering; musnahkan hasil pangkasan.",
+      "Kumpulkan dan musnahkan buah busuk, mumi buah, dan daun sakit di bawah pohon.",
+      "Bungkus buah dengan kantong kertas atau plastik berlubang sejak buah muda untuk mengurangi infeksi; pembungkusan juga melindungi dari lalat buah.",
+      "Pada mangga, pembungaan di musim kemarau umumnya lebih aman dari antraknosa daripada pembungaan saat hujan.",
+      "Panen pada kematangan yang tepat, hindari luka dan memar, dan jangan meletakkan buah langsung di tanah."
+    ],
+    "hayati": [
+      "Khamir dan bakteri antagonis (mis. _Bacillus_ spp.) yang diaplikasikan pada buah, serta pelapis buah berbahan kitosan, telah diteliti di Indonesia untuk menekan antraknosa pascapanen mangga; manfaatnya sebagai pelengkap sanitasi dan penanganan pascapanen.",
+      "Berikan _Trichoderma_ spp. bersama pupuk organik di sekitar tajuk untuk menekan sumber inokulum pada sisa tanaman."
+    ],
+    "mekanis_fisik": [
+      "Perlakuan air panas pascapanen: celupkan buah mangga atau pepaya dalam air panas pada suhu dan lama yang dianjurkan untuk jenisnya, lalu tiriskan dan keringkan sebelum dikemas.",
+      "Sortir buah dan pisahkan yang bergejala sebelum dikemas; simpan buah di tempat sejuk berventilasi.",
+      "Pada buah naga, potong dan musnahkan sulur yang bercak berat."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipertimbangkan pada musim hujan sejak tunas bunga muncul sampai buah muda, ketika risiko infeksi tinggi. Gunakan fungisida yang terdaftar untuk antraknosa pada tanaman tersebut, ikuti dosis dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC). Perlakuan fungisida pascapanen hanya dengan produk yang terdaftar untuk itu dan memperhatikan batas residu negara tujuan ekspor.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Khamir antagonis pada permukaan buah", "_Bacillus_ spp. (bakteri antagonis)", "_Trichoderma_ spp. (jamur antagonis)"],
+  "status": ["OPT utama mangga dan pepaya", "OPT penting alpukat, buah naga, dan jambu mete", "Penyakit pascapanen penting buah tropis"],
+  "sebaran": "Tersebar di seluruh sentra buah tropis Indonesia dan paling berat pada daerah dan musim yang lembap; antraknosa mangga oleh _C. asianum_ antara lain dilaporkan di Indramayu, Jawa Barat (Benatar dkk., 2023).",
+  "terkait": ["antraknosa-cabai", "embun-tepung-mangga", "penyakit-diplodia", "kanker-batang-buah-naga", "wereng-mangga", "lalat-buah"],
+  "halaman_terkait": ["/hortikultura/mangga/", "/hortikultura/alpukat/", "/hortikultura/pepaya/", "/hortikultura/buah-naga/", "/perkebunan/jambu-mete/", "/perkebunan/vanili/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Nama _Colletotrichum gloeosporioides_ di sini dipakai dalam arti luas (kompleks spesies), sesuai kebiasaan pustaka Indonesia; penetapan spesies memerlukan analisis molekuler. Busuk pangkal buah mangga yang dimulai dari tangkai biasanya disebabkan jamur lain (lihat penyakit diplodia), dan bercak batang buah naga dengan titik-titik hitam timbul dapat disebabkan kanker batang (_Neoscytalidium dimidiatum_).",
+  "sumber": [
+    { "judul": "Colletotrichum gloeosporioides (anthracnose)", "penerbit": "CABI Compendium", "tahun": 2025, "url": "https://doi.org/10.1079/cabicompendium.25356" },
+    { "judul": "The Colletotrichum gloeosporioides species complex", "penerbit": "B.S. Weir, P.R. Johnston & U. Damm — Studies in Mycology 73: 115–180", "tahun": 2012, "url": "https://doi.org/10.3114/sim0011" },
+    { "judul": "Identifikasi Colletotrichum asianum Penyebab Antraknosa Mangga Kultivar Golek di Indramayu", "penerbit": "G.V. Benatar, Y. Nurhayati & N. Febryani — Media Pertanian 8(1)", "tahun": 2023, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4075542" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

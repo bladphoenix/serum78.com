@@ -1,0 +1,81 @@
+{
+  "slug": "penggerek-batang-padi-kuning",
+  "nama": "Penggerek batang padi kuning",
+  "nama_lain": ["PBPK", "hama sundep dan beluk", "yellow stem borer"],
+  "nama_ilmiah": "Scirpophaga incertulas",
+  "penulis_takson": "(Walker, 1863)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo"],
+  "inang_lain": "Monofag: hanya padi dan kerabat liarnya (_Oryza_ spp.).",
+  "bagian_diserang": ["batang", "pucuk (titik tumbuh)", "malai"],
+  "fase_rentan": "Seluruh umur padi sejak persemaian; fase vegetatif menimbulkan sundep, sedangkan fase bunting sampai berbunga menimbulkan beluk yang paling merugikan.",
+  "ringkas": "Ulat penggerek batang padi yang menimbulkan sundep (pucuk mati) pada fase vegetatif dan beluk (malai hampa memutih) pada fase generatif; ngengatnya putih kekuningan dan tertarik lampu.",
+  "gejala": [
+    "Sundep (fase vegetatif): daun pucuk menggulung, menguning, lalu mengering; mudah dicabut dan pangkalnya tampak bekas gerekan.",
+    "Beluk (fase generatif): malai keluar tetapi tegak, putih, dan hampa; mudah dicabut.",
+    "Lubang gerekan kecil dan kotoran pada batang; larva atau kepompong ditemukan di dalam batang.",
+    "Kelompok telur tertutup bulu cokelat kekuningan pada daun, terutama dekat ujung daun, tampak sejak di persemaian."
+  ],
+  "tanda": "Ngengat betina putih kekuningan dengan satu bintik hitam di tengah sayap depan; ujung perutnya berbulu cokelat kekuningan yang dipakai untuk menutupi kelompok telur. Larva putih kekuningan dengan kepala cokelat, hidup di dalam batang.",
+  "bioekologi": "Ngengat aktif malam hari, tertarik cahaya, dan meletakkan telur berkelompok yang ditutupi bulu dari ujung perutnya. Larva yang menetas menyebar, sebagian bergantung pada benang yang tertiup angin, lalu masuk ke batang dan memakan jaringan bagian dalam sehingga aliran hara ke pucuk atau malai terputus. Larva dapat berpindah ke batang lain, lalu berkepompong di dalam batang dekat pangkal. Saat bera, larva bertahan di dalam tunggul jerami. Telur diserang tiga jenis parasitoid telur: di Jambi, _Telenomus rowani_ paling dominan dengan parasitisasi kelompok telur rata-rata 22,6%, disusul _Trichogramma japonicum_ (6,2%) dan _Tetrastichus schoenobii_ (2,7%) (Wilyus dkk., 2012).",
+  "faktor_pemicu": [
+    "Tanam tidak serempak dan persemaian dibuat bertahap",
+    "Tunggul dan jerami sisa panen dibiarkan tanpa diolah",
+    "Pemupukan nitrogen berlebih",
+    "Penyemprotan insektisida berulang yang mematikan parasitoid telur"
+  ],
+  "ambang": {
+    "teks": "Waktu pengendalian dianjurkan ditentukan dari pemantauan lampu perangkap, yaitu sekitar 4 hari setelah penerbangan ngengat pertama, bukan menunggu gejala sundep atau beluk, karena saat gejala tampak kerusakan sudah terjadi dan kehilangan hasil bisa sudah besar.",
+    "sumber": "Baehaki S.E. (2013), Buletin Iptek Tanaman Pangan 8(1), Balai Besar Penelitian Tanaman Padi"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak satu hamparan dan atur waktu tanam berdasarkan pemantauan penerbangan ngengat oleh petugas pengendali OPT (POPT).",
+      "Potong jerami serendah mungkin saat panen, lalu segera olah tanah atau genangi untuk mematikan larva dan kepompong di tunggul.",
+      "Pupuk nitrogen secara berimbang sesuai kebutuhan, misalnya dengan bagan warna daun.",
+      "Buat persemaian serempak dan periksa bibit sebelum tanam pindah."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid telur _Telenomus rowani_, _Trichogramma japonicum_, dan _Tetrastichus schoenobii_ dengan menghindari penyemprotan yang tidak perlu; di Tabanan, insektisida fipronil terbukti menurunkan kelimpahan dan tingkat parasitisasi parasitoid telur (Putra dkk., 2017).",
+      "Kelompok telur yang dikumpulkan dapat disimpan dalam wadah berkasa halus di pinggir sawah sehingga parasitoid yang keluar dapat kembali ke sawah, sedangkan ulat penggerek tertahan.",
+      "Lestarikan predator seperti laba-laba dan capung."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan kelompok telur di persemaian dan pertanaman muda.",
+      "Pasang perangkap feromon seks untuk pemantauan dan penangkapan massal ngengat jantan; Kementerian Pertanian menganjurkan 24 perangkap per hektare untuk penggerek batang padi kuning.",
+      "Gunakan lampu perangkap untuk memantau puncak penerbangan ngengat.",
+      "Cabut dan musnahkan bibit bergejala sundep di persemaian."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya dipakai bila pemantauan (lampu perangkap, kelompok telur, atau gejala) menunjukkan populasi tinggi, dan diarahkan pada saat telur menetas sebelum larva masuk jauh ke batang. Pilih insektisida terdaftar untuk penggerek batang padi, ikuti dosis label, dan gilir kelompok cara kerja (IRAC). Penyemprotan berulang mematikan parasitoid telur yang menjadi pengendali alami utama.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Telenomus rowani_ (parasitoid telur)",
+    "_Trichogramma japonicum_ (parasitoid telur)",
+    "_Tetrastichus schoenobii_ (parasitoid telur)",
+    "Laba-laba dan capung (predator)"
+  ],
+  "status": ["OPT utama padi"],
+  "sebaran": "Seluruh sentra padi Indonesia; serangan sangat berat pernah terjadi di Jawa, terutama Jawa Barat dan Jawa Tengah (Baehaki, 2013).",
+  "terkait": ["penggerek-pucuk-tebu", "wereng-batang-cokelat", "walang-sangit"],
+  "halaman_terkait": [
+    "/pangan/hama-penyakit-padi/",
+    "/pangan/padi/",
+    "/pangan/persemaian-padi/",
+    "/pangan/padi-gogo/",
+    "/pupuk/bagan-warna-daun/"
+  ],
+  "catatan": "Selain penggerek batang padi kuning, di Indonesia ada penggerek batang padi putih (_Scirpophaga innotata_), merah jambu (_Sesamia inferens_), dan bergaris (_Chilo suppressalis_) yang menimbulkan gejala sundep dan beluk yang sama.",
+  "sumber": [
+    { "judul": "Hama penggerek batang padi dan teknologi pengendalian (Baehaki S.E.)", "penerbit": "Buletin Iptek Tanaman Pangan 8(1), Kementerian Pertanian", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394864" },
+    { "judul": "Potensi parasitoid telur penggerek batang padi kuning Scirpophaga incertulas Walker pada beberapa tipologi lahan di Provinsi Jambi (Wilyus, F. Nurdiansyah, S. Herlinda, C. Irsan, Y. Pujiastuti)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 12(1)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/481952" },
+    { "judul": "Pengaruh fipronil terhadap kelimpahan populasi dan tingkat parasitisasi parasitoid telur penggerek batang padi kuning di Kabupaten Tabanan (I.G.F.M. Putra, I.W. Supartha, D. Widaningsih)", "penerbit": "Jurnal Agroekoteknologi Tropika 6(4)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1376435" },
+    { "judul": "Masuk masa tanam, Kementan kendalikan serangan hama (perangkap feromon 24 buah per hektare untuk penggerek batang padi kuning)", "penerbit": "Republika", "tahun": 2023, "url": "https://ekonomi.republika.co.id/berita/s2fbl5370/masuk-masa-tanam-kementan-kendalikan-serangan-hama" }
+  ],
+  "diperbarui": "2026-11-19"
+}

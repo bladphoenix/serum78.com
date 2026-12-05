@@ -1,0 +1,77 @@
+{
+  "slug": "kutu-daun-persik",
+  "nama": "Kutu daun persik",
+  "nama_lain": ["kutu daun hijau", "green peach aphid", "peach-potato aphid"],
+  "nama_ilmiah": "Myzus persicae",
+  "penulis_takson": "(Sulzer, 1776)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Aphididae",
+  "tanaman_inang": ["kentang", "cabai-merah", "cabai-rawit", "tomat", "selada", "tembakau", "sawi", "kubis"],
+  "inang_lain": "Sangat polifag: juga sayuran kubis-kubisan lain, terung, tanaman hias, serta banyak gulma berdaun lebar yang menjadi tempat kutu dan virus bertahan di luar musim tanam.",
+  "bagian_diserang": ["pucuk", "daun muda", "permukaan bawah daun", "bunga"],
+  "fase_rentan": "Persemaian sampai fase vegetatif; tanaman yang tertular virus pada umur muda paling besar kehilangan hasilnya.",
+  "ringkas": "Kutu daun kecil hijau kekuningan yang mengisap cairan pucuk dan menjadi penular utama virus pada kentang, cabai, dan tembakau, antara lain virus daun menggulung kentang.",
+  "gejala": [
+    "Daun muda dan pucuk keriting, menggulung, atau berkerut; pertumbuhan tanaman terhambat.",
+    "Koloni kutu hijau pucat sampai kemerahan di balik daun dan pucuk, sering disertai kulit bekas ganti kulit berwarna putih.",
+    "Daun lengket oleh embun madu (cairan manis kotoran kutu) yang kemudian ditumbuhi jamur jelaga hitam.",
+    "Pada kentang, cabai, dan tembakau muncul gejala virus seperti daun menggulung, belang mosaik, atau tanaman kerdil, walaupun kutunya hanya sedikit."
+  ],
+  "tanda": "Kutu kecil bertubuh lunak berwarna hijau pucat, kekuningan, atau kemerahan, dengan sepasang tabung (kornikel) di ujung perut; ada bentuk tidak bersayap dan bentuk bersayap berkepala-dada gelap.",
+  "bioekologi": "Di daerah tropis seperti Indonesia, kutu daun persik berkembang biak tanpa kawin (partenogenesis) sepanjang tahun dan betinanya melahirkan nimfa, bukan bertelur, sehingga koloni membesar sangat cepat. Bila koloni padat atau tanaman menua, muncul kutu bersayap yang terbang dan terbawa angin ke pertanaman lain. Kutu ini menularkan virus dengan dua cara. Cara persisten: virus daun menggulung kentang (PLRV) baru tertular setelah kutu mengisap cukup lama, lalu kutu tetap menular dalam waktu lama. Cara nonpersisten: virus Y kentang dan virus mosaik mentimun (CMV) tertular hanya saat kutu mencicip daun sebentar, sehingga insektisida hampir selalu terlambat mencegah penularan. Kutu daun persik juga dikenal cepat menjadi kebal (resisten) terhadap insektisida yang dipakai berulang.",
+  "faktor_pemicu": [
+    "Cuaca kering dan hangat",
+    "Pemupukan nitrogen berlebihan yang membuat pucuk lunak dan subur",
+    "Penyemprotan insektisida berspektrum luas yang membunuh predator dan parasitoid",
+    "Gulma dan tanaman inang lain di sekitar lahan sebagai sumber kutu dan virus",
+    "Umbi bibit atau bibit yang sudah membawa virus"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit kentang bersertifikat dan bibit cabai atau tembakau dari persemaian berkasa (kain kasa/net halus) agar bebas kutu dan virus.",
+      "Bersihkan gulma di dalam dan di sekitar lahan karena menjadi tempat bertahan kutu dan sumber virus.",
+      "Tanam tanaman pembatas yang tinggi (mis. jagung) di pinggir lahan cabai dan pakai mulsa plastik hitam perak untuk mengurangi kutu bersayap yang hinggap.",
+      "Pupuk berimbang dan hindari nitrogen berlebihan.",
+      "Cabut dan musnahkan tanaman bergejala virus sedini mungkin.",
+      "Atur waktu tanam dan rotasi agar pertanaman baru tidak bersambung dengan pertanaman inang yang sudah terserang."
+    ],
+    "hayati": [
+      "Lestarikan predator kumbang koksi _Menochilus sexmaculatus_ dan _Micraspis lineata_; dalam uji di IPB keduanya lebih efektif memangsa kutu daun persik daripada kutu kebul.",
+      "Biarkan berkembang larva lalat Syrphidae, larva Chrysopidae, dan tawon parasitoid kutu daun (kutu yang terparasit berubah menjadi 'mumi' cokelat keemasan).",
+      "Jamur entomopatogen terdaftar seperti _Lecanicillium lecanii_ atau _Beauveria bassiana_ dapat disemprotkan pada sore hari saat udara lembap.",
+      "Pestisida nabati, misalnya ekstrak biji mimba, membantu menekan koloni yang masih kecil."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat untuk memantau datangnya kutu bersayap.",
+      "Pada tanaman pekarangan, semprot koloni dengan air bertekanan atau buang pucuk yang dipenuhi kutu.",
+      "Gunakan kain kasa/net di persemaian dan rumah kasa."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida yang terdaftar untuk kutu daun pada tanaman tersebut hanya bila koloni berkembang pesat, ikuti dosis label, dan rotasi kelompok cara kerja (IRAC) karena kutu ini cepat kebal. Insektisida tidak dapat mencegah penularan virus nonpersisten; andalkan bibit sehat, persemaian berkasa, dan sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Menochilus sexmaculatus_ (kumbang koksi)",
+    "_Micraspis lineata_ (kumbang koksi)",
+    "Larva lalat Syrphidae",
+    "Larva Chrysopidae",
+    "Tawon parasitoid kutu daun (Braconidae: Aphidiinae)",
+    "Jamur _Lecanicillium lecanii_"
+  ],
+  "status": ["OPT penting kentang, cabai, dan tomat", "Vektor virus"],
+  "sebaran": "Kosmopolit. Di Indonesia ditemukan dari dataran rendah sampai dataran tinggi dan menjadi masalah penting di sentra kentang, sayuran, dan tembakau.",
+  "terkait": ["virus-daun-menggulung-kentang", "virus-mosaik-mentimun", "kutu-daun-kapas", "kutu-daun-kacang"],
+  "halaman_terkait": ["/hortikultura/kentang/", "/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/", "/hortikultura/tomat/", "/hortikultura/selada/", "/hortikultura/sawi-dan-pakcoy/", "/hortikultura/kubis/", "/perkebunan/tembakau/", "/budidaya/penyakit-tanaman/", "/budidaya/pestisida-nabati/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Tanggap fungsional predator Menochilus sexmaculatus (Fabricius) dan Micraspis lineata (Thunberg) (Coleoptera: Coccinellidae) terhadap kutukebul Bemisia tabaci (Gennadius) dan kutudaun Myzus persicae (Sulzer) (Hidayat, Tambunan & Putirama)", "penerbit": "Jurnal Entomologi Indonesia 18(3): 199", "tahun": 2021, "url": "https://doi.org/10.5994/jei.18.3.199", "catatan": "M. persicae dan B. tabaci hama penting tomat dan cabai; kedua predator lebih efektif terhadap M. persicae" },
+    { "judul": "Myzus persicae (MYZUPE)", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/MYZUPE", "catatan": "Nama sah, penulis takson, dan nama umum; diakses 19 November 2026" },
+    { "judul": "Aphids on the World's Crops: An Identification and Information Guide, 2nd ed. (Blackman & Eastop)", "penerbit": "John Wiley & Sons", "tahun": 2000 },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

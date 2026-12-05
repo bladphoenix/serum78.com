@@ -1,0 +1,65 @@
+{
+  "slug": "virus-kerdil-kuning-bawang",
+  "nama": "Virus kerdil kuning bawang",
+  "nama_lain": ["OYDV", "onion yellow dwarf virus", "mosaik bawang putih", "garis kuning bawang putih"],
+  "nama_ilmiah": "Potyvirus (Onion yellow dwarf virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Potyvirus (Potyviridae)",
+  "tanaman_inang": ["bawang-putih", "bawang-merah"],
+  "inang_lain": "Bawang-bawangan lain (_Allium_ spp.), seperti bawang bombai dan bawang daun.",
+  "bagian_diserang": ["daun", "umbi"],
+  "fase_rentan": "Sejak tanam; umbi bibit yang sudah bervirus menghasilkan tanaman sakit sejak awal pertumbuhan.",
+  "ringkas": "Penyakit virus bawang putih dan bawang merah yang terbawa umbi bibit dan ditularkan kutu daun: daun bergaris kuning dan berkerut, tanaman kerdil, umbi kecil. Termasuk OPTK A2.",
+  "gejala": [
+    "Garis-garis kuning memanjang atau belang kuning pada daun, terutama mulai dari pangkal daun muda.",
+    "Daun berkerut, terpilin, melengkung, atau rebah karena kehilangan kekakuan.",
+    "Tanaman kerdil dan umbinya lebih kecil.",
+    "Gejala sering tidak khas karena virus ini biasanya hadir bersama virus lain dalam infeksi campuran."
+  ],
+  "tanda": "Tidak tampak tanda virus; kepastian infeksi memerlukan uji serologi atau RT-PCR. Kutu daun penular kadang terlihat pada daun.",
+  "bioekologi": "Penyebaran utama terjadi melalui umbi bibit: bawang putih dan bawang merah diperbanyak dengan umbi, sehingga virus terbawa dari musim ke musim dan antardaerah. Di lapangan virus ditularkan kutu daun secara nonpersisten, antara lain kutu daun persik (_Myzus persicae_). Survei di Brebes, Probolinggo, Alahan Panjang, Bima, dan Enrekang menemukan virus ini di semua lahan bawang merah yang disurvei dengan kejadian 20–93,5%, bersama virus garis kuning bawang merah (SYSV), virus laten bawang merah (SLV), dan virus laten umum bawang putih (GarCLV); kemiripan isolat antardaerah diduga akibat perpindahan umbi bibit (Harti dkk., 2020). Pada bawang putih dari Enrekang, Magelang, Temanggung, Tawangmangu, dan Yogyakarta, virus ini terdeteksi pada semua sampel, dan infeksi ganda dengan SLV ditemukan pada 8 dari 10 sampel (Nurenik dkk., 2021). Kultur meristem tip saja belum berhasil membebaskan bawang merah Bima Brebes dan Tiron dari virus ini (Aqlima dkk., 2017).",
+  "faktor_pemicu": [
+    "Umbi bibit dari pertanaman bervirus, termasuk umbi dari daerah lain atau impor yang tidak diperiksa",
+    "Penanaman ulang umbi hasil panen sendiri berulang-ulang",
+    "Populasi kutu daun tinggi",
+    "Pertanaman bawang baru berdekatan dengan pertanaman lama yang sakit"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit sehat bersertifikat; bila memakai bibit sendiri, ambil dari rumpun yang tumbuh normal tanpa gejala garis kuning.",
+      "Jangan menanam bawang baru berdampingan dengan pertanaman lama yang bergejala; beri jeda tanam dan gilir dengan tanaman bukan bawang.",
+      "Bersihkan gulma di sekitar lahan dan pasang tanaman pembatas untuk mengurangi kutu daun yang datang.",
+      "Pada bawang putih, periksa asal umbi bibit karena virus ini dapat terbawa bibit dari daerah lain atau impor."
+    ],
+    "hayati": [
+      "Lestarikan predator dan parasitoid kutu daun, walaupun musuh alami tidak cukup cepat untuk mencegah penularan nonpersisten."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala sedini mungkin.",
+      "Pasang perangkap kuning berperekat untuk memantau kutu daun bersayap.",
+      "Di tingkat penangkar, termoterapi atau elektroterapi yang dipadukan dengan kultur jaringan sedang diteliti untuk menghasilkan bibit bebas virus."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan dengan pestisida. Insektisida terhadap kutu daun umumnya terlambat mencegah penularan nonpersisten; utamakan umbi bibit sehat. Bila populasi kutu daun sangat tinggi, pakai insektisida yang terdaftar untuk kutu daun pada bawang sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun secara nonpersisten, antara lain kutu daun persik (_Myzus persicae_); virus juga terbawa umbi bibit.",
+  "musuh_alami": ["Kumbang koksi pemangsa kutu daun", "Tawon parasitoid kutu daun (Braconidae: Aphidiinae)"],
+  "status": ["OPT penting bawang putih dan bawang merah", "OPTK A2"],
+  "sebaran": "Tercatat di Jawa, Bali, Nusa Tenggara Barat (Lombok, Sumbawa), dan Sulawesi Selatan (Permentan No. 25 Tahun 2020), juga di Sumatera Barat (Alahan Panjang).",
+  "terkait": ["kutu-daun-persik", "kutu-daun-kapas", "thrips-bawang", "layu-fusarium-bawang", "bercak-ungu"],
+  "halaman_terkait": ["/hortikultura/bawang-putih/", "/hortikultura/bawang-merah/", "/opt/opt-karantina/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Tercantum sebagai OPTK A2 golongan I dalam Permentan No. 25 Tahun 2020, dengan media pembawa antara lain umbi dan bibit; periksa daftar OPTK terbaru dari Badan Karantina Indonesia. Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Potyvirus cepae_.",
+  "sumber": [
+    { "judul": "Detection of major viruses infecting shallot and molecular characterization of Onion yellow dwarf virus from several locations in Indonesia", "penerbit": "H. Harti, S.H. Hidayat, Sobir & S. Wiyono — Biodiversitas 21(4): 1697–1701", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6532158" },
+    { "judul": "Double Infection of Onion yellow dwarf virus and Shallot latent virus in Garlic from Several Regions in Indonesia", "penerbit": "Nurenik, S. Hartono, S. Sulandari, S. Somowiyarjo & A. Kandito — Jurnal Perlindungan Tanaman Indonesia 25(1)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2241511" },
+    { "judul": "Eliminasi Onion yellow dwarf virus melalui Kultur Meristem Tip pada Bawang Merah (Allium ascalonicum L.)", "penerbit": "Aqlima, B.S. Purwoko, S.H. Hidayat & D. Dinarti — Jurnal Hortikultura Indonesia 8(1)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1318508" },
+    { "judul": "Pengaruh Elektroterapi dan Termoterapi secara in Vitro terhadap Eliminasi Onion yellow dwarf virus", "penerbit": "S.S. Nasution, D. Dinarti & S.H. Hidayat — Jurnal Fitopatologi Indonesia 13(6)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314975" },
+    { "judul": "Potyvirus cepae (OYDV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/OYDV00" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 25 Tahun 2020 tentang Jenis Organisme Pengganggu Tumbuhan Karantina", "penerbit": "Kementerian Pertanian", "tahun": 2020, "url": "https://peraturan.bpk.go.id/Details/201266/permentan-no-25-tahun-2020" }
+  ],
+  "diperbarui": "2026-11-19"
+}

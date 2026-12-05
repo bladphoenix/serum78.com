@@ -1,0 +1,11 @@
+{
+  "_catatan": "DATA UJI kalkulator — bukan data acuan.",
+  "luas": [
+    { "kode": "m2", "nama": "Meter persegi (m²)", "m2": 1, "baku": true },
+    { "kode": "are", "nama": "Are", "m2": 100, "baku": true },
+    { "kode": "ha", "nama": "Hektare (ha)", "m2": 10000, "baku": true },
+    { "kode": "km2", "nama": "Kilometer persegi (km²)", "m2": 1000000, "baku": true },
+    { "kode": "bata", "nama": "Bata", "m2": 14 },
+    { "kode": "bau", "nama": "Bau (bahu)", "m2": 7096.5 }
+  ]
+}

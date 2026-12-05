@@ -1,0 +1,13 @@
+﻿Satuan,Luas,Daerah pemakaian,Keterangan
+Meter persegi (m²),1,Baku (SI),Satuan baku; luas di sertifikat tanah ditulis dalam m²
+Are,100,"Baku, dipakai di seluruh Indonesia",10 m × 10 m; 1 ha = 100 are
+Hektare (ha),10000,Baku,100 m × 100 m; satuan anjuran pupuk dan hasil panen
+Kilometer persegi (km²),1000000,Baku (SI),1 km² = 100 ha
+Bata,14,Jawa Barat,"Nilai lazim 14 m² (persegi ±3,75 m); sama dengan tumbak. Pastikan nilai setempat"
+Tumbak (tombak persegi),14,Jawa Barat,"Tombak = 12 kaki ≈ 3,75–3,77 m; persegi 14,06–14,19 m², lazim dibulatkan 14 m²"
+Ru (roede persegi),14,"Jawa Tengah, Jawa Timur","Dari roede Rijnland 3,767 m; persegi 14,19 m², lazim dibulatkan 14 m²"
+Ubin,14,"Jawa Tengah, DI Yogyakarta",Nilai lazim 14 m² (setara ru); KBBI hanya mencatat ubin sebagai petak sawah. Pastikan nilai setempat
+Iring,1774,Jawa,Seperempat bau (KBBI) = 1.774 m²
+Bau (bahu),7096,Jawa,"500 tombak persegi = 7.096 m² ≈ 0,71 ha (KBBI). Di sebagian desa 'bau' dipakai untuk tanah bengkok ±1 ha"
+Rante,400,Sumatera Utara,"1/25 ha (KBBI) = 400 m², setara 20 m × 20 m; 25 rante = 1 ha"
+Acre (ekar),4046.86,Satuan Inggris/AS dalam literatur asing,"1 acre = 4.046,86 m² ≈ 0,405 ha (definisi internasional)"

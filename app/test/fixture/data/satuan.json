@@ -1,0 +1,9 @@
+{
+  "sumber": "fixture uji",
+  "luas": [
+    { "kode": "m2", "nama": "Meter persegi (m²)", "m2": 1, "baku": true },
+    { "kode": "are", "nama": "Are", "m2": 100, "baku": true },
+    { "kode": "ha", "nama": "Hektare (ha)", "m2": 10000, "baku": true },
+    { "kode": "bata", "nama": "Bata", "m2": 14, "baku": false }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "kutu-daun-kacang",
+  "nama": "Kutu daun kacang",
+  "nama_lain": ["kutu daun hitam", "kutu kacang", "cowpea aphid", "groundnut aphid"],
+  "nama_ilmiah": "Aphis craccivora",
+  "penulis_takson": "Koch, 1854",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Aphididae",
+  "tanaman_inang": ["kacang-panjang", "kacang-tanah", "kacang-hijau", "buncis"],
+  "inang_lain": "Banyak kacang-kacangan lain, termasuk gulma kacang-kacangan di sekitar lahan.",
+  "bagian_diserang": ["pucuk", "daun muda", "bunga", "polong muda"],
+  "fase_rentan": "Fase vegetatif awal sampai berbunga dan pembentukan polong.",
+  "ringkas": "Kutu kecil hitam mengilap yang bergerombol di pucuk, bunga, dan polong kacang-kacangan; mengisap cairan sehingga tanaman kerdil dan polong turun bobotnya, serta menularkan virus mosaik.",
+  "gejala": [
+    "Koloni kutu hitam mengilap di pucuk, tangkai bunga, dan polong muda; daun muda keriting dan menggulung.",
+    "Tanaman kerdil; bunga dan polong muda rontok, sedangkan polong yang terbentuk lebih pendek dan lebih ringan.",
+    "Embun madu (cairan manis buangan kutu) membuat daun lengket lalu ditumbuhi cendawan jelaga hitam; semut sering berdatangan ke koloni.",
+    "Di sekitar koloni sering muncul tanaman bergejala virus: daun belang hijau tua dan hijau muda, keriting, dan polongnya sedikit."
+  ],
+  "tanda": "Kutu dewasa tidak bersayap berwarna hitam mengilap dan nimfanya kelabu kecokelatan; kutu bersayap muncul bila koloni padat, dan kulit bekas ganti kulit tampak putih di sekitar koloni.",
+  "bioekologi": "Di daerah tropis kutu daun berkembang biak tanpa kawin dan langsung melahirkan nimfa, sehingga koloni membesar dalam waktu singkat. Bila koloni padat atau tanaman menua, muncul kutu bersayap yang terbang ke pertanaman lain. Kutu ini menularkan virus mosaik kacang panjang, antara lain _Cowpea aphid-borne mosaic virus_ dan _Bean common mosaic virus_ strain Blackeye cowpea, secara nonpersisten: kutu memperoleh dan menularkan virus dalam beberapa menit, dan kemampuan menularnya hanya bertahan paling lama sekitar 45 menit. Penyakit mosaik paling parah bila kutu datang saat tanaman masih muda dan sumber virus di lahan lebih banyak.",
+  "faktor_pemicu": [
+    "Cuaca kering dan panas",
+    "Pemupukan N berlebih yang membuat tanaman sukulen",
+    "Gulma kacang-kacangan di sekitar lahan",
+    "Musuh alami berkurang akibat insektisida berspektrum luas",
+    "Semut yang menjaga koloni kutu"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak, gunakan benih dari tanaman sehat, dan bersihkan gulma kacang-kacangan di sekitar lahan.",
+      "Pupuk N secukupnya, karena tanaman yang terlalu subur lebih disukai kutu daun.",
+      "Gunakan mulsa plastik perak untuk mengurangi kedatangan kutu bersayap.",
+      "Amati pucuk dan bunga setiap minggu, terutama saat tanaman berbunga."
+    ],
+    "hayati": [
+      "Lestarikan predator kumbang koksi (misalnya _Cheilomenes sexmaculata_), larva lalat Syrphidae, dan larva _Chrysoperla_, serta tawon parasitoid kutu daun.",
+      "Semprotkan jamur entomopatogen _Metarhizium anisopliae_ atau _Beauveria bassiana_; isolat lokal maupun komersial efektif terhadap kutu daun pada kacang panjang.",
+      "Pestisida nabati seperti ekstrak mimba dapat menurunkan populasi; semprotan kitosan juga menekan perkembangan kutu dan mengurangi penularan virus mosaik."
+    ],
+    "mekanis_fisik": [
+      "Semprot koloni dengan air bertekanan untuk merontokkan kutu pada pertanaman kecil.",
+      "Potong dan musnahkan pucuk yang dipenuhi koloni, dan cabut tanaman yang bergejala virus.",
+      "Pasang perangkap kuning berperekat untuk memantau kedatangan kutu bersayap."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila koloni meluas dan musuh alami sedikit. Pilih yang terdaftar untuk kacang-kacangan sasaran dan selektif terhadap musuh alami, ikuti dosis label, gilir kelompok cara kerja (IRAC), dan patuhi batas waktu sebelum panen karena polong dipetik berulang. Insektisida tidak cukup cepat mencegah penularan virus nonpersisten.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Cheilomenes sexmaculata_ (kumbang koksi)", "Larva lalat Syrphidae", "_Chrysoperla_ spp.", "Tawon parasitoid kutu daun (Aphidiinae)", "_Metarhizium anisopliae_", "_Beauveria bassiana_"],
+  "status": ["OPT penting kacang panjang dan kacang tanah"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["kutu-daun-kapas", "kutu-daun-persik", "virus-mosaik-kacang", "virus-mosaik-kedelai", "penggerek-polong-kacang", "thrips-kacang"],
+  "halaman_terkait": ["/hortikultura/kacang-panjang/", "/pangan/kacang-tanah/", "/pangan/kacang-hijau/", "/hortikultura/buncis/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Artikel kacang panjang di situs ini menyebutnya kutu daun hitam. Infestasi kutu pada polong kacang panjang menurunkan bobot dan panjang polong.",
+  "sumber": [
+    { "judul": "Penularan Penyakit Mosaik Kacang Panjang oleh Aphis craccivora", "penerbit": "Y.B. Sumardiyono, Supratoyo & Samsuri — Jurnal Perlindungan Tanaman Indonesia 3(1)", "tahun": 1997, "url": "https://journal.ugm.ac.id/jpti/article/view/12905" },
+    { "judul": "Pengendalian Aphis craccivora Koch. dengan Kitosan dan Pengaruhnya terhadap Penularan Bean common mosaic virus strain Black eye cowpea (BCMV-BlC) pada Kacang Panjang", "penerbit": "D. Megasari, T.A. Damayanti & S. Santoso — Jurnal Entomologi Indonesia 11(2)", "tahun": 2014, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/944655" },
+    { "judul": "Uji Efektivitas Jamur Metarhizium anisopliae dan Beauveria bassiana Lokal dan Komersial terhadap Hama Kutu Daun (Aphis craccivora) pada Tanaman Kacang Panjang", "penerbit": "Sopialena, A. Sahid & J. Hutajulu — Agrifor 21(1)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2608347" },
+    { "judul": "Pengaruh Jumlah Infestasi Aphis craccivora Koch (Hemiptera: Aphididae) terhadap Kehilangan Hasil Polong Kacang Panjang", "penerbit": "P. Sopiany, Sarbino & F. Rianto — Jurnal Sains Pertanian Equator 6(1)", "tahun": 2017, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1531435" },
+    { "judul": "Aphis craccivora (APHICR)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/APHICR" }
+  ],
+  "diperbarui": "2026-11-19"
+}

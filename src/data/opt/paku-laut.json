@@ -1,0 +1,63 @@
+{
+  "slug": "paku-laut",
+  "nama": "Paku laut",
+  "nama_lain": ["paku cai (Sunda)", "krakas (Jawa)", "piai raya (Melayu)", "golden leather fern", "mangrove fern"],
+  "nama_ilmiah": "Acrostichum aureum",
+  "penulis_takson": "L.",
+  "kategori": "gulma",
+  "golongan": "pakis",
+  "taksonomi": "Pteridaceae",
+  "tanaman_inang": ["mangrove"],
+  "inang_lain": "Menguasai mangrove yang terganggu atau bekas tebang habis, dataran lumpur rawa payau, dan pantai yang terbuka; dapat juga hidup di air tawar sampai ketinggian sekitar 100(–300) m dpl (PROSEA).",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Propagul dan bibit mangrove yang baru ditanam di lahan terbuka; permudaan alam bakau terhambat begitu paku laut membentuk rumpun rapat.",
+  "ringkas": "Paku besar setinggi sampai 4 m yang cepat menguasai mangrove terbuka atau rusak; rumpunnya yang rapat menaungi bibit dan menghalangi propagul bakau tumbuh sehingga rehabilitasi gagal.",
+  "ciri": [
+    "Paku berumpun yang tegak, tinggi sampai 4 m; rimpang tegak sampai menjalar dengan ujung bersisik.",
+    "Daun (ental) menyirip tunggal, tegak atau melengkung, panjang sampai 4 m; anak daun memanjang, tebal seperti kulit, dengan ujung membulat atau tumpul dan berujung runcing pendek.",
+    "Anak daun penghasil spora (fertil) hanya terdapat di bagian atas ental, lebih kecil daripada anak daun biasa, dan seluruh permukaan bawahnya, kecuali tulang tengah, tertutup kotak spora.",
+    "Daun mudanya berwarna merah cerah. Kerabatnya, paku laut kecil (_Acrostichum speciosum_), tingginya hanya sampai 1,5 m, daun mudanya cokelat kehijauan, anak daunnya meruncing, dan permukaan bawah anak daun fertilnya cokelat tua.",
+    "Menyukai tempat terbuka dan tertekan di bawah tajuk mangrove yang rapat; kurang tahan genangan air laut dibanding _A. speciosum_ sehingga banyak di bagian yang lebih tinggi dan jarang tergenang.",
+    "Berkembang biak terutama dengan spora; rumpun juga dapat diperbanyak dari pecahan rumpun dan potongan rimpang, sehingga rimpang yang tertinggal saat penyiangan dapat tumbuh lagi."
+  ],
+  "dampak": "Paku laut dapat menjadi gulma berat pada reboisasi mangrove karena rumpunnya yang rapat mengganggu permudaan alam jenis-jenis mangrove (PROSEA). Setelah tajuk terbuka, paku ini membentuk belukar rapat sehingga propagul _Rhizophora_ tidak dapat masuk dan tumbuh, dan areal yang luas menjadi tidak produktif (PROSEA, _Rhizophora apiculata_). Di Hutan Lindung Air Telang, Banyuasin, Sumatera Selatan, paku laut menguasai mangrove yang terdegradasi dan berasosiasi kuat dengan nipah (_Nypa fruticans_), jeruju (_Acanthus ilicifolius_), dan tuba laut (_Derris trifoliata_) (Wahyudi dkk., 2026). Paku laut sendiri adalah tumbuhan asli mangrove, sehingga cukup dikendalikan di petak rehabilitasi, tidak dimusnahkan dari seluruh kawasan.",
+  "bioekologi": "Paku laut adalah tumbuhan halofit fakultatif: tumbuh baik di air payau tetapi juga tahan air tawar. Spora yang sangat banyak dan ringan menyebar bersama angin dan air, lalu tumbuh di tanah lumpur yang terbuka dan lembap. Begitu tajuk mangrove terbuka karena penebangan atau kerusakan, paku laut cepat tumbuh dan rumpunnya membesar, menaungi lumpur di bawahnya sehingga propagul dan semai mangrove sulit tumbuh. Pertumbuhannya tertekan di bawah tajuk mangrove yang rapat, sehingga gangguan paku laut berkurang bila tegakan mangrove berhasil menutup.",
+  "faktor_pemicu": [
+    "Tajuk mangrove terbuka karena penebangan, kerusakan, atau konversi lahan",
+    "Permukaan lahan yang lebih tinggi atau pola genangan pasang yang berubah sehingga jarang tergenang",
+    "Lahan rehabilitasi yang lama dibiarkan kosong sebelum ditanami",
+    "Penyiangan yang tidak tuntas sehingga rimpang tertinggal"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Segera tanami lahan bekas tebangan atau lahan rehabilitasi sebelum paku laut menguasainya; jangan biarkan tajuk terbuka lama.",
+      "Pilih jenis mangrove yang sesuai dengan zona dan tinggi genangan lokasi.",
+      "Bila pola genangan pasang surut sudah berubah, misalnya karena tanggul atau saluran yang tersumbat, pencabutan saja tidak menyelesaikan masalah (PROSEA); pulihkan aliran pasang surut bila memungkinkan.",
+      "Rawat bibit mangrove sampai tajuknya menutup, karena naungan tajuk yang rapat menekan pertumbuhan paku laut."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Babat lalu cabut rumpun paku laut sampai rimpangnya, misalnya dengan linggis, terutama di jalur dan titik tanam; menurut PROSEA, pencabutan manual dapat mengatasi masalah selama pola genangan tidak berubah.",
+      "Ulangi penyiangan pada tahun-tahun awal karena potongan rimpang dan spora dapat menumbuhkan rumpun baru.",
+      "Buat piringan bebas paku laut di sekeliling setiap bibit dan buka jalur tanam agar bibit mendapat cahaya.",
+      "Tumpuk hasil babatan di luar jalur tanam agar tidak menimbun bibit; daun keringnya dapat dimanfaatkan untuk atap."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan herbisida pernah dipakai untuk membersihkan paku laut di hutan mangrove (PROSEA), tetapi mangrove adalah perairan tempat ikan, udang, dan kepiting hidup, sehingga herbisida sebaiknya dihindari. Bila tetap diperlukan, gunakan hanya herbisida terdaftar yang labelnya mengizinkan pemakaian di lingkungan perairan, minta izin pengelola kawasan, semprot terarah pada rumpun paku saja, dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["Gulma penting rehabilitasi mangrove"],
+  "sebaran": "Tumbuhan asli pantai tropis yang tersebar di pesisir seluruh Indonesia, terutama di mangrove yang terganggu, bekas tebangan, dan rawa payau terbuka; contoh penguasaan lahan terdokumentasi di Hutan Lindung Air Telang, Banyuasin (Wahyudi dkk., 2026).",
+  "terkait": ["kepiting-pemakan-propagul", "kumbang-penggerek-propagul", "teritip", "monyet-ekor-panjang"],
+  "halaman_terkait": ["/kehutanan/mangrove/", "/budidaya/gulma-dan-pengendaliannya/", "/kehutanan/rehabilitasi-hutan-dan-lahan/"],
+  "catatan": "Paku laut juga bermanfaat: pucuk mudanya disayur di Malaysia, Indonesia, dan Filipina, daun keringnya dipakai untuk atap, dan daun serta rimpangnya dipakai sebagai obat luka tradisional (PROSEA). Gulma mangrove lain yang sering tumbuh bersamanya adalah tuba laut (_Derris trifoliata_), tumbuhan pembelit yang menjerat bibit.",
+  "sumber": [
+    { "judul": "Acrostichum aureum (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Acrostichum_aureum_(PROSEA)" },
+    { "judul": "Rhizophora apiculata (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Rhizophora_apiculata_(PROSEA)" },
+    { "judul": "Association of The Invasive Plant Acrostichum aureum with Flora of Degraded Mangrove Forests", "penerbit": "R. Wahyudi, S. Eddy & D. Mutiara — Jurnal Biologi Tropis 26(3), Universitas Mataram", "tahun": 2026, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6589218" }
+  ],
+  "diperbarui": "2026-11-19"
+}

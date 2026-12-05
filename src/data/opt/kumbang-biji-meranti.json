@@ -1,0 +1,57 @@
+{
+  "slug": "kumbang-biji-meranti",
+  "nama": "Kumbang biji meranti",
+  "nama_lain": ["kumbang moncong biji meranti", "penggerek biji meranti", "dipterocarp seed weevil"],
+  "nama_ilmiah": "Alcidodes spp.",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Coleoptera: Curculionidae",
+  "tanaman_inang": ["meranti"],
+  "inang_lain": "Buah dan biji berbagai Dipterocarpaceae, antara lain _Shorea_ spp. (meranti dan kerabatnya), _Hopea odorata_, dan _Dipterocarpus cornutus_. Jenis utama pada meranti adalah _Alcidodes dipterocarpi_ (Nair & Sumardi, 2000).",
+  "bagian_diserang": ["buah", "biji (kotiledon)"],
+  "fase_rentan": "Buah muda di pohon sampai buah yang baru jatuh ke tanah; benih yang terlambat dikumpulkan dari lantai hutan paling banyak rusak.",
+  "ringkas": "Kumbang moncong yang meletakkan telur di buah meranti; larvanya memakan isi biji sehingga benih gagal berkecambah. Bersama hama biji lain, kerusakan benih dapat mencapai 40–90%.",
+  "gejala": [
+    "Buah atau biji berlubang kecil, bekas tusukan moncong kumbang atau lubang keluar kumbang muda.",
+    "Isi biji (kotiledon) habis dimakan dan berisi kotoran serta larva putih tanpa kaki yang tubuhnya melengkung.",
+    "Benih yang terserang mengering atau membusuk dan gagal berkecambah di persemaian.",
+    "Pada musim berbuah yang sedikit, sebagian besar buah yang jatuh dapat sudah berlubang."
+  ],
+  "tanda": "Kumbang moncong bertubuh keras dengan moncong panjang ke depan; larva putih kekuningan, tanpa kaki, dan melengkung seperti huruf C, hidup di dalam biji.",
+  "bioekologi": "Kumbang betina melubangi buah muda dengan moncongnya lalu meletakkan telur di dalamnya; larva berkembang di dalam biji dan memakan kotiledon sehingga benih tidak dapat berkecambah. Serangan terjadi selagi buah masih di pohon maupun setelah buah jatuh ke tanah (Nair & Sumardi, 2000). Di Indonesia, berbagai jenis kumbang moncong dan ngengat kecil merusak 40–90% biji beberapa jenis _Shorea_, _Dipterocarpus cornutus_, dan _Hopea odorata_ (Natawiria dkk., 1986 dalam Nair & Sumardi, 2000). PROSEA mencatat _Alcidodes dipterocarpi_ dan _Nanophyes shoreae_ sebagai hama utama biji meranti merah yang secara lokal merusak sampai 85% benih. Di hutan dataran rendah Kalimantan Barat, seluruh panen biji sekitar 100.000 biji per hektare pada satu musim pernah habis dirusak serangga. Pembuahan raya, yaitu musim berbuah serempak yang berselang beberapa tahun, diduga membantu dipterokarpa lolos dari hama biji karena jumlah buah jauh melebihi yang dapat dimakan hama (Nair & Sumardi, 2000).",
+  "faktor_pemicu": [
+    "Musim berbuah yang sedikit atau tidak serempak",
+    "Buah dibiarkan lama di lantai hutan sebelum dikumpulkan",
+    "Benih disimpan terlalu lama sebelum disemai"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Kumpulkan buah segera setelah jatuh, atau petik dari pohon ketika sayap buah mulai berubah cokelat (PROSEA), agar buah tidak lama tergeletak di lantai hutan.",
+      "Sortir benih sebelum disemai: buang buah yang berlubang, kempis, atau busuk, lalu musnahkan agar larva di dalamnya tidak menjadi kumbang.",
+      "Segera semai benih karena benih meranti cepat kehilangan daya kecambah dan hanya dapat disimpan dalam waktu singkat (PROSEA).",
+      "Kumpulkan benih dari banyak pohon induk, terutama pada musim berbuah raya ketika proporsi benih sehat paling tinggi."
+    ],
+    "hayati": [],
+    "mekanis_fisik": [
+      "Bersihkan buah gugur yang terserang di bawah pohon induk atau di kebun benih, lalu bakar atau kubur.",
+      "Pisahkan benih yang diragukan dari benih sehat selama pengangkutan dan penyemaian."
+    ],
+    "kimia": {
+      "catatan": "Insektisida sistemik pernah diuji untuk melindungi biji meranti (Intari, 1993), tetapi tidak praktis untuk pohon induk di hutan alam. Utamakan pengumpulan cepat dan sortasi benih. Bila kebun benih memerlukan insektisida, pakai produk yang terdaftar untuk sasaran ini dan ikuti label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting benih meranti"],
+  "sebaran": "Hutan dipterokarpa Indonesia, terutama Kalimantan; juga mengancam pengadaan benih untuk kebun benih dan persemaian meranti.",
+  "terkait": [],
+  "halaman_terkait": ["/kehutanan/meranti/", "/kehutanan/persemaian-dan-pembibitan/"],
+  "catatan": "Selain _Alcidodes_, biji meranti juga dirusak kumbang moncong kecil _Nanophyes shoreae_, ngengat kecil (Pyralidae dan Tortricidae), dan kumbang Scolytidae; pengendaliannya sama. Menurut PROSEA, babi hutan dan tupai yang memakan buah jatuh merupakan penyebab utama kematian biji di lantai hutan, ditambah semut dan rayap.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Shorea (red meranti) (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Shorea_(red_meranti)_(PROSEA)" },
+    { "judul": "Pengendalian hama biji meranti dengan insektisida sistemik", "penerbit": "S.E. Intari — Buletin Penelitian Hutan 556: 41–49", "tahun": 1993 }
+  ],
+  "diperbarui": "2026-11-19"
+}

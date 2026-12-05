@@ -1,0 +1,59 @@
+{
+  "slug": "bercak-daun-ubi-kayu",
+  "nama": "Bercak daun cokelat ubi kayu",
+  "nama_lain": ["bercak daun Cercospora ubi kayu", "brown leaf spot"],
+  "nama_ilmiah": "Clarohilum henningsii",
+  "penulis_takson": "(Allesch.) Videira & Crous",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Mycosphaerellaceae",
+  "tanaman_inang": ["ubi-kayu"],
+  "inang_lain": "Tumbuhan lain dari marga _Manihot_.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Tanaman berumur beberapa bulan pada musim hujan; daun tua di bagian bawah tajuk paling dulu terserang.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak cokelat bersudut pada daun tua ubi kayu sehingga daun menguning dan gugur lebih awal.",
+  "gejala": [
+    "Bercak cokelat kecil, bersudut sampai bulat, pada permukaan atas daun, dibatasi tulang daun dan bertepi gelap.",
+    "Bercak sering dikelilingi lingkaran kuning; di permukaan bawah daun bercak tampak kelabu kehijauan dengan tepi kabur.",
+    "Daun tua di bagian bawah tajuk paling banyak terserang, lalu menguning dan gugur sebelum waktunya.",
+    "Serangan berat mengurangi luas daun sehingga pengisian umbi terganggu."
+  ],
+  "tanda": "Lapisan kelabu kehijauan di permukaan bawah bercak berupa kumpulan konidiofor dan spora jamur.",
+  "bioekologi": "Jamur bertahan pada daun sakit yang gugur di lahan. Spora disebarkan angin dan percikan air hujan, lalu menginfeksi daun melalui mulut daun pada cuaca hangat dan lembap. Penyakit ini umum pada musim hujan dan lebih berat pada varietas rentan; gugur daun yang berat pada varietas rentan dapat menurunkan hasil umbi.",
+  "faktor_pemicu": [
+    "Musim hujan dengan kelembapan tinggi",
+    "Varietas rentan",
+    "Jarak tanam rapat",
+    "Daun sakit yang gugur dibiarkan menumpuk di lahan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas atau klon yang toleran sesuai rekomendasi setempat.",
+      "Gunakan setek dari tanaman sehat.",
+      "Atur jarak tanam agar tajuk tidak terlalu rapat dan lembap.",
+      "Pupuk berimbang agar tanaman cepat membentuk daun baru.",
+      "Gilir tanaman dan bersihkan sisa tanaman sakit setelah panen."
+    ],
+    "mekanis_fisik": [
+      "Kumpulkan dan musnahkan daun sakit yang gugur pada pertanaman kecil atau kebun pembibitan."
+    ],
+    "kimia": {
+      "catatan": "Penyemprotan fungisida jarang ekonomis untuk penyakit ini pada ubi kayu; utamakan varietas toleran dan sanitasi. Bila diperlukan di kebun pembibitan, pakai fungisida yang terdaftar untuk sasaran ini sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting ubi kayu"],
+  "sebaran": "Umum di pertanaman ubi kayu di Indonesia dan daerah tropis lain, terutama pada musim hujan.",
+  "terkait": ["hawar-bakteri-ubi-kayu", "kutu-putih-ubi-kayu"],
+  "halaman_terkait": ["/pangan/ubi-kayu/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lama penyebabnya adalah _Cercospora henningsii_, _Passalora henningsii_, atau _Mycosphaerella henningsii_; nama _Clarohilum henningsii_ dipakai sejak revisi famili Mycosphaerellaceae oleh Videira dkk. (2017).",
+  "sumber": [
+    { "judul": "Mycosphaerellaceae – Chaos or clarity?", "penerbit": "Studies in Mycology 87 (Videira dkk.)", "tahun": 2017, "url": "https://doi.org/10.1016/j.simyco.2017.09.003" },
+    { "judul": "Mycosphaerella henningsii (brown leaf spot of cassava)", "penerbit": "CABI Compendium", "tahun": 2021, "url": "https://doi.org/10.1079/cabicompendium.35299" },
+    { "judul": "Penyakit-Penyakit Tanaman Pangan di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2008 },
+    { "judul": "Deskripsi Varietas Unggul Aneka Kacang dan Umbi (cetakan ke-8)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian", "tahun": 2016 }
+  ],
+  "diperbarui": "2026-11-19"
+}

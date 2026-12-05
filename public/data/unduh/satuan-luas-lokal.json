@@ -1,0 +1,107 @@
+{
+ "slug": "satuan-luas-lokal",
+ "judul": "Satuan luas lahan lokal",
+ "deskripsi": "Padanan satuan luas tradisional di berbagai daerah (bata, tumbak, ru, bau, rante, dan lain-lain) dalam meter persegi.",
+ "sumber": {
+  "nama": "Satuan baku SI; satuan lokal dari KBBI VI Daring (Badan Bahasa) dan padanan ukuran Belanda (roede Rijnland). Nilai lokal dapat berbeda antardesa, pastikan ke perangkat desa atau penyuluh"
+ },
+ "catatan": "Bata, tumbak, ru, dan ubin berasal dari satu ukuran panjang ±3,75–3,77 m (cengkal/tombak/roede). Persegi ukuran itu 14,06–14,19 m²; dalam praktik jual beli tanah dan sawah umumnya dibulatkan 14 m². Bau = 500 tombak persegi.",
+ "kolom": [
+  {
+   "id": "nama",
+   "label": "Satuan",
+   "tipe": "teks"
+  },
+  {
+   "id": "m2",
+   "label": "Luas",
+   "satuan": "m²",
+   "tipe": "angka",
+   "desimal": 2
+  },
+  {
+   "id": "wilayah",
+   "label": "Daerah pemakaian",
+   "tipe": "teks"
+  },
+  {
+   "id": "keterangan",
+   "label": "Keterangan",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "nama": "Meter persegi (m²)",
+   "m2": 1,
+   "wilayah": "Baku (SI)",
+   "keterangan": "Satuan baku; luas di sertifikat tanah ditulis dalam m²"
+  },
+  {
+   "nama": "Are",
+   "m2": 100,
+   "wilayah": "Baku, dipakai di seluruh Indonesia",
+   "keterangan": "10 m × 10 m; 1 ha = 100 are"
+  },
+  {
+   "nama": "Hektare (ha)",
+   "m2": 10000,
+   "wilayah": "Baku",
+   "keterangan": "100 m × 100 m; satuan anjuran pupuk dan hasil panen"
+  },
+  {
+   "nama": "Kilometer persegi (km²)",
+   "m2": 1000000,
+   "wilayah": "Baku (SI)",
+   "keterangan": "1 km² = 100 ha"
+  },
+  {
+   "nama": "Bata",
+   "m2": 14,
+   "wilayah": "Jawa Barat",
+   "keterangan": "Nilai lazim 14 m² (persegi ±3,75 m); sama dengan tumbak. Pastikan nilai setempat"
+  },
+  {
+   "nama": "Tumbak (tombak persegi)",
+   "m2": 14,
+   "wilayah": "Jawa Barat",
+   "keterangan": "Tombak = 12 kaki ≈ 3,75–3,77 m; persegi 14,06–14,19 m², lazim dibulatkan 14 m²"
+  },
+  {
+   "nama": "Ru (roede persegi)",
+   "m2": 14,
+   "wilayah": "Jawa Tengah, Jawa Timur",
+   "keterangan": "Dari roede Rijnland 3,767 m; persegi 14,19 m², lazim dibulatkan 14 m²"
+  },
+  {
+   "nama": "Ubin",
+   "m2": 14,
+   "wilayah": "Jawa Tengah, DI Yogyakarta",
+   "keterangan": "Nilai lazim 14 m² (setara ru); KBBI hanya mencatat ubin sebagai petak sawah. Pastikan nilai setempat"
+  },
+  {
+   "nama": "Iring",
+   "m2": 1774,
+   "wilayah": "Jawa",
+   "keterangan": "Seperempat bau (KBBI) = 1.774 m²"
+  },
+  {
+   "nama": "Bau (bahu)",
+   "m2": 7096,
+   "wilayah": "Jawa",
+   "keterangan": "500 tombak persegi = 7.096 m² ≈ 0,71 ha (KBBI). Di sebagian desa 'bau' dipakai untuk tanah bengkok ±1 ha"
+  },
+  {
+   "nama": "Rante",
+   "m2": 400,
+   "wilayah": "Sumatera Utara",
+   "keterangan": "1/25 ha (KBBI) = 400 m², setara 20 m × 20 m; 25 rante = 1 ha"
+  },
+  {
+   "nama": "Acre (ekar)",
+   "m2": 4046.86,
+   "wilayah": "Satuan Inggris/AS dalam literatur asing",
+   "keterangan": "1 acre = 4.046,86 m² ≈ 0,405 ha (definisi internasional)"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "rebah-kecambah",
+  "nama": "Rebah kecambah",
+  "nama_lain": ["rebah semai", "lodoh", "busuk pangkal kecambah", "damping-off"],
+  "nama_ilmiah": "Pythium spp.",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Pythiaceae",
+  "tanaman_inang": ["bayam", "kubis", "sawi", "selada", "cabai-merah", "cabai-rawit", "tomat", "terung", "mentimun", "tembakau", "pinus", "gmelina"],
+  "inang_lain": "Sangat polifag: hampir semua tanaman yang disemai, termasuk kacang-kacangan, tanaman hias, dan bibit tanaman hutan.",
+  "bagian_diserang": ["biji", "akar", "pangkal batang kecambah"],
+  "fase_rentan": "Biji yang sedang berkecambah sampai bibit muda yang batangnya belum mengeras, terutama di persemaian yang padat dan basah.",
+  "ringkas": "Penyakit persemaian: biji busuk sebelum tumbuh, atau pangkal batang kecambah busuk basah, mengecil, lalu rebah. Dipicu media semai yang terlalu basah, padat, dan tidak bersih.",
+  "gejala": [
+    "Biji busuk di dalam media sebelum kecambah muncul, sehingga persemaian tampak jarang dan tidak merata.",
+    "Pangkal batang kecambah yang sudah muncul tampak kebasahan, kecokelatan, dan mengecil seperti terjepit, lalu kecambah rebah dan mati.",
+    "Akar bibit busuk kecokelatan sehingga bibit kerdil dan mudah dicabut.",
+    "Kecambah yang rebah meluas melingkar dari satu titik di bedeng atau baki semai.",
+    "Pada media yang sangat lembap tampak miselium putih halus seperti kapas di permukaan media dan pangkal kecambah."
+  ],
+  "tanda": "Miselium putih halus seperti kapas pada pangkal kecambah dan permukaan media yang basah, terutama pada pagi hari.",
+  "bioekologi": "_Pythium_ termasuk oomisetes (sering disebut jamur air) yang hidup di tanah dan sisa tanaman. Spora istirahatnya yang berdinding tebal (oospora) bertahan lama di tanah; bila tanah basah, terbentuk sporangium yang melepaskan zoospora berflagel yang berenang dalam air tanah menuju biji dan akar. Patogen ini menyerang jaringan muda yang lunak, sehingga kecambah paling rentan, sedangkan bibit yang batangnya sudah mengeras jauh lebih tahan. Penyakit menyebar melalui media semai, air siraman, alat, serta baki dan polybag bekas yang tidak dibersihkan. Rebah kecambah juga dapat disebabkan patogen lain, seperti _Rhizoctonia solani_, _Fusarium_ spp., dan _Phytophthora_ spp., sehingga pengendaliannya perlu terpadu (Lamichhane dkk., 2017). Di persemaian pinus, _Pythium_ sp. penyebab lodoh dapat mematikan semai dalam waktu singkat (Aisyah dkk., 2008). Di persemaian gmelina, rebah kecambah oleh _Pythium_, _Phytophthora_, dan _Rhizoctonia_ spp. umum dijumpai (Rahayu, 1999 dalam Nair & Sumardi, 2000).",
+  "faktor_pemicu": [
+    "Media semai terlalu basah atau tergenang",
+    "Penaburan benih terlalu rapat sehingga lembap dan kurang sirkulasi udara",
+    "Media semai atau tanah yang tidak bersih dan dipakai berulang",
+    "Cuaca mendung dan hujan terus-menerus, serta persemaian yang kurang cahaya",
+    "Benih bermutu rendah dengan daya tumbuh lemah",
+    "Pemupukan nitrogen berlebihan di persemaian"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan media semai bersih, misalnya campuran tanah, pupuk kandang matang, dan arang sekam yang sudah dikukus atau dijemur, atau media siap pakai yang baru.",
+      "Tabur benih tipis atau satu benih per lubang baki agar udara dapat mengalir.",
+      "Siram secukupnya dengan siraman halus; jangan sampai media tergenang, dan pastikan baki atau bedeng semai berdrainase baik.",
+      "Gunakan benih bermutu dengan daya tumbuh tinggi dari produsen resmi.",
+      "Tempatkan persemaian di lokasi yang cukup cahaya dengan peneduh yang tidak terlalu rapat, dan cuci atau ganti baki serta polybag bekas."
+    ],
+    "hayati": [
+      "Campurkan _Trichoderma_ spp. ke media semai sebelum menabur benih; formula cair _T. harzianum_ menurunkan kejadian rebah kecambah mentimun sekitar 67% dibanding tanpa perlakuan (Soesanto, 2020).",
+      "_Bacillus subtilis_ dan _T. harzianum_ juga diuji untuk menekan _Pythium_ pada bibit mentimun.",
+      "Kompos bioaktif yang diperkaya asam humat dan asam fulvat dikembangkan untuk meningkatkan ketahanan mentimun terhadap _Pythium_."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan buang bibit yang rebah beserta media di sekitarnya, lalu kurangi penyiraman.",
+      "Kukus atau solarisasi media semai sebelum dipakai.",
+      "Pada sistem hidroponik, bersihkan bak, talang, dan wadah larutan nutrisi setelah ada bibit yang busuk akar."
+    ],
+    "kimia": {
+      "catatan": "Fungisida khusus oomisetes dapat dipakai untuk perlakuan benih atau media semai bila serangan sering terjadi. Gunakan hanya produk yang terdaftar untuk rebah kecambah pada tanaman tersebut, ikuti dosis label, dan jangan dipakai terus-menerus karena golongan fenilamida (FRAC 4) berisiko tinggi menimbulkan resistensi. Fungisida tidak menggantikan media bersih dan penyiraman yang tepat.",
+      "bahan_aktif": ["metalaksil"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma harzianum_", "_Bacillus subtilis_"],
+  "status": ["OPT penting persemaian sayuran"],
+  "sebaran": "Terdapat di seluruh Indonesia, terutama di persemaian pada musim hujan, dari dataran rendah sampai dataran tinggi; juga di persemaian tanaman hutan seperti pinus dan gmelina.",
+  "terkait": ["hawar-pelepah", "busuk-batang-sclerotium", "busuk-phytophthora-cabai", "akar-gada"],
+  "halaman_terkait": ["/budidaya/pembibitan-dan-persemaian/", "/hortikultura/sawi-dan-pakcoy/", "/hortikultura/kubis/", "/hortikultura/bayam/", "/hortikultura/mentimun/", "/perkebunan/tembakau/", "/kehutanan/persemaian-dan-pembibitan/", "/kehutanan/gmelina/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Basis data ini menempatkan rebah kecambah di bawah _Pythium_ spp. karena genus ini penyebab yang paling umum. Bila pangkal batang tampak cokelat kering dan berkerut, atau ada butiran sklerotium, penyebabnya mungkin _Rhizoctonia solani_ (lihat hawar pelepah) atau _Athelia rolfsii_ (lihat busuk batang Sclerotium).",
+  "sumber": [
+    { "judul": "Integrated management of damping-off diseases. A review", "penerbit": "J.R. Lamichhane, C. Dürr, A.A. Schwanck dkk. — Agronomy for Sustainable Development 37(2)", "tahun": 2017, "url": "https://doi.org/10.1007/s13593-017-0417-y" },
+    { "judul": "Application of Trichoderma harzianum T10 Liquid Formula Based on Soybean Flour Against Cucumber Seedlings Damping-Off (Pythium sp.)", "penerbit": "L. Soesanto — Akta Agrosia 23(1), Universitas Bengkulu", "tahun": 2020, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1741053" },
+    { "judul": "Virulency of Bacillus subtilis and Trichoderma harzianum Against Sprout Disease Pythium spp. in Cucumber Plants", "penerbit": "M. Maimanah, R.R. Kusuma & L.Q. Aini — Journal of Tropical Plant Protection 2(2)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2237106" },
+    { "judul": "Pengujian Aktivitas Ekstrak Daun Sirih (Piper betle Linn.) terhadap Pythium sp. pada Persemaian Pinus (Pinus merkusii Jungh et de Vriese) secara In-Vitro", "penerbit": "S. Aisyah, I.G.K.T. Darma & I. Anggraeni — Jurnal Penelitian Hutan Tanaman 5(2)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/573661" },
+    { "judul": "Optimalisasi Peran Kompos Bioaktif dengan Penambahan Asam Humat dan Asam Fulvat untuk Meningkatkan Ketahanan Tanaman Mentimun terhadap Serangan Pythium sp.", "penerbit": "Surono, B.P.W. Soekarno & Hendra — Bionatura 15(1)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1526460" },
+    { "judul": "FRAC Code List 2026: Fungal control agents sorted by cross-resistance pattern and mode of action", "penerbit": "Fungicide Resistance Action Committee", "tahun": 2026, "url": "https://www.frac.info/media/s1zfrjqa/frac-code-list-2026.pdf" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" }
+  ],
+  "diperbarui": "2026-11-19"
+}

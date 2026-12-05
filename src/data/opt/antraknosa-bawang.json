@@ -1,0 +1,66 @@
+{
+  "slug": "antraknosa-bawang",
+  "nama": "Antraknosa bawang",
+  "nama_lain": ["otomatis", "penyakit otomatis", "antraknosa bawang merah", "onion anthracnose", "anthracnose twister"],
+  "nama_ilmiah": "Colletotrichum gloeosporioides s.l.",
+  "penulis_takson": "(Penz.) Penz. & Sacc.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["bawang-merah"],
+  "inang_lain": "Bawang bombay dan bawang daun. Kompleks spesies _C. gloeosporioides_ juga menyerang banyak tanaman buah dan sayuran lain, tetapi kisaran inang isolat dari bawang merah belum banyak diteliti.",
+  "bagian_diserang": ["daun", "leher umbi", "umbi"],
+  "fase_rentan": "Fase vegetatif sampai pembentukan umbi, terutama pada pertanaman musim hujan.",
+  "ringkas": "Penyakit jamur bawang merah yang membuat bercak putih lalu berpola jingga kecokelatan pada daun, daun patah terkulai, umbi busuk, dan tanaman mati berkelompok (otomatis) pada musim hujan.",
+  "gejala": [
+    "Bercak kecil keputihan pada daun yang membesar, agak melekuk, dan mematikan jaringan; bercak khas berpola melingkar (konsentris) berwarna jingga kecokelatan.",
+    "Daun patah dan terkulai tepat pada bagian yang bercak, lalu mengering dari ujung.",
+    "Pada bercak tampak titik-titik atau massa spora berwarna jingga sampai merah muda yang lama-kelamaan menjadi cokelat tua sampai kehitaman.",
+    "Pada sebagian serangan, leher daun memanjang, daun terpuntir, dan umbi kecil memanjang lalu membusuk.",
+    "Pada serangan berat dan cuaca lembap tanaman mati mendadak secara berkelompok sehingga hamparan tampak botak; petani menyebutnya penyakit otomatis."
+  ],
+  "tanda": "Aservulus (bantalan spora) berupa titik-titik kecil gelap, kadang disertai rambut halus hitam (seta), dan massa konidia jingga atau merah muda pada bercak yang lembap. Koloni jamur berwarna putih dengan konidia berbentuk silinder.",
+  "bioekologi": "Jamur bertahan pada sisa tanaman sakit, umbi bibit, dan di tanah. Konidia (spora) terbentuk dalam aservulus dan menyebar terutama melalui percikan air hujan atau air siraman serta aliran air permukaan, sehingga penyakit cepat meluas pada musim hujan. Dalam uji inokulasi pada bawang merah, gejala bercak kecil sudah muncul 2–4 hari setelah inokulasi (Amrullah dkk., 2023), sehingga penyakit dapat meluas dengan cepat bila cuaca mendukung. Kelembapan tinggi dan hujan terus-menerus mempercepat pembentukan spora; pada keadaan ini jamur menjalar dari daun ke umbi dan ke tanaman di sekitarnya.",
+  "faktor_pemicu": [
+    "Musim hujan dan kelembapan udara tinggi",
+    "Umbi bibit dari pertanaman yang sakit",
+    "Lahan tergenang atau drainase buruk",
+    "Penanaman bawang-bawangan terus-menerus di lahan yang sama",
+    "Jarak tanam rapat dan pupuk N berlebih"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit sehat dari pertanaman yang bebas penyakit; sortir dan buang umbi yang busuk atau bercak.",
+      "Tanam pada bedengan yang drainasenya baik dan buat parit agar air hujan cepat keluar.",
+      "Gilir dengan tanaman bukan bawang-bawangan, misalnya padi atau jagung.",
+      "Atur jarak tanam agar tidak terlalu rapat dan pupuk berimbang (N tidak berlebih), terutama bila menanam pada musim hujan.",
+      "Bersihkan sisa tanaman sakit setelah panen dan jangan menumpuknya di pematang atau parit."
+    ],
+    "hayati": [
+      "Berikan _Trichoderma_ spp. ke tanah bersama pupuk organik matang. Dalam uji laboratorium, dua belas isolat _Trichoderma_ asal Kalimantan Selatan hanya menghambat _C. gloeosporioides_ 7,3–23,9% (Diastari dkk., 2021), sehingga agens hayati harus dipadukan dengan sanitasi dan kultur teknis."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman bergejala sejak dini beserta umbinya, masukkan ke karung, dan musnahkan di luar lahan.",
+      "Hindari bekerja di lahan ketika daun basah agar spora tidak terbawa tangan dan alat."
+    ],
+    "kimia": {
+      "catatan": "Fungisida dipakai bila cuaca terus lembap dan gejala mulai muncul di hamparan, terutama pada musim hujan. Gunakan fungisida yang terdaftar untuk antraknosa pada bawang merah, ikuti dosis, interval, dan batas waktu sebelum panen di label, dan gilir kelompok cara kerja (FRAC) agar jamur tidak menjadi resisten.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)"],
+  "status": ["OPT utama bawang merah pada musim hujan"],
+  "sebaran": "Tersebar di sentra bawang merah Indonesia dan paling merugikan pada pertanaman musim hujan, termasuk penanaman bawang merah di luar musim (off-season).",
+  "terkait": ["layu-fusarium-bawang", "bercak-ungu", "embun-bulu-bawang", "antraknosa-buah"],
+  "halaman_terkait": ["/hortikultura/bawang-merah/", "/budidaya/penyakit-tanaman/", "/budidaya/pola-tanam-dan-rotasi/"],
+  "catatan": "Gejala daun terpuntir dan leher memanjang juga dapat ditimbulkan layu fusarium atau moler (_Fusarium oxysporum_ f. sp. _cepae_); pada moler akar dan dasar umbi membusuk, sedangkan pada antraknosa terlihat bercak berpola konsentris jingga kecokelatan pada daun. Kedua penyakit sering muncul bersamaan pada musim hujan. Nama _C. gloeosporioides_ di sini dipakai dalam arti luas (kompleks spesies).",
+  "sumber": [
+    { "judul": "Etiologi Penyakit Antraknosa pada Bawang Merah yang Disebabkan oleh Colletotrichum gloeosporioides", "penerbit": "R.A. Amrullah, S. Wiyono, A. Maharijaya & A. Purwito — Jurnal Fitopatologi Indonesia 19(5): 206–214", "tahun": 2023, "url": "https://journal.ipb.ac.id/index.php/jfiti/article/view/49504" },
+    { "judul": "Pengujian Dua Belas Jenis Trichoderma untuk Mengendalikan Penyakit Antraknosa (Colletotrichum gloeosporioides) pada Bawang Merah (Allium ascalonicum L.)", "penerbit": "S. Diastari, Salamiah & S. Soedijo — Jurnal Proteksi Tanaman Tropika 4(1)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1903936" },
+    { "judul": "Pengenalan Hama dan Penyakit pada Tanaman Bawang Merah dan Pengendaliannya (Panduan Teknis PTT Bawang Merah No. 2)", "penerbit": "Balai Penelitian Tanaman Sayuran, Lembang (Udiarto, B.K., W. Setiawati & E. Suryaningsih)", "tahun": 2005 },
+    { "judul": "Colletotrichum gloeosporioides sensu lato (COLLGL)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/COLLGL" }
+  ],
+  "diperbarui": "2026-11-19"
+}

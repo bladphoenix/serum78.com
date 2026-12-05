@@ -1,0 +1,61 @@
+{
+  "slug": "busuk-akar-fusarium-meranti",
+  "nama": "Busuk akar Fusarium meranti",
+  "nama_lain": ["penyakit Fusarium semai meranti", "busuk leher akar", "Fusarium root and collar rot"],
+  "nama_ilmiah": "Fusarium spp.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["meranti"],
+  "inang_lain": "Dipterokarpa lain, antara lain _Shorea seminis_, _S. javanica_, _Vatica pauciflora_, dan _Hopea mengerawan_ (Elouard, 1989, 1991).",
+  "bagian_diserang": ["akar", "leher akar", "ranting", "daun"],
+  "fase_rentan": "Semai dan sapihan umur 1–3 tahun di persemaian dan tanaman muda; bedeng atau tanaman yang bibitnya rapat paling berisiko.",
+  "ringkas": "Penyakit jamur pada semai dan sapihan meranti: daun berbercak cokelat lalu gugur, kulit leher akar dan akar menghitam dan membusuk, dan bibit yang terserang sering mati. Dapat mewabah di persemaian yang padat.",
+  "gejala": [
+    "Bercak cokelat pada daun yang mulai dari ujung daun lalu meluas ke seluruh helai; daun kemudian gugur.",
+    "Pada _Shorea pinanga_ di persemaian, bercak merah-cokelat bertepi merah dengan serbuk kelabu di permukaan atas daun; daun muda lebih dahulu mati jaringannya.",
+    "Pangkal ranting mati jaringan (nekrosis) atau berkanker, dan kulit ranting menghitam.",
+    "Kulit leher akar retak dan menghitam, akar gelap dan busuk kering, dan kambium leher akar serta akar ikut menghitam.",
+    "Bibit mengering dari akar sampai pucuk lalu mati, sedangkan sebagian lain bertahan dengan akar yang busuk (Elouard, 1989)."
+  ],
+  "tanda": "Di lapangan, tanda jamur yang dilaporkan hanya serbuk kelabu pada bercak daun _S. pinanga_. Benang hitam seperti rambut atau lapisan benang putih pada ranting dan daun berasal dari jamur ikutan _Marasmius_, bukan dari _Fusarium_. Di laboratorium, _Fusarium_ membentuk koloni seperti kapas berwarna krem, merah muda, sampai ungu, dengan spora kecil (mikrokonidia) dan spora besar bersekat yang lurus sampai melengkung (Elouard, 1989).",
+  "bioekologi": "Penyakit ini disebabkan beberapa jenis _Fusarium_ yang menyerang semai dan sapihan dipterokarpa. Dari semai dan sapihan di Sumatra dan Jawa Barat, Elouard (1989) mencatat _F. sacchari_ var. _sacchari_ pada _Shorea leprosula_ umur sekitar 1 tahun dan _S. seminis_ di kebun percobaan Cikarawang IPB, Darmaga, Bogor; _F. oxysporum_ pada sapihan _S. pinanga_ umur 1–3 tahun di Arboretum Haurbentes, Jasinga; _F. moniliforme_ (kini _F. verticillioides_) pada _S. javanica_ di Lampung; dan dua _Fusarium_ yang belum teridentifikasi, salah satunya pada sapihan _S. pinanga_ di persemaian BIOTROP, Bogor. Kemampuan jamur-jamur ini menimbulkan penyakit dibuktikan dengan inokulasi pada semai. Pada _Fusarium_ dari _S. pinanga_ di persemaian, bercak juga muncul pada daun yang dibungkus selofan, sehingga jamur diduga menyebar di dalam tanaman melalui pembuluh, bukan lewat udara. Beberapa _Fusarium_ ini membentuk klamidospora, yaitu spora berdinding tebal yang membantu jamur bertahan, dan sering ditemukan bersama jamur sekunder seperti _Cylindrocladium_, _Pestalotia_, dan _Marasmius_. Serangan pada dipterokarpa muda sering berakhir dengan kematian. Di hutan alam dampaknya kecil karena anakan tersebar, tetapi di persemaian dan tanaman yang bibitnya rapat penyakit dapat mewabah (Elouard, 1989). _Fusarium_, _Cylindrocarpon_, _Pythium_, dan _Cylindrocladium_ adalah penyebab rebah semai serta kematian semai dan sapihan dipterokarpa yang paling umum, baik di hutan alam maupun di hutan tanaman (Elouard, 1991).",
+  "faktor_pemicu": [
+    "Bibit yang rapat di bedeng persemaian atau tanaman muda",
+    "Media semai yang tidak bersih dan terlalu basah",
+    "Bibit sakit yang dibiarkan di antara bibit sehat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan media semai yang bersih dan berdrainase baik; jangan biarkan bedeng atau polybag becek.",
+      "Atur kerapatan bibit di persemaian karena bibit yang rapat memudahkan penyakit mewabah (Elouard, 1989).",
+      "Sortir benih sebelum disemai dan buang benih yang busuk.",
+      "Periksa bibit sebelum ditanam ke lapangan; jangan menanam bibit yang kulit leher akarnya menghitam atau akarnya busuk."
+    ],
+    "hayati": [
+      "Agens hayati seperti _Trichoderma_ spp. banyak dipakai untuk menekan _Fusarium_ pada tanaman lain, tetapi keefektifannya pada persemaian meranti belum dilaporkan dalam sumber yang dirujuk."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan bibit yang sakit beserta medianya.",
+      "Jangan memakai ulang media dan polybag bekas bibit sakit sebelum disterilkan, misalnya dikukus atau dijemur.",
+      "Pangkas dan musnahkan ranting dan daun yang berbercak pada sapihan yang masih dapat diselamatkan."
+    ],
+    "kimia": {
+      "catatan": "Belum ada fungisida yang dianjurkan khusus untuk penyakit ini pada meranti; utamakan sanitasi persemaian. Bila penyakit terus muncul di persemaian, konsultasikan dengan petugas perlindungan tanaman hutan dan pakai hanya fungisida yang terdaftar untuk sasaran ini, sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "sebaran": "Tercatat pada semai dan sapihan dipterokarpa di Jawa Barat (Bogor dan Jasinga) dan Sumatra (Lampung) (Elouard, 1989); _Fusarium_ spp. juga dilaporkan pada semai berbagai _Shorea_ di Indonesia (Nair & Sumardi, 2000).",
+  "terkait": ["rebah-kecambah", "kumbang-biji-meranti", "ulat-bulu-meranti"],
+  "halaman_terkait": ["/kehutanan/meranti/", "/kehutanan/persemaian-dan-pembibitan/"],
+  "catatan": "Jamur lain, _Cylindrocarpon destructans_ (tahap seksualnya dahulu disebut _Nectria radicicola_), membuat benih _S. pinanga_ membusuk dan semainya rebah, serta menimbulkan bercak cokelat bertepi gelap pada daun sapihan _Hopea mengerawan_ hingga daunnya gugur (Elouard, 1989); PROSEA juga mencatat jamur ini sesekali menyerang benih dan semai meranti. Pengendaliannya sama: sortasi benih dan sanitasi bedeng. Nama jamur mengikuti sumber aslinya; _F. moniliforme_ kini disebut _F. verticillioides_.",
+  "sumber": [
+    { "judul": "Notes on some Fusarium and Cylindrocarpon on Dipterocarpaceae of Indonesia", "penerbit": "C. Elouard — BIOTROPIA No. 3 (1989/1990): 25–40, SEAMEO BIOTROP", "tahun": 1989, "url": "https://doi.org/10.11598/btb.1989.0.3.98" },
+    { "judul": "Regeneration of Dipterocarpaceae: some pathological aspects", "penerbit": "C. Elouard — Proceedings of the Fourth Round-Table Conference on Dipterocarps, BIOTROP Special Publication 41: 165–169", "tahun": 1991, "url": "https://agris.fao.org/search/en/records/6477575aa3fd11e4303a0ae8" },
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Shorea (red meranti) (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Shorea_(red_meranti)_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

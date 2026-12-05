@@ -1,0 +1,70 @@
+{
+  "slug": "jamur-aspergillus",
+  "nama": "Jamur Aspergillus",
+  "nama_lain": ["busuk Aspergillus", "busuk tongkol Aspergillus", "jamur penghasil aflatoksin", "yellow mold", "Aspergillus ear rot"],
+  "nama_ilmiah": "Aspergillus flavus",
+  "penulis_takson": "Link, 1809",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Aspergillaceae",
+  "tanaman_inang": ["jagung", "kacang-tanah"],
+  "inang_lain": "Jamur saprofit tanah yang juga mencemari biji kapas, beras, dan biji-bijian simpan lain. Aflatoksin dapat terbawa ke susu dan telur bila ternak diberi pakan yang tercemar.",
+  "bagian_diserang": ["polong", "biji", "tongkol"],
+  "fase_rentan": "Akhir pengisian polong atau biji sampai panen, terutama bila tanaman kekeringan; berlanjut saat perontokan dan pengeringan tertunda serta selama penyimpanan.",
+  "ringkas": "Jamur yang menginfeksi polong kacang tanah dan tongkol jagung di lapang maupun gudang lalu menghasilkan aflatoksin, racun pemicu kanker. Kuncinya: cegah kekeringan, panen tepat, keringkan cepat.",
+  "gejala": [
+    "Kacang tanah: biji di dalam polong ditumbuhi kapang bertepung berwarna hijau kekuningan sampai hijau zaitun; biji keriput, berubah warna, atau busuk.",
+    "Polong yang luka atau rusak dimakan hama serta biji yang belum masak paling mudah terinfeksi; biji yang rusak berkaitan dengan kandungan aflatoksin yang lebih tinggi.",
+    "Jagung: kapang hijau kekuningan bertepung di ujung tongkol atau di sela-sela biji, terutama pada tongkol yang dilukai ulat atau burung dan yang kelobotnya tidak menutup rapat.",
+    "Biji simpan yang masih lembap memanas, berbau apek, dan berjamur.",
+    "Biji yang tampak bersih belum tentu bebas aflatoksin; kerugian utamanya adalah mutu dan keamanan pangan, karena hasil yang tercemar ditolak pembeli dan berbahaya bagi manusia serta ternak."
+  ],
+  "tanda": "Massa spora bertepung berwarna hijau kekuningan sampai hijau zaitun pada biji atau tongkol; dengan kaca pembesar tampak tangkai spora berkepala bulat.",
+  "bioekologi": "_Aspergillus flavus_ hidup sebagai saprofit di tanah dan sisa tanaman. Jamur masuk ke polong melalui luka besar maupun kecil pada kulit polong, dan ke tongkol jagung melalui luka gerekan serangga. Kekeringan dan suhu tanah yang tinggi pada masa pengisian polong sampai pemasakan meningkatkan infeksi dan pembentukan aflatoksin; kekeringan selama 20–30 hari menjelang panen sudah memicu kontaminasi. Aflatoksin paling banyak terbentuk pada kadar air bahan 15–30%, suhu 25–30 °C, dan kelembapan nisbi sekitar 85%. Setelah panen, penundaan perontokan dan pengeringan, terutama pada musim hujan, serta gudang yang lembap dan panas membuat kadar aflatoksin terus naik di sepanjang rantai dagang.",
+  "faktor_pemicu": [
+    "Kekeringan dan suhu tanah tinggi pada fase pengisian polong atau biji sampai panen",
+    "Polong atau tongkol luka akibat hama tanah, ulat, burung, atau alat panen",
+    "Panen terlambat, atau panen terlalu awal sehingga banyak biji muda",
+    "Penundaan perontokan dan pengeringan, terutama pada musim hujan",
+    "Gudang lembap dan panas serta biji disimpan dengan kadar air masih tinggi",
+    "Mencampur hasil bermutu baik dengan hasil yang rusak"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Kacang tanah: tanam varietas tahan atau agak tahan infeksi _A. flavus_. Menurut Balitkabi, Domba, Talam 1, Litbang Garuda 5, Tala 1, dan Tala 2 tergolong tahan, sedangkan Sima, Turangga, Tuban, dan Bison agak tahan.",
+      "Tanam di awal musim agar fase pengisian polong tidak jatuh pada puncak kekeringan; pada musim kemarau, airi tanaman pada awal pertumbuhan, fase vegetatif, dan terutama fase generatif akhir.",
+      "Berikan dolomit sebagai sumber kalsium saat pengisian polong agar biji lebih bernas dan kulit arinya lebih tebal.",
+      "Panen kacang tanah pada masak optimum (umumnya 90–100 hari, tergantung varietas, dengan minimal 75% polong bagian dalam kulitnya sudah gelap); bila tanaman kekeringan berat, panen lebih awal.",
+      "Jagung: kendalikan hama yang melukai tongkol, hindari kekeringan saat pengisian biji, dan panen tepat waktu tanpa membiarkan tongkol terlalu lama di lahan saat hujan."
+    ],
+    "hayati": [
+      "Galur _A. flavus_ dan _A. parasiticus_ yang tidak menghasilkan racun (atoksigenik) bila disebar ke lahan bersaing dengan galur beracun dan menekan kontaminasi aflatoksin.",
+      "_Trichoderma_ spp. serta bakteri _Pseudomonas_ dan _Bacillus_ yang diaplikasikan di lapang menurunkan populasi _A. flavus_ di tanah dan infeksi pada biji."
+    ],
+    "mekanis_fisik": [
+      "Sortasi saat panen: pisahkan polong atau tongkol yang busuk, berjamur, dan rusak serta biji muda dari hasil yang baik.",
+      "Rontokkan polong kacang tanah dalam waktu kurang dari 24 jam setelah panen, lalu segera jemur atau keringanginkan; pengeringan harus dimulai paling lambat 48 jam setelah panen, meskipun cuaca mendung.",
+      "Keringkan sampai kadar air polong sekitar 9% dan biji 7%; jagung pipilan dikeringkan sampai sekitar 14% sebelum disimpan.",
+      "Kupas polong dengan hati-hati agar biji tidak luka dan kulit arinya tidak terkelupas.",
+      "Simpan dalam kemasan kedap udara di ruang yang sejuk, kering, bersih, dan terlindung dari hama gudang."
+    ],
+    "kimia": {
+      "catatan": "Fungisida bukan andalan untuk mencegah aflatoksin; kuncinya tanaman tidak kekeringan, panen tepat waktu, pengeringan cepat, dan penyimpanan kering. Insektisida terdaftar hanya dipakai bila hama tanah, penggerek tongkol, atau hama gudang yang melukai polong dan biji melewati ambang, dengan dosis sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Galur _A. flavus_ atoksigenik (kompetitor)", "_Trichoderma harzianum_", "_Trichoderma viride_", "_Bacillus_ spp.", "_Pseudomonas fluorescens_"],
+  "status": ["OPT penting kacang tanah dan jagung (cemaran aflatoksin)"],
+  "sebaran": "Ada di seluruh Indonesia. Di Kabupaten Pati, infeksi biji kacang tanah saat panen tercatat 17–25% pada musim hujan dan 25–40% pada musim kemarau; cemaran aflatoksin pada biji di tingkat pedagang pengecer jauh lebih tinggi daripada pada polong segar di tingkat petani.",
+  "terkait": ["penggerek-batang-jagung", "ulat-buah", "ulat-grayak-jagung", "uret"],
+  "halaman_terkait": ["/pangan/kacang-tanah/", "/pangan/jagung/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Aflatoksin bersifat karsinogenik dan tahan panas, sehingga tidak hilang dengan pemasakan biasa. Batas maksimum mikotoksin dalam pangan di Indonesia diatur dalam SNI 7385; kadar aflatoksin hanya dapat dipastikan dengan uji laboratorium.",
+  "sumber": [
+    { "judul": "Aflatoksin pada Kacang Tanah dan Pengendaliannya", "penerbit": "A.A. Rahmianna & E. Ginting — Madza Media; disebarluaskan BRMP Kementerian Pertanian", "tahun": 2023, "url": "https://brmp.pertanian.go.id/informasi-publik/download/teknologi-teknis-pendukung/aflatoksin-pada-kacang-tanah-dan-pengendaliannya" },
+    { "judul": "Kualitas Fisik, Populasi Aspergillus flavus, dan Kandungan Aflatoksin B1 pada Biji Kacang Tanah Mentah", "penerbit": "O.S. Dharmaputra dkk. — Jurnal Fitopatologi Indonesia 9(4)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314603" },
+    { "judul": "Aspergillus flavus (ASPEFL)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ASPEFL" }
+  ],
+  "diperbarui": "2026-11-19"
+}

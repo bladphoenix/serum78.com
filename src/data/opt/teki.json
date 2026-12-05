@@ -1,0 +1,92 @@
+{
+  "slug": "teki",
+  "nama": "Teki",
+  "nama_lain": ["rumput teki", "purple nutsedge", "nutgrass"],
+  "nama_ilmiah": "Cyperus rotundus",
+  "penulis_takson": "L.",
+  "kategori": "gulma",
+  "golongan": "teki",
+  "taksonomi": "Cyperaceae",
+  "tanaman_inang": [
+    "padi-gogo",
+    "jagung",
+    "sorgum",
+    "kedelai",
+    "kacang-tanah",
+    "kacang-hijau",
+    "buncis",
+    "bawang-merah",
+    "bawang-putih",
+    "cabai-merah",
+    "cabai-rawit",
+    "melon",
+    "semangka",
+    "tebu",
+    "tembakau",
+    "jahe",
+    "kunyit",
+    "temulawak",
+    "nanas"
+  ],
+  "inang_lain": "Tumbuh di hampir semua lahan kering terbuka: tegalan, kebun sayur, perkebunan muda, pekarangan, dan tepi jalan; jarang bertahan di sawah yang tergenang terus.",
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "fase_rentan": "Awal pertumbuhan tanaman semusim sampai tajuk menutup; bawang, tanaman rimpang, dan sayuran bertajuk kecil paling dirugikan.",
+  "ringkas": "Gulma tahunan berumbi yang dijuluki gulma terburuk di dunia; umbinya berantai di dalam tanah sehingga tumbuh lagi setelah disiangi, dan menekan tanaman lahan kering sejak awal tumbuh.",
+  "ciri": [
+    "Batang berpenampang segitiga, padat (tidak berongga), dan tidak beruas; inilah pembeda teki dari rumput.",
+    "Daun hijau tua mengilap, sempit memanjang, tersusun tiga arah dari pangkal batang.",
+    "Bunga tersusun seperti payung di ujung batang dengan bulir cokelat kemerahan sampai keunguan; di bawahnya ada beberapa daun pelindung.",
+    "Di dalam tanah terdapat umbi lonjong yang keras, cokelat kehitaman, beraroma, dan tersusun berantai dihubungkan rimpang; setiap umbi mempunyai beberapa mata tunas.",
+    "Berkembang biak terutama dengan umbi dan rimpang; bijinya sedikit dan jarang berperan."
+  ],
+  "dampak": "Teki termasuk gulma paling merugikan di dunia dan dijuluki gulma terburuk dunia (Holm dkk., 1977). Teki bersaing kuat merebut hara dan air, terutama pada tanaman bertajuk kecil seperti bawang dan pada awal pertumbuhan tanaman lahan kering, serta dilaporkan mengeluarkan senyawa alelopati yang menghambat tanaman lain. Karena umbinya bertahan di tanah, teki hampir selalu tumbuh kembali setelah disiangi biasa sehingga biaya penyiangan tinggi.",
+  "bioekologi": "Teki adalah tumbuhan tahunan C4 yang berkembang biak terutama dengan umbi. Rimpang yang tumbuh dari satu tanaman ujungnya membesar menjadi umbi baru atau muncul ke permukaan sebagai tunas baru, sehingga dalam satu musim terbentuk jaringan umbi yang sangat banyak. Hanya sebagian mata tunas yang tumbuh; bila rantai umbi terpotong oleh pengolahan tanah atau penyiangan, mata tunas yang tadinya dorman ikut tumbuh. Umbi dapat bertahan lama di dalam tanah, tetapi mati bila terjemur sampai kering. Teki membutuhkan cahaya penuh dan tertekan oleh naungan serta genangan yang lama.",
+  "faktor_pemicu": [
+    "Pengolahan tanah dan penyiangan yang memotong rantai umbi lalu menyebarkannya",
+    "Alat, bibit berpolibag, atau pupuk kandang yang membawa umbi dari lahan lain",
+    "Lahan terbuka dan tanaman bertajuk jarang",
+    "Penyiangan dengan memangkas daun saja tanpa mengendalikan umbi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Jangan memindahkan tanah, bibit berpolibag, atau pupuk kandang yang membawa umbi teki; bersihkan alat dari tanah sebelum pindah lahan.",
+      "Gunakan jarak tanam dan pemupukan yang membuat tajuk cepat menutup karena teki tidak tahan naungan.",
+      "Bila memungkinkan, gilir dengan padi sawah: penggenangan yang lama menekan teki.",
+      "Pakai mulsa jerami yang tebal atau mulsa plastik yang dipasang rapat; tunas teki yang runcing dapat menembus mulsa plastik tipis, jadi cabut tunas yang lolos sedini mungkin."
+    ],
+    "hayati": [
+      "Belum ada agens hayati teki yang tersedia luas bagi petani; jamur karat _Puccinia philippinensis_ masih diteliti di Indonesia sebagai calon pengendali hayati.",
+      "Tanaman sela atau penutup tanah yang tumbuh cepat dan rapat membantu menaungi dan menekan teki."
+    ],
+    "mekanis_fisik": [
+      "Olah tanah kering berulang pada musim kemarau untuk mengangkat umbi ke permukaan, lalu biarkan terjemur sampai kering atau kumpulkan dan musnahkan.",
+      "Siangi dini dan berulang setiap kali tunas baru muncul untuk menguras cadangan makanan umbi; cabut sampai umbinya ikut terangkat.",
+      "Pada bedengan bawang dan sayuran, cabut teki dengan tangan sebelum tanaman pokok tertekan."
+    ],
+    "kimia": {
+      "catatan": "Untuk persiapan lahan, gunakan herbisida sistemik terdaftar yang terangkut sampai ke umbi; semprot saat teki tumbuh aktif dan berdaun cukup, lalu tunggu sesuai label sebelum mengolah tanah. Pada tanaman yang sedang tumbuh, hanya gunakan herbisida selektif yang labelnya mencantumkan teki untuk tanaman tersebut, dan jaga agar semprotan tidak mengenai tanaman pokok. Penyemprotan biasanya perlu diulang karena umbi yang dorman tumbuh belakangan. Ikuti dosis label.",
+      "bahan_aktif": ["glifosat"]
+    }
+  },
+  "vektor": null,
+  "status": ["Gulma utama lahan kering, sayuran, dan perkebunan muda"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran menengah, terutama lahan kering terbuka dan kebun sayur.",
+  "terkait": ["rumput-belulang", "alang-alang", "babadotan"],
+  "halaman_terkait": [
+    "/budidaya/gulma-dan-pengendaliannya/",
+    "/budidaya/pengolahan-tanah/",
+    "/hortikultura/bawang-merah/",
+    "/pangan/kedelai/",
+    "/pangan/jagung/"
+  ],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Cyperus rotundus (CYPRO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/CYPRO" },
+    { "judul": "The World's Worst Weeds: Distribution and Biology (L.G. Holm, D.L. Plucknett, J.V. Pancho, J.P. Herberger)", "penerbit": "University Press of Hawaii", "tahun": 1977 },
+    { "judul": "Weed Management for Developing Countries (FAO Plant Production and Protection Paper 120; R. Labrada, J.C. Caseley, C. Parker, ed.)", "penerbit": "FAO", "tahun": 1994 },
+    { "judul": "Pengaruh kerapatan gulma teki (Cyperus rotundus L.) terhadap tanaman buncis tegak (Phaseolus vulgaris L.) (I.F. Nugroho, Y. Sugito, E. Widaryanto)", "penerbit": "Jurnal Produksi Tanaman 6(4)", "tahun": 2018, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/779733" },
+    { "judul": "Patogenisitas jamur karat (Puccinia philippinensis Syd.) pada gulma teki (Cyperus rotundus L.) (M.T. Fauzi)", "penerbit": "Jurnal Hama dan Penyakit Tumbuhan Tropika 9(2): 141–148", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/482000" }
+  ],
+  "diperbarui": "2026-11-19"
+}

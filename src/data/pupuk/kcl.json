@@ -1,0 +1,28 @@
+{
+  "slug": "kcl",
+  "nama": "KCl",
+  "nama_lain": ["Kalium klorida", "MOP (muriate of potash)", "Pupuk K"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "KCl",
+  "ringkas": "Pupuk kalium paling umum (minimal 60% K₂O) untuk memperkuat batang, ketahanan tanaman, serta mutu gabah dan buah; sebagian besar dipenuhi dari impor.",
+  "kandungan": { "K2O": 60, "Cl": [45, 47] },
+  "bentuk": "Kristal atau butiran/gelintiran",
+  "warna": "Kemerahan atau putih",
+  "reaksi_tanah": "Netral (garam netral)",
+  "kelarutan": "Mudah larut dalam air",
+  "standar": "SNI 02-2805-2005 (wajib): K₂O min. 60%, kadar air maks. 1%",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi sektor pertanian; kebutuhan K petani bersubsidi dipenuhi melalui NPK."
+  },
+  "kegunaan": "Sumber kalium untuk kekuatan batang dan ketahanan rebah, ketahanan terhadap penyakit dan kekeringan, pembentukan gula dan pati, serta mutu gabah, umbi, dan buah.",
+  "cara_aplikasi": "Diberikan 1–2 kali, umumnya bersamaan dengan pemberian urea pertama dan/atau menjelang fase generatif. Sebar atau benamkan di larikan lalu tutup tanah. Pada tanah berpasir, bagi menjadi beberapa kali karena kalium mudah tercuci.",
+  "perhatian": "Kadar klor tinggi (±45–47% Cl). Hindari dosis besar pada tanaman peka klor (tembakau, kentang, beberapa tanaman buah) dan tanah salin; gunakan ZK atau KNO₃ sebagai gantinya.",
+  "halaman": "/pupuk/kcl/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Tabel 5: SNI 02-2805-2005)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "Fertilizer use by crop in Indonesia", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e08.htm" },
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 15 Tahun 2025 (Pasal 5: jenis pupuk bersubsidi sektor pertanian)", "penerbit": "Kementerian Pertanian", "tahun": 2025, "url": "https://pasal.id/en/peraturan/permen/permentan-no-15-tahun-2025" }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+ "slug": "unsur-hara-tanaman",
+ "judul": "Unsur hara tanaman",
+ "deskripsi": "Unsur hara esensial dan bermanfaat: bentuk yang diserap, mobilitas dalam tanaman, letak gejala kekurangan, dan sumber pupuknya.",
+ "sumber": {
+  "nama": "Serum78 — dihimpun dari pustaka nutrisi tanaman"
+ },
+ "kolom": [
+  {
+   "id": "nama",
+   "label": "Unsur",
+   "tipe": "teks"
+  },
+  {
+   "id": "simbol",
+   "label": "Simbol",
+   "tipe": "teks"
+  },
+  {
+   "id": "kelompok",
+   "label": "Kelompok",
+   "tipe": "teks"
+  },
+  {
+   "id": "bentuk",
+   "label": "Diserap sebagai",
+   "tipe": "teks"
+  },
+  {
+   "id": "mobilitas",
+   "label": "Mobilitas",
+   "tipe": "teks"
+  },
+  {
+   "id": "lokasi",
+   "label": "Gejala di",
+   "tipe": "teks"
+  },
+  {
+   "id": "pupuk",
+   "label": "Sumber pupuk",
+   "tipe": "teks"
+  }
+ ],
+ "baris": [
+  {
+   "nama": "Fosfor",
+   "simbol": "P",
+   "kelompok": "makro-primer",
+   "bentuk": "H₂PO₄⁻ (dominan pada pH tanah umum), HPO₄²⁻ (meningkat bila pH naik)",
+   "mobilitas": "Mobil",
+   "lokasi": "Daun tua lebih dulu",
+   "pupuk": "SP-36, TSP (tripel superfosfat), Fosfat alam, DAP (diamonium fosfat), NPK bersubsidi 15-10-12 (NPK Phonska), NPK Phonska 15-15-15, NPK 16-16-16, Pupuk kandang"
+  },
+  {
+   "nama": "Kalium",
+   "simbol": "K",
+   "kelompok": "makro-primer",
+   "bentuk": "K⁺",
+   "mobilitas": "Mobil",
+   "lokasi": "Tepi dan ujung daun tua",
+   "pupuk": "KCl, ZK (kalium sulfat), KNO₃ (kalium nitrat), NPK bersubsidi 15-10-12 (NPK Phonska), NPK Phonska 15-15-15, NPK 16-16-16"
+  },
+  {
+   "nama": "Nitrogen",
+   "simbol": "N",
+   "kelompok": "makro-primer",
+   "bentuk": "NO₃⁻ (nitrat), NH₄⁺ (amonium)",
+   "mobilitas": "Mobil",
+   "lokasi": "Daun tua (bagian bawah) lebih dulu",
+   "pupuk": "Urea, ZA (amonium sulfat), NPK bersubsidi 15-10-12 (NPK Phonska), NPK Phonska 15-15-15, NPK 16-16-16, DAP (diamonium fosfat), KNO₃ (kalium nitrat), Pupuk kandang, Kompos"
+  },
+  {
+   "nama": "Belerang (sulfur)",
+   "simbol": "S",
+   "kelompok": "makro-sekunder",
+   "bentuk": "SO₄²⁻ (sulfat), SO₂ dari udara (sedikit, lewat daun)",
+   "mobilitas": "Agak mobil",
+   "lokasi": "Daun muda lebih dulu",
+   "pupuk": "ZA (amonium sulfat), ZK (kalium sulfat), Gipsum, Kieserit, SP-36, NPK Phonska 15-15-15, NPK bersubsidi 15-10-12 (NPK Phonska)"
+  },
+  {
+   "nama": "Kalsium",
+   "simbol": "Ca",
+   "kelompok": "makro-sekunder",
+   "bentuk": "Ca²⁺",
+   "mobilitas": "Imobil",
+   "lokasi": "Titik tumbuh, daun muda, ujung akar, dan buah",
+   "pupuk": "Kaptan (kapur pertanian), Dolomit, Gipsum, TSP (tripel superfosfat), Fosfat alam"
+  },
+  {
+   "nama": "Magnesium",
+   "simbol": "Mg",
+   "kelompok": "makro-sekunder",
+   "bentuk": "Mg²⁺",
+   "mobilitas": "Mobil",
+   "lokasi": "Daun tua, di antara tulang daun",
+   "pupuk": "Dolomit, Kieserit"
+  },
+  {
+   "nama": "Besi",
+   "simbol": "Fe",
+   "kelompok": "mikro",
+   "bentuk": "Fe²⁺, Fe-khelat (lebih sedikit; Fe³⁺ direduksi dulu di permukaan akar)",
+   "mobilitas": "Imobil",
+   "lokasi": "Daun muda",
+   "pupuk": "Pupuk kandang, Kompos"
+  },
+  {
+   "nama": "Boron",
+   "simbol": "B",
+   "kelompok": "mikro",
+   "bentuk": "H₃BO₃ (asam borat tak terurai), H₂BO₃⁻",
+   "mobilitas": "Imobil",
+   "lokasi": "Titik tumbuh, daun muda, bunga, dan buah",
+   "pupuk": "Borat (boraks)"
+  },
+  {
+   "nama": "Klor (klorin)",
+   "simbol": "Cl",
+   "kelompok": "mikro",
+   "bentuk": "Cl⁻ (klorida)",
+   "mobilitas": "",
+   "lokasi": "Daun muda (kekurangan); ujung dan tepi daun (keracunan)",
+   "pupuk": "KCl"
+  },
+  {
+   "nama": "Mangan",
+   "simbol": "Mn",
+   "kelompok": "mikro",
+   "bentuk": "Mn²⁺",
+   "mobilitas": "Imobil",
+   "lokasi": "Daun muda",
+   "pupuk": ""
+  },
+  {
+   "nama": "Molibdenum",
+   "simbol": "Mo",
+   "kelompok": "mikro",
+   "bentuk": "MoO₄²⁻ (molibdat)",
+   "mobilitas": "Agak mobil",
+   "lokasi": "Daun tengah dan daun tua",
+   "pupuk": ""
+  },
+  {
+   "nama": "Nikel",
+   "simbol": "Ni",
+   "kelompok": "mikro",
+   "bentuk": "Ni²⁺",
+   "mobilitas": "",
+   "lokasi": "Jarang terlihat di lapangan",
+   "pupuk": ""
+  },
+  {
+   "nama": "Seng (zink)",
+   "simbol": "Zn",
+   "kelompok": "mikro",
+   "bentuk": "Zn²⁺",
+   "mobilitas": "Imobil",
+   "lokasi": "Daun muda dan tengah; pada padi bercak karat di daun bawah",
+   "pupuk": ""
+  },
+  {
+   "nama": "Tembaga",
+   "simbol": "Cu",
+   "kelompok": "mikro",
+   "bentuk": "Cu²⁺, Cu⁺",
+   "mobilitas": "Imobil",
+   "lokasi": "Daun muda dan pucuk",
+   "pupuk": ""
+  },
+  {
+   "nama": "Silikon (silika)",
+   "simbol": "Si",
+   "kelompok": "bermanfaat",
+   "bentuk": "Si(OH)₄ (asam monosilikat tak terurai)",
+   "mobilitas": "Imobil",
+   "lokasi": "Daun dewasa (padi)",
+   "pupuk": ""
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "vanili",
+  "nama": "Vanili",
+  "nama_latin": "Vanilla planifolia Jacks. ex Andrews",
+  "famili": "Orchidaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Rempah",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/perkebunan/vanili/",
+  "ringkas": "Anggrek merambat penghasil polong vanili beraroma; butuh tiang panjat, naungan, penyerbukan dengan tangan, dan pengolahan (curing) yang teliti.",
+  "umur_panen": { "min": 2, "max": 3, "satuan": "tahun", "keterangan": "setelah tanam setek sampai mulai berbunga; polong dipanen sekitar 8–9 bulan setelah penyerbukan" },
+  "syarat_tumbuh": {
+    "suhu_c": [20, 30],
+    "curah_hujan_mm_th": [1000, 2000],
+    "ph": [5.5, 7.0],
+    "kelembapan_persen": [65, 75],
+    "penyinaran": "Peka sinar matahari langsung; intensitas cahaya yang dibutuhkan 30–50% (perlu naungan)",
+    "drainase": "Baik; tanah bertekstur ringan dan kaya bahan organik",
+    "tanah_cocok": ["latosol", "andosol", "regosol"],
+    "catatan": "Iklim tropis panas dan lembap dengan 150–180 hari hujan per tahun. Perakaran dangkal sehingga peka kemarau panjang; bahan organik tinggi penting untuk menahan air. Cahaya berlebih membuat daun menguning dan lemah. Pohon naungan sebaiknya tidak gugur daun pada musim kemarau."
+  },
+  "pola_tanam": [
+    { "id": "1-5x1-5", "nama": "Persegi 1,5 × 1,5 m (tiang panjat)", "tipe": "persegi", "jarak_m": [1.5, 1.5], "satuan_tanam": "tanaman", "default": true, "keterangan": "Satu tiang panjat untuk satu atau dua setek" },
+    { "id": "1x1-5", "nama": "Persegi panjang 1 × 1,5 m", "tipe": "persegi", "jarak_m": [1.5, 1], "satuan_tanam": "tanaman", "keterangan": "Lebih rapat, umumnya dengan tiang panjat mati" },
+    { "id": "1-5x2", "nama": "Persegi panjang 1,5 × 2 m", "tipe": "persegi", "jarak_m": [2, 1.5], "satuan_tanam": "tanaman", "keterangan": "Gawangan lebih lebar untuk lalu lintas perawatan" }
+  ],
+  "benih": {
+    "bahan_tanam": "setek",
+    "satuan_benih": "setek",
+    "sulam_persen": 10,
+    "persemaian": "Setek batang dari tanaman induk sehat (bukan dari kebun terserang busuk batang); setek panjang dapat langsung ditanam di dekat tiang panjat, setek pendek dibibitkan dulu di polybag bernaungan.",
+    "keterangan": "Gunakan bahan tanam dari kebun bebas penyakit busuk batang vanili (BBV)."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan (2024), Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Tabel 30 (vanili); SP-36 dan KCl menurut status P dan K tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha/tahun", "waktu": "2 kali setahun (setiap semester separuh dosis)" },
+      { "pupuk": "sp-36", "dosis": [120, 180], "satuan": "kg/ha/tahun", "waktu": "2 kali setahun; 180 kg untuk status P rendah" },
+      { "pupuk": "kcl", "dosis": [160, 240], "satuan": "kg/ha/tahun", "waktu": "2 kali setahun; 240 kg untuk status K rendah" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 (Kementan 2024, Tabel 30)", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [650, 825], "satuan": "kg/ha/tahun" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [10, 10], "satuan": "kg/pohon/tahun", "waktu": "Sebagai mulsa tebal bahan organik di sekitar perakaran, ditambah sedikit demi sedikit" }
+    ],
+    "jadwal": [
+      { "waktu": "Awal musim hujan", "rincian": "Separuh dosis pupuk anorganik disebar tipis di daerah perakaran lalu ditutup mulsa; jangan merusak akar dangkal." },
+      { "waktu": "Menjelang kemarau", "rincian": "Separuh sisanya; tambahkan bahan organik untuk menjaga kelembapan." }
+    ],
+    "keterangan": "Akar vanili dangkal dan tumbuh di lapisan mulsa, sehingga pupuk jangan dibenamkan dalam-dalam atau diletakkan menempel pada batang. Pada 4.444 tanaman/ha, urea 200 kg/ha setara ±45 g per tanaman per tahun."
+  },
+  "air": {
+    "kebutuhan": "Hujan 1.000–2.000 mm/tahun dengan 150–180 hari hujan; kelembapan udara 65–75%.",
+    "kritis": "Kemarau panjang mengeringkan akar dangkal; genangan dan kelembapan berlebih memicu busuk batang."
+  },
+  "hasil": {
+    "potensi": [0.14, 0.85],
+    "label": "Produktivitas",
+    "satuan": "t/ha/tahun",
+    "bentuk": "vanili; kisaran produktivitas teramati 2020 dari rata-rata nasional sampai Jawa Timur (bukan potensi varietas)",
+    "keterangan": "Rata-rata nasional 0,14–0,16 t/ha; Jawa Timur mencapai 0,85 t/ha pada 2020 (Ditjenbun, dalam Kementan 2024)."
+  },
+  "opt_utama": {
+    "hama": ["Kepik pengisap", "Siput dan bekicot", "Ulat pemakan daun dan pucuk"],
+    "penyakit": ["Busuk batang vanili (BBV, Fusarium oxysporum f. sp. vanillae)", "Busuk pucuk dan busuk buah (Phytophthora)", "Antraknosa"]
+  },
+  "varietas": [
+    { "nama": "Vanilla planifolia", "keterangan": "Jenis vanili budidaya utama di Indonesia" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (bagian tanaman vanili; Tabel 20, 21, dan 30)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" },
+    { "judul": "Budi daya Tanaman Vanili (dikutip dalam Kementan 2024)", "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2011 }
+  ]
+}

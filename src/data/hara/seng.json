@@ -1,0 +1,40 @@
+{
+  "slug": "seng",
+  "nama": "Seng (zink)",
+  "simbol": "Zn",
+  "kelompok": "mikro",
+  "ringkas": "Unsur mikro untuk kerja banyak enzim, pembentukan auksin, dan sintesis protein. Bersama boron, kekurangan Zn dianggap masalah unsur mikro terpenting di dunia, dan sering muncul di sawah yang tergenang terus.",
+  "bentuk_diserap": ["Zn²⁺"],
+  "mobilitas": "Imobil",
+  "lokasi_gejala": "Daun muda dan tengah; pada padi bercak karat di daun bawah",
+  "fungsi": [
+    "Dibutuhkan langsung atau tidak langsung oleh banyak sistem enzim",
+    "Berperan dalam pembentukan auksin (hormon tumbuh) dan sintesis RNA serta protein",
+    "Mempengaruhi pembentukan biji dan kecepatan pemasakan"
+  ],
+  "gejala_kekurangan": [
+    "Tanaman kerdil dan anakan sedikit; ruas memendek",
+    "Bercak hijau muda, kekuningan, atau keputihan pada daun; pada jagung pita klorosis di kiri-kanan tulang daun utama",
+    "Pada padi bercak cokelat berkarat yang dapat menutupi daun bawah",
+    "Pada pohon buah daun kecil-kecil bergerombol di ujung ranting (roset, little leaf); pembungaan dan pemasakan terlambat"
+  ],
+  "gejala_kelebihan": [
+    "Pertumbuhan akar dan perluasan daun terhambat, diikuti klorosis",
+    "Umumnya terjadi bila kadar Zn jaringan lebih dari 200 ppm"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah tergenang terus-menerus (sawah) yang menurunkan ketersediaan Zn",
+    "Tanah basa atau berkapur dan pengapuran berlebihan",
+    "Tanah merah/laterit yang sangat melapuk, bertekstur kasar, dan miskin bahan organik",
+    "Pasokan P yang sangat tinggi dari tanah atau pupuk (terutama pada jagung)",
+    "Pertanaman intensif dengan hasil tinggi tanpa pengembalian unsur mikro"
+  ],
+  "kadar_cukup_jaringan": "Kisaran umum 21–150 ppm bahan kering, di atas 200 ppm berisiko meracuni (FAO 2006); kadar kritis padi 20 ppm; daun ke-17 kelapa sawit menghasilkan optimum 12–18 ppm",
+  "halaman": "/hara/seng/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika seng; defisiensi Zn dan B terpenting secara global; Tabel 14 kadar kritis hara tanaman)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Interpretation and Management of Oil Palm Leaf Analysis Data (Better Crops International 13(1): 48–51; Tabel 3 menurut von Uexküll & Fairhurst 1991)", "penerbit": "Fairhurst, T.H. & Mutert, E. — PPI/PPIC", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (takaran Zn untuk padi, jagung, kedelai)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "kutu-daun-kapas",
+  "nama": "Kutu daun kapas",
+  "nama_lain": ["kutu daun melon", "cotton aphid", "melon aphid"],
+  "nama_ilmiah": "Aphis gossypii",
+  "penulis_takson": "Glover, 1877",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Aphididae",
+  "tanaman_inang": ["mentimun", "melon", "semangka", "terung", "talas", "cabai-merah", "cabai-rawit", "jeruk"],
+  "inang_lain": "Sangat polifag: kapas, okra, labu-labuan lain, kubis-kubisan, kembang sepatu, dan banyak gulma.",
+  "bagian_diserang": ["daun muda", "pucuk", "bunga"],
+  "fase_rentan": "Fase vegetatif sampai awal berbunga; bibit di persemaian sangat rawan tertular virus.",
+  "ringkas": "Kutu daun kecil kuning sampai hijau gelap yang bergerombol di balik daun muda; daun keriting dan lengket berjelaga. Penular penting virus mosaik mentimun, virus pada cabai, dan tristeza jeruk.",
+  "gejala": [
+    "Koloni kutu berwarna kuning pucat, hijau, sampai hijau tua kehitaman di permukaan bawah daun muda dan pucuk.",
+    "Daun muda keriting, mengerut, dan menggulung ke bawah; pertumbuhan pucuk terhambat.",
+    "Embun madu membuat daun dan buah lengket, lalu ditumbuhi cendawan jelaga hitam yang menghalangi cahaya.",
+    "Tanaman di sekitar koloni dapat menunjukkan gejala virus: daun belang mosaik, keriting, dan tanaman kerdil."
+  ],
+  "tanda": "Kutu kecil berbentuk buah pir dengan warna beragam dari kuning pucat sampai hijau gelap; tabung di ujung perut (kornikel) pendek dan berwarna gelap; ada bentuk bersayap dan tidak bersayap.",
+  "bioekologi": "Kutu berkembang biak tanpa kawin dan melahirkan nimfa, sehingga populasinya cepat meningkat, terutama pada cuaca kering. Kutu bersayap muncul saat koloni padat dan menyebar ke pertanaman lain. Kutu ini menularkan banyak virus secara nonpersisten, antara lain virus mosaik mentimun (CMV), virus pada labu-labuan, dan virus belang ubi jalar, serta menularkan virus tristeza jeruk secara semipersisten. Kutu daun kapas dikenal cepat menjadi kebal bila insektisida dengan cara kerja yang sama dipakai terus-menerus.",
+  "faktor_pemicu": [
+    "Cuaca kering dan panas",
+    "Pemupukan N berlebih",
+    "Penyemprotan insektisida berspektrum luas yang membunuh musuh alami",
+    "Gulma inang di sekitar lahan",
+    "Semut yang menjaga koloni kutu"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Semai bibit di persemaian berkasa dan pindahkan hanya bibit yang sehat.",
+      "Gunakan mulsa plastik perak dan bersihkan gulma inang di sekitar lahan.",
+      "Pada cabai merah, tanaman perangkap sawi (_Brassica juncea_) yang ditanam berselang dengan baris cabai menarik kutu daun menjauhi tanaman utama.",
+      "Pupuk N secukupnya dan tanam serempak dalam satu hamparan."
+    ],
+    "hayati": [
+      "Lestarikan predator kumbang koksi _Cheilomenes sexmaculata_, larva lalat Syrphidae, _Chrysoperla_, dan tawon parasitoid kutu daun.",
+      "Pestisida nabati seperti minyak cengkih, minyak serai wangi, atau ekstrak mimba dapat menekan kutu; formulasi nano minyak cengkih yang diuji pada cabai efektif terhadap kutu dan relatif selektif terhadap kumbang koksi pemangsa."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap kuning berperekat untuk memantau kutu bersayap.",
+      "Semprot koloni dengan air untuk merontokkan kutu pada pertanaman kecil, dan potong pucuk yang dipenuhi koloni.",
+      "Cabut dan musnahkan tanaman yang bergejala virus."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila koloni meluas dan musuh alami sedikit. Pakai yang terdaftar untuk tanaman sasaran, ikuti dosis label, dan selalu gilir kelompok cara kerja (IRAC) karena kutu ini cepat kebal. Hindari menyemprot bunga yang sedang dikunjungi lebah penyerbuk, dan patuhi batas waktu sebelum panen.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Cheilomenes sexmaculata_ (kumbang koksi)", "Larva lalat Syrphidae", "_Chrysoperla_ spp.", "Tawon parasitoid kutu daun (Aphidiinae dan Aphelinidae)"],
+  "status": ["OPT penting mentimun, melon, semangka, dan cabai"],
+  "sebaran": "Seluruh Indonesia, dari dataran rendah sampai dataran tinggi.",
+  "terkait": ["kutu-daun-kacang", "kutu-daun-persik", "virus-mosaik-mentimun", "tristeza", "virus-belang-ubi-jalar", "virus-bercak-cincin-pepaya", "virus-mosaik-kacang", "virus-mosaik-kedelai", "kutu-kebul"],
+  "halaman_terkait": ["/hortikultura/mentimun/", "/hortikultura/melon/", "/hortikultura/semangka/", "/hortikultura/cabai-merah/", "/hortikultura/jeruk/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Bedakan dari kutu daun persik (_Myzus persicae_) yang kornikelnya lebih panjang dan berwarna terang seperti tubuhnya; keduanya menularkan virus yang serupa.",
+  "sumber": [
+    { "judul": "Pengaruh Jumlah Baris Tanaman Perangkap pada Tanaman Cabai Merah (Capsicum annum L.) untuk Mengendalikan Serangan Kutu Daun Aphis gossypii Glover", "penerbit": "D. Salbiah, A. Sutikno & B.P. Turnip — PEST Tropical Journal 1(2)", "tahun": 2013, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/138657" },
+    { "judul": "Toxicity of Clove Oil Nanoparticle against Aphis gossypii on Chili (Capsicum annuum) and Its Predator (Cheilomenes sexmaculata)", "penerbit": "S. Ikawati dkk. — Journal of Tropical Life Science 14(3)", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4343313" },
+    { "judul": "Aphids on the World's Crops: An Identification and Information Guide", "penerbit": "R.L. Blackman & V.F. Eastop — John Wiley & Sons", "tahun": 2000 },
+    { "judul": "Aphis gossypii (APHIGO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/APHIGO" }
+  ],
+  "diperbarui": "2026-11-19"
+}

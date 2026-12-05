@@ -1,0 +1,182 @@
+/* =====================================================================
+   Serum78 — peta potensi lahan & hasil pertanian (docs/SPEK-PETA-POTENSI.md §4)
+   Dimuat di /peta-potensi/… dan di beranda (bila memuat class="peta…").
+   Warna klaster & kesuburan sudah divalidasi untuk buta warna dan kontras
+   (ordinal satu rona; mode gelap memakai langkahnya sendiri) — jangan diubah
+   tanpa validasi ulang. Tidak ada gaya sebaris: SVG diwarnai lewat kelas ini.
+   ===================================================================== */
+
+:root {
+  --peta-a: #1d5c30;
+  --peta-b: #3f8f52;
+  --peta-c: #86c08f;
+  --peta-ks-tinggi: #5e3a20;
+  --peta-ks-sedang: #93633d;
+  --peta-ks-rendah: #c49a72;
+  --peta-na-isi: #ebe7da;
+  --peta-na-garis: #b9b3a1;
+  /* Huruf di atas isian: putih di kelas tua (A/B, kesuburan tinggi/sedang), gelap di kelas muda (C, rendah). */
+  --peta-huruf-tua: #ffffff;
+  --peta-huruf-muda: #1c241f;
+  /* Klaster B (#3f8f52) bernada tengah: putih maupun #1c241f hanya 3,99:1, hitam 5,26:1. */
+  --peta-huruf-b: #000000;
+}
+
+/* Selektor mode gelap sama dengan app.css. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --peta-a: #a6dcaf;
+    --peta-b: #5fae70;
+    --peta-c: #2f6e40;
+    --peta-ks-tinggi: #e3c3a0;
+    --peta-ks-sedang: #b0845b;
+    --peta-ks-rendah: #7a5233;
+    --peta-na-isi: #223027;
+    --peta-na-garis: #3a4a3f;
+    /* Kebalikan mode terang: kelas "tua" kini terang → huruf gelap; kelas "muda" kini gelap → huruf terang. */
+    --peta-huruf-tua: #0f1512;
+    --peta-huruf-muda: #e3eae4;
+    --peta-huruf-b: #0f1512;
+  }
+}
+
+/* ---------- Bingkai peta ---------- */
+figure.peta { margin: 0 0 1.5rem; padding: .75rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius); min-width: 0; }
+figure.peta svg { display: block; width: 100%; height: auto; }
+figure.peta figcaption { margin-top: .65rem; color: var(--c-text); font-size: .9rem; }
+
+/* Provinsi: garis batas = warna permukaan, tidak ikut membesar saat peta diperbesar. */
+.peta .prov path { stroke: var(--c-surface); stroke-width: .6px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.peta .prov.k-a path { fill: var(--peta-a); }
+.peta .prov.k-b path { fill: var(--peta-b); }
+.peta .prov.k-c path { fill: var(--peta-c); }
+.peta .prov.ks-tinggi path { fill: var(--peta-ks-tinggi); }
+.peta .prov.ks-sedang path { fill: var(--peta-ks-sedang); }
+.peta .prov.ks-rendah path { fill: var(--peta-ks-rendah); }
+.peta .prov.sorot path { fill: var(--c-primary); }
+.peta .prov.redup path { fill: var(--c-surface-3); }
+/* .k-na sengaja tanpa aturan fill: isiannya atribut fill="url(#…-arsir)". */
+.peta .prov:hover path, .peta .prov:focus-visible path { stroke: var(--c-text); stroke-width: 1.5px; }
+.peta .prov:focus { outline: none; }
+.peta .prov:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 1px; }
+/* Garis sorot di atas semua provinsi (ditambahkan peta.js saat hover/fokus). */
+.peta .garis-aktif { fill: none; stroke: var(--c-text); stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+
+/* Arsir "tanpa data / tidak berproduksi" (pola di <defs> tiap peta). */
+.peta .arsir-isi { fill: var(--peta-na-isi); }
+.peta .arsir-garis { stroke: var(--peta-na-garis); stroke-width: 1.2; }
+.peta-kecil .arsir-garis { stroke-width: 1.6; }
+
+/* Huruf klaster/kesuburan di titik label provinsi besar — identitas bukan hanya warna. */
+.peta .huruf { pointer-events: none; font-family: var(--font); font-weight: 750; font-size: 13px; }
+.peta-kecil .huruf { font-size: 17px; }
+.peta .huruf .k-a, .peta .huruf .k-b, .peta .huruf .ks-tinggi, .peta .huruf .ks-sedang { fill: var(--peta-huruf-tua); }
+.peta .huruf .k-c, .peta .huruf .ks-rendah { fill: var(--peta-huruf-muda); }
+.peta .huruf .k-b { fill: var(--peta-huruf-b); }
+
+/* ---------- Legenda (figcaption) ---------- */
+.peta-legenda { list-style: none; padding: 0; margin: 0 0 .35rem; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+.peta-legenda li { margin: 0; display: inline-flex; align-items: center; gap: .45rem; line-height: 1.35; }
+.peta-legenda .jumlah, .peta-daftar .jumlah { color: var(--c-muted); font-weight: 400; }
+.sampel { display: inline-block; flex: none; width: 1.05rem; height: 1.05rem; border-radius: 4px; border: 1px solid var(--c-border-strong); vertical-align: -.18em; background: var(--c-surface-3); }
+.sampel.k-a { background: var(--peta-a); }
+.sampel.k-b { background: var(--peta-b); }
+.sampel.k-c { background: var(--peta-c); }
+.sampel.ks-tinggi { background: var(--peta-ks-tinggi); }
+.sampel.ks-sedang { background: var(--peta-ks-sedang); }
+.sampel.ks-rendah { background: var(--peta-ks-rendah); }
+.sampel.sorot { background: var(--c-primary); }
+.sampel.redup { background: var(--c-surface-3); }
+.sampel.k-na { background-color: var(--peta-na-isi); background-image: repeating-linear-gradient(45deg, var(--peta-na-garis) 0 1.5px, transparent 1.5px 4.5px); }
+.peta-catatan { margin: 0 0 .25rem; font-size: .84rem; color: var(--c-muted); }
+.peta-atribusi { margin: .35rem 0 0; font-size: .76rem; line-height: 1.4; color: var(--c-muted); }
+
+/* ---------- Tooltip (peta.js) ---------- */
+.peta-tip { position: absolute; z-index: 60; left: 0; top: 0; max-width: min(18rem, calc(100vw - 16px)); padding: .5rem .7rem; background: var(--c-surface); color: var(--c-text); border: 1px solid var(--c-border-strong); border-radius: var(--radius-sm); box-shadow: var(--shadow-2); font-size: .85rem; line-height: 1.4; pointer-events: none; }
+.peta-tip[hidden] { display: none; }
+.peta-tip strong { display: block; font-size: .95rem; }
+.peta-tip span { display: block; color: var(--c-muted); }
+.peta-tip span.utama { color: var(--c-text); font-weight: 650; }
+
+/* Tautan "lewati peta" — hanya tampak saat difokus keyboard. */
+.peta-lewati { position: absolute; left: -9999px; top: auto; }
+.peta-lewati:focus { position: static; display: inline-block; margin: 0 0 .5rem; padding: .45rem .8rem; border-radius: var(--radius-sm); background: var(--c-primary); color: var(--c-on-primary); }
+
+/* ---------- Tata letak halaman peta ---------- */
+.peta-halaman { padding-bottom: 2rem; }
+.peta-bagian { margin: 2.2rem 0; }
+.peta-bagian > h2 { margin-top: 0; padding-top: .35rem; border-top: 1px solid var(--c-border); }
+.peta-teks, .peta-bagian > p, .peta-bagian > ul:not(.chips):not(.peta-arti) { max-width: var(--prose); }
+.peta-prosa { max-width: var(--prose); }
+.peta-tautan li { margin: .35rem 0; }
+
+/* Arti klaster A/B/C */
+.peta-arti { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .75rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .peta-arti { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.peta-arti li { margin: 0; padding: .85rem 1rem; background: var(--c-surface); border: 1px solid var(--c-border); border-left: 6px solid var(--c-border-strong); border-radius: var(--radius-sm); }
+.peta-arti li.k-a { border-left-color: var(--peta-a); }
+.peta-arti li.k-b { border-left-color: var(--peta-b); }
+.peta-arti li.k-c { border-left-color: var(--peta-c); }
+.peta-arti h3 { margin: 0 0 .35rem; font-size: 1rem; display: flex; align-items: center; gap: .45rem; }
+.peta-arti p { margin: 0; font-size: .92rem; color: var(--c-muted); }
+
+/* Small multiples: 1 kolom → 2 kolom ≥ 760 px */
+.peta-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); margin: 0 0 1rem; }
+@media (min-width: 760px) { .peta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.peta-kartu { min-width: 0; display: flex; flex-direction: column; padding: .85rem .9rem .7rem; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius); box-shadow: var(--shadow-1); }
+.peta-kartu h3 { margin: 0 0 .5rem; font-size: 1.05rem; }
+.peta-kartu h3 .muted { font-weight: 500; }
+.peta-kartu figure.peta { margin: 0; padding: 0; border: 0; border-radius: 0; }
+.peta-kartu-tautan { margin: .6rem 0 0; padding-top: .55rem; border-top: 1px solid var(--c-border); font-weight: 650; }
+.peta-kartu-tautan a { display: inline-flex; align-items: center; gap: .3rem; }
+
+/* Daftar provinsi per klaster */
+.peta-daftar { display: grid; gap: .6rem; margin: 0 0 1rem; }
+.peta-daftar > div { padding: .7rem .9rem; background: var(--c-surface); border: 1px solid var(--c-border); border-left: 6px solid var(--c-border-strong); border-radius: var(--radius-sm); }
+.peta-daftar > .k-a { border-left-color: var(--peta-a); }
+.peta-daftar > .k-b { border-left-color: var(--peta-b); }
+.peta-daftar > .k-c { border-left-color: var(--peta-c); }
+.peta-daftar > .k-na { border-left-color: var(--peta-na-garis); }
+.peta-daftar dt { display: flex; align-items: center; gap: .45rem; font-weight: 700; }
+.peta-daftar dd { margin: .3rem 0 0; line-height: 1.55; }
+
+/* Sel klaster/kesuburan di tabel: sampel warna + teks (teks memakai warna teks, bukan warna data). */
+.kl { display: inline-flex; align-items: center; gap: .4rem; font-weight: 650; white-space: nowrap; }
+.kl-catatan { display: block; font-size: .76rem; font-weight: 400; line-height: 1.3; color: var(--c-muted); }
+.peta-tabel tr.baris-grup > th { background: var(--c-surface-3); color: var(--c-muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; padding-top: .45rem; padding-bottom: .45rem; }
+
+/* Halaman provinsi */
+.peta-provinsi-atas { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); align-items: start; margin-top: .5rem; }
+@media (min-width: 900px) { .peta-provinsi-atas { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+.peta-provinsi-atas figure.peta { margin-bottom: 0; }
+.peta-lokasi svg { max-height: 26rem; }
+.peta-kab { margin: 0 0 1rem; border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface); }
+.peta-kab > summary { cursor: pointer; padding: .65rem .9rem; font-weight: 650; }
+.peta-kab > ul { margin: 0; padding: 0 .9rem .8rem 2rem; }
+.kolom-daftar { columns: 2 13rem; column-gap: 1.5rem; }
+.kolom-daftar li { margin: .15rem 0; break-inside: avoid; }
+
+/* ---------- Beranda ---------- */
+.peta-beranda-grid { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 900px) { .peta-beranda-grid { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); } }
+.peta-beranda-grid figure.peta { margin: 0; }
+.peta-beranda-teks > p { margin-top: 0; }
+.peta-fakta { list-style: none; padding: 0; margin: 0 0 1.1rem; display: grid; gap: .55rem; }
+.peta-fakta li { margin: 0; padding: .6rem .8rem; background: var(--c-surface); border: 1px solid var(--c-border); border-left: 4px solid var(--peta-b); border-radius: var(--radius-sm); font-size: .94rem; line-height: 1.45; }
+.peta-fakta strong { color: var(--c-text); }
+
+/* ---------- Ringkasan pendataan petani (peta.js) ---------- */
+.petani-ringkas { margin: 0 0 1rem; }
+.petani-ringkas .stat-grid { margin-bottom: .75rem; }
+.petani-ringkas .peta-legenda { margin-bottom: .75rem; }
+.petani-ringkas > p:last-child { margin-bottom: 0; }
+
+/* ---------- Mode kontras paksa & cetak ---------- */
+@media (forced-colors: active) {
+  .peta .prov path { stroke: CanvasText; }
+  .sampel { forced-color-adjust: none; }
+}
+@media print {
+  .peta-tip, .peta-lewati, .petani-ringkas { display: none !important; }
+  figure.peta { break-inside: avoid; border-color: #999; }
+}

@@ -1,0 +1,7 @@
+{
+  "judul": "Konfigurasi peta potensi (fixture uji modul OPT — hanya bagian yang dibaca opt.mjs)",
+  "komoditas": [
+    { "slug": "padi", "nama": "Padi", "komoditas_situs": ["padi-sawah", "padi-gogo"] },
+    { "slug": "cabai-merah", "nama": "Cabai besar (cabai merah)", "komoditas_situs": ["cabai-merah"] }
+  ]
+}

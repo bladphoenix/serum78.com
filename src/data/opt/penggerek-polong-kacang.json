@@ -1,0 +1,64 @@
+{
+  "slug": "penggerek-polong-kacang",
+  "nama": "Penggerek polong kacang",
+  "nama_lain": ["ulat polong", "ulat Maruca", "bean pod borer", "legume pod borer"],
+  "nama_ilmiah": "Maruca vitrata",
+  "penulis_takson": "(Fabricius, 1787)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Crambidae",
+  "tanaman_inang": ["kacang-panjang", "kacang-hijau", "buncis"],
+  "inang_lain": "Kacang-kacangan lain seperti kacang tunggak, kacang gude, kecipir, dan kacang-kacangan liar (mis. _Crotalaria_ spp.) di sekitar lahan; kedelai kadang terserang.",
+  "bagian_diserang": ["kuncup bunga", "bunga", "polong", "pucuk"],
+  "fase_rentan": "Mulai berbunga sampai pengisian polong.",
+  "ringkas": "Ulat ngengat yang merangkai bunga dan polong kacang-kacangan dengan benang sutra lalu menggerek ke dalamnya; bunga rontok dan polong berlubang berisi kotoran.",
+  "gejala": [
+    "Kuncup bunga dan bunga dirangkai benang sutra, berisi ulat dan kotoran; bunga rontok.",
+    "Polong muda berlubang dengan kotoran ulat di mulut lubang; biji di dalamnya dimakan.",
+    "Beberapa bunga, polong, atau daun saling direkatkan benang sutra menjadi satu gumpalan.",
+    "Pucuk muda kadang digerek atau dirangkai sebelum tanaman berbunga.",
+    "Polong kacang panjang dan buncis yang berlubang tidak laku dijual; pada kacang hijau, biji rusak dan hasil turun."
+  ],
+  "tanda": "Ulat hijau pucat kekuningan dengan bintik-bintik gelap berpasangan di tiap ruas punggungnya; ngengat cokelat dengan bercak putih bening pada sayap depan, aktif malam hari.",
+  "bioekologi": "Ngengat aktif malam hari dan meletakkan telur pada kuncup bunga, bunga, dan pucuk. Ulat muda makan di dalam bunga, lalu berpindah ke polong dan menggerek ke dalamnya; seekor ulat dapat merusak beberapa bunga dan polong. Ulat tua berkepompong di dalam gumpalan bunga atau daun yang dirangkai, atau di tanah. Di daerah tropis hama ini dapat berkembang sepanjang tahun dan bertahan pada kacang-kacangan liar di sekitar lahan. Kepekaan varietas berbeda: dalam uji delapan varietas kacang hijau di Bengkulu, Vima 1, Vima 2, dan Vima 3 menunjukkan kerusakan biji paling rendah (sekitar 5,8–7,9%).",
+  "faktor_pemicu": [
+    "Pembungaan yang tidak serempak dan penanaman kacang-kacangan bersambung",
+    "Kacang-kacangan liar di sekitar lahan",
+    "Penyemprotan insektisida berlebihan yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dan rotasi dengan tanaman bukan kacang-kacangan.",
+      "Gunakan varietas yang lebih sedikit terserang; pada kacang hijau, Vima 1, Vima 2, dan Vima 3 menunjukkan kerusakan biji paling rendah dalam uji di Bengkulu.",
+      "Bersihkan kacang-kacangan liar dan sisa tanaman di sekitar lahan.",
+      "Amati bunga sejak awal berbunga, terutama bunga yang dirangkai benang."
+    ],
+    "hayati": [
+      "Insektisida hayati _Bacillus thuringiensis_ yang terdaftar untuk ulat dapat disemprotkan pada awal berbunga saat ulat masih muda dan belum masuk ke polong.",
+      "Lestarikan parasitoid larva dan predator seperti semut, laba-laba, dan kepik predator dengan mengurangi insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan bunga dan polong yang dirangkai benang atau berlubang.",
+      "Pasang lampu perangkap untuk memantau ngengat."
+    ],
+    "kimia": {
+      "catatan": "Bila serangan tinggi saat berbunga, gunakan insektisida terdaftar untuk penggerek polong pada tanaman tersebut, arahkan ke bunga dan polong muda, ikuti dosis label, dan patuhi batas waktu sebelum panen, terutama pada kacang panjang dan buncis yang dipanen berulang sebagai sayur.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Parasitoid larva (Braconidae dan Ichneumonidae)", "Semut dan laba-laba pemangsa", "Bakteri _Bacillus thuringiensis_ (patogen ulat)"],
+  "status": ["OPT utama kacang panjang dan kacang hijau"],
+  "sebaran": "Tersebar di daerah tropis dan subtropis Asia, Afrika, Amerika, dan Oseania. Di Indonesia ditemukan di sentra kacang hijau, kacang panjang, dan buncis.",
+  "terkait": ["penggerek-polong-kedelai"],
+  "halaman_terkait": ["/hortikultura/kacang-panjang/", "/pangan/kacang-hijau/", "/hortikultura/buncis/"],
+  "catatan": "Dalam pustaka lama hama ini disebut _Maruca testulalis_.",
+  "sumber": [
+    { "judul": "Bionomics, host plant resistance, and management of the legume pod borer, Maruca vitrata: a review (Sharma)", "penerbit": "Crop Protection 17(5): 373–386", "tahun": 1998, "url": "https://doi.org/10.1016/S0261-2194(98)00045-3" },
+    { "judul": "Tingkat serangan hama penggerek polong Maruca testulalis Geyer (Lepidoptera: Pyralidae) pada delapan varietas kacang hijau (Vigna radiata L.) dan pengaruhnya terhadap hasil (Faizin, Nadrawati & Turmudi)", "penerbit": "Jurnal Ilmu-Ilmu Pertanian Indonesia 21(1): 55–61, Universitas Bengkulu", "tahun": 2019, "url": "https://doi.org/10.31186/jipi.21.1.55-61", "catatan": "Vima 1, Vima 2, dan Vima 3 kerusakan biji terendah (5,84%, 7,94%, 6,39%)" },
+    { "judul": "Maruca vitrata (MARUTE)", "penerbit": "EPPO Global Database", "tahun": 2026, "url": "https://gd.eppo.int/taxon/MARUTE", "catatan": "Nama sah, sinonim M. testulalis, dan sebaran; diakses 19 November 2026" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

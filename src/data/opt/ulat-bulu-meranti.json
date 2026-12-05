@@ -1,0 +1,58 @@
+{
+  "slug": "ulat-bulu-meranti",
+  "nama": "Ulat bulu meranti",
+  "nama_lain": ["ulat bulu dipterokarpa", "hairy caterpillar", "tussock moth"],
+  "nama_ilmiah": "Calliteara cerigoides",
+  "penulis_takson": "(Walker, 1862)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Erebidae",
+  "tanaman_inang": ["meranti"],
+  "inang_lain": "Polifag. Pada dipterokarpa di Indonesia juga menyerang _Hopea mengrawan_ dan _H. odorata_ (Nair & Sumardi, 2000); di Malaysia pernah tercatat pada _Eucalyptus_ (catatan FRIM yang tidak diterbitkan, dalam Holloway, 1999).",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Sapihan dan tanaman muda di tanaman uji dipterokarpa; sebagian sapihan _Hopea mengrawan_ yang gundul mati (Nair & Sumardi, 2000).",
+  "ringkas": "Ulat bulu polifag pemakan daun dipterokarpa. Di Indonesia menyerang meranti merah seperti _Shorea leprosula_, _S. selanica_, dan _S. stenoptera_; sebagian sapihan _Hopea_ yang gundul mati.",
+  "gejala": [
+    "Daun dimakan ulat sehingga berlubang, lalu habis; tanaman muda dapat gundul.",
+    "Sapihan yang gundul berat dapat mati, seperti pernah terjadi pada sapihan _Hopea mengrawan_ (Nair & Sumardi, 2000).",
+    "Ulat makan tinggi di tajuk, sehingga keberadaannya sering baru diketahui dari kotoran ulat, kulit ganti ulat, atau ulat yang sakit di bawah pohon (Holloway, 1999)."
+  ],
+  "tanda": "Ulat berbulu berwarna cokelat tanah dengan sisi bawah tubuh lebih kebiruan, dan sikat-sikat bulu cokelat kemerahan di punggungnya; sikat pada ruas perut kedelapan kurang berkembang. Ngengat jantan bersayap depan krem dengan pola pita gelap yang tegas (Holloway, 1999).",
+  "bioekologi": "Ulat ini adalah larva ngengat kelompok Lymantriinae (ngengat tussock) yang polifag. Di Indonesia ia dicatat sebagai pemakan daun yang serius pada dipterokarpa (Messer dkk., 1992; Matsumoto, 1994 dalam Nair & Sumardi, 2000). Jenis yang diserang antara lain _Shorea leprosula_, _S. pinanga_, _S. selanica_, _S. stenoptera_, _Hopea mengrawan_, dan _H. odorata_, dan sebagian sapihan _H. mengrawan_ yang gundul mati. Ulat ini selalu dijumpai di tanaman uji dipterokarpa, tetapi di sekitar 11.000 ha tanaman _S. johorensis_, _S. leprosula_, dan _S. parviflora_ milik PT Kiani Hutani Lestari, Kalimantan Timur, tidak muncul masalah hama yang serius (Suhendi & Sembiring, 1998 dalam Nair & Sumardi, 2000). Serangga hama dipterokarpa di Indonesia umumnya polifag dan tidak ada yang khusus beradaptasi pada dipterokarpa; damar dalam jaringan dipterokarpa diduga ikut melindungi pohon dari serangga (Nair & Sumardi, 2000). Ulat hidup dan makan tinggi di tajuk pohon, dan tingkat parasitismenya tampaknya tinggi; ngengatnya sering dijumpai di hutan dataran rendah (Holloway, 1999).",
+  "faktor_pemicu": [
+    "Tanaman dipterokarpa muda di tanaman uji dan penanaman baru",
+    "Insektisida berspektrum luas yang mematikan parasitoid ulat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau semai, sapihan, dan tanaman muda secara rutin; cari daun berlubang serta kotoran dan kulit ganti ulat di bawah tajuk.",
+      "Jaga kesehatan bibit dan tanaman muda (naungan yang cukup, penyiangan, dan pemupukan) agar cepat bertunas kembali setelah daunnya dimakan.",
+      "Hindari penyemprotan insektisida berspektrum luas yang mematikan parasitoid."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid ulat; tingkat parasitisme ulat ini tampaknya tinggi (Holloway, 1999)."
+    ],
+    "mekanis_fisik": [
+      "Pada semai dan sapihan yang terjangkau, pungut lalu musnahkan ulat dan kepompongnya; pakai sarung tangan saat memegang ulat bulu."
+    ],
+    "kimia": {
+      "catatan": "Belum ada anjuran insektisida khusus untuk ulat ini. Bila serangan berat di persemaian atau tanaman uji dan cara lain tidak cukup, pakai insektisida yang terdaftar untuk ulat pemakan daun pada tanaman sasaran, ikuti label, dan semprot terbatas pada tanaman yang terserang agar parasitoid tetap hidup.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Parasitoid ulat (jenisnya belum dirinci; tingkat parasitisme dilaporkan tinggi)"],
+  "status": ["OPT penting dipterokarpa muda"],
+  "sebaran": "India selatan, Myanmar, Sundaland (Semenanjung Malaya, Sumatra, Kalimantan, dan Jawa), dan Sulawesi; sering dijumpai di hutan dataran rendah (Holloway, 1999). Di Indonesia tercatat menyerang tanaman uji dipterokarpa (Nair & Sumardi, 2000).",
+  "terkait": ["kumbang-biji-meranti", "busuk-akar-fusarium-meranti"],
+  "halaman_terkait": ["/kehutanan/meranti/", "/kehutanan/persemaian-dan-pembibitan/"],
+  "catatan": "Pustaka lama memasukkannya ke famili Lymantriidae; kini kelompok ini menjadi subfamili Lymantriinae dalam famili Erebidae. Nama aslinya _Janassa cerigoides_ Walker, 1862 (Holloway, 1999). Di Kalimantan Timur, ulat kantong dan ulat lain yang belum diidentifikasi pernah merusak berat pohon _Shorea_ umur 5–7 tahun (Rahayu dkk., 1998 dalam Nair & Sumardi, 2000). Menurut PROSEA, beberapa jenis ulat memakan semai meranti, tetapi pemangsaan semai umumnya rendah.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Biological and ecological studies of Calliteara cerigoides (Lepidoptera, Lymantriidae), a polyphagous defoliator of Southeast Asian Dipterocarpaceae", "penerbit": "A.D. Messer, N.N. Wanta & Sunjaya — Japanese Journal of Entomology 60(1): 191–202", "tahun": 1992 },
+    { "judul": "The Moths of Borneo, Part 5: Lymantriidae — Calliteara cerigoides", "penerbit": "J.D. Holloway — The Moths of Borneo (versi daring)", "tahun": 1999, "url": "https://mothsofborneo.com/part-5/orgyiini/orgyiini_5_2.php" },
+    { "judul": "Shorea (red meranti) (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Shorea_(red_meranti)_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

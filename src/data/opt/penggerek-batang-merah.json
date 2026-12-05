@@ -1,0 +1,68 @@
+{
+  "slug": "penggerek-batang-merah",
+  "nama": "Penggerek batang merah",
+  "nama_lain": ["penggerek cabang merah", "ulat penggerek batang kopi", "red coffee borer", "red branch borer"],
+  "nama_ilmiah": "Zeuzera coffeae",
+  "penulis_takson": "Nietner, 1861",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Cossidae",
+  "tanaman_inang": ["kakao", "kopi-robusta", "kopi-arabika", "kelengkeng", "eukaliptus", "kayu-manis"],
+  "inang_lain": "Sangat polifag (tercatat 69 spesies tumbuhan dari 30 famili): juga teh, alpukat, kapas, ubi kayu, jambu, dan banyak pohon buah serta pohon hutan lain.",
+  "bagian_diserang": ["batang", "cabang", "ranting"],
+  "fase_rentan": "Pada kopi, kakao, dan kelengkeng, tanaman muda dan cabang muda paling rentan; gerekan pada batang utama tanaman muda dapat mematikan. Di hutan tanaman eukaliptus, kerusakan justru lebih berat pada tegakan yang lebih tua. Pada kayu manis, buku saku OPT Kementan menggolongkannya sebagai hama di pembibitan dan pertanaman.",
+  "ringkas": "Ulat berwarna merah yang menggerek ranting, cabang, dan batang muda berbagai tanaman perkebunan, buah, dan hutan, sehingga bagian di atasnya layu, kering, dan mudah patah.",
+  "gejala": [
+    "Lubang gerek kecil bulat pada ranting, cabang, atau batang muda, dengan butiran kotoran kemerahan atau serbuk gerek yang terdorong keluar dan menumpuk di bawahnya.",
+    "Ranting atau cabang di atas lubang layu, daunnya menguning, lalu kering dan mudah patah.",
+    "Pada kelengkeng, larva menggerek kambium dan melingkari batang atau cabang sehingga bagian tersebut mati mulai dari lingkaran gerekan.",
+    "Pada eukaliptus, larva membuat lorong dan ruang kepompong di dalam batang.",
+    "Pada kayu manis, larva mengebor kulit kayu dan ranting, lalu membuat terowongan di dalam batang dan akar; dari lubang gerek keluar butiran kotoran bulat cokelat tua berdiameter 3–5 mm.",
+    "Tanaman muda yang batang utamanya digerek dapat mati."
+  ],
+  "tanda": "Larva berwarna merah muda sampai merah dengan bintik-bintik gelap, hidup di dalam lorong gerekan. Ngengatnya berwarna putih dengan bintik-bintik biru kehitaman dan aktif pada malam hari.",
+  "bioekologi": "Ngengat betina meletakkan telur pada celah kulit batang atau ranting; dalam pemeliharaan di laboratorium di Riau, seekor betina bertelur rata-rata sekitar 592 butir. Larva yang menetas menggerek ke dalam ranting atau cabang muda, membuat lorong di dalamnya, dan mendorong butiran kotoran keluar melalui lubang; larva dapat pindah ke cabang yang lebih besar dan pada eukaliptus tinggal di dalam batang lebih dari 60 hari. Larva berkepompong di dalam lorong dekat lubang keluar. Di hutan tanaman _Eucalyptus pellita_ di Kalimantan Tengah, perangkap feromon untuk _Zeuzera_ spp. menunjukkan puncak terbang ngengat pada Oktober dan populasi cukup tinggi pada akhir Mei sampai awal Juni; kerusakan kumulatif 9–29% per blok dan lebih berat pada tegakan yang lebih tua, dan waktu pengendalian dianjurkan mengikuti masa larva mulai menggerek setelah puncak terbang. Buku saku OPT kayu manis Kementan menyebut siklus hidupnya 5–6 bulan: telur menetas sekitar 10 hari setelah diletakkan, larva berkembang penuh dalam 4–5 bulan, dan masa kepompong 3–4 minggu (Ditjenbun, 2022).",
+  "faktor_pemicu": [
+    "Tanaman lemah dan kebun kurang terawat",
+    "Banyak tanaman inang di sekitar kebun, misalnya pohon penaung dan pagar hidup",
+    "Ranting dan cabang terserang yang tidak dipotong sehingga larva menyelesaikan perkembangannya"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa tanaman secara rutin, terutama ranting dan cabang muda, untuk menemukan lubang gerek dan tumpukan kotoran kemerahan.",
+      "Rawat tanaman dengan pemupukan berimbang dan pemangkasan teratur agar tumbuh kuat.",
+      "Pada hutan tanaman, sesuaikan waktu pengendalian dengan puncak terbang ngengat dan masa larva mulai menggerek."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami yang ditemukan pada eukaliptus di Riau, antara lain lalat parasitoid ulat _Cossidophaga coffeae_ (Tachinidae), tawon Eulophidae parasitoid kepompong, dan jamur _Metarhizium_ sp., dengan menghindari insektisida berspektrum luas.",
+      "Jamur entomopatogen seperti _Beauveria bassiana_ atau nematoda entomopatogen dapat dimasukkan ke lubang gerek aktif, seperti yang diterapkan pada penggerek batang lain."
+    ],
+    "mekanis_fisik": [
+      "Potong ranting atau cabang terserang sedikit di bawah lubang gerek terendah, lalu musnahkan agar larva di dalamnya mati.",
+      "Pada batang atau cabang besar yang tidak mungkin dipotong, tusuk larva dengan kawat melalui lubang gerek, lalu tutup lubang dengan tanah liat.",
+      "Pasang perangkap feromon untuk memantau waktu terbang ngengat, terutama di hutan tanaman.",
+      "Pasang lampu perangkap untuk menangkap ngengat yang aktif pada malam hari, seperti yang dianjurkan untuk kayu manis."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya untuk serangan berat, misalnya dengan memasukkan insektisida terdaftar ke lubang gerek aktif lalu menutupnya, sesuai label. Pada kelengkeng di Temanggung, tanaman yang terserang ringan sampai sedang dan diberi perlakuan insektisida pulih dan berproduksi normal, sedangkan tanaman yang terserang berat hanya pulih 67–73%.",
+      "bahan_aktif": []
+    }
+  },
+  "musuh_alami": ["_Cossidophaga coffeae_ (lalat parasitoid ulat, Tachinidae)", "Tawon Eulophidae (parasitoid kepompong)", "Jamur _Metarhizium_ sp."],
+  "status": ["OPT utama kayu manis", "OPT penting kopi, kakao, kelengkeng, dan hutan tanaman eukaliptus"],
+  "sebaran": "Tersebar luas di Indonesia, antara lain di kebun kopi dan kakao, kebun kelengkeng di Temanggung (Jawa Tengah), serta hutan tanaman eukaliptus di Riau dan Kalimantan Tengah.",
+  "terkait": ["penggerek-cabang-kopi", "boktor-sengon", "penggerek-batang-pala", "penggerek-batang-cengkeh", "oleng-oleng"],
+  "halaman_terkait": ["/perkebunan/kakao/", "/perkebunan/kopi-robusta/", "/perkebunan/kopi-arabika/", "/hortikultura/kelengkeng/", "/kehutanan/eukaliptus/", "/perkebunan/kayu-manis/"],
+  "catatan": "Katalog taksonomi Cossidae yang diikuti GBIF kini menempatkan spesies ini dalam genus _Polyphagozerra_ (_P. coffeae_), tetapi EPPO, CABI, dan sebagian besar pustaka Indonesia masih memakai _Zeuzera coffeae_. Studi di Kalimantan Tengah hanya menyebut penggereknya _Zeuzera_ spp., sedangkan studi di Riau memastikan spesiesnya _P. coffeae_. Direktorat Perlindungan Perkebunan memasukkan penggerek ini ke dalam hama utama kayu manis (Ditjenbun, 2022); uraian dan foto kerusakannya dalam buku saku tersebut sebagian diambil dari pustaka kayu manis Sri Lanka, dan laporan lapangan tentang besarnya serangan pada kayu manis di Indonesia belum ditemukan.",
+  "sumber": [
+    { "judul": "Pengendalian Hama Penggerek Batang (Zeuzera coffeae Neitner) pada Tanaman Kelengkeng (Dimocarpus longan (Lour) Steud.)", "penerbit": "Yulianto — Jurnal Pengkajian dan Pengembangan Teknologi Pertanian 10(3)", "tahun": 2007, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1177029" },
+    { "judul": "Notas sobre la biología y enemigos naturales de Polyphagozerra coffeae (Nietner, 1861) infestando los árboles Eucalyptus pellita F. Muell. (Myrtaceae) en Riau, Indonesia (Lepidoptera: Cossidae, Zeuzerinae)", "penerbit": "W. de S. Tavares dkk. — SHILAP Revista de Lepidopterología 48(190): 333–349", "tahun": 2020, "url": "https://doi.org/10.57065/shilap.398" },
+    { "judul": "Population dynamics of Zeuzera spp. (Lepidoptera: Cossidae) on Eucalyptus pellita plantation in Central Kalimantan, Indonesia", "penerbit": "M. Suheri, N.F. Haneda, R. Anwar, Y. Jung, S. Sukeno & J. Park — Biodiversitas 23(11): 5782–5789", "tahun": 2022, "url": "https://doi.org/10.13057/biodiv/d231131" },
+    { "judul": "Zeuzera coffeae (ZEUZCO)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/ZEUZCO" },
+    { "judul": "Polyphagozerra coffeae (Nietner, 1861)", "penerbit": "GBIF Backbone Taxonomy", "url": "https://www.gbif.org/species/8402212" },
+    { "judul": "The Pests of Crops in Indonesia (Kalshoven; direvisi dan diterjemahkan van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta", "tahun": 1981 },
+    { "judul": "Buku Saku Pengenalan dan Pengendalian Organisme Pengganggu Tumbuhan (OPT) pada Tanaman Kayu Manis", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian (R. Siagian, C. Subarjah, R. Agassi, C. Daniati)", "tahun": 2022 }
+  ],
+  "diperbarui": "2026-11-19"
+}

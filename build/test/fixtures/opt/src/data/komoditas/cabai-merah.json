@@ -1,0 +1,13 @@
+{
+  "slug": "cabai-merah",
+  "nama": "Cabai merah",
+  "nama_latin": "Capsicum annuum L.",
+  "kelompok": "hortikultura",
+  "kategori": "Sayuran buah",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/cabai-merah/",
+  "pola_tanam": [
+    { "id": "bedengan-60x50", "nama": "Bedengan 60 × 50 cm", "tipe": "persegi", "jarak_cm": [60, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true }
+  ],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }]
+}

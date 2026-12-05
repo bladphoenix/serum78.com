@@ -1,0 +1,73 @@
+{
+  "slug": "ubi-kayu",
+  "nama": "Ubi kayu",
+  "nama_latin": "Manihot esculenta Crantz",
+  "famili": "Euphorbiaceae",
+  "kelompok": "pangan",
+  "kategori": "Umbi-umbian",
+  "tipe_tanaman": "semusim",
+  "halaman": "/pangan/ubi-kayu/",
+  "ringkas": "Umbi sumber karbohidrat dan bahan baku tapioka, ditanam dari setek batang dan tahan lahan kering yang kurang subur.",
+  "umur_panen": { "min": 8, "max": 11, "satuan": "bulan", "keterangan": "setelah tanam, varietas unggul menurut Balitkabi; Adira 1 dapat dipanen sejak umur 7 bulan" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "suhu_c": [25, 28],
+    "curah_hujan_mm_th": [1500, 2500],
+    "ph": [4.5, 7.5],
+    "penyinaran": "Penuh; naungan menurunkan hasil umbi",
+    "drainase": "Baik; tanah gembur, tidak tergenang (umbi mudah busuk)",
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol", "regosol", "aluvial", "mediteran", "andosol"],
+    "catatan": "Toleran tanah masam dan kurang subur, tetapi hasil tinggi tetap memerlukan pupuk. Tanah lembap diperlukan pada 1–3 bulan pertama; setelah itu tanaman cukup tahan kering."
+  },
+  "pola_tanam": [
+    { "id": "baris-100x70", "nama": "Baris 100 × 70 cm (1 setek/lubang)", "tipe": "persegi", "jarak_cm": [100, 70], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "default": true, "keterangan": "Jarak umum anjuran Balitkabi (80 × 70 atau 100 × 70 cm, tergantung varietas); 14.286 tanaman/ha" },
+    { "id": "baris-80x70", "nama": "Baris 80 × 70 cm (1 setek/lubang)", "tipe": "persegi", "jarak_cm": [80, 70], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "17.857 tanaman/ha; jarak lebih rapat menghasilkan umbi lebih kecil walaupun hasil per ha tidak berkurang (Balitkabi)" },
+    { "id": "baris-100x100", "nama": "Baris 100 × 100 cm", "tipe": "persegi", "jarak_cm": [100, 100], "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "10.000 tanaman/ha; populasi monokultur acuan dalam pola double-row Balitkabi" },
+    { "id": "baris-ganda-60x70x260", "nama": "Baris ganda (60 × 70) × 260 cm untuk tumpang sari", "tipe": "baris-ganda", "jarak_cm": [60, 70], "lorong_cm": 260, "baris_per_unit": 2, "isi_per_lubang": [1, 1], "satuan_tanam": "tanaman", "keterangan": "Pola double-row Balitkabi: baris ganda 60 cm, dalam baris 70 cm, antarbaris ganda 260 cm yang ditanami kacang-kacangan dua kali; populasi ±90% monokultur" }
+  ],
+  "benih": {
+    "bahan_tanam": "setek",
+    "satuan_benih": "setek",
+    "sulam_persen": 5,
+    "keterangan": "Balitkabi: setek 15–25 cm dari bagian tengah batang tanaman sehat berumur lebih dari 7 bulan dan kurang dari 14 bulan; buang ±50 cm pucuk yang terlalu muda dan ±20 cm pangkal yang terlalu tua. Tancapkan sedalam ±3–5 cm dengan mata tunas menghadap ke atas (jangan terbalik)."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Balitkabi (Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar, cetakan 2015): 200 kg urea, 100 kg SP-36, dan 100 kg KCl per ha dalam dua tahap; pupuk kandang adalah anjuran umum tambahan — sesuaikan dengan uji tanah",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "2 kali: 100 kg pada 7–10 HST dan 100 kg pada umur 2–3 bulan (bila perlu tambahan pada umur 5 bulan)" },
+      { "pupuk": "sp-36", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "Seluruhnya pada 7–10 HST" },
+      { "pupuk": "kcl", "dosis": [100, 100], "satuan": "kg/ha", "waktu": "2 kali: 50 kg pada 7–10 HST dan 50 kg pada umur 2–3 bulan" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [2, 5], "satuan": "t/ha", "waktu": "Anjuran umum bila tersedia: saat pengolahan tanah atau di lubang/alur tanam" }
+    ],
+    "jadwal": [
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang (bila ada) di alur atau lubang tanam." },
+      { "waktu": "7–10 HST", "rincian": "100 kg urea + 100 kg SP-36 + 50 kg KCl per ha, ditugal ±15 cm dari tanaman lalu ditutup tanah." },
+      { "waktu": "Umur 2–3 bulan", "rincian": "100 kg urea + 50 kg KCl per ha, disertai penyiangan dan pembumbunan." },
+      { "waktu": "Umur ±5 bulan", "rincian": "Bila dianggap perlu, tambahkan urea." }
+    ],
+    "keterangan": "Ubi kayu banyak menguras kalium; kembalikan daun dan batang yang tidak dipakai ke lahan. Pada umur 1 bulan sisakan 2 tunas terbaik per tanaman (wiwil). Pada tanah masam berat, kapur dosis rendah membantu."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap saat tanam sampai umur 3 bulan; selanjutnya cukup tahan kering.",
+    "kritis": "1–3 bulan pertama (pertumbuhan tunas, akar, dan awal pembentukan umbi)."
+  },
+  "hasil": { "potensi": [25, 40], "satuan": "t/ha", "bentuk": "umbi segar" },
+  "opt_utama": {
+    "hama": ["Tungau merah", "Kutu putih (Phenacoccus manihoti)", "Uret", "Rayap pada setek", "Babi hutan dan tikus"],
+    "penyakit": ["Bercak daun", "Hawar bakteri", "Busuk umbi"]
+  },
+  "varietas": [
+    { "nama": "UJ-3 dan UJ-5", "keterangan": "Banyak ditanam untuk industri tapioka; rasa pahit (HCN tinggi), tidak untuk dimakan langsung; potensi 30 dan 36 t/ha, umur 8–10 bulan, agak tahan hawar bakteri (CBB)" },
+    { "nama": "Adira 1 dan Malang 1", "keterangan": "Ubi kayu konsumsi berasa enak: Adira 1 daging kuning, potensi 25 t/ha, 7–10 bulan; Malang 1 potensi 36 t/ha, 9–10 bulan, mutu rebus baik" },
+    { "nama": "Malang 4 dan Malang 6", "keterangan": "Varietas unggul Balitbangtan untuk pati dan tepung; rasa pahit; potensi 40 t/ha, umur 9 bulan; adaptif di lahan kurang subur" },
+    { "nama": "Litbang UK 2", "keterangan": "Varietas unggul Balitbangtan agak pahit; potensi 42 t/ha, 9–10 bulan; untuk pati, tepung, dan bioetanol" }
+  ],
+  "sumber": [
+    { "judul": "Teknologi Produksi Kedelai, Kacang Tanah, Kacang Hijau, Ubi Kayu, dan Ubi Jalar (cetakan kesembilan)", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Balitbangtan", "tahun": 2015, "url": "https://kikp-pertanian.id/brmptanpangan/uploaded_files/temporary/DigitalCollection/MmE0MTAwNmYzMjYyMmViYWQxZWQ5MDk4NmQ4YWMwYWIwMzMxMmQ4Mw==.pdf" },
+    { "judul": "Petunjuk teknis budidaya ubi kayu dan deskripsi varietas unggul ubi kayu", "penerbit": "Balai Penelitian Tanaman Aneka Kacang dan Umbi (Balitkabi), Kementerian Pertanian" },
+    { "judul": "Teknologi produksi ubi kayu", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Kementerian Pertanian" }
+  ]
+}

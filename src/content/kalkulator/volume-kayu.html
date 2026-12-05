@@ -1,0 +1,61 @@
+<!--meta
+{
+  "title": "Kalkulator Volume Kayu: Pohon Berdiri dan Kayu Bulat (Brereton, Smalian, Huber)",
+  "summary": "Hitung volume pohon berdiri dari diameter setinggi dada, tinggi, dan angka bentuk, atau volume kayu bulat dengan rumus Brereton (tata usaha kayu Indonesia), Smalian, dan Huber, untuk satu atau banyak batang beserta nilainya.",
+  "group": "Kehutanan",
+  "order": 2,
+  "tags": ["volume kayu", "kubikasi kayu", "rumus Brereton", "Smalian", "angka bentuk", "diameter setinggi dada", "menghitung kubik kayu"],
+  "updated": "2026-11-19",
+  "related": ["/kehutanan/pengukuran-pohon-dan-inventarisasi/", "/kehutanan/hutan-rakyat/", "/kehutanan/kawasan-hutan-dan-perizinan/", "/kalkulator/bibit-pohon/"],
+  "sources": [
+    { "title": "Peraturan Direktur Jenderal Bina Produksi Kehutanan Nomor P.14/VI-BIKPHH/2009 tentang Metoda Pengukuran dan Tabel Isi Kayu Bulat Rimba Indonesia", "publisher": "Departemen Kehutanan (arsip FAOLEX)", "year": 2009, "url": "https://faolex.fao.org/docs/pdf/ins213452.pdf", "note": "Rumus Brereton metrik I = 0,7854 × d² × p ÷ 10.000; diameter dibulatkan ke bawah per 1 cm, panjang ke bawah per 10 cm; kayu hutan tanaman sampai 5 m diukur di bontos ujung saja (Tabel A untuk < 1 m, Tabel B untuk 1–5 m); contoh resmi 4,157 m³" },
+    { "title": "Inventarisasi Hutan SMK Kelas XI – Semester 4 (Kurikulum 2013)", "publisher": "Kementerian Pendidikan dan Kebudayaan", "url": "https://epaper.myedisi.com/bse/47064/index_30.html", "note": "Angka bentuk 0,7 lazim dipakai untuk pohon hutan alam; hutan tanaman yang dikelola intensif dapat 0,8 atau lebih" },
+    { "title": "Angka Bentuk dari Beberapa Jenis Meranti di Hutan Alam Sekunder PT Borneo Indobara Kabupaten Tanah Bumbu Provinsi Kalimantan Selatan", "publisher": "Jurnal Hutan Tropis 12(2), Universitas Lambung Mangkurat", "year": 2024, "url": "https://ppjp.ulm.ac.id/journal/index.php/jht/article/view/19801", "note": "Meranti batu, merah, dan putih: angka bentuk rata-rata 0,86" },
+    { "title": "Analisis Bilangan Bentuk Pohon Jati (Tectona grandis) di Hutan Kemasyarakatan Sedyo Rukun, Desa Banyusoco, Kecamatan Playen, Kabupaten Gunungkidul (Wildan Yahya & Rochmad Hidayat)", "publisher": "Tugas akhir, Universitas Gadjah Mada (ETD UGM)", "url": "https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/970610", "note": "30 pohon contoh: bilangan bentuk 0,85" },
+    { "title": "Analisis Bilangan Bentuk Batang Pohon Jati (Tectona grandis) di Hutan Kemasyarakatan Sidodadi, Kalurahan Girisuko, Kapanewon Panggang, Kabupaten Gunungkidul (Deo Ramadhan & Rochmad Hidayat)", "publisher": "Tugas akhir Program Studi Pengelolaan Hutan, Sekolah Vokasi UGM (ETD UGM)", "url": "https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/676336", "note": "Angka bentuk batang 0,76" }
+  ]
+}
+-->
+<p>Volume kayu dihitung untuk menaksir potensi tegakan, menjual pohon, atau mengurus dokumen angkutan kayu. Kalkulator ini menyediakan dua cara: <strong>pohon berdiri</strong> (dari diameter dan tinggi) dan <strong>kayu bulat</strong> yang sudah ditebang dan dipotong. Anda bisa memasukkan banyak batang sekaligus dan menghitung nilainya dari harga per m³.</p>
+
+<div data-widget="kalkulator" data-kalkulator="volume-kayu">
+  <p class="noscript-note">Kalkulator ini memerlukan JavaScript. Bila JavaScript tidak aktif, gunakan rumus dan contoh di bawah.</p>
+</div>
+
+<h2 id="cara-memakai">Cara memakai</h2>
+<ol>
+  <li><strong>Pohon berdiri:</strong> ukur diameter setinggi dada (D, pada 1,3 m dari tanah) dengan pita diameter, lalu taksir tinggi bebas cabang atau tinggi total. Angka bentuk bawaan 0,7; ubah bila ada angka bentuk jenis setempat.</li>
+  <li><strong>Kayu bulat:</strong> ukur diameter pangkal dan ujung (rata-rata diameter terpendek dan terpanjang di bontos), panjang batang, dan bila ada diameter tengah untuk rumus Huber.</li>
+  <li>Centang pembulatan tata usaha kayu bila ingin mengikuti cara pengukuran resmi: diameter dibulatkan ke bawah per 1 cm dan panjang ke bawah per 10 cm.</li>
+  <li>Tambah batang lain dengan tombol <em>Tambah pohon/batang</em>; isi harga per m³ untuk menaksir nilai.</li>
+</ol>
+
+<h2 id="rumus">Rumus</h2>
+<div class="formula">Pohon berdiri : V = 0,25 × π × (D ÷ 100)² × T × f       D cm, T m, f = angka bentuk
+Brereton      : I = 0,7854 × d² × L ÷ 10.000           d = (Dp + Du) ÷ 2 dalam cm, L m
+Smalian       : V = ((π/4)(Dp/100)² + (π/4)(Du/100)²) ÷ 2 × L
+Huber         : V = (π/4) × (Dm/100)² × L               Dm = diameter tengah</div>
+<p>Rumus Brereton metrik dipakai untuk tabel isi kayu bulat rimba Indonesia. Smalian sedikit lebih besar dari Brereton untuk batang yang meruncing, sedangkan Huber paling tepat bila diameter tengah diukur.</p>
+
+<h2 id="contoh">Contoh perhitungan</h2>
+<p>Nilai bawaan kalkulator untuk <strong>pohon berdiri</strong>: D = 30 cm, tinggi bebas cabang 15 m, angka bentuk 0,7.</p>
+<div class="formula">V = 0,25 × 3,1416 × 0,30² × 15 × 0,7 = 0,742 m³</div>
+<p>Nilai bawaan untuk <strong>kayu bulat</strong>: diameter pangkal 32 cm, ujung 28 cm, panjang 4 m.</p>
+<div class="formula">Brereton : d = (32 + 28) ÷ 2 = 30 cm → I = 0,7854 × 30² × 4 ÷ 10.000 = 0,283 m³
+Smalian  : ((0,7854 × 0,32²) + (0,7854 × 0,28²)) ÷ 2 × 4 = 0,284 m³</div>
+<p>Contoh dari Perdirjen P.14/VI-BIKPHH/2009 (dengan pembulatan): diameter ujung rata-rata 70,5 cm → 70 cm, diameter pangkal 73,5 cm → 73 cm, d = 71,5 → 71 cm, panjang 10,56 m → 10,50 m. Isi = 0,7854 × 71² × 10,50 ÷ 10.000 = 4,157 m³ (tabel isi: 4,16 m³).</p>
+
+<h2 id="catatan">Catatan</h2>
+<ul>
+  <li>Angka bentuk 0,7 lazim dipakai untuk pohon hutan alam, tetapi tiap jenis dan tempat tumbuh berbeda. Penelitian lokal pernah mendapatkan rata-rata 0,86 untuk beberapa jenis meranti di hutan alam sekunder Kalimantan Selatan dan 0,76–0,85 untuk jati di dua hutan kemasyarakatan di Gunungkidul; hutan tanaman yang dikelola intensif bisa 0,8 atau lebih.</li>
+  <li>Cara P.14/VI-BIKPHH/2009 berlaku untuk kayu bulat rimba, yaitu semua jenis selain jati. Diameter rata-rata dari kedua bontos dipakai untuk kayu dari hutan alam dan kayu hutan tanaman yang panjangnya lebih dari 5 m. Kayu hutan tanaman sepanjang 5 m atau kurang diukur diameternya di bontos ujung saja; untuk panjang 1–5 m isinya dibaca dari Tabel B yang memperhitungkan bentuk batang meruncing. Untuk batang seperti itu, hasil kalkulator hanya taksiran.</li>
+  <li>Volume pohon berdiri dengan tinggi bebas cabang menaksir kayu perkakas; dengan tinggi total, volumenya lebih besar tetapi termasuk bagian tajuk yang kecil.</li>
+  <li>Isi resmi untuk tata usaha kayu dikurangi cacat (gerowong, busuk hati, dan lain-lain) sesuai tabel reduksi; kalkulator ini menghitung isi kotor.</li>
+</ul>
+
+<h2 id="terkait">Kalkulator dan bacaan terkait</h2>
+<ul class="chips">
+  <li><a class="chip" href="/kehutanan/pengukuran-pohon-dan-inventarisasi/">Pengukuran pohon dan inventarisasi</a></li>
+  <li><a class="chip" href="/kehutanan/hutan-rakyat/">Hutan rakyat</a></li>
+  <li><a class="chip" href="/kalkulator/bibit-pohon/">Kebutuhan bibit pohon</a></li>
+</ul>

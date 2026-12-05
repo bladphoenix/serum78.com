@@ -1,0 +1,27 @@
+{
+  "slug": "eceng-padi",
+  "nama": "Eceng padi",
+  "nama_lain": ["wewehan"],
+  "nama_ilmiah": "Monochoria vaginalis",
+  "penulis_takson": "(Burm.f.) C.Presl",
+  "kategori": "gulma",
+  "golongan": "daun-lebar",
+  "taksonomi": "Pontederiaceae",
+  "tanaman_inang": ["padi-sawah"],
+  "bagian_diserang": ["seluruh tanaman (persaingan)"],
+  "ringkas": "Gulma daun lebar di sawah tergenang yang bersaing dengan padi memperebutkan hara dan cahaya.",
+  "ciri": [
+    "Daun berbentuk jantung sampai lanset, mengilap, bertangkai panjang.",
+    "Bunga ungu kebiruan; tumbuh di tanah tergenang."
+  ],
+  "dampak": "Bersaing dengan padi memperebutkan hara, air, dan cahaya.",
+  "bioekologi": "Berkembang biak dengan biji; tumbuh cepat pada sawah tergenang dangkal.",
+  "pengendalian": {
+    "pencegahan": ["Olah tanah sempurna", "Gunakan benih bersih dari biji gulma"],
+    "mekanis_fisik": ["Penyiangan dengan tangan atau gasrok"],
+    "kimia": { "catatan": "Herbisida hanya bila populasi tinggi; pilih herbisida terdaftar untuk padi sawah dan rotasi golongan cara kerja (HRAC).", "bahan_aktif": [] }
+  },
+  "status": [],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }],
+  "diperbarui": "2026-11-19"
+}

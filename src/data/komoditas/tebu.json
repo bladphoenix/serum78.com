@@ -1,0 +1,75 @@
+{
+  "slug": "tebu",
+  "nama": "Tebu",
+  "nama_latin": "Saccharum officinarum L.",
+  "famili": "Poaceae",
+  "kelompok": "perkebunan",
+  "kategori": "Tanaman Industri",
+  "tipe_tanaman": "semusim",
+  "halaman": "/perkebunan/tebu/",
+  "ringkas": "Rumput raksasa penghasil gula yang ditanam dalam juring dengan bibit bagal atau bud chips; setelah ditebang dapat tumbuh kembali sebagai keprasan.",
+  "umur_panen": { "min": 11, "max": 12, "satuan": "bulan", "keterangan": "umur tebu masak dan layak tebang pada tanaman pertama menurut Permentan 53/2015; varietas masak awal dan masak lambat dapat sedikit berbeda, dan kepastiannya ditetapkan PG lewat analisis kemasakan; keprasan ditebang kembali sekitar 12 bulan setelah tebangan sebelumnya" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 500],
+    "suhu_c": [24, 30],
+    "curah_hujan_mm_th": [1000, 2000],
+    "ph": [5.0, 7.5],
+    "penyinaran": "Penuh, 10–12 jam per hari; tebu tanaman C4 yang tidak tahan naungan",
+    "drainase": "Baik; di lahan sawah dibuat got keliling, got mujur, dan got malang (sistem reynoso) agar air tidak menggenang",
+    "tanah_cocok": ["aluvial", "grumusol", "latosol", "regosol"],
+    "catatan": "Menurut Permentan 53/2015: curah hujan 1.000–2.000 mm/tahun dengan sekurang-kurangnya 3 bulan kering; suhu 24–30 °C (pada 32 °C respirasi naik sehingga penimbunan gula berkurang) dengan beda suhu siang–malam ±10 °C, dan 10–15 °C pada fase pemasakan meningkatkan potensi gula; kelembapan udara di bawah 85% baik untuk pemasakan; angin di bawah 10 km/jam; ekonomis sampai 500 m dpl; lereng ideal tidak lebih dari 3% (4–16% dengan kaidah konservasi). pH paling sesuai 6,0–7,0 (S1); 5,0–6,0 dan 7,0–7,5 cukup sesuai. Air banyak dibutuhkan pada fase pertunasan sampai pemanjangan batang, lalu musim kering menjelang tebang agar gula menumpuk."
+  },
+  "pola_tanam": [
+    { "id": "pkp110-bagal", "nama": "Juring tunggal PKP 110 cm, bagal 3 mata ujung ke ujung", "tipe": "persegi", "jarak_cm": [110, 40], "isi_per_lubang": [3, 3], "satuan_tanam": "bagal", "default": true, "keterangan": "PKP 100–120 cm adalah jarak sistem reynoso menurut Permentan 53/2015 (guludan antarjuring 70–90 cm). Jumlah bagal adalah perkiraan: satu bagal ±40 cm diletakkan bersambung di dasar juring (±2,5 bagal atau ±7,5 mata tunas per meter juring), di atas batas minimal 60.000 mata/ha; kebutuhan nyata bergantung panjang ruas dan cara tanam. 9.091 m juring per ha" },
+    { "id": "pkp135-bagal", "nama": "Juring tunggal PKP 135 cm (lahan kering/mekanis), bagal 3 mata", "tipe": "persegi", "jarak_cm": [135, 40], "isi_per_lubang": [3, 3], "satuan_tanam": "bagal", "keterangan": "PKP minimal 135 cm untuk penanaman mekanis dengan kedalaman kair 25–30 cm (Permentan 53/2015); 7.407 m juring per ha" },
+    { "id": "pkp110-budchips", "nama": "Bibit bud chips, PKP 110 cm × 50 cm", "tipe": "persegi", "jarak_cm": [110, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "bibit", "keterangan": "Benih tumbuh satu mata tunas dari pembibitan; Permentan 53/2015 memakai jarak 40–60 cm dalam juring" }
+  ],
+  "benih": {
+    "bahan_tanam": "mata tunas",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Bibit bagal mata 2–3 diambil dari kebun bibit berjenjang yang sehat (umumnya tanaman berumur sekitar 6–7 bulan), dari mata pada daun ke-5 sampai ke-11 dihitung dari bawah. Benih tumbuh asal bud set atau bud chips disemai dulu dan siap tanam pada umur 1,5–3 bulan setelah semai, berdaun 6–10 helai, tinggi 15–30 cm (Permentan 53/2015).",
+    "keterangan": "Gunakan bibit varietas anjuran pabrik gula setempat yang bebas penyakit, terutama luka api dan RSD; perawatan air panas 50 °C selama 2 jam pada benih menekan penyakit pembuluh (RSD). Kebutuhan bagal mata 2–3 minimal 60.000 mata/ha. Sulam juringan kosong ±50 cm pada umur 4–5 minggu setelah tanam."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Dosis umum Permentan 53/2015 untuk produksi 1.000 ku (100 t) tebu/ha: ±150 kg N, ±105 kg P₂O₅, dan ±150 kg K₂O per ha, dipakai bila belum ada analisis tanah/daun atau rekomendasi PG",
+    "anorganik": [
+      { "pupuk": "za", "dosis": [600, 800], "satuan": "kg/ha", "waktu": "1/3 sebagai pupuk dasar sebelum tanam, 2/3 pada pupuk kedua umur ±1,5–3 bulan" },
+      { "pupuk": "sp-36", "dosis": [250, 300], "satuan": "kg/ha", "waktu": "Seluruhnya sebagai pupuk dasar sebelum tanam di dasar juring" },
+      { "pupuk": "kcl", "dosis": [250, 250], "satuan": "kg/ha", "waktu": "Seluruhnya pada pupuk kedua, umur ±1,5–3 bulan" }
+    ],
+    "organik": [
+      { "pupuk": "kompos", "dosis": [5, 10], "satuan": "t/ha", "waktu": "Saat pengolahan tanah; blotong dan abu ketel dari pabrik gula dapat dikomposkan" }
+    ],
+    "jadwal": [
+      { "waktu": "Pengolahan tanah", "rincian": "Kompos atau blotong matang ditabur di juring dan dicampur tanah." },
+      { "waktu": "Pupuk dasar (sebelum tanam)", "rincian": "Seluruh SP-36 dan sepertiga ZA di dasar juring, ditutup tanah remah sebagai kasuran sebelum bibit diletakkan." },
+      { "waktu": "Pupuk kedua (umur ±1,5–3 bulan)", "rincian": "Dua pertiga ZA sisanya dan seluruh KCl di sisi barisan, diikuti turun tanah dan pembumbunan." }
+    ],
+    "keterangan": "Dosis umum Permentan 53/2015 setara ±714 kg ZA (atau campuran ZA dan urea), ±292 kg SP-36, dan ±250 kg KCl per ha; analisis tanah dianjurkan setiap 5 tahun. ZA dipilih karena belerangnya ikut mendukung rendemen gula; ZA bersubsidi khusus tebu rakyat yang terdaftar e-RDKK. Tanaman keprasan biasanya membutuhkan nitrogen lebih banyak daripada tanaman pertama. Hentikan pemupukan N jauh sebelum masa masak agar rendemen tidak turun."
+  },
+  "air": {
+    "kebutuhan": "Banyak air pada fase pertunasan, anakan, dan pemanjangan batang (sekitar umur 1–7 bulan); di lahan sawah diairi lewat got.",
+    "kritis": "Kekeringan pada fase pertunasan dan pemanjangan batang menurunkan bobot tebu; hujan dan pengairan menjelang tebang menurunkan rendemen."
+  },
+  "hasil": {
+    "potensi": [80, 120],
+    "satuan": "t/ha",
+    "bentuk": "batang tebu giling",
+    "keterangan": "Rendemen gula umumnya 7–8% (varietas unggul dengan kemasakan baik dapat lebih tinggi); 100 t tebu dengan rendemen 8% menghasilkan 8 t gula kristal."
+  },
+  "opt_utama": {
+    "hama": ["Penggerek batang (Chilo spp.)", "Penggerek pucuk (Scirpophaga excerptalis)", "Uret (larva kumbang Lepidiota)", "Kutu bulu putih (Ceratovacuna lanigera)", "Tikus"],
+    "penyakit": ["Luka api (Sporisorium scitamineum)", "Pokkahbung (Fusarium)", "Ratoon stunting disease (RSD)", "Mosaik (virus)", "Blendok (Xanthomonas albilineans)"]
+  },
+  "varietas": [
+    { "nama": "Bululawang (BL)", "keterangan": "Varietas yang sangat luas ditanam di Jawa Timur" },
+    { "nama": "PS 862, PS 864, PS 881", "keterangan": "Varietas seri PS hasil pemuliaan lembaga riset gula Indonesia" },
+    { "nama": "Kidang Kencana, VMC 76-16, Cening", "keterangan": "Varietas lain yang banyak dipakai; pilih komposisi masak awal, tengah, dan lambat sesuai jadwal giling PG" }
+  ],
+  "sumber": [
+    { "judul": "Peraturan Menteri Pertanian Nomor 53 Tahun 2015 tentang Pedoman Budidaya Tebu Giling yang Baik (Good Agricultural Practices/GAP for Sugar Cane), Berita Negara 2015 Nomor 1602", "penerbit": "Kementerian Pertanian (basis data peraturan.go.id)", "tahun": 2015, "url": "https://peraturan.go.id/files/bn1602-2015.pdf" },
+    { "judul": "Rujukan umum: petunjuk teknis budidaya tebu Pusat Penelitian Perkebunan Gula Indonesia (judul publikasi persis belum diverifikasi daring; dipakai untuk daftar varietas, takaran kompos/blotong, dan rendemen umum)", "penerbit": "Pusat Penelitian Perkebunan Gula Indonesia (P3GI)" }
+  ]
+}

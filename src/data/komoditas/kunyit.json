@@ -1,0 +1,79 @@
+{
+  "slug": "kunyit",
+  "nama": "Kunyit",
+  "nama_latin": "Curcuma longa L. (syn. C. domestica Val.)",
+  "famili": "Zingiberaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Tanaman obat",
+  "tipe_tanaman": "semusim",
+  "halaman": "/hortikultura/kunyit/",
+  "ringkas": "Tanaman rimpang berwarna jingga yang mudah tumbuh, tahan naungan sedang, dan dipanen 8–12 bulan setelah tanam untuk bumbu, pewarna alami, dan bahan jamu.",
+  "umur_panen": { "min": 8, "max": 12, "satuan": "bulan", "keterangan": "setelah tanam, ketika daun menguning dan mengering" },
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1500],
+    "suhu_c": [19, 30],
+    "curah_hujan_mm_th": [2000, 4000],
+    "ph": [5.6, 7.8],
+    "penyinaran": "Terbuka atau sedikit ternaungi; masih tumbuh baik di bawah tegakan dengan intensitas cahaya sekitar 70%",
+    "drainase": "Baik; tanah selalu lembap tetapi tidak tergenang",
+    "tanah_cocok": ["andosol", "latosol", "mediteran", "grumusol", "aluvial"],
+    "catatan": "Tumbuh dari dataran rendah sampai dataran tinggi. Paling sesuai di tanah berdrainase baik yang selalu lembap, terutama bertekstur lempung berpasir sampai liat berpasir; tidak tahan genangan dan salinitas tinggi. Bila tanah kurang subur, kunyit sebaiknya ditanam di tempat bernaungan ringan."
+  },
+  "pola_tanam": [
+    { "id": "persegi-50x50", "nama": "50 × 50 cm", "tipe": "persegi", "jarak_cm": [50, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "default": true, "keterangan": "Jarak umum di lahan terbuka; 40.000 rumpun/ha" },
+    { "id": "persegi-60x40", "nama": "60 × 40 cm", "tipe": "persegi", "jarak_cm": [60, 40], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Bedengan atau guludan; ±41.667 rumpun/ha" },
+    { "id": "persegi-75x50", "nama": "75 × 50 cm (sela tegakan)", "tipe": "persegi", "jarak_cm": [75, 50], "isi_per_lubang": [1, 1], "satuan_tanam": "rumpun", "keterangan": "Di bawah tegakan atau tumpang sari; ±26.667 rumpun/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "potong rimpang",
+    "satuan_benih": "rimpang bibit",
+    "kebutuhan_kg_ha": [1000, 1600],
+    "sulam_persen": 10,
+    "persemaian": "Rimpang induk (empu) atau rimpang cabang dari tanaman sehat umur ±10–12 bulan ditunaskan di tempat teduh 2–4 minggu. Empu dibelah menjadi beberapa potong, rimpang cabang dipotong dengan 2–3 mata tunas; bobot ±25–40 g per potong.",
+    "keterangan": "Bibit dari empu umumnya tumbuh lebih kuat daripada bibit dari rimpang cabang. Celup potongan dalam larutan agens hayati atau fungisida terdaftar lalu kering-anginkan sebelum tanam."
+  },
+  "pupuk": {
+    "basis": "ha",
+    "sumber": "Kementan (2024), Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Tabel 25 (biofarmaka termasuk kunyit): urea 200 kg/ha; SP-36 120–180 kg/ha dan KCl 80–120 kg/ha menurut status P dan K tanah; pupuk organik kunyit 15–20 t/ha",
+    "anorganik": [
+      { "pupuk": "urea", "dosis": [200, 200], "satuan": "kg/ha", "waktu": "Tiga kali sama banyak: 1, 2, dan 3 BST, disertai pembumbunan" },
+      { "pupuk": "sp-36", "dosis": [120, 180], "satuan": "kg/ha", "waktu": "Seluruhnya saat tanam; 180 kg/ha bila status P tanah rendah, 150 sedang, 120 tinggi" },
+      { "pupuk": "kcl", "dosis": [80, 120], "satuan": "kg/ha", "waktu": "Dua kali: separuh saat tanam, separuh 2 BST; 120 kg/ha bila status K tanah rendah, 100 sedang, 80 tinggi" }
+    ],
+    "alternatif": [
+      { "nama": "NPK 15-10-12 tanpa urea untuk status P dan K sedang (Kementan 2024, Tabel 25); kunyit bukan komoditas sasaran pupuk bersubsidi, jadi pakai NPK 15-10-12 nonsubsidi", "anorganik": [
+        { "pupuk": "npk-subsidi", "dosis": [600, 600], "satuan": "kg/ha" }
+      ] }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [15, 20], "satuan": "t/ha", "waktu": "Awal musim tanam, saat olah tanah atau di lubang tanam (±0,4–0,5 kg per lubang pada jarak 50 × 50 cm)" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "t/ha", "syarat": "bila pH tanah < 5,5; ditabur saat olah tanah" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Olah tanah, buat bedengan atau guludan, tabur dolomit bila sangat masam." },
+      { "waktu": "Saat tanam", "rincian": "Pupuk kandang, seluruh SP-36, dan separuh KCl di lubang tanam." },
+      { "waktu": "1 BST", "rincian": "Pemupukan I: 1/3 urea, lalu penyiangan." },
+      { "waktu": "2 BST", "rincian": "Pemupukan II: 1/3 urea + sisa KCl, disertai pembumbunan." },
+      { "waktu": "3 BST", "rincian": "Pemupukan III: sisa urea, disertai pembumbunan." }
+    ],
+    "keterangan": "Takaran NPK 15-10-12 menurut status hara berkisar 450–600 kg/ha ditambah urea 0–50 kg/ha. Kunyit sangat tanggap terhadap pupuk organik; pada lahan subur atau budidaya organik, pupuk anorganik dapat dikurangi dan diganti kompos atau pupuk kandang."
+  },
+  "air": {
+    "kebutuhan": "Tanah lembap selama 4–6 bulan pertama; menjelang panen tanah boleh lebih kering. Tidak boleh tergenang.",
+    "kritis": "Pertunasan dan pembentukan rimpang (1–6 BST)."
+  },
+  "hasil": { "potensi": [10, 30], "satuan": "t/ha", "bentuk": "rimpang segar", "rata_nasional": { "nilai": 24.7, "satuan": "t/ha", "bentuk": "rimpang segar", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 2,47 kg/m² dari 8.334 ha luas panen" } },
+  "opt_utama": {
+    "hama": ["Lalat rimpang", "Kutu perisai rimpang", "Uret (larva kumbang)", "Ulat penggulung daun"],
+    "penyakit": ["Busuk rimpang (Fusarium spp., Pythium spp.)", "Bercak dan hawar daun", "Layu bakteri (jarang, di lahan bekas tanaman inang)"]
+  },
+  "varietas": [
+    { "nama": "Turina 1, Turina 2, Turina 3", "keterangan": "Varietas unggul kunyit yang dilepas Balittro" },
+    { "nama": "Kunyit lokal", "keterangan": "Banyak ditanam di pekarangan dan kebun; pilih rimpang dari tanaman yang produktif dan berwarna jingga pekat" }
+  ],
+  "sumber": [
+    { "judul": "Rekomendasi Pupuk N, P, dan K untuk Perkebunan dan Biofarmaka per Kabupaten, Edisi 2 (bagian tanaman kunyit: syarat tumbuh; Tabel 25)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/121/104/975?inline=1" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 57/Permentan/OT.140/9/2012 tentang Pedoman Budidaya Tanaman Obat yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 4.1–4.3 (luas panen, produksi, dan produktivitas tanaman biofarmaka)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" }
+  ]
+}

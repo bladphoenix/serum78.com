@@ -1,0 +1,69 @@
+{
+  "slug": "busuk-hitam-kubis",
+  "nama": "Busuk hitam",
+  "nama_lain": ["busuk hitam kubis", "busuk hitam Xanthomonas", "black rot"],
+  "nama_ilmiah": "Xanthomonas campestris pv. campestris",
+  "penulis_takson": "(Pammel) Dowson",
+  "kategori": "penyakit",
+  "golongan": "bakteri",
+  "taksonomi": "Pseudomonadota: Xanthomonadaceae",
+  "tanaman_inang": ["kubis", "sawi"],
+  "inang_lain": "Semua kubis-kubisan: brokoli, kembang kol, petsai, pakcoy, caisin, lobak, dan gulma kubis-kubisan.",
+  "bagian_diserang": ["daun", "tulang dan pembuluh daun", "batang", "krop", "bibit"],
+  "fase_rentan": "Sejak persemaian (dari benih tertular) sampai pembentukan krop, terutama pada musim hujan.",
+  "ringkas": "Penyakit bakteri tular benih pada kubis-kubisan: bercak kuning berbentuk huruf V dari tepi daun dengan tulang daun menghitam; tanaman kerdil, krop kecil, dan mudah busuk.",
+  "gejala": [
+    "Bercak kuning berbentuk huruf V di tepi daun, dengan ujung V mengarah ke tulang daun tengah; jaringan di dalamnya kemudian mengering cokelat.",
+    "Tulang daun di dalam bercak menghitam, dan warna hitam menjalar ke tulang daun yang lebih besar.",
+    "Bila batang atau tangkai daun dipotong melintang, tampak cincin pembuluh berwarna hitam kecokelatan.",
+    "Daun layu, menguning, dan gugur; tanaman kerdil dan krop kecil atau tidak terbentuk.",
+    "Bibit dari benih tertular: keping biji menghitam, layu, dan bibit mati di persemaian.",
+    "Bagian yang sakit sering diserang bakteri busuk lunak sehingga krop busuk berlendir dan berbau."
+  ],
+  "tanda": "Dari potongan tulang daun atau batang yang sakit kadang keluar lendir bakteri berwarna kekuningan bila ditekan.",
+  "bioekologi": "Bakteri terbawa benih dan bertahan pada sisa tanaman di tanah selama sisa itu belum terurai, serta pada gulma kubis-kubisan. Penularan antartanaman terjadi melalui percikan air hujan dan siraman, alat, tangan pekerja, dan serangga. Bakteri masuk melalui hidatoda (pori pengeluaran air di tepi daun) dan luka, lalu berkembang di pembuluh angkut sehingga tulang daun menghitam. Cuaca hangat dan lembap dengan hujan berulang mempercepat penyebaran, dan sedikit benih tertular di persemaian dapat menulari banyak bibit. Penyakit ini tersebar di hampir semua daerah penanaman kubis-kubisan dan tetap menjadi ancaman utama bagi kubis-kubisan di dunia (Vicente dan Holub, 2013).",
+  "faktor_pemicu": [
+    "Benih tertular",
+    "Hujan, embun, dan siraman dari atas",
+    "Sisa tanaman dan gulma kubis-kubisan",
+    "Luka akibat ulat daun dan alat",
+    "Penanaman kubis-kubisan berturut-turut"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan benih sehat bersertifikat; perlakuan benih dengan air panas sesuai anjuran untuk jenis kubis-kubisan mengurangi bakteri pada benih.",
+      "Semai di media bersih dan buang bibit yang bergejala; jangan memindahkan bibit dari persemaian yang terserang.",
+      "Gilir dengan tanaman bukan kubis-kubisan, dan benamkan atau musnahkan sisa tanaman setelah panen.",
+      "Bersihkan gulma kubis-kubisan di sekitar lahan.",
+      "Hindari siraman dari atas, jangan bekerja saat tanaman basah, dan bersihkan alat.",
+      "Kendalikan ulat daun agar luka pada daun berkurang."
+    ],
+    "hayati": [
+      "Bakteri antagonis _Bacillus_ sp. yang dipadukan dengan bahan organik, terutama kascing, menekan busuk hitam pada kubis bunga dengan efikasi sekitar 72% dalam uji inokulasi (Muslimah dan Masnilah, 2024); cara ini pelengkap benih sehat dan sanitasi."
+    ],
+    "mekanis_fisik": [
+      "Petik daun bergejala pada awal serangan atau cabut tanaman yang terserang berat, lalu musnahkan di luar lahan.",
+      "Panen krop dalam keadaan kering dan buang daun luar yang sakit sebelum disimpan."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada bakterisida yang dapat menyembuhkan tanaman sakit. Bakterisida berbahan tembaga yang terdaftar hanya bersifat mencegah penyebaran pada daun dan efektivitasnya terbatas; ikuti dosis dan batas waktu sebelum panen di label. Pengendalian bertumpu pada benih sehat, rotasi, dan sanitasi.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Bacillus_ spp. (bakteri antagonis)"],
+  "status": ["OPT penting kubis-kubisan"],
+  "sebaran": "Tersebar di sentra kubis-kubisan Indonesia, terutama pada musim hujan; terdapat di hampir semua daerah penanaman kubis-kubisan di dunia.",
+  "terkait": ["busuk-lunak", "bercak-daun-kubis", "akar-gada", "ulat-daun-kubis"],
+  "halaman_terkait": ["/hortikultura/kubis/", "/hortikultura/sawi-dan-pakcoy/", "/budidaya/benih-dan-varietas/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Gejala huruf V dari tepi daun membedakan busuk hitam dari bercak Alternaria (bercak bulat bercincin) dan dari kekurangan hara. Pada kubis yang terserang akar gada daun juga layu, tetapi tulang daunnya tidak menghitam dan akarnya membengkak. Dalam taksonomi terbaru famili Xanthomonadaceae digabungkan ke dalam Lysobacteraceae.",
+  "sumber": [
+    { "judul": "Xanthomonas campestris pv. campestris (cause of black rot of crucifers) in the genomic era is still a worldwide threat to brassica crops", "penerbit": "J.G. Vicente & E.B. Holub — Molecular Plant Pathology 14(1): 2–18", "tahun": 2013, "url": "https://doi.org/10.1111/j.1364-3703.2012.00833.x" },
+    { "judul": "Xanthomonas campestris pv. campestris (black rot)", "penerbit": "CABI Compendium", "tahun": 2013, "url": "https://doi.org/10.1079/cabicompendium.56919" },
+    { "judul": "Kajian Efektifitas Bacillus sp. dengan Penambahan Pupuk Kompos dalam Mengendalikan Busuk Hitam (Xanthomonas campestris) pada Tanaman Kubis Bunga", "penerbit": "S.A. Muslimah & R. Masnilah — Berkala Ilmiah Pertanian 7(1)", "tahun": 2024, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/4477301" },
+    { "judul": "Xanthomonas campestris pv. campestris (XANTCA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/XANTCA" },
+    { "judul": "Penyakit-Penyakit Tanaman Hortikultura di Indonesia (edisi kedua)", "penerbit": "Gadjah Mada University Press, Yogyakarta (Semangun, H.)", "tahun": 2007 }
+  ],
+  "diperbarui": "2026-11-19"
+}

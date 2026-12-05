@@ -1,0 +1,182 @@
+<!--meta
+{
+  "title": "Irigasi dan Pengairan: Kebutuhan Air, Cara Irigasi, AWD, dan Drainase",
+  "summary": "Menghitung kebutuhan air tanaman per m² dan per hektare, memilih irigasi permukaan, sprinkler, atau tetes, pengairan berselang (AWD) untuk padi, fase kritis kekurangan air berbagai tanaman, dan cara membuat drainase.",
+  "group": "Air & Iklim",
+  "order": 1,
+  "tags": ["irigasi", "pengairan", "kebutuhan air tanaman", "irigasi tetes", "sprinkler", "AWD", "pengairan berselang", "drainase", "leb", "evapotranspirasi", "air per tanaman", "hujan efektif"],
+  "updated": "2026-11-19",
+  "related": ["/kalkulator/kebutuhan-air/", "/budidaya/iklim-dan-agroklimat/", "/pangan/padi/", "/tanah/sifat-fisik-tanah/", "/tanah/lahan-sawah/", "/budidaya/hidroponik/"],
+  "sources": [
+    { "title": "Irrigation Water Management: Irrigation Water Needs (Training Manual No. 3), Bab 3: Crop water needs — Tabel 5 ETo indikatif dan Tabel 14 kebutuhan air tanaman", "publisher": "FAO", "year": 1986, "url": "https://www.fao.org/4/s2022e/s2022e07.htm" },
+    { "title": "Irrigation Water Management: Irrigation Water Needs (Training Manual No. 3), Bab 4: Irrigation water needs — kebutuhan air padi dan hujan efektif", "publisher": "FAO", "year": 1986, "url": "https://www.fao.org/4/s2022e/s2022e08.htm" },
+    { "title": "Irrigation Water Management: Irrigation Scheduling (Training Manual No. 4), Annex I: Irrigation efficiencies", "publisher": "FAO", "year": 1989, "url": "https://www.fao.org/4/t7202e/t7202e08.htm" },
+    { "title": "Irrigation Water Management: Irrigation Methods (Training Manual No. 5), Bab 7: Choosing an irrigation method", "publisher": "FAO", "url": "https://www.fao.org/4/s8684e/s8684e08.htm" },
+    { "title": "Crop evapotranspiration — Guidelines for computing crop water requirements (FAO Irrigation and Drainage Paper 56)", "publisher": "FAO", "year": 1998 },
+    { "title": "Saving Water with Alternate Wetting Drying (AWD)", "publisher": "International Rice Research Institute (IRRI), Rice Knowledge Bank", "url": "http://www.knowledgebank.irri.org/training/fact-sheets/water-management/saving-water-alternate-wetting-drying-awd", "note": "Pipa pantau 30 cm berdiameter 10–15 cm, berlubang di semua sisi; airi kembali saat muka air turun ±15 cm di bawah permukaan tanah sampai tergenang ±5 cm; sawah tergenang sejak seminggu sebelum sampai seminggu sesudah pembungaan." },
+    { "title": "GHG Mitigation in Rice: Alternate Wetting and Drying", "publisher": "International Rice Research Institute (IRRI)", "url": "https://ghgmitigation.irri.org/mitigation-technologies/alternate-wetting-and-drying", "note": "Pemakaian air turun sekitar 30% dan emisi metana turun 30–70% tanpa penurunan hasil; ambang umumnya 15 cm di bawah permukaan tanah." },
+    { "title": "Water Management in Irrigated Rice: Coping with Water Scarcity (B.A.M. Bouman, R.M. Lampayan, T.P. Tuong)", "publisher": "International Rice Research Institute (IRRI)", "year": 2007, "url": "http://books.irri.org/9789712202193_content.pdf", "note": "Pada AWD aman penghematan air relatif kecil, sekitar 15%, tanpa penurunan hasil." },
+    { "title": "Alternate wetting and drying in irrigated rice: Implementation guidance for policymakers and investors (M. Richards dan B.O. Sander)", "publisher": "CGIAR Research Program on Climate Change, Agriculture and Food Security (CCAFS) dan IRRI", "year": 2014, "note": "Ambang surut 15 cm di bawah permukaan tanah, digenangi kembali ±5 cm, sawah tetap tergenang saat berbunga." },
+    { "title": "Impact of the alternate wetting and drying (AWD) water-saving irrigation technique: Evidence from rice producers in the Philippines (R.M. Rejesus dkk.), Food Policy 36: 280–288", "publisher": "Elsevier", "year": 2011, "note": "Pemakaian air irigasi turun sekitar 38% tanpa penurunan hasil." },
+    { "title": "Peraturan Pemerintah Nomor 57 Tahun 2016 tentang Perubahan atas PP Nomor 71 Tahun 2014 tentang Perlindungan dan Pengelolaan Ekosistem Gambut", "publisher": "Pemerintah Republik Indonesia", "year": 2016, "url": "https://peraturan.go.id/id/pp-no-57-tahun-2016", "note": "Berstatus berlaku. Pasal 23 ayat (3): gambut fungsi budidaya rusak bila muka air tanah lebih dari 0,4 m di bawah permukaan gambut pada titik penaatan." },
+    { "title": "Data kebutuhan air dan fase kritis komoditas Serum78", "publisher": "Serum78", "note": "Dihimpun dari pustaka di halaman tiap komoditas." }
+  ]
+}
+-->
+<p>Air adalah faktor produksi yang paling cepat terasa: kekurangan air beberapa hari pada fase berbunga dapat memangkas hasil lebih besar daripada kekurangan pupuk sepanjang musim, sedangkan genangan pada tanaman yang tidak tahan air membusukkan akar. Halaman ini menjelaskan cara menghitung kebutuhan air dalam liter per m² dan per tanaman, memilih cara irigasi, menghemat air di sawah dengan pengairan berselang, dan membuang kelebihan air dengan drainase.</p>
+
+<div class="stat-grid">
+  <div class="stat info"><span class="stat-value">1 mm</span><span class="stat-unit">= 1 liter</span><span class="stat-label">air per m² lahan</span></div>
+  <div class="stat info"><span class="stat-value">10 m³</span><span class="stat-unit">per hektare</span><span class="stat-label">setiap 1 mm air</span></div>
+  <div class="stat"><span class="stat-value">60%</span><span class="stat-unit">permukaan</span><span class="stat-label">efisiensi pemberian air di petak (FAO)</span></div>
+  <div class="stat gold"><span class="stat-value">90%</span><span class="stat-unit">tetes</span><span class="stat-label">efisiensi irigasi tetes (sprinkler 75%)</span></div>
+</div>
+
+<h2 id="konsep">Konsep kebutuhan air tanaman</h2>
+<p>Tanaman kehilangan air melalui penguapan dari permukaan tanah dan dari daun (transpirasi). Keduanya disebut <strong>evapotranspirasi</strong> dan dinyatakan dalam milimeter per hari. Cuaca menentukan evapotranspirasi acuan (<abbr title="evapotranspirasi acuan">ETo</abbr>), sedangkan jenis dan fase tanaman menentukan koefisien tanaman (Kc). Tidak semua air yang dialirkan sampai ke akar; sebagian hilang di saluran dan di petak, sehingga air yang harus disediakan lebih banyak daripada kebutuhan tanaman.</p>
+<div class="formula">ETc (mm/hari)      = Kc × ETo
+Air neto (mm)      = ETc − hujan efektif
+Air bruto (mm)     = air neto ÷ efisiensi irigasi
+Konversi           1 mm = 1 L/m² = 1 m³ per 1.000 m² = 10 m³/ha
+
+Hujan efektif bulanan (perkiraan FAO, P = hujan bulanan dalam mm):
+  Pe = 0,8 × P − 25   bila P &gt; 75 mm/bulan
+  Pe = 0,6 × P − 10   bila P &lt; 75 mm/bulan</div>
+<p>Sebagai patokan kasar, FAO memberi ETo 3–4 mm/hari untuk iklim lembap bersuhu rata-rata 15–25 °C dan 5–6 mm/hari bila suhu rata-rata di atas 25 °C. Nilai Kc kecil saat tanaman baru tumbuh, terbesar saat tanaman tumbuh penuh dan berbunga, lalu turun menjelang panen. Hitungan harian per fase dapat dilakukan dengan <a href="/kalkulator/kebutuhan-air/">kalkulator kebutuhan air</a>; data iklim dibahas di <a href="/budidaya/iklim-dan-agroklimat/">iklim dan agroklimat</a>.</p>
+
+<h2 id="tabel-kebutuhan">Kebutuhan air per musim tanam</h2>
+<p>Tabel FAO berikut memberi perkiraan kebutuhan air tanaman (ETc) untuk satu musim tumbuh, belum termasuk kehilangan di saluran dan petak. Ujung bawah rentang berlaku untuk musim tumbuh pendek, ujung atas untuk musim tumbuh panjang.</p>
+<table>
+  <caption>Kebutuhan air tanaman per musim dan kepekaan terhadap kekeringan (FAO, Tabel 14)</caption>
+  <thead><tr><th scope="col">Tanaman</th><th scope="col" class="num">mm per musim (= L/m²)</th><th scope="col" class="num">m³ per 1.000 m²</th><th scope="col" class="num">m³ per hektare</th><th scope="col">Kepekaan kekeringan</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Padi sawah</th><td class="num">450–700</td><td class="num">450–700</td><td class="num">4.500–7.000</td><td>Tinggi</td></tr>
+    <tr><th scope="row">Jagung</th><td class="num">500–800</td><td class="num">500–800</td><td class="num">5.000–8.000</td><td>Sedang–tinggi</td></tr>
+    <tr><th scope="row">Kedelai</th><td class="num">450–700</td><td class="num">450–700</td><td class="num">4.500–7.000</td><td>Rendah–sedang</td></tr>
+    <tr><th scope="row">Kacang tanah</th><td class="num">500–700</td><td class="num">500–700</td><td class="num">5.000–7.000</td><td>Rendah–sedang</td></tr>
+    <tr><th scope="row">Kentang</th><td class="num">500–700</td><td class="num">500–700</td><td class="num">5.000–7.000</td><td>Tinggi</td></tr>
+    <tr><th scope="row">Cabai/paprika</th><td class="num">600–900</td><td class="num">600–900</td><td class="num">6.000–9.000</td><td>Sedang–tinggi</td></tr>
+    <tr><th scope="row">Tomat</th><td class="num">400–800</td><td class="num">400–800</td><td class="num">4.000–8.000</td><td>Sedang–tinggi</td></tr>
+    <tr><th scope="row">Bawang</th><td class="num">350–550</td><td class="num">350–550</td><td class="num">3.500–5.500</td><td>Sedang–tinggi</td></tr>
+    <tr><th scope="row">Kubis</th><td class="num">350–500</td><td class="num">350–500</td><td class="num">3.500–5.000</td><td>Sedang–tinggi</td></tr>
+    <tr><th scope="row">Pisang (per tahun)</th><td class="num">1.200–2.200</td><td class="num">1.200–2.200</td><td class="num">12.000–22.000</td><td>Tinggi</td></tr>
+    <tr><th scope="row">Tebu (per tahun)</th><td class="num">1.500–2.500</td><td class="num">1.500–2.500</td><td class="num">15.000–25.000</td><td>Tinggi</td></tr>
+    <tr><th scope="row">Jeruk (per tahun)</th><td class="num">900–1.200</td><td class="num">900–1.200</td><td class="num">9.000–12.000</td><td>Rendah–sedang</td></tr>
+  </tbody>
+</table>
+<p>Varietas di Indonesia sering berumur lebih pendek daripada musim tumbuh acuan FAO, sehingga kebutuhannya cenderung di ujung bawah rentang. Untuk padi sawah, angka di atas belum termasuk air pelumpuran dan perkolasi yang justru sangat besar.</p>
+
+<h2 id="padi-sawah">Kebutuhan air padi sawah</h2>
+<p>Selain evapotranspirasi, sawah membutuhkan air untuk menjenuhkan tanah saat pengolahan, membentuk genangan, dan mengganti air yang meresap ke bawah (perkolasi) serta merembes ke samping. Panduan FAO memakai angka berikut:</p>
+<dl class="fact-grid">
+  <div><dt>Penjenuhan tanah sebelum tanam</dt><dd>±200 mm</dd></div>
+  <div><dt>Lapisan genangan awal</dt><dd>±100 mm</dd></div>
+  <div><dt>Perkolasi dan rembesan, liat berat</dt><dd>±4 mm/hari</dd></div>
+  <div><dt>Perkolasi dan rembesan, tanah pasir</dt><dd>±8 mm/hari</dd></div>
+</dl>
+<div class="formula">Contoh perkiraan 1 musim, 100 hari tergenang,
+tanah lempung dengan perkolasi ±6 mm/hari:
+  ETc ≈ 1,1 × 4,5 mm/hari ≈ 5 mm/hari
+  Harian = 5 + 6 = 11 mm/hari × 100 hari = 1.100 mm
+  Ditambah penjenuhan 200 mm + genangan 100 mm = 1.400 mm
+  = 1.400 L per m² = 1.400 m³ per 1.000 m²
+  = 14.000 m³ per hektare (sebelum dikurangi hujan efektif)</div>
+<p>Hitungan ini menunjukkan mengapa sawah berpasir boros air, dan mengapa pelumpuran yang baik (membentuk lapisan kedap di bawah lapisan olah) serta pematang yang rapat sangat penting. Pengelolaan tanah sawah dibahas di <a href="/tanah/lahan-sawah/">lahan sawah</a>.</p>
+
+<h3 id="awd">Pengairan berselang (AWD)</h3>
+<p>Pada pengairan basah-kering berselang (<em>alternate wetting and drying</em>, AWD), sawah tidak digenangi terus-menerus. Air dibiarkan surut sampai sekitar 15 cm di bawah permukaan tanah, lalu sawah diairi lagi sampai tergenang ±5 cm. Cara yang dikembangkan IRRI ini menghemat air irigasi tanpa menurunkan hasil bila dilakukan dengan benar. Menurut IRRI, penghematannya sekitar 15% pada AWD aman (ambang 15 cm) dan dapat mencapai sekitar 30%; penelitian di petani Filipina mencatat pemakaian air irigasi turun sekitar 38%. Emisi metana dari sawah juga turun, menurut IRRI sekitar 30–70%. Besar penghematan di lahan Anda bergantung pada jenis tanah dan curah hujan.</p>
+<ol class="steps">
+  <li><h3>Pasang pipa pantau</h3><p>Pakai potongan pipa plastik atau bambu sepanjang ±30 cm yang cukup lebar (sekitar 7–15 cm) agar permukaan air di dalamnya mudah dilihat, lalu lubangi rapat bagian yang akan terbenam. Benamkan ±15–20 cm ke dalam tanah tanpa menembus lapisan kedap di bawah lapisan olah, lalu keluarkan tanah dari dalam pipa sehingga dasar pipa terlihat.</p></li>
+  <li><h3>Genangi awal</h3><p>Pertahankan genangan dangkal pada 1–2 minggu pertama setelah tanam agar bibit pulih dan gulma tertekan.</p></li>
+  <li><h3>Biarkan surut</h3><p>Amati air di dalam pipa. Bila permukaan air sudah turun ±15 cm di bawah permukaan tanah (hampir mencapai dasar pipa), airi kembali sampai genangan ±5 cm.</p></li>
+  <li><h3>Jangan kering saat berbunga</h3><p>Pertahankan genangan sejak sekitar seminggu sebelum sampai seminggu sesudah puncak pembungaan, karena fase ini paling peka kekeringan.</p></li>
+  <li><h3>Keringkan menjelang panen</h3><p>Hentikan pengairan 10–15 hari sebelum panen agar pemasakan serempak dan tanah cukup keras untuk panen.</p></li>
+</ol>
+
+<h2 id="memilih-cara">Memilih cara irigasi</h2>
+<table>
+  <caption>Cara irigasi dan kesesuaiannya</caption>
+  <thead><tr><th scope="col">Cara</th><th scope="col">Bentuk di lapangan</th><th scope="col">Cocok untuk</th><th scope="col">Perhatian</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Genangan (basin)</th><td>Petak berpematang yang digenangi, seperti sawah</td><td>Padi; tanah liat dengan resapan lambat; lahan datar</td><td>Boros air pada tanah berpasir</td></tr>
+    <tr><th scope="row">Alur (furrow) dan leb</th><td>Air dialirkan di parit antarbedengan atau antarguludan lalu meresap ke samping</td><td>Tanaman berbaris: jagung, cabai, bawang merah, tebu</td><td>Perlu lahan rata dan kemiringan alur yang landai</td></tr>
+    <tr><th scope="row">Siram dan kocor</th><td>Gembor, selang, atau ember per tanaman</td><td>Persemaian, sayuran kecil, pekarangan</td><td>Padat tenaga kerja</td></tr>
+    <tr><th scope="row">Sprinkler (curah)</th><td>Air dipancarkan seperti hujan dari pipa bertekanan</td><td>Tanah berpasir, lahan bergelombang, sayuran dan hortikultura</td><td>Terganggu angin kencang; daun basah dapat memicu penyakit</td></tr>
+    <tr><th scope="row">Tetes</th><td>Air diteteskan dekat pangkal tanaman melalui pipa lateral dan emiter</td><td>Tanaman bernilai tinggi: cabai, tomat, melon, buah-buahan; air terbatas</td><td>Perlu saringan dan perawatan agar emiter tidak tersumbat; tidak cocok untuk padi</td></tr>
+  </tbody>
+</table>
+<p>Pedoman FAO merangkum kriteria pemilihannya: tanah berpasir yang cepat meresapkan air lebih cocok disiram dengan sprinkler atau tetes, sedangkan tanah liat dengan resapan lambat cocok untuk irigasi permukaan. Lahan curam atau bergelombang lebih cocok untuk sprinkler atau tetes, kecuali sawah berteras. Bila angin kencang, pilih tetes atau irigasi permukaan; bila air banyak mengandung lumpur, irigasi permukaan lebih aman; bila air agak asin, irigasi tetes paling sesuai. Sprinkler dan tetes mahal per hektare sehingga umumnya dipakai untuk sayuran dan buah bernilai tinggi.</p>
+
+<h2 id="tetes">Irigasi tetes: hitungan per tanaman</h2>
+<p>Sistem tetes terdiri atas sumber air (sumur, embung, atau tangki di tempat tinggi), saringan, pipa utama, pipa lateral di sepanjang baris tanaman, dan penetes (emiter). Karena air hanya diberikan di daerah perakaran, kebutuhan dihitung per tanaman dari ruang tumbuhnya.</p>
+<div class="formula">Air per tanaman (L/hari) = ETc (mm/hari) × ruang tumbuh (m²) ÷ efisiensi
+
+Contoh cabai merah, bedengan 110 + parit 50 cm, 2 baris 60 × 60 cm:
+  ruang tumbuh = 1 ÷ 2,083 tanaman/m² = 0,48 m² per tanaman
+  ETc fase berbuah = 1,05 × 4,5 mm/hari ≈ 4,7 mm/hari
+  Neto  = 4,7 × 0,48 ≈ 2,26 L per tanaman per hari
+  Bruto = 2,26 ÷ 0,90 ≈ 2,5 L per tanaman per hari
+  Lahan 1.000 m² (2.083 tanaman) ≈ 5,2 m³ per hari</div>
+<p>Pupuk larut dapat diberikan bersama air tetes (fertigasi), seperti pada sistem budidaya di rumah tanam dan <a href="/budidaya/hidroponik/">hidroponik</a>.</p>
+
+<h2 id="kapan">Kapan menyiram: fase kritis</h2>
+<p>Setiap tanaman punya fase yang paling peka kekurangan air. Pada fase ini pengairan harus paling teratur.</p>
+<table>
+  <caption>Fase kritis air beberapa komoditas</caption>
+  <thead><tr><th scope="col">Komoditas</th><th scope="col">Fase paling peka</th><th scope="col">Akibat bila salah</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="/pangan/padi/">Padi</a></th><td>Primordia bunga sampai pembungaan</td><td>Gabah hampa</td></tr>
+    <tr><th scope="row"><a href="/pangan/jagung/">Jagung</a></th><td>Keluar rambut tongkol sampai pengisian biji; tanaman muda peka genangan</td><td>Tongkol tidak penuh, biji kecil</td></tr>
+    <tr><th scope="row"><a href="/pangan/kedelai/">Kedelai</a></th><td>Berbunga sampai pengisian polong</td><td>Polong hampa, biji kecil</td></tr>
+    <tr><th scope="row"><a href="/pangan/kacang-tanah/">Kacang tanah</a></th><td>Berbunga sampai pengisian polong</td><td>Polong hampa; terlalu basah menjelang panen membuat polong busuk</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/cabai-merah/">Cabai</a></th><td>Pembungaan dan pembentukan buah</td><td>Bunga dan buah muda rontok</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/tomat/">Tomat</a></th><td>Pembungaan sampai pembesaran buah</td><td>Buah retak, busuk ujung buah</td></tr>
+    <tr><th scope="row"><a href="/hortikultura/bawang-merah/">Bawang merah</a></th><td>Pembentukan dan pembesaran umbi</td><td>Umbi kecil; kurangi air 7–10 hari menjelang panen</td></tr>
+    <tr><th scope="row"><a href="/perkebunan/tebu/">Tebu</a></th><td>Pertunasan dan pemanjangan batang</td><td>Bobot tebu turun; air berlebih menjelang tebang menurunkan rendemen</td></tr>
+  </tbody>
+</table>
+<p>Cara sederhana memeriksa kelembapan tanah: ambil segenggam tanah dari kedalaman perakaran lalu kepal. Bila tanah buyar dan terasa kering, tanaman perlu diairi; bila membentuk gumpalan yang tetap utuh dan tidak meneteskan air, kelembapan cukup; bila air menetes, tanah terlalu basah. Konsep kapasitas lapang dan air tersedia dijelaskan di <a href="/tanah/sifat-fisik-tanah/">sifat fisik tanah</a>.</p>
+
+<h2 id="drainase">Drainase: membuang kelebihan air</h2>
+<p>Akar membutuhkan udara. Tanah yang tergenang lama kekurangan oksigen sehingga akar busuk, penyakit layu meningkat, dan hara tertentu berubah menjadi bentuk beracun. Kecuali padi sawah dan tanaman air, sebagian besar tanaman butuh drainase yang baik.</p>
+<ul>
+  <li><strong>Saluran keliling dan saluran tengah.</strong> Buat saluran di sekeliling petak dan, bila petak luas, saluran tengah yang terhubung ke saluran pembuangan.</li>
+  <li><strong>Bedengan dan guludan.</strong> Meninggikan zona akar di atas muka air, cara utama menanam palawija dan sayuran di sawah sesudah padi. Untuk kedelai di sawah, saluran drainase dibuat setiap 3–4 m.</li>
+  <li><strong>Lubang tanam pohon.</strong> Pada tanah liat berat, hindari lubang tanam yang menampung air; tanam di gundukan bila perlu.</li>
+  <li><strong>Lahan rawa dan gambut.</strong> Drainase harus dikendalikan dengan pintu air dan tabat, bukan dibuang sebanyak-banyaknya. Gambut fungsi budidaya dinyatakan rusak bila muka air tanahnya lebih dari 0,4 m di bawah permukaan gambut pada titik penaatan (Pasal 23 PP No. 57 Tahun 2016), jadi muka air harus dijaga tidak lebih dalam dari itu agar gambut tidak kering, ambles, dan mudah terbakar (lihat <a href="/tanah/lahan-gambut/">lahan gambut</a> dan <a href="/tanah/lahan-rawa-pasang-surut/">lahan rawa pasang surut</a>).</li>
+</ul>
+
+<h2 id="sumber-air">Sumber dan kelembagaan air</h2>
+<p>Sumber air irigasi di Indonesia meliputi jaringan irigasi dari bendung, waduk, dan embung, air tanah dari sumur dangkal atau sumur bor, pompa dari sungai, serta panen air hujan dengan embung dan dam parit di lahan kering. Pembagian air di jaringan irigasi diatur bersama melalui perkumpulan petani pemakai air (P3A), sehingga jadwal tanam serempak satu hamparan sangat membantu. Mutu air juga perlu diperhatikan: air yang asin merusak tanaman peka (lihat <a href="/tanah/lahan-salin-dan-pasir-pantai/">lahan salin dan pasir pantai</a>).</p>
+
+<h2 id="kesalahan-umum">Kesalahan umum</h2>
+<ul class="crosslist">
+  <li>Menyiram sedikit-sedikit setiap hari sehingga hanya permukaan tanah yang basah, sedangkan akar di bawah tetap kering.</li>
+  <li>Menggenangi tanaman palawija atau sayuran terlalu lama saat leb.</li>
+  <li>Membiarkan sawah kering saat padi berbunga ketika menerapkan pengairan berselang.</li>
+  <li>Memasang irigasi tetes tanpa saringan sehingga emiter cepat tersumbat.</li>
+  <li>Menghitung kebutuhan air tanpa memperhitungkan efisiensi dan kehilangan di saluran.</li>
+  <li>Membuat saluran drainase gambut terlalu dalam.</li>
+</ul>
+
+<h2 id="faq">Pertanyaan umum</h2>
+<details class="faq">
+  <summary>Berapa liter air yang dibutuhkan tanaman per hari?</summary>
+  <p>Kalikan kebutuhan air harian (ETc, mm/hari) dengan ruang tumbuh tanaman dalam m², lalu bagi dengan efisiensi irigasi. Contohnya, cabai dengan ruang tumbuh 0,48 m² dan ETc 4,7 mm/hari membutuhkan sekitar 2,3 liter neto atau 2,5 liter bila diairi dengan irigasi tetes.</p>
+</details>
+<details class="faq">
+  <summary>Berapa kebutuhan air padi sawah untuk satu musim?</summary>
+  <p>Evapotranspirasinya sendiri sekitar 450–700 mm per musim. Ditambah penjenuhan tanah, genangan, dan perkolasi, kebutuhan di petak bisa mencapai lebih dari 1.000 mm, atau lebih dari 1.000 liter per m² (10.000 m³ per hektare), terutama di tanah yang mudah meresapkan air.</p>
+</details>
+<details class="faq">
+  <summary>Apakah pengairan berselang menurunkan hasil padi?</summary>
+  <p>Bila dilakukan benar — air diturunkan sampai ±15 cm di bawah permukaan tanah lalu digenangi lagi, dan sawah tetap tergenang sekitar masa pembungaan — hasil tidak turun, sementara air yang dipakai lebih sedikit.</p>
+</details>
+<details class="faq">
+  <summary>Kapan sebaiknya memakai irigasi tetes?</summary>
+  <p>Saat air terbatas, tanah berpasir, lahan miring, atau tanaman bernilai tinggi seperti cabai, tomat, melon, dan buah-buahan. Irigasi tetes tidak cocok untuk tanaman yang ditanam sangat rapat seperti padi.</p>
+</details>
+<details class="faq">
+  <summary>Bagaimana mengubah mm air menjadi liter?</summary>
+  <p>1 mm air di atas lahan seluas 1 m² sama dengan 1 liter. Jadi 5 mm berarti 5 liter per m², 5 m³ per 1.000 m², atau 50 m³ per hektare.</p>
+</details>

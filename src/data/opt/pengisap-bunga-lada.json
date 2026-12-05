@@ -1,0 +1,70 @@
+{
+  "slug": "pengisap-bunga-lada",
+  "nama": "Pengisap bunga lada",
+  "nama_lain": ["kepik pengisap bunga", "kepik renda lada", "KRL", "kepik kapal terbang", "enduk-enduk", "luai kapal terbang", "pepper lace bug"],
+  "nama_ilmiah": "Diconocoris hewetti",
+  "penulis_takson": "(Distant, 1908)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Hemiptera: Tingidae",
+  "tanaman_inang": ["lada"],
+  "inang_lain": "Tercatat terutama pada lada. Bila tidak ada bunga, kepik dewasa dapat bertahan hidup pada pucuk (sekitar 12 hari) dan buah muda lada (sekitar 23 hari).",
+  "bagian_diserang": ["bunga", "tandan bunga", "buah muda"],
+  "fase_rentan": "Masa berbunga sampai buah muda; tandan bunga fase awal (fase 1 dan 2) lebih rusak daripada fase 3.",
+  "ringkas": "Kepik kecil kehitaman berbentuk seperti pesawat yang mengisap bunga lada sehingga bunga menghitam dan tandan gugur atau ompong; pada kepadatan rendah pun hasil dapat turun lebih dari 35%.",
+  "gejala": [
+    "Bunga lada yang diisap berubah menjadi hitam.",
+    "Bila serangan berat dan dekat pangkal tandan bunga, seluruh tandan gugur; serangan ringan di bagian tengah atau ujung tidak menggugurkan tandan.",
+    "Tandan buah muda banyak yang ompong karena bunga yang diserang tidak menjadi buah.",
+    "Nimfa dan kepik dewasa ditemukan pada tandan bunga dan buah muda.",
+    "Pada percobaan di Bangka Belitung, kepadatan satu ekor pun sudah menimbulkan kerusakan bunga minimal 61% dan kehilangan hasil minimal 35% di lapangan."
+  ],
+  "tanda": "Kepik dewasa kecil berwarna kehitaman dengan tonjolan jelas di punggung dan bentuk tubuh seperti pesawat terbang, sehingga disebut kepik kapal terbang. Nimfa memiliki banyak duri di sisi tubuhnya.",
+  "bioekologi": "Telur diletakkan pada tangkai bunga lada dan menetas setelah sekitar 10 hari. Nimfa berganti kulit lima kali sebelum menjadi dewasa; perkembangan nimfa 13–17 hari bergantung pada varietas, dan satu siklus dari telur sampai dewasa sekitar 30 hari. Jumlah telur relatif sedikit (sekitar 14–25 butir per betina), tetapi kepik dapat berkembang biak dalam jumlah besar bila lada di suatu daerah berbunga terus-menerus. Di Bangka, pembungaan lada mengikuti pola curah hujan; populasi kepik lebih tinggi pada varietas Lampung Daun Lebar (LDL) daripada Chunuk, dan sebarannya acak lalu mengelompok pada kepadatan tinggi.",
+  "faktor_pemicu": [
+    "Lada berbunga terus-menerus di satu daerah",
+    "Varietas yang lebih disukai kepik, misalnya LDL dibandingkan Chunuk",
+    "Kebun tidak dipantau sejak awal pembungaan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau tandan bunga sejak awal pembungaan; di Bangka pengendalian dianjurkan dimulai pada awal pembungaan, sekitar bulan November.",
+      "Lakukan sanitasi kebun tanpa menyiang bersih.",
+      "Tanam penutup tanah _Arachis pintoi_; bunganya menjadi sumber pakan parasitoid hama lada.",
+      "Bila memungkinkan, pilih varietas yang kurang disukai kepik."
+    ],
+    "hayati": [
+      "Semprotkan jamur entomopatogen _Beauveria bassiana_; pada percobaan di Bangka Belitung, strain terbaiknya menyebabkan kematian kepik dewasa sampai sekitar 97% di lapangan. Jamur _Metarhizium anisopliae_ dan _Spicaria_ sp. juga dapat dipakai, tetapi _Spicaria_ sp. kurang efektif dibandingkan _B. bassiana_.",
+      "Aplikasikan jamur pada sore hari, ulangi bila turun hujan setelah aplikasi, dan jangan menyemprotkan insektisida sintetik pada tanaman yang sudah diaplikasi _B. bassiana_.",
+      "Insektisida nabati dari minyak lengkuas dan serai wangi (campuran 1:1) membunuh sekitar 82% kepik dalam 48 jam pada pengujian."
+    ],
+    "mekanis_fisik": [
+      "Ambil dan musnahkan kepik dewasa secara langsung."
+    ],
+    "kimia": {
+      "catatan": "Insektisida sintetik hanya bila populasi tinggi pada masa berbunga dan cara lain tidak cukup. Pakai insektisida yang terdaftar untuk lada, ikuti dosis pada label, dan jangan dipadukan dengan aplikasi _Beauveria bassiana_ pada tanaman yang sama.",
+      "bahan_aktif": ["fipronil", "abamektin"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Jamur _Beauveria bassiana_",
+    "Jamur _Metarhizium anisopliae_",
+    "Jamur _Spicaria_ sp."
+  ],
+  "status": ["OPT penting lada"],
+  "sebaran": "Sentra lada di Bangka Belitung dan Kalimantan. Di Bangka Belitung dikenal sebagai enduk-enduk atau fuikhi chong (kapal terbang), sedangkan di Kalimantan disebut luai kapal terbang atau bilahu semut.",
+  "terkait": ["kepik-pengisap-buah-lada", "penggerek-batang-lada", "kerdil-lada"],
+  "halaman_terkait": ["/perkebunan/lada/", "/budidaya/pestisida-nabati/"],
+  "catatan": "",
+  "sumber": [
+    { "judul": "Buku Saku Pengelolaan OPT Tanaman Lada dan Pala", "penerbit": "Direktorat Pelindungan Perkebunan, Kementerian Pertanian (Pertanian Press; R. Novianto dkk.)", "tahun": 2025, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/194" },
+    { "judul": "Hubungan antara Kerapatan Populasi Kepik Renda, Diconocoris hewetti (Dist) (Hemiptera: Tingidae) dan Kehilangan Hasil pada Tanaman Lada", "penerbit": "Jurnal Penelitian Tanaman Industri 11(1) (I W. Laba, A. Rauf, U. Kartosuwondo, M. Soehardjan)", "tahun": 2005, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394620" },
+    { "judul": "Parameter Kehidupan dan Demografi Kepik, Diconocoris hewetti (Dist.) (Hemiptera: Tingidae) pada Dua Varietas Lada", "penerbit": "Jurnal Penelitian Tanaman Industri 12(3) (I W. Laba, A. Rauf, U. Kartosuwondo, M. Soehardjan)", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394627" },
+    { "judul": "Fenologi Pembungaan dan Kelimpahan Populasi Kepik Diconocoris hewetti (Dist.) (Hemiptera: Tingidae) pada Pertanaman Lada", "penerbit": "Jurnal Penelitian Tanaman Industri 14(2) (I W. Laba, A. Rauf, U. Kartosuwondo, M. Soehardjan)", "tahun": 2008, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/394776" },
+    { "judul": "Keefektifan Beauveria bassiana dan Spicaria sp. terhadap Kepik Renda Lada Diconocoris hewetti (Dist.) (Hemiptera: Tingidae)", "penerbit": "Buletin Penelitian Tanaman Rempah dan Obat 17(2) (I M. Trisawa, I W. Laba)", "tahun": 2006, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/624276" },
+    { "judul": "Efektivitas Beberapa Jenis Tanaman Obat dan Aromatik sebagai Insektisida Nabati untuk Mengendalikan Diconocoris hewetti Dist (Hemiptera; Tingidae)", "penerbit": "Buletin Penelitian Tanaman Rempah dan Obat 22(2) (Wiratno, Siswanto, Luluk, S. Suriati)", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454760" }
+  ],
+  "diperbarui": "2026-11-19"
+}

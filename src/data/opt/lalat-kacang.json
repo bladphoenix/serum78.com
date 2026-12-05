@@ -1,0 +1,66 @@
+{
+  "slug": "lalat-kacang",
+  "nama": "Lalat kacang",
+  "nama_lain": ["lalat bibit kacang", "bean fly"],
+  "nama_ilmiah": "Ophiomyia phaseoli",
+  "penulis_takson": "(Tryon, 1895)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Diptera: Agromyzidae",
+  "tanaman_inang": ["kedelai", "kacang-hijau", "kacang-panjang", "buncis"],
+  "inang_lain": "Kacang-kacangan lain, termasuk kacang tunggak dan kacang-kacangan liar.",
+  "bagian_diserang": ["keping biji", "daun muda", "tangkai daun", "pangkal batang"],
+  "fase_rentan": "Tanaman sangat muda: periode kritis kedelai sejak tumbuh sampai umur 10 HST, dan serangan pada umur 4–10 HST dapat mematikan tanaman (Tengkano, 2003).",
+  "ringkas": "Lalat kecil hitam yang larvanya menggerek tangkai daun dan pangkal batang kacang-kacangan muda; tanaman layu dan mati bila diserang pada 4–10 HST. Pantau imago pagi hari pada umur 5–6 HST.",
+  "gejala": [
+    "Bintik-bintik putih kekuningan pada keping biji dan daun pertama, bekas tusukan peletakan telur dan tempat imago makan.",
+    "Pangkal batang membengkak, retak, dan berwarna cokelat; bila dibelah tampak lorong gerekan dengan larva atau kepompong cokelat di bawah kulit batang.",
+    "Tanaman muda layu, menguning, lalu mati, terutama bila diserang pada umur 4–10 HST.",
+    "Tanaman yang terserang lebih lambat tumbuh kerdil dan polongnya sedikit."
+  ],
+  "tanda": "Imago lalat kecil hitam mengilap, aktif pagi hari di sekitar tanaman muda. Larva putih kekuningan berukuran kecil di dalam tangkai daun dan pangkal batang; kepompong cokelat berada di bawah kulit pangkal batang.",
+  "bioekologi": "Lalat betina meletakkan telur di dalam jaringan keping biji dan daun muda; pada kedelai, sekitar 98% telur diletakkan pada permukaan atas keping biji, dan imago paling menyukai tanaman berumur 5 HST (Tengkano, 2003). Larva menggerek ke bawah melalui tulang daun dan tangkai daun menuju pangkal batang, makan di bawah kulit batang, lalu berkepompong di sana. Populasi imago memuncak pada umur tanaman 5–6 HST. Inang kacang-kacangan yang tersedia sepanjang tahun membuat populasi terus berkembang, sedangkan parasitoid dan predator membantu menekannya.",
+  "faktor_pemicu": [
+    "Musim kemarau, saat populasi dan serangan lalat kacang paling tinggi",
+    "Tanam tidak serempak atau kacang-kacangan ditanam beruntun sepanjang tahun",
+    "Tanah kering sehingga tanaman tumbuh lambat",
+    "Tidak memakai mulsa di daerah endemis"
+  ],
+  "ambang": {
+    "teks": "Pada kedelai: kendalikan bila populasi imago mencapai 14 ekor per 500 tanaman (sekitar 1,4 ekor per 50 tanaman) pada umur 5–6 HST, atau tanaman rusak mencapai 2,5% pada umur 7–8 HST. Amati imago pukul 06.00–08.00 pada contoh tanaman yang dipilih secara diagonal.",
+    "sumber": "Tengkano (2003), Buletin Palawija No. 5–6, Balitkabi"
+  },
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam serempak dalam satu hamparan dan hindari menanam kacang-kacangan beruntun sepanjang tahun.",
+      "Pasang mulsa jerami setelah tanam di daerah endemis.",
+      "Pada daerah endemis, gunakan perlakuan benih dengan insektisida terdaftar sesuai label.",
+      "Jaga tanah cukup lembap dan hara cukup agar tanaman cepat tumbuh melewati masa kritis; pembumbunan merangsang akar baru di atas bagian batang yang rusak.",
+      "Gunakan varietas yang lebih tahan bila tersedia; pemuliaan kedelai tahan lalat kacang terus dikembangkan."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid dan predator yang menekan populasi lalat kacang dengan tidak menyemprot insektisida spektrum luas tanpa dasar pengamatan."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman muda yang layu bergejala beserta larva dan kepompong di pangkal batangnya.",
+      "Musnahkan sisa tanaman kacang-kacangan setelah panen."
+    ],
+    "kimia": {
+      "catatan": "Bila ambang tercapai, semprot insektisida terdaftar untuk lalat kacang pada pagi hari (pukul 06.00–08.00) saat tanaman berumur sekitar 8 HST (4 hari setelah tumbuh), ketika imago aktif dan sebelum larva masuk jauh ke batang. Jangan memakai bahan aktif yang sudah dilarang meskipun masih disebut dalam pustaka lama. Ikuti dosis label dan gilir kelompok cara kerja (IRAC).",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["Parasitoid larva dan kepompong (tawon kecil)", "Predator seperti laba-laba dan semut"],
+  "status": ["OPT utama kedelai"],
+  "sebaran": "Seluruh sentra kedelai dan kacang-kacangan di Indonesia.",
+  "terkait": ["lalat-pengorok-daun", "lalat-bibit", "kepik-pengisap-polong"],
+  "halaman_terkait": ["/pangan/kedelai/", "/pangan/kacang-hijau/", "/hortikultura/kacang-panjang/", "/hortikultura/buncis/"],
+  "catatan": "Pada kedelai, lalat kacang sering datang bersama lalat batang (_Melanagromyza sojae_) yang menyerang sedikit lebih lambat; cara pengendaliannya serupa.",
+  "sumber": [
+    { "judul": "Lalat kacang, Ophiomyia phaseoli Tryon (Diptera: Agromyzidae) pada tanaman kedelai dan cara pengendaliannya (W. Tengkano)", "penerbit": "Buletin Palawija No. 5–6, Balitkabi", "tahun": 2003, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/620593" },
+    { "judul": "Hama, Penyakit, dan Masalah Hara pada Tanaman Kedelai: Identifikasi dan Pengendaliannya (Marwoto, S. Hardaningsih, A. Taufiq)", "penerbit": "Pusat Penelitian dan Pengembangan Tanaman Pangan, Bogor", "tahun": 2006 },
+    { "judul": "Prospek pemuliaan kedelai tahan hama lalat kacang (Ophiomyia phaseoli Tryon) dan berdaya hasil tinggi (G.W.A. Susanto)", "penerbit": "Buletin Palawija No. 23", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/620953" }
+  ],
+  "diperbarui": "2026-11-19"
+}

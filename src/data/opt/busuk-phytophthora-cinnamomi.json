@@ -1,0 +1,67 @@
+{
+  "slug": "busuk-phytophthora-cinnamomi",
+  "nama": "Busuk _Phytophthora cinnamomi_",
+  "nama_lain": ["busuk akar alpukat", "kanker garis kayu manis", "Phytophthora root rot", "stripe canker of cinnamon"],
+  "nama_ilmiah": "Phytophthora cinnamomi",
+  "penulis_takson": "Rands, 1922",
+  "kategori": "penyakit",
+  "golongan": "oomisetes",
+  "taksonomi": "Oomycota: Peronosporaceae",
+  "tanaman_inang": ["alpukat", "kayu-manis"],
+  "inang_lain": "Kisaran inangnya sangat luas, diperkirakan lebih dari 3.000 spesies tumbuhan, antara lain persik, kastanye, dan makadamia. Di Australia dan Amerika Serikat patogen ini juga merusak hutan eukaliptus dan pinus.",
+  "bagian_diserang": ["akar serabut", "pangkal batang", "kulit batang", "ranting"],
+  "fase_rentan": "Bibit dan tanaman muda paling cepat mati; pohon dewasa merana bertahun-tahun bila tanah di sekitar akarnya sering becek atau tergenang.",
+  "ringkas": "Penyakit tular tanah yang membusukkan akar serabut alpukat: daun pucat, kecil, dan layu, ranting mati dari ujung, pohon merana. Pada kayu manis menimbulkan kanker garis di kulit batang.",
+  "gejala": [
+    "Alpukat: daun lebih kecil dari biasa, pucat atau kekuningan, sering layu dengan ujung kecokelatan, dan tunas baru jarang muncul.",
+    "Ranting mati mulai dari puncak tajuk sehingga buah terkena sengatan matahari; pohon sakit kadang masih berbuah banyak tetapi kecil-kecil.",
+    "Akar serabut sangat sedikit; akar yang mati berwarna hitam dan rapuh. Pohon tampak layu walaupun tanahnya basah.",
+    "Pohon merana selama beberapa tahun lalu mati; bibit dan tanaman muda dapat mati lebih cepat.",
+    "Kayu manis: kulit batang membusuk dalam bentuk lajur-lajur memanjang berwarna gelap (kanker garis), sehingga mutu kulit kayu manis turun dan pohon dapat mati."
+  ],
+  "tanda": "Tidak ada tanda yang jelas dengan mata telanjang. Patogen dipastikan di laboratorium dari contoh akar serabut atau tanah di sekitar akar, misalnya dengan metode umpan (baiting) atau isolasi pada media selektif.",
+  "bioekologi": "_Phytophthora cinnamomi_ adalah oomisetes (kerabat alga, bukan jamur sejati) yang hidup di tanah. Pada tanah basah, patogen membentuk sporangium yang melepaskan zoospora berflagel; zoospora berenang di air tanah, tertarik ke akar, menempel, lalu menginfeksi akar serabut. Dalam beberapa hari hifa menyebar di jaringan akar dan membentuk sporangium baru sehingga inokulum cepat bertambah. Patogen bertahan lama di tanah, antara lain sebagai klamidospora, dapat hidup saprofit, dan cepat bersporulasi begitu kondisi kembali basah. Spesies ini heterotalik dengan tipe kawin A1 dan A2. Penyebaran jarak jauh terutama melalui bibit dari persemaian yang tertular; secara lokal patogen terbawa tanah basah yang menempel pada alat, kendaraan, dan alas kaki, serta aliran air di permukaan dan di dalam tanah. Penyakit paling parah di tanah berdrainase buruk yang sering jenuh air. Spesies ini pertama kali dideskripsikan oleh Rands pada 1922 dari kanker garis kayu manis (_Cinnamomum burmannii_) di Sumatra.",
+  "faktor_pemicu": [
+    "Tanah berdrainase buruk, liat berat, atau sering tergenang setelah hujan",
+    "Penyiraman berlebihan pada tanah yang masih basah",
+    "Bibit dari persemaian yang tertular",
+    "Tanah, alat, dan alas kaki dari kebun terserang yang terbawa ke kebun sehat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pilih lahan berdrainase baik. Di tanah berat atau datar, tanam alpukat di gundukan atau guludan tinggi dan buat saluran pembuangan agar air tidak menggenang di sekitar akar.",
+      "Gunakan bibit sehat dari penangkar bersertifikat; periksa akar bibit sebelum tanam dan tolak bibit yang akarnya hitam dan busuk.",
+      "Atur penyiraman sesuai kebutuhan tanaman dan kelembapan tanah; jangan menyiram tanah yang masih basah. Pengaturan air adalah langkah terpenting.",
+      "Taburkan gipsum di bawah tajuk; kalsium dari gipsum menekan pembentukan spora patogen.",
+      "Bila tersedia, gunakan bibit sambungan dengan batang bawah yang toleran busuk akar. Batang bawah toleran pun tetap dapat mati bila tanah terus becek.",
+      "Jangan memindahkan tanah, bibit, atau air dari kebun terserang ke kebun sehat; bersihkan tanah dari alat dan alas kaki sebelum masuk kebun sehat."
+    ],
+    "hayati": [
+      "Hamparkan mulsa organik kasar (serpihan kayu, jerami, atau kompos kasar) di bawah tajuk dengan jarak beberapa sentimeter dari batang; mulsa merangsang mikroba tanah yang menguntungkan dan pertumbuhan akar baru.",
+      "Berikan jamur antagonis _Trichoderma_ spp. bersama pupuk kandang atau kompos matang di sekitar perakaran, terutama saat tanam."
+    ],
+    "mekanis_fisik": [
+      "Pada kayu manis yang berkanker garis, atau pohon yang kulit pangkal batangnya membusuk, kerok kulit yang busuk sampai bagian sehat, musnahkan kerokannya, lalu oles luka dengan fungisida yang terdaftar untuk sasaran ini.",
+      "Bongkar pohon yang mati beserta akarnya; perbaiki drainase sebelum menanam kembali di tempat yang sama."
+    ],
+    "kimia": {
+      "catatan": "Fungisida tidak memusnahkan patogen dari tanah, jadi gunakan hanya sebagai pelengkap perbaikan drainase dan pengairan. Senyawa fosfonat (fosfit) membantu pohon bertahan dan pulih dari infeksi; waktu aplikasi terbaik adalah saat daun baru mulai mengeras. Metalaksil-M yang disiramkan ke tanah lebih bermanfaat untuk melindungi tanaman muda daripada pohon tua. Pilih produk yang terdaftar untuk sasaran ini, ikuti dosis dan cara aplikasi pada label, dan gilir kelompok cara kerja (FRAC).",
+      "bahan_aktif": ["asam fosfit", "fosetil-aluminium", "metalaksil-M (mefenoksam)"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)"],
+  "status": ["OPT penting alpukat"],
+  "sebaran": "Tersebar luas di daerah tropis sampai beriklim sedang di seluruh dunia. Spesies ini pertama kali dideskripsikan dari kebun kayu manis di Sumatra (1922); kini dikenal sebagai penyebab utama busuk akar alpukat, terutama di lahan berdrainase buruk.",
+  "terkait": ["busuk-phytophthora-palmivora", "busuk-phytophthora-cabai", "lanas", "busuk-daun-kentang", "ulat-kipat"],
+  "halaman_terkait": ["/hortikultura/alpukat/", "/perkebunan/kayu-manis/", "/budidaya/irigasi-dan-pengairan/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Sebagai oomisetes, patogen ini tidak peka terhadap banyak fungisida biasa untuk jamur; pilih bahan aktif yang memang bekerja terhadap oomisetes. Di beberapa negara _P. cinnamomi_ juga menyebabkan busuk akar dan busuk hati nanas.",
+  "sumber": [
+    { "judul": "Pathogen profile: Phytophthora cinnamomi", "penerbit": "A.R. Hardham — Molecular Plant Pathology 6(6): 589–604", "tahun": 2005, "url": "https://doi.org/10.1111/j.1364-3703.2005.00308.x", "catatan": "Kisaran inang, siklus penyakit (zoospora), kemampuan bertahan di tanah, tipe kawin, dan fosfonat" },
+    { "judul": "Avocado Pest Management Guidelines: Phytophthora Root Rot", "penerbit": "UC Statewide IPM Program, University of California Agriculture and Natural Resources (UC ANR Publication 3436)", "url": "https://ipm.ucanr.edu/agriculture/avocado/phytophthora-root-rot/", "catatan": "Gejala pada alpukat, penyebaran, batang bawah toleran, mulsa, gipsum, pengairan, fosfonat, dan mefenoksam" },
+    { "judul": "Streepkanker van kaneel, veroorzaakt door Phytophthora cinnamomi n. sp.", "penerbit": "R.D. Rands — Mededeelingen van het Instituut voor Plantenziekten 54, Buitenzorg", "tahun": 1922, "catatan": "Deskripsi asli spesies dari kanker garis kayu manis di Sumatra" },
+    { "judul": "Phytophthora cinnamomi (PHYTCN)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PHYTCN" }
+  ],
+  "diperbarui": "2026-11-19"
+}

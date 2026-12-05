@@ -1,0 +1,75 @@
+{
+  "slug": "penggerek-umbi-kentang",
+  "nama": "Penggerek umbi kentang",
+  "nama_lain": ["ngengat umbi kentang", "potato tuber moth", "PTM", "tobacco leaf miner"],
+  "nama_ilmiah": "Phthorimaea operculella",
+  "penulis_takson": "(Zeller, 1873)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Gelechiidae",
+  "tanaman_inang": ["kentang"],
+  "inang_lain": "Leunca (_Solanum nigrum_) dan gulma terung-terungan (Solanaceae) lain yang menjadi tempat hama bertahan di sekitar lahan.",
+  "bagian_diserang": ["daun", "tangkai daun", "batang", "umbi"],
+  "fase_rentan": "Menjelang panen ketika tajuk mulai mati dan umbi tua dekat permukaan guludan, serta selama umbi disimpan di gudang.",
+  "ringkas": "Ulat ngengat kecil yang mengorok daun dan batang kentang, lalu menggerek umbi di lahan dan di gudang sehingga umbi berlubang, kotor, dan mudah busuk.",
+  "gejala": [
+    "Daun berkorok: ulat makan di antara dua lapisan kulit daun sehingga muncul bercak bening yang lalu mengering cokelat; daun sering terlipat atau terikat benang.",
+    "Tangkai daun dan batang muda berlubang gerekan; bagian di atas gerekan layu.",
+    "Umbi berlubang dengan liang berkelok di bawah kulit, sering masuk dari dekat mata tunas; di mulut lubang tertumpuk kotoran ulat berwarna cokelat kehitaman.",
+    "Umbi yang menyembul dari guludan atau terbuka oleh retakan tanah paling banyak terserang.",
+    "Di gudang, umbi berliang banyak, berisi ulat atau kepompong di sela umbi, lalu membusuk dan berbau karena jamur dan bakteri susulan."
+  ],
+  "tanda": "Ulat keputihan berkepala hitam dengan bagian merah muda di belakang kepala, menjadi kehijauan saat tua, panjang sampai sekitar 15 mm. Ngengat cokelat kelabu, panjang 8–10 mm, sayap berumbai dengan bintik gelap, aktif menjelang malam.",
+  "bioekologi": "Ngengat aktif saat senja dan bertelur pada daun serta pada umbi yang tersingkap. Ulat makan sekitar dua minggu, lalu berkepompong terutama di tanah, kadang di daun, di sisa tanaman, atau di sela umbi dan karung di gudang. Ngengat hidup sampai sekitar 10 hari. Di antara musim tanam hama bertahan sebagai kepompong di tanah dan di tumpukan umbi afkir, lalu terbawa ke pertanaman baru melalui umbi bibit yang terinfestasi. Serangan umbi di lahan dimulai saat tanaman menua; tanah berat yang retak ketika kering membuka jalan bagi ulat menuju umbi. Kerugian lebih dari 50% dilaporkan di sejumlah negara berkembang di Asia, Afrika, dan Amerika Selatan.",
+  "faktor_pemicu": [
+    "Musim kemarau dan tanah retak sehingga umbi terbuka",
+    "Guludan rendah atau pembumbunan kurang",
+    "Panen terlambat setelah tajuk mati, atau umbi dibiarkan lama di lahan",
+    "Umbi bibit terinfestasi dan tumpukan umbi afkir di sekitar lahan",
+    "Gudang terbuka tanpa kasa dan kotor"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pakai umbi bibit sehat bersertifikat dan buang umbi bibit yang berlubang sebelum tanam.",
+      "Tanam umbi cukup dalam, buat guludan tinggi, dan bumbun berkala terutama menjelang akhir musim agar umbi tertutup rapat.",
+      "Tutup retakan tanah menjelang panen dengan pembumbunan ulang atau mulsa, lalu panen tepat waktu.",
+      "Angkut umbi dari lahan segera setelah panen dan jangan menutup umbi dengan daun kentang yang terserang.",
+      "Musnahkan kentang tumbuh liar, gulma terung-terungan, dan umbi afkir; gilir dengan tanaman bukan Solanaceae, jangan menanam tomat setelah kentang, dan pisahkan pertanaman muda dari pertanaman tua.",
+      "Simpan umbi di gudang bersih yang ventilasinya ditutup kasa; bila memungkinkan simpan di ruang dingin (di bawah 9 °C)."
+    ],
+    "hayati": [
+      "Di sejumlah negara parasitoid _Copidosoma koehleri_ (menyerang telur dan ulat), _Orgilus lepidus_, dan _Apanteles subandinus_ tercatat memarasit sampai 80% ulat; lindungi parasitoid yang ada di lahan dengan menghindari insektisida berspektrum luas.",
+      "Lindungi predator umum seperti laba-laba, cocopet, dan kumbang koksi dengan menghindari insektisida berspektrum luas.",
+      "Tanaman berbunga di sekitar lahan, misalnya adas sowa dan ketumbar, membantu menarik parasitoid.",
+      "Mimba dapat dipakai untuk melindungi umbi di gudang."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap feromon seks di lahan dan gudang untuk memantau ngengat jantan dan menentukan waktu tindakan.",
+      "Sortir umbi saat panen dan sebelum disimpan; pisahkan dan musnahkan umbi berlubang.",
+      "Kubur dalam atau musnahkan umbi afkir agar kepompong tidak menjadi sumber serangan berikutnya."
+    ],
+    "kimia": {
+      "catatan": "Insektisida hanya bila tangkapan ngengat di perangkap terus naik dan korokan atau gerekan baru ditemukan. Pilih insektisida yang terdaftar untuk sasaran ini pada kentang, ikuti dosis dan batas waktu sebelum panen di label, dan rotasi kelompok cara kerja (IRAC). Jangan menyemprot umbi konsumsi di gudang dengan pestisida yang tidak terdaftar untuk penyimpanan.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Copidosoma koehleri_ (parasitoid telur dan larva)",
+    "_Orgilus lepidus_ (parasitoid larva)",
+    "_Apanteles subandinus_ (parasitoid larva)",
+    "Laba-laba, cocopet, dan kumbang koksi (predator)"
+  ],
+  "status": ["OPT utama kentang di lahan dan gudang"],
+  "sebaran": "Terdapat di sentra kentang dan tempat penyimpanan umbi di Indonesia; secara global tersebar di Asia, Afrika, Amerika, Eropa, dan Oseania.",
+  "terkait": ["lalat-pengorok-daun", "ulat-tanah"],
+  "halaman_terkait": ["/hortikultura/kentang/", "/budidaya/panen-dan-pascapanen/"],
+  "catatan": "Korokan daun mirip serangan lalat pengorok daun (_Liriomyza huidobrensis_). Korokan penggerek umbi berupa bercak lebar berisi ulat berkaki, sedangkan korokan lalat berupa alur sempit berkelok berisi belatung tanpa kaki. Selain kentang, hama ini juga tercatat pada tomat, terung, cabai, dan tembakau.",
+  "sumber": [
+    { "judul": "Potato tuber moth (lembar fakta no. 298)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/potato_tuber_moth_298.htm" },
+    { "judul": "Phthorimaea operculella (PHTOOP)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/PHTOOP" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

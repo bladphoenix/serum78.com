@@ -1,0 +1,72 @@
+{
+  "slug": "ulat-jati",
+  "nama": "Ulat jati",
+  "nama_lain": ["ulat daun jati", "teak defoliator", "teak leaf defoliator"],
+  "nama_ilmiah": "Hyblaea puera",
+  "penulis_takson": "(Cramer, 1777)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Hyblaeidae",
+  "tanaman_inang": ["jati"],
+  "inang_lain": "Hidup pada sedikitnya 30 jenis tumbuhan, terutama famili Verbenaceae dan Bignoniaceae (mis. _Vitex_ dan _Tabebuia_), juga api-api (_Avicennia marina_) yang di India pernah digunduli secara luas (Nair, 2001).",
+  "bagian_diserang": ["daun muda", "pucuk"],
+  "fase_rentan": "Awal musim pertumbuhan, sesaat setelah pohon jati bertunas dan berdaun muda pada awal musim hujan.",
+  "ringkas": "Ulat yang memakan daun muda jati sesaat setelah bertunas pada awal musim hujan; tajuk dapat gundul total sekali atau lebih setiap tahun dan riap kayu berkurang walaupun pohon jarang mati.",
+  "gejala": [
+    "Daun muda dimakan sampai hanya tersisa tulang daun utama; serangan berat membuat tajuk gundul dalam waktu singkat.",
+    "Pada daun terdapat lipatan kecil di tepi daun yang direkat benang sutra; ulat bersembunyi dan makan di dalamnya.",
+    "Serangan muncul serentak di petak-petak kecil yang terpisah, mulai dari tajuk bagian atas, lalu meluas sampai ratusan hektare.",
+    "Pohon biasanya bertunas lagi, tetapi penggundulan yang berulang mengurangi pertumbuhan kayu.",
+    "Saat ledakan, banyak ulat turun dengan benang sutra dari tajuk dan kotoran ulat berjatuhan ke lantai hutan."
+  ],
+  "tanda": "Ulat tua panjangnya sekitar 3,5–4,5 cm. Ngengat dewasa berukuran sedang, sayap depan cokelat kelabu dan sayap belakang hitam bercorak jingga kekuningan.",
+  "bioekologi": "Sepanjang sebagian besar tahun, populasi ulat jati sangat jarang sampai hampir tidak terlihat, lalu meledak tiba-tiba setelah hujan awal musim, ketika pohon jati bertunas. Ledakan mula-mula muncul di petak-petak kecil yang terpisah di tajuk atas, kemudian meluas ke ratusan hektare, lalu populasinya menghilang mendadak (Nair, 2001). Ulat jati termasuk hama yang berpindah-pindah, sehingga pusat serangan bergeser dari satu tempat ke tempat lain (Nair & Sumardi, 2000). Dalam kondisi optimum, telur menetas sekitar 2 hari, masa ulat 10–12 hari dengan lima instar, dan masa kepompong 6–8 hari; ulat tua turun dengan benang sutra dan berkepompong di serasah, tanah, atau lipatan daun tumbuhan bawah. Di Jawa, ulat jati diyakini menyebabkan satu kali atau lebih penggundulan total setiap tahun di sebagian besar kawasan jati, tetapi data sistematisnya belum ada (Nair & Sumardi, 2000). Di India, penggundulan ini menghilangkan 44% potensi riap volume pada hutan tanaman muda (Nair dkk., 1996 dalam Nair, 2001).",
+  "faktor_pemicu": [
+    "Awal musim hujan, ketika pohon jati bertunas serentak",
+    "Hamparan hutan tanaman jati yang luas dan seragam",
+    "Insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Pantau tajuk jati setiap awal musim hujan, ketika daun muda keluar, untuk menemukan petak-petak awal serangan.",
+      "Utamakan perlindungan persemaian dan tanaman muda; pengendalian masih mungkin dilakukan pada tanaman muda, sedangkan pada tegakan tua belum praktis (Nair & Sumardi, 2000).",
+      "Pertahankan keanekaragaman vegetasi di sekitar hutan tanaman sebagai tempat hidup musuh alami.",
+      "Jaga kesehatan tegakan dengan penjarangan dan pemeliharaan tepat waktu agar pohon cepat bertunas kembali."
+    ],
+    "hayati": [
+      "Lestarikan musuh alami: burung pemakan ulat, laba-laba, tabuhan, serta parasitoid ulat dan kepompong.",
+      "Pada persemaian dan tanaman muda, insektisida hayati _Bacillus thuringiensis_ yang terdaftar untuk ulat pemakan daun dapat dipakai.",
+      "Di India telah dikembangkan virus nuklear polihedrosis khusus ulat jati (HpNPV) yang sangat efektif sebagai pengendali hayati; produk ini belum tersedia luas di Indonesia."
+    ],
+    "mekanis_fisik": [
+      "Di persemaian dan tanaman muda, petik daun yang berisi ulat dan musnahkan."
+    ],
+    "kimia": {
+      "catatan": "Pengendalian kimia pada tegakan tua tidak praktis dan umumnya tidak diperlukan karena pohon pulih sendiri. Insektisida hanya untuk serangan berat di persemaian atau tanaman muda; pakai produk yang terdaftar untuk ulat pemakan daun pada jati, ikuti dosis label, dan hindari penyemprotan berulang yang membunuh musuh alami.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Burung pemakan ulat",
+    "Laba-laba dan tabuhan predator",
+    "Parasitoid ulat dan kepompong (Ichneumonidae, Eulophidae, Chalcididae, Tachinidae)",
+    "Virus HpNPV (_Hyblaea puera nucleopolyhedrovirus_)",
+    "_Bacillus thuringiensis_"
+  ],
+  "status": ["OPT utama jati"],
+  "sebaran": "Seluruh kawasan hutan jati di Jawa dan daerah penanaman jati lain di Indonesia; tersebar luas di Asia tropis dan subtropis, Pasifik, dan Amerika Latin.",
+  "terkait": ["ulat-perangka-daun-jati", "inger-inger", "oleng-oleng", "penggerek-batang-jati"],
+  "halaman_terkait": ["/kehutanan/jati/"],
+  "catatan": "Ulat perangka daun jati (_Eutectona machoeralis_; di Indonesia kemungkinan _Paliga damastesalis_) juga memakan daun jati, tetapi menyisakan tulang daun seperti jala dan menyerang menjelang akhir musim pertumbuhan ketika daun sudah tua, sedangkan ulat jati menyerang pada awal musim pertumbuhan.",
+  "sumber": [
+    { "judul": "Insect Pests and Diseases in Indonesian Forests: An Assessment of the Major Threats, Research Efforts and Literature (K.S.S. Nair, ed.)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2000, "url": "https://doi.org/10.17528/cifor/000700" },
+    { "judul": "Pest Outbreaks in Tropical Forest Plantations: Is There a Greater Risk for Exotic Tree Species? (K.S.S. Nair)", "penerbit": "Center for International Forestry Research (CIFOR), Bogor", "tahun": 2001, "url": "https://doi.org/10.17528/cifor/000984" },
+    { "judul": "Tropical Forest Insect Pests: Ecology, Impact, and Management (K.S.S. Nair)", "penerbit": "Cambridge University Press", "tahun": 2007 },
+    { "judul": "Hyblaea puera", "penerbit": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hyblaea_puera" },
+    { "judul": "Hyblaea puera (HYBLPU)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/HYBLPU" },
+    { "judul": "Tectona (PROSEA: Timber trees)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Tectona_(PROSEA)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "jamur-akar-putih",
+  "nama": "Jamur akar putih",
+  "nama_lain": ["JAP", "penyakit akar putih", "white root disease"],
+  "nama_ilmiah": "Rigidoporus microporus",
+  "penulis_takson": "(Sw.) Overeem",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Meripilaceae",
+  "tanaman_inang": ["karet", "cengkeh", "pala", "kakao"],
+  "inang_lain": "Banyak tanaman berkayu lain; tunggul pohon hutan dan sisa akar kebun lama menjadi sumber infeksi.",
+  "bagian_diserang": ["akar", "leher akar", "pangkal batang"],
+  "fase_rentan": "Semua stadia, dari pembibitan dan kebun entres sampai tanaman menghasilkan; paling sering pada tanaman muda di lahan bukaan baru atau bekas kebun yang banyak tunggulnya.",
+  "ringkas": "Penyakit akar paling merugikan pada karet: benang jamur putih menjalar di akar, daun kusam dan menguning lalu gugur, akhirnya pohon mati dan tumbang. Juga menyerang cengkeh, pala, dan kakao.",
+  "gejala": [
+    "Daun tampak kusam, kurang mengilap, menguning, dan melengkung, lalu gugur; pada pala muda daun dapat layu mendadak dan tanaman mati dalam 1–2 minggu.",
+    "Pohon kadang berbunga dan berbuah lebih awal atau di luar musimnya.",
+    "Bila tanah di leher akar dibuka, tampak benang jamur (rizomorf) berwarna putih yang menjalar dan melekat erat pada permukaan akar.",
+    "Akar yang terserang membusuk, menjadi lunak dan berair; pangkal batang dan kambium dapat berubah cokelat kehitaman.",
+    "Pada tahap lanjut terbentuk badan buah berbentuk kipas berwarna jingga kekuningan di pangkal batang atau tunggul, dan pohon mudah tumbang."
+  ],
+  "tanda": "Rizomorf putih yang melekat erat pada akar, serta badan buah jingga kekuningan di leher akar atau tunggul.",
+  "bioekologi": "Jamur bertahan lama pada tunggul dan sisa akar yang tertinggal saat pembukaan lahan. Berbeda dengan jamur akar lain, rizomorf JAP dapat menjalar bebas di dalam tanah tanpa harus menempel pada akar atau kayu sumber makanannya. Penularan terjadi melalui kontak akar tanaman sehat dengan akar atau tunggul sakit, aliran air tanah, alat pertanian, dan tanah yang terbawa dari kebun terserang (Ditjenbun, 2021). Spora dari badan buah dapat menginfeksi tunggul segar dan membentuk sumber penyakit baru. Kerusakan akar biasanya sudah parah ketika gejala tajuk terlihat, sehingga deteksi dini sangat penting (Dalimunthe dkk., 2017). Kerugian akibat JAP pada karet diperkirakan sampai Rp1,8 triliun per tahun (Fairuzah dkk., 2014).",
+  "faktor_pemicu": [
+    "Tunggul dan sisa akar tidak dibongkar saat pembukaan lahan atau peremajaan",
+    "Bibit dari kebun yang terserang JAP",
+    "Penanaman di bekas kebun yang pernah terserang tanpa sanitasi",
+    "Tanah dari kebun terserang terbawa alat atau aliran air",
+    "Leher akar tidak diperiksa secara rutin sehingga serangan terlambat diketahui"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Saat pembukaan lahan dan peremajaan, bongkar tunggul dan sisa tanaman sampai ke akar-akarnya lalu musnahkan; lubang bekas tunggul dapat ditaburi belerang dan dibiarkan 3–4 bulan.",
+      "Gunakan bibit sehat dari kebun bebas JAP dan jangan menanam di bekas serangan tanpa perlakuan.",
+      "Tanam tanaman antagonis di sekeliling tanaman pokok, seperti lidah mertua, lengkuas, kunyit, jahe, kencur, lempuyang, atau serai wangi; dari 12 jenis yang diuji di kebun karet, lidah mertua paling efektif (Febbiyanti, 2012).",
+      "Periksa leher akar secara rutin pada awal dan akhir musim hujan: tutup leher akar pohon yang dicurigai dengan serasah atau mulsa, lalu buka setelah 10 hari sampai 3 minggu; benang jamur putih yang muncul menandakan serangan JAP.",
+      "Pupuk tanaman dengan pupuk organik (pupuk kandang, kompos, atau pupuk hijau) dan pupuk anorganik sesuai anjuran."
+    ],
+    "hayati": [
+      "Berikan _Trichoderma_ spp. yang dicampur kompos atau pupuk organik di sekitar leher akar tanaman terserang dan pada tunggul yang sudah lapuk; bila pH tanah 5 atau lebih, dahului dengan pemberian belerang (Ditjenbun, 2021).",
+      "Biofungisida berbahan beberapa jamur _Trichoderma_ (Endohevea) yang disiramkan ke pangkal batang memulihkan 79% tanaman karet terserang di lapangan (Fairuzah dkk., 2014).",
+      "Pada pala dianjurkan juga infus akar dengan metabolit sekunder agens hayati _Trichoderma_ (MS APH)."
+    ],
+    "mekanis_fisik": [
+      "Buat parit isolasi di sekeliling tanaman sakit untuk memutus kontak akar dengan tanaman sehat.",
+      "Bongkar dan musnahkan pohon yang mati atau terserang berat beserta akar-akarnya.",
+      "Bersihkan alat dari tanah sebelum dipakai di blok lain."
+    ],
+    "kimia": {
+      "catatan": "Pada serangan awal, leher akar dan akar yang terserang dibersihkan, lalu dioles atau disiram fungisida yang terdaftar untuk sasaran ini sesuai label. Fungisida lebih mahal dan kurang ramah lingkungan dibanding biofungisida (Fairuzah dkk., 2014), sehingga dipakai bila cara lain tidak mencukupi.",
+      "bahan_aktif": ["heksakonazol", "triadimefon"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama karet dan pala", "OPT penting cengkeh"],
+  "sebaran": "Semua sentra karet Indonesia; pada 2015 serangan pada karet diperkirakan sekitar 26.000 ha (Ditjenbun, 2016). Pada cengkeh dilaporkan di Jawa Timur, Bali, Nusa Tenggara Barat, Sulawesi Tengah, dan Sulawesi Utara (Ditjenbun, 2021).",
+  "terkait": ["jamur-akar-merah", "jamur-akar-cokelat", "busuk-pangkal-batang-ganoderma", "gugur-daun-corynespora", "jamur-upas"],
+  "halaman_terkait": ["/perkebunan/karet/", "/perkebunan/cengkeh/", "/perkebunan/pala/", "/perkebunan/kakao/", "/budidaya/penyakit-tanaman/", "/opt/musuh-alami-dan-agens-hayati/", "/hara/belerang/"],
+  "catatan": "Pustaka lama menyebut penyebabnya _Rigidoporus lignosus_ atau _Fomes lignosus_, yang kini dianggap sinonim _R. microporus_.",
+  "sumber": [
+    { "judul": "Keefektifan Beberapa Fungi Antagonis (Trichoderma sp.) dalam Biofungisida Endohevea terhadap Penyakit Jamur Akar Putih (Rigidoporus microporus) di Lapangan", "penerbit": "Z. Fairuzah, C.I. Dalimunthe, Karyudi, S. Suryaman & W.E. Widhayati — Jurnal Penelitian Karet 32(2), Pusat Penelitian Karet", "tahun": 2014, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/158" },
+    { "judul": "Penapisan Jamur dan Bakteri Antagonis terhadap Jamur Akar Putih (Rigidoporus microporus) dari Rizosfer Tanaman Lidah Mertua (Sansevieria trifasciata Prain)", "penerbit": "T.R. Febbiyanti — Jurnal Penelitian Karet 30(1)", "tahun": 2012, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/115" },
+    { "judul": "Pengembangan Teknik Serologi untuk Deteksi Dini Penyakit Jamur Akar Putih (Rigidoporus microporus) pada Tanaman Karet", "penerbit": "C.I. Dalimunthe, R. Tistama, S. Wahyuni & H.S. Darwis — Jurnal Penelitian Karet 35(2)", "tahun": 2017, "url": "https://ejournal.puslitkaret.co.id/index.php/jpk/article/view/341" },
+    { "judul": "Buku Saku Pengenalan dan Pengendalian OPT pada Tanaman Cengkeh", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-Saku-Cengkeh-2021-REVISI-I-FIX.pdf" },
+    { "judul": "Buku Saku Organisme Pengganggu Tumbuhan (OPT) Utama pada Pala", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2018, "url": "https://balaisurabaya.ditjenbun.pertanian.go.id/template/uploads/2025/02/Buku-Saku-OPT-Utama-Pada-Pala.pdf" },
+    { "judul": "Pengendalian JAP pada Tanaman Karet di Indonesia dengan Dana APBN-TP 2016", "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2016, "url": "https://ditjenbun.pertanian.go.id/pengendalian-jap-pada-tanaman-karet-di-indonesia-dengan-dana-apbn-tp-2016/" },
+    { "judul": "Rigidoporus microporus (RIGILI)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/RIGILI" }
+  ],
+  "diperbarui": "2026-11-19"
+}

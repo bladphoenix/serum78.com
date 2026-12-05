@@ -1,0 +1,51 @@
+{
+  "slug": "podsol",
+  "nama": "Podsol",
+  "nama_lain": ["Tanah pasir putih", "Tanah kerangas", "Spodosol"],
+  "klasifikasi": {
+    "usda": "Spodosols",
+    "fao_wrb": "Podzols",
+    "nasional": "Podsol (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah pasir kuarsa yang sangat masam dan miskin: lapisan atasnya pucat keputihan karena tercuci, sedangkan humus serta aluminium dan besi menumpuk di lapisan bawah (horizon spodik).",
+  "bahan_induk": "Endapan pasir kuarsa (batu pasir, endapan pantai dan sungai tua) di daerah bercurah hujan tinggi",
+  "warna": "Lapisan E putih sampai kelabu pucat; lapisan B cokelat tua sampai hitam kemerahan",
+  "tekstur": "Pasir sampai pasir berlempung",
+  "ph": [3.5, 4.5],
+  "kesuburan": "Sangat rendah",
+  "bahan_organik": "Rendah di lapisan E; menumpuk di lapisan B spodik",
+  "ktk": "Sangat rendah",
+  "kejenuhan_basa": "Sangat rendah",
+  "drainase": "Cepat di lapisan pasir; terhambat bila ada lapisan padas di horizon B",
+  "ciri": [
+    "Horizon E albik berupa pasir putih pucat yang tercuci",
+    "Horizon B spodik berwarna gelap tempat menumpuknya humus serta Al dan Fe",
+    "Kadang terbentuk lapisan padas (ortstein) yang keras dan menahan air",
+    "Vegetasi aslinya hutan kerangas; sungai di sekitarnya berair hitam karena asam humat"
+  ],
+  "kendala": [
+    "Sangat masam dan sangat miskin hara",
+    "KTK sangat rendah sehingga pupuk cepat tercuci",
+    "Air tersedia rendah di lapisan pasir, tetapi tergenang di atas lapisan padas",
+    "Setelah hutan dibuka mudah berubah menjadi padang pasir putih yang sulit dipulihkan"
+  ],
+  "pengelolaan": [
+    "Utamakan sebagai hutan dan kawasan konservasi",
+    "Bila diusahakan, beri bahan organik dalam jumlah besar dan pembenah liat",
+    "Kapur atau dolomit secukupnya; pupuk diberikan sedikit tetapi sering",
+    "Jangan membakar; pertahankan serasah dan penutup tanah"
+  ],
+  "cocok_untuk": ["nanas", "ubi-kayu", "karet"],
+  "sebaran": ["Kalimantan Tengah", "Kalimantan Barat", "Setempat di Sumatera (antara lain dataran tinggi Toba), Sulawesi, Papua, Bangka-Belitung, dan pulau lain berpasir kuarsa"],
+  "luas": { "nilai": 2.16, "satuan": "juta ha", "sumber": "luas Spodosol, ±1,1% daratan Indonesia; Prasetyo 2009, Indonesian Journal of Agricultural Science 10(2)" },
+  "halaman": "/tanah/podsol/",
+  "sumber": [
+    { "judul": "Mineralogical and Chemical Characteristics of Spodosols in Toba Highland, North Sumatra (B.H. Prasetyo): Spodosol ±2,16 juta ha di Kalimantan, Sumatera, Sulawesi, dan Papua", "penerbit": "Indonesian Journal of Agricultural Science 10(2)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/184574" },
+    { "judul": "Characteristics of Spodosols, Limitation and Usage Potential (N. Suharta dan E. Yatno)", "penerbit": "Jurnal Sumberdaya Lahan 3(1)", "tahun": 2009, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2748358" },
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Podzols — pH lapisan atas 3,5–4,5", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e12.htm" }
+  ]
+}

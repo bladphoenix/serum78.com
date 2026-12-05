@@ -1,0 +1,64 @@
+{
+  "slug": "karat-daun-kopi",
+  "nama": "Karat daun kopi",
+  "nama_lain": ["karat daun", "coffee leaf rust"],
+  "nama_ilmiah": "Hemileia vastatrix",
+  "penulis_takson": "Berk. & Broome",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Chaconiaceae",
+  "tanaman_inang": ["kopi-arabika"],
+  "inang_lain": "Hanya menyerang tanaman kopi (_Coffea_ spp.).",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Tanaman menghasilkan, terutama yang berbuah lebat, di kebun dataran rendah sampai menengah pada musim hujan; bibit di persemaian juga dapat terserang.",
+  "ringkas": "Jamur karat yang membentuk bercak kuning sampai jingga bertepung di sisi bawah daun kopi arabika; daun gugur, ranting mati, dan produksi turun 20–70%. Paling berat di dataran rendah.",
+  "gejala": [
+    "Bercak kuning muda pada permukaan bawah daun; dari atas tampak sebagai bercak pucat kekuningan.",
+    "Bercak membesar, berubah kuning tua sampai jingga, dan tertutup tepung berwarna jingga di permukaan bawah daun.",
+    "Bercak yang sudah lama mengering dan berwarna cokelat.",
+    "Daun yang terserang gugur sebelum waktunya; pada serangan berat pohon menjadi gundul, cabang dan ranting mati, dan tanaman dapat mati.",
+    "Karena banyak daun gugur, pembentukan buah pada musim berikutnya berkurang."
+  ],
+  "tanda": "Tepung berwarna jingga berupa spora (urediniospora) di permukaan bawah daun.",
+  "bioekologi": "Jamur hanya hidup pada daun kopi yang masih hidup. Spora disebarkan oleh percikan air hujan, angin, semut, burung, dan manusia (Ditjenbun, 2024), lalu berkecambah bila ada air di permukaan daun dan masuk melalui mulut daun di permukaan bawah. Kopi arabika yang daunnya tipis lebih peka daripada robusta. Penyakit lebih berat di dataran rendah yang hangat, pada musim hujan, dan pada pohon yang berbuah lebat atau kurang pupuk. Karat daun dapat menurunkan produksi 20–70% (Ditjenbun, 2024). Penyakit inilah yang pada akhir abad ke-19 menghancurkan kebun kopi arabika dataran rendah di Jawa, sehingga banyak kebun kemudian diganti dengan kopi robusta.",
+  "faktor_pemicu": [
+    "Kopi arabika ditanam di tempat yang terlalu rendah",
+    "Musim hujan dan daun lama basah",
+    "Naungan tidak diatur",
+    "Pohon berbuah sangat lebat tetapi kurang pupuk",
+    "Varietas yang rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam kopi arabika di ketinggian 800 m dpl atau lebih (Ditjenbun, 2024); makin rendah tempatnya, makin berat serangan.",
+      "Gunakan varietas atau klon tahan, misalnya Komasti dan Andungsari 2K (As2K); kebun lama dapat diperbaiki dengan sambung pucuk, rejuvenasi, atau peremajaan memakai klon tahan.",
+      "Atur naungan melalui pemangkasan, dengan naungan paling banyak sekitar 70% dan cahaya masuk sekitar 30%.",
+      "Pupuk berimbang sesuai anjuran dan kendalikan gulma secara manual."
+    ],
+    "hayati": [
+      "Pestisida nabati minyak cengkeh berkadar rendah dan metabolit sekunder agens hayati (MS APH) dapat dipakai sebagai pelengkap (Ditjenbun, 2024).",
+      "Di persemaian dapat digunakan pestisida nabati ekstrak biji mahoni atau asap cair sesuai anjuran."
+    ],
+    "mekanis_fisik": [
+      "Pangkas pohon penaung dan cabang kopi yang terlalu rapat agar daun cepat kering setelah hujan."
+    ],
+    "kimia": {
+      "catatan": "Semprot fungisida yang terdaftar ke permukaan bawah daun pada awal musim hujan atau ketika serangan mulai meningkat, dan ulangi sesuai label. Rotasi kelompok cara kerja (FRAC) agar jamur tidak menjadi kebal.",
+      "bahan_aktif": ["azoksistrobin", "tebukonazol"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama kopi arabika"],
+  "sebaran": "Semua sentra kopi arabika di Indonesia, terutama kebun di ketinggian rendah sampai menengah.",
+  "terkait": ["bercak-daun-kopi", "nematoda-luka-akar-kopi", "penggerek-buah-kopi", "jamur-upas", "kutu-hijau"],
+  "halaman_terkait": ["/perkebunan/kopi-arabika/", "/perkebunan/kopi-robusta/", "/budidaya/penyakit-tanaman/", "/opt/resistensi-dan-rotasi-pestisida/"],
+  "catatan": "Kopi robusta juga dapat terserang tetapi umumnya lebih tahan, sehingga basis data ini mencantumkan kopi arabika sebagai inang utama.",
+  "sumber": [
+    { "judul": "Pengenalan dan Pengendalian OPT Utama pada Perbenihan dan Pertanaman Kopi (Revisi I)", "penerbit": "Direktorat Perlindungan Perkebunan, Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2024, "url": "https://ditjenbun.pertanian.go.id/template/uploads/2025/05/Buku-Saku-OPT-Perbenihan-Pertanaman-Kopi-2024.pdf" },
+    { "judul": "Baku Operasional Pengendalian Terpadu Penyakit Karat Daun Kopi Hemileia vastatrix B. et Br.", "penerbit": "Direktorat Bina Perlindungan Tanaman Perkebunan, Direktorat Jenderal Perkebunan", "tahun": 1992 },
+    { "judul": "Penyakit-Penyakit Tanaman Perkebunan di Indonesia", "penerbit": "Gadjah Mada University Press (H. Semangun)", "tahun": 2000 },
+    { "judul": "Hemileia vastatrix (HEMIVA)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/HEMIVA" }
+  ],
+  "diperbarui": "2026-11-19"
+}

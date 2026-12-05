@@ -1,0 +1,29 @@
+{
+  "slug": "tsp",
+  "nama": "TSP (tripel superfosfat)",
+  "nama_lain": ["Triple superphosphate", "Tripel super fosfat", "Kalsium dihidrogen fosfat", "Monokalsium fosfat"],
+  "jenis": "anorganik-tunggal",
+  "rumus": "Ca(H₂PO₄)₂·H₂O",
+  "ringkas": "Pupuk fosfat berkadar tinggi (sekitar 46% P₂O₅) yang dulu menjadi pupuk P utama Indonesia sebelum digantikan SP-36.",
+  "kandungan": { "P2O5": [44, 46], "Ca": 15 },
+  "bentuk": "Butiran (granul) atau nongranul (serbuk)",
+  "reaksi_tanah": "Masam di sekitar butiran saat melarut",
+  "higroskopis": false,
+  "kelarutan": "Lebih dari 90% fosfornya larut dalam air sehingga cepat tersedia",
+  "standar": "SNI 02-0086-2005 Pupuk tripel super fosfat (wajib)",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi (Permentan 15/2025); beredar sebagai pupuk komersial."
+  },
+  "kegunaan": "Sumber fosfor pekat untuk pupuk dasar tanaman pangan, hortikultura, dan perkebunan; cocok bila ingin memberi banyak P dengan bobot pupuk lebih ringan atau sebagai bahan campuran pupuk.",
+  "cara_aplikasi": "Sama seperti SP-36: diberikan sekaligus sebagai pupuk dasar saat tanam, dibenamkan di larikan atau lubang tanam. Takaran TSP ±0,78 kali takaran SP-36 untuk jumlah P₂O₅ yang sama.",
+  "perhatian": "Kandungan belerangnya sangat rendah (sekitar 0,7% S) dibanding SP-36 (5% S). Seperti pupuk P lain, efisiensinya rendah di tanah masam yang kaya Al dan Fe.",
+  "halaman": "/pupuk/tsp/",
+  "sumber": [
+    { "judul": "Triple superphosphate (Nutrient Source Specifics No. 14)", "penerbit": "International Plant Nutrition Institute, via Mosaic Crop Nutrition", "url": "https://www.cropnutrition.com/resource-library/triple-superphosphate" },
+    { "judul": "Fertilizer use by crop in Indonesia", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e08.htm" },
+    { "judul": "Studi Pupuk Phospat Granul Berbahan Limbah Padat CaSO₄ dan Asam Fosfat (ChemPro 3(2); kadar P₂O₅ TSP 44–46%)", "penerbit": "Rismayanti, A. dkk. — UPN \"Veteran\" Jawa Timur", "tahun": 2022, "url": "https://chempro.upnjatim.ac.id/index.php/chempro/article/download/267/56/244" },
+    { "judul": "Makalah modifikasi pabrik TSP untuk memproduksi SP-36 di PT Petrokimia Gresik (IFA Technical Conference, Marrakech)", "penerbit": "Husein — International Fertilizer Association", "tahun": 1998, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/1998_ifa_marrakech_husein.pdf" },
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (daftar SNI wajib pupuk)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" }
+  ]
+}

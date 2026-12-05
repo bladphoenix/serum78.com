@@ -1,0 +1,62 @@
+{
+  "slug": "kerdil-lada",
+  "nama": "Kerdil lada",
+  "nama_lain": ["penyakit kerdil lada", "belang kuning lada", "stunted disease"],
+  "nama_ilmiah": "Badnavirus (Piper yellow mottle virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Badnavirus (Caulimoviridae)",
+  "tanaman_inang": ["lada"],
+  "inang_lain": "PYMoV menginfeksi beberapa jenis _Piper_ (Lockhart dkk., 1997); CMV berinang sangat luas, termasuk gulma tapak dara (_Catharanthus roseus_).",
+  "bagian_diserang": ["daun", "pucuk", "sulur", "malai buah"],
+  "fase_rentan": "Semua umur; setek dari tanaman induk sakit sudah membawa virus sejak ditanam.",
+  "ringkas": "Penyakit virus lada (terutama _Piper yellow mottle virus_ dan _Cucumber mosaic virus_): daun kecil, belang kuning, sempit, dan keriting; tanaman kerdil dengan malai pendek dan buah sedikit.",
+  "gejala": [
+    "Daun muda di pucuk terbentuk tidak sempurna, kecil, dan cacat.",
+    "Daun belang kuning (mosaik), menyempit, mengeras, dan keriput atau keriting.",
+    "Ruas sulur memendek sehingga tanaman kerdil.",
+    "Malai buah pendek dengan buah sedikit dan sangat kecil.",
+    "Makin berat gejalanya, makin rendah produksi tanaman (Miftakhurohmah dkk., 2023)."
+  ],
+  "tanda": "Tidak ada tanda yang terlihat di lapangan; penyebabnya hanya dapat dipastikan dengan uji laboratorium seperti PCR.",
+  "bioekologi": "Pada 2015 penyebab penyakit kerdil lada di Indonesia dipastikan dengan PCR, yaitu _Piper yellow mottle virus_ (PYMoV, golongan badnavirus) dan _Cucumber mosaic virus_ (CMV); penyakit dapat disebabkan salah satunya atau infeksi campuran keduanya (Miftakhurohmah dkk., 2016, dalam Ditjenbun, 2021). Virus terbawa setek dan sambungan dari tanaman induk sakit, serta dapat terbawa gunting setek. PYMoV ditularkan kutu putih _Planococcus minor_ dan _Ferrisia virgata_, tetapi di kebun percobaan Sukabumi kepadatan kutu putih tidak berpengaruh nyata terhadap keparahan penyakit, sehingga bibit sakit diduga menjadi jalur penyebaran utama (Miftakhurohmah dkk., 2023). CMV dari lada di Yogyakarta dan Bangka Belitung menular melalui setek dan sambungan, tetapi dalam pengujian tidak tertular oleh kutu daun _Aphis gossypii_ (Uge dkk., 2019). Pada 1990 penyakit ini menyerang sekitar 40% pertanaman lada di Lampung (Firdausil dkk., 1991, dalam Ditjenbun, 2021).",
+  "faktor_pemicu": [
+    "Setek dari tanaman induk yang sakit",
+    "Gunting setek tidak dibersihkan setelah dipakai pada tanaman sakit",
+    "Tanaman sakit dibiarkan di kebun",
+    "Populasi kutu putih tinggi",
+    "Gulma inang CMV, seperti tapak dara, di sekitar kebun"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat bersertifikat dari kebun induk yang bebas virus; jangan mengambil setek dari tanaman bergejala.",
+      "Jangan memakai gunting setek bekas tanaman sakit tanpa dibersihkan terlebih dahulu.",
+      "Terapkan budidaya yang baik (pemupukan, tiang panjat, pemangkasan) agar tanaman tetap produktif (Miftakhurohmah dkk., 2023).",
+      "Bersihkan gulma inang seperti tapak dara di sekitar kebun."
+    ],
+    "hayati": [
+      "Berikan agens hayati _Trichoderma_ spp., _Pseudomonas fluorescens_, atau mikoriza pada bibit atau lubang tanam untuk mencegah penyakit dan merangsang ketahanan tanaman (Ditjenbun, 2021).",
+      "Kendalikan kutu vektor dengan insektisida nabati dari rendaman daun tembakau (Ditjenbun, 2021)."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman yang bergejala berat serta sumber infeksi lain di kebun."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada pestisida yang dapat menyembuhkan tanaman yang terinfeksi virus. Insektisida yang terdaftar hanya dipakai untuk membatasi penyebaran kutu vektor bila populasinya tinggi, sesuai label.",
+      "bahan_aktif": ["klorfenapir", "amitraz"]
+    }
+  },
+  "vektor": "Kutu putih _Planococcus minor_ dan _Ferrisia virgata_ menularkan PYMoV; kutu daun _Aphis gossypii_ dari tapak dara dilaporkan menularkan CMV (Balfas dkk., 2007, dalam Ditjenbun, 2021). Penularan terpenting melalui setek dari tanaman sakit.",
+  "status": ["OPT penting lada"],
+  "sebaran": "Lampung, Kepulauan Bangka Belitung, Kalimantan Barat, Kalimantan Timur, Jawa Barat (Ditjenbun, 2021), dan DI Yogyakarta (Uge dkk., 2019).",
+  "terkait": ["virus-mosaik-mentimun", "kutu-daun-kapas", "kutu-putih-bergaris", "penggerek-batang-lada", "pengisap-bunga-lada", "kepik-pengisap-buah-lada", "busuk-phytophthora-cabai"],
+  "halaman_terkait": ["/perkebunan/lada/", "/budidaya/penyakit-tanaman/", "/budidaya/perbanyakan-vegetatif/"],
+  "sumber": [
+    { "judul": "Pengendalian Terpadu Penyakit Kerdil pada Tanaman Lada", "penerbit": "C. Subarjah, A.F. Malik & R. Siagian — Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://ditjenbun.pertanian.go.id/pengendalian-terpadu-penyakit-kerdil-pada-tanaman-lada/" },
+    { "judul": "Correlation of Mottle Disease Severity and Insect Vector Abundance on Black Pepper Yield", "penerbit": "Miftakhurohmah, D. Wahyuno, S.H. Hidayat, K.H. Mutaqin & B.P.W. Soekarno — Jurnal Fitopatologi Indonesia 19(3): 127–132", "tahun": 2023, "url": "https://journal.ipb.ac.id/jfiti/article/view/45827" },
+    { "judul": "Cucumber mosaic virus pada Tanaman Lada di Yogyakarta dan Bangka Belitung", "penerbit": "E. Uge, S. Sulandari, S. Hartono & S. Somowiyarjo — Jurnal Fitopatologi Indonesia 15(1)", "tahun": 2019, "url": "https://journal.ipb.ac.id/jfiti/article/view/17777" },
+    { "judul": "Identification of Piper yellow mottle virus, a mealybug-transmitted badnavirus infecting Piper spp. in Southeast Asia", "penerbit": "B.E.L. Lockhart dkk. — European Journal of Plant Pathology 103", "tahun": 1997 }
+  ],
+  "diperbarui": "2026-11-19"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "luka-api",
+  "nama": "Luka api",
+  "nama_lain": ["penyakit cambuk", "smut tebu", "sugarcane smut"],
+  "nama_ilmiah": "Sporisorium scitamineum",
+  "penulis_takson": "(Syd.) M. Piepenbr., M. Stoll & Oberw.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Ustilaginaceae",
+  "tanaman_inang": ["tebu"],
+  "inang_lain": "Terbatas pada tebu dan kerabat liarnya (_Saccharum_ spp.).",
+  "bagian_diserang": ["pucuk", "titik tumbuh", "mata tunas", "rumpun"],
+  "fase_rentan": "Gejala umumnya tampak saat tebu berumur sekitar 6 bulan; tanaman keprasan dan pertanaman pada musim kemarau terserang lebih berat.",
+  "ringkas": "Jamur yang membuat pucuk tebu berubah menjadi cambuk hitam penuh spora; rumpun kerdil, beranak banyak seperti rumput, dan rendemen turun. Menular lewat spora yang terbawa angin dan bibit sakit.",
+  "gejala": [
+    "Daun termuda di pucuk berubah menjadi struktur bulat memanjang menyerupai cambuk berwarna hitam, kira-kira sebesar pensil.",
+    "Cambuk mula-mula terbungkus selaput tipis keperakan yang kemudian pecah dan melepaskan serbuk spora hitam.",
+    "Rumpun sakit kerdil; batang kecil dan pendek, anakan banyak dengan daun sempit sehingga rumpun tampak seperti rumput.",
+    "Pada serangan berat pucuk tampak seperti terbakar dan menghitam.",
+    "Pertumbuhan tebu dan rendemen gula menurun."
+  ],
+  "tanda": "Serbuk spora hitam (teliospora) di sepanjang cambuk.",
+  "bioekologi": "Jamur menginfeksi jaringan muda melalui meristem mata tunas samping dan pucuk, lalu tumbuh di dalam jaringan dan membentuk cambuk yang penuh spora (Ditjenbun, 2022). Spora yang sangat banyak mudah diterbangkan angin, dan teliospora dapat bertahan di kebun sampai sekitar dua tahun. Karena bersifat sistemik, penyakit terbawa bibit dari tanaman sakit. Luka api sudah dilaporkan di Indonesia sejak 1881, mewabah di Jawa Tengah, Jawa Timur, dan Sulawesi Selatan pada 1979 dan 1995, dan kini endemik di hampir semua sentra tebu (Ditjenbun, 2021; 2022). Serangan pada musim kemarau lebih berat karena tanaman lemah. Di PG Krebet Baru, Malang, luka api ditemukan pada semua 14 klon yang diamati dengan intensitas 11,11–25% (Rizqiyah dkk., 2023).",
+  "faktor_pemicu": [
+    "Varietas rentan dan perpindahan bibit antardaerah",
+    "Bibit dari kebun yang terserang",
+    "Keprasan berulang pada pertanaman yang sakit",
+    "Musim kemarau panjang",
+    "Pemeliharaan kebun yang kurang baik dan ketahanan varietas yang patah"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas tahan, misalnya PS 862, PS 881, PS 882, PS 941, VMC 76-16, Kidang Kencana, Kentung, Cenning, PSDK 923, NSI 41, GMP 3, GMP 4, Tolangohula 1, dan Tolangohula 2 (Ditjenbun, 2021; 2022).",
+      "Gunakan bibit sehat dari kebun bibit berjenjang yang bebas luka api, terutama di daerah endemis.",
+      "Lakukan bongkar ratoon pada tebu yang sudah dikepras 2–4 kali dan ganti dengan varietas anjuran; pertanaman yang terserang berat tidak dianjurkan untuk dikepras.",
+      "Lakukan pergiliran dengan varietas tahan atau tanaman lain untuk memutus siklus penyakit."
+    ],
+    "mekanis_fisik": [
+      "Bungkus cambuk dengan kantong plastik sebelum rumpun sakit dicabut agar spora tidak tersebar, lalu musnahkan rumpun tersebut.",
+      "Lakukan sanitasi kebun secara rutin dan periksa pertanaman muda agar rumpun sakit segera ditemukan."
+    ],
+    "kimia": {
+      "catatan": "Desinfeksi bibit dengan merendam bahan tanam dalam larutan fungisida yang terdaftar sebelum tanam (Permentan 53/2015). Untuk pertanaman, P3GI menganjurkan fungisida berbahan aktif flutriafol (Ditjenbun, 2022). Ikuti dosis dan cara pakai pada label.",
+      "bahan_aktif": ["triadimefon", "flutriafol"]
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama tebu"],
+  "sebaran": "Endemik di hampir semua sentra tebu Indonesia, antara lain Jawa, Sumbawa, dan Sulawesi, kecuali Sulawesi Utara (Ditjenbun, 2021). Pada 2014, sekitar 90% dari 500 ha kebun tebu di Indramayu terserang.",
+  "terkait": ["penyakit-pembuluh-tebu", "penggerek-batang-tebu", "penggerek-pucuk-tebu", "kutu-bulu-putih"],
+  "halaman_terkait": ["/perkebunan/tebu/", "/budidaya/penyakit-tanaman/", "/budidaya/benih-dan-varietas/"],
+  "catatan": "Nama lama penyebabnya adalah _Ustilago scitaminea_, yang masih dipakai dalam Permentan 53/2015.",
+  "sumber": [
+    { "judul": "Waspada Epidemi Penyakit Luka Api", "penerbit": "A.F. Malik & R. Siagian — Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2022, "url": "https://ditjenbun.pertanian.go.id/waspada-epidemi-penyakit-luka-api/" },
+    { "judul": "Solusi dan Antisipasi Penyebaran Penyakit Luka Api", "penerbit": "A. Asjayani, R. Novianto & B. Bakoh — Direktorat Jenderal Perkebunan, Kementerian Pertanian", "tahun": 2021, "url": "https://ditjenbun.pertanian.go.id/solusi-dan-antisipasi-penyebaran-penyakit-luka-api/" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 53 Tahun 2015 tentang Pedoman Budidaya Tebu Giling yang Baik", "penerbit": "Kementerian Pertanian (Berita Negara 2015 Nomor 1602)", "tahun": 2015, "url": "https://peraturan.go.id/files/bn1602-2015.pdf" },
+    { "judul": "Intensitas Penyakit Utama pada Beberapa Klon Unggulan Tebu di Pabrik Gula Krebet Baru, Malang", "penerbit": "S.I. Rizqiyah, T. Yulianti & S.H. Hidayat — Jurnal Fitopatologi Indonesia 18(6): 231–238", "tahun": 2023, "url": "https://journal.ipb.ac.id/jfiti/article/view/47585" },
+    { "judul": "Sporisorium scitamineum (USTISC)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/USTISC" }
+  ],
+  "diperbarui": "2026-11-19"
+}

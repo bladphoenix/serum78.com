@@ -1,0 +1,66 @@
+{
+  "slug": "hawar-daun-cylindrocladium",
+  "nama": "Hawar daun Cylindrocladium",
+  "nama_lain": ["hawar daun Calonectria", "Cylindrocladium leaf blight", "Calonectria leaf blight", "CLB"],
+  "nama_ilmiah": "Calonectria spp.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["eukaliptus"],
+  "inang_lain": "Marga _Calonectria_ berinang sangat luas, mencakup banyak jenis pohon hutan, tanaman buah, dan tanaman hias, terutama pada bibit di persemaian.",
+  "bagian_diserang": ["daun", "pucuk", "ranting muda", "pangkal batang dan akar bibit"],
+  "fase_rentan": "Bibit dan stek di persemaian serta tanaman muda di lapangan, terutama pada musim hujan.",
+  "ringkas": "Penyakit jamur yang menimbulkan bercak cokelat kehitaman pada daun eukaliptus, meluas menjadi hawar dan kerontokan daun dari tajuk bawah; merusak bibit di persemaian dan tanaman muda pada musim hujan.",
+  "gejala": [
+    "Bercak bulat atau lonjong berwarna cokelat tua sampai kehitaman pada daun, sering dimulai di ujung atau tepi daun; pada tahap lanjut bercak menembus ke permukaan bawah daun dan menghitam.",
+    "Bercak-bercak menyatu sehingga sebagian besar helai daun mati (hawar), lalu daun mudah rontok.",
+    "Kerontokan daun dimulai dari tajuk bagian bawah lalu naik ke atas; pada serangan berat tanaman muda kehilangan banyak daun dan pertumbuhannya terhambat.",
+    "Pucuk dan ranting muda dapat menghitam lalu mati (hawar pucuk).",
+    "Di persemaian, stek dan bibit dapat membusuk pada pangkal batang atau akarnya sehingga rebah dan mati."
+  ],
+  "tanda": "Dalam cuaca lembap, permukaan bercak, terutama di sisi bawah daun, ditumbuhi lapisan tipis keputihan berupa tangkai spora dan spora jamur. Di laboratorium, _Calonectria_ dikenali dari tangkai spora yang memiliki perpanjangan steril dengan ujung menggembung (vesikel) dan spora berbentuk silinder bersekat.",
+  "bioekologi": "_Calonectria_ (tahap aseksualnya dulu disebut _Cylindrocladium_) adalah jamur tular tanah yang membentuk mikrosklerotia, yaitu gumpalan sel berdinding tebal yang dapat bertahan bertahun-tahun di tanah dan sisa tanaman. Dalam keadaan lembap, spora terbentuk melimpah pada bercak dan terpercik ke daun lain oleh air hujan atau air siraman. Percikan dari tanah menjelaskan mengapa serangan dimulai dari tajuk bawah. Infeksi memerlukan daun yang basah dalam waktu lama, sehingga penyakit berkembang pesat pada musim hujan yang hangat dan lembap, serta di persemaian dengan penyiraman dari atas dan bibit yang terlalu rapat. Bibit dan stek yang tertular, media tanam, dan air siraman membawa jamur ke lokasi baru. Hawar daun eukaliptus di hutan tanaman Cina selatan terutama disebabkan oleh spesies dalam kompleks _C. reteaudii_ (antara lain _C. pseudoreteaudii_), yang ditemukan baik pada daun sakit maupun di tanah. Penyebabnya biasanya terdiri atas beberapa spesies yang hanya dapat dibedakan dengan analisis DNA.",
+  "faktor_pemicu": [
+    "Musim hujan panjang dengan suhu hangat dan kelembapan tinggi",
+    "Penyiraman dari atas yang membuat daun bibit basah lama",
+    "Bibit atau stek terlalu rapat dengan sirkulasi udara buruk",
+    "Media tanam atau air siraman yang tercemar jamur",
+    "Satu klon rentan ditanam seragam dalam hamparan luas"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan klon atau jenis eukaliptus yang terbukti lebih tahan di lokasi setempat, dan tanam beberapa klon dalam satu blok agar serangan tidak meluas serentak.",
+      "Di persemaian, pakai media tanam yang bersih (baru atau sudah disterilkan, misalnya dengan pemanasan), wadah bersih, dan air siraman yang tidak tercemar.",
+      "Atur jarak bibit dan naungan agar sirkulasi udara baik; siram pada pagi hari agar daun tidak basah sepanjang malam.",
+      "Ambil bahan stek hanya dari tanaman induk yang sehat, dan buang bibit yang bergejala sebelum dipindah ke lapangan.",
+      "Jaga kebersihan persemaian: kumpulkan dan musnahkan daun gugur serta bibit sakit, dan letakkan bibit di atas rak atau alas agar tidak terkena percikan tanah."
+    ],
+    "hayati": [
+      "Campurkan jamur antagonis _Trichoderma_ spp. ke dalam media tanam persemaian untuk membantu menekan jamur tular tanah."
+    ],
+    "mekanis_fisik": [
+      "Pangkas dan musnahkan daun atau pucuk bibit yang sakit, lalu bersihkan tangan dan alat sebelum menangani bibit sehat.",
+      "Di tanaman muda, bersihkan gulma di bawah tajuk agar kelembapan tidak terperangkap."
+    ],
+    "kimia": {
+      "catatan": "Fungisida terutama dipakai untuk melindungi bibit di persemaian, bukan di tegakan. Gunakan fungisida yang terdaftar untuk penyakit bercak atau hawar daun, mulai sebelum musim hujan atau saat gejala pertama muncul, ikuti dosis dan selang aplikasi pada label, dan gilir kelompok cara kerja (FRAC) agar jamur tidak menjadi kebal.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": ["_Trichoderma_ spp. (jamur antagonis)"],
+  "status": ["OPT penting eukaliptus"],
+  "sebaran": "Penyakit penting hutan tanaman eukaliptus di daerah tropis dan subtropis yang lembap, antara lain Asia Tenggara, Cina selatan, dan Brasil. Di Indonesia, hawar daun _Cylindrocladium_ dilaporkan di persemaian _Eucalyptus pellita_; di Malaysia ditemukan beberapa spesies _Calonectria_ pada eukaliptus, empat di antaranya spesies baru.",
+  "terkait": ["rebah-kecambah", "layu-ceratocystis"],
+  "halaman_terkait": ["/kehutanan/eukaliptus/", "/kehutanan/persemaian-dan-pembibitan/", "/budidaya/pembibitan-dan-persemaian/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama _Cylindrocladium_ masih lazim dipakai di lapangan, tetapi sejak nama tahap seksual dan aseksual jamur disatukan, nama sah marganya adalah _Calonectria_.",
+  "sumber": [
+    { "judul": "A Manual of Diseases of Eucalypts in South-East Asia", "penerbit": "Australian Centre for International Agricultural Research (ACIAR) dan CIFOR (Old, K.M., Wingfield, M.J., Yuan, Z.Q.)", "tahun": 2003 },
+    { "judul": "Phylogeny and systematics of the genus Calonectria", "penerbit": "Studies in Mycology 66: 31–69 (Lombard, L., Crous, P.W., Wingfield, B.D., Wingfield, M.J.)", "tahun": 2010, "url": "https://doi.org/10.3114/sim.2010.66.03" },
+    { "judul": "Distribution patterns of Calonectria species complexes related to diseased leaves and soil habitats during leaf blight outbreak season in Eucalyptus plantations in southern China", "penerbit": "MycoKeys 110: 117–140 (Wu, W.X., Chen, S.F.)", "tahun": 2024, "url": "https://doi.org/10.3897/mycokeys.110.130733", "catatan": "Kompleks C. reteaudii sebagai penyebab utama; ditemukan pada daun sakit dan di tanah" },
+    { "judul": "Leaf blight and stem rot disease infection on eucalyptus (Eucalyptus pellita)", "penerbit": "Jurnal Lahan Suboptimal 15(1): 51–58 (Safitri, A., Apriliansyah, G., Harvianti, Y.)", "tahun": 2026, "url": "https://doi.org/10.36706/jlso.15.1.2026.792", "catatan": "Gejala hawar daun Cylindrocladium di persemaian E. pellita" },
+    { "judul": "Calonectria species, including four novel taxa, associated with Eucalyptus in Malaysia", "penerbit": "Mycological Progress 21(1): 181–197 (Pham, N.Q., Marincowitz, S., Chen, S.F., Yaparudin, Y., Wingfield, M.J.)", "tahun": 2022, "url": "https://doi.org/10.1007/s11557-021-01768-8" }
+  ],
+  "diperbarui": "2026-11-19"
+}

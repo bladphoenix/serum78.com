@@ -1,0 +1,65 @@
+{
+  "slug": "ulat-penggulung-daun-kunyit",
+  "nama": "Ulat penggulung daun kunyit",
+  "nama_lain": ["grass demon", "turmeric leaf roller"],
+  "nama_ilmiah": "Udaspes folus",
+  "penulis_takson": "(Cramer, 1775)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Hesperiidae",
+  "tanaman_inang": ["kunyit"],
+  "inang_lain": "Tumbuhan temu-temuan (Zingiberaceae) dan Costaceae lain, misalnya jahe (_Zingiber officinale_), pacing (_Cheilocostus speciosus_), dan gandasuli (_Hedychium coronarium_). Kerabat _Curcuma_ lain seperti temulawak kemungkinan juga dimakan, tetapi kerusakan berarti pada tanaman itu belum dilaporkan di Indonesia.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Fase vegetatif ketika tanaman membentuk daun baru.",
+  "ringkas": "Ulat kupu-kupu loncat yang memotong, melipat, dan merekatkan daun kunyit menjadi gulungan, lalu memakan daun dari dalamnya sehingga luas daun dan hasil rimpang berkurang.",
+  "gejala": [
+    "Ujung atau tepi daun terpotong, dilipat, lalu direkatkan dengan benang sutra membentuk gulungan atau tenda daun.",
+    "Di dalam gulungan terdapat ulat dan kotorannya; daun di sekitarnya berlubang atau habis dimakan.",
+    "Gulungan baru yang lebih besar dibuat setiap kali ulat bertambah besar, sehingga satu ulat merusak beberapa bagian daun.",
+    "Pada serangan berat banyak daun tinggal tulang daun sehingga pertumbuhan tanaman dan pembesaran rimpang terhambat."
+  ],
+  "tanda": "Telur tunggal berbentuk setengah bola, merah anggur berbercak putih susu, berdiameter sekitar 1,4 mm, di permukaan atas daun. Ulat hijau kekuningan dengan kepala hitam pada instar awal, panjangnya 40–43 mm saat dewasa. Kepompong hijau kekuningan, ramping, bermoncong panjang, menempel di bawah daun dengan sabuk benang. Kupu-kupu cokelat tua dengan bercak putih bening besar pada sayap depan dan bercak putih lebar pada sayap belakang, rentang sayap 37–45 mm.",
+  "bioekologi": "Kupu-kupu betina meletakkan telur satu per satu di permukaan atas daun; telur menetas dalam 3–4 hari. Ulat melewati lima instar dalam sekitar 17–19 hari dan selalu tinggal di dalam gulungan daun yang dibuatnya. Menjelang berkepompong ulat berhenti makan dan menempelkan diri di bawah daun inang; sekitar 8 hari kemudian kupu-kupu keluar. Dari pengamatan di Singapura, satu generasi berlangsung sekitar empat minggu pada iklim tropis. Ulat memakan berbagai tumbuhan temu-temuan dan Costaceae, sehingga tumbuhan liar di sekitar kebun dapat menjadi sumber serangan.",
+  "faktor_pemicu": [
+    "Kebun temu-temuan yang tidak dipantau sehingga gulungan daun terlambat dipetik",
+    "Tumbuhan temu-temuan liar dan pacing di sekitar kebun",
+    "Insektisida berspektrum luas yang membunuh musuh alami"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa daun seminggu sekali, terutama ujung dan tepi daun yang terlipat.",
+      "Bersihkan tumbuhan temu-temuan liar dan pacing di sekitar kebun yang dapat menjadi tempat berkembang biak.",
+      "Atur jarak tanam dan kebersihan kebun agar gulungan daun mudah terlihat dan dijangkau."
+    ],
+    "hayati": [
+      "Di India, jamur entomopatogen _Hirsutella citriformis_, disusul _Metarhizium anisopliae_, terbukti nyata menekan ulat ini pada kunyit.",
+      "Biopestisida seperti _Bacillus thuringiensis_ atau mimba dapat dipakai pada ulat muda.",
+      "Lestarikan parasitoid dan predator dengan menghindari insektisida berspektrum luas."
+    ],
+    "mekanis_fisik": [
+      "Petik gulungan daun yang berisi ulat atau kepompong lalu musnahkan; pada kebun kecil cara ini biasanya sudah cukup.",
+      "Pencet gulungan daun dengan jari untuk membunuh ulat di dalamnya bila daun masih ingin dipertahankan."
+    ],
+    "kimia": {
+      "catatan": "Jarang diperlukan. Bila serangan luas, gunakan insektisida yang terdaftar untuk ulat pemakan daun pada tanaman rimpang atau tanaman obat, ikuti dosis label, dan patuhi batas waktu sebelum panen. Rimpang kunyit dipakai sebagai bahan jamu dan obat tradisional sehingga residu pestisida harus dihindari.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Jamur _Hirsutella citriformis_",
+    "Jamur _Metarhizium anisopliae_"
+  ],
+  "status": ["OPT daun kunyit, umumnya minor di Indonesia"],
+  "sebaran": "Tersebar di Asia Selatan, Asia Timur, dan Asia Tenggara: Sri Lanka, India, Nepal, Myanmar, Tiongkok, Taiwan, Jepang, Thailand, Indochina, Semenanjung Malaysia, Singapura, dan Indonesia (antara lain Sumatra dan Kalimantan).",
+  "terkait": ["ulat-penggulung-daun-pisang", "lalat-rimpang", "kutu-perisai-rimpang"],
+  "halaman_terkait": ["/hortikultura/kunyit/"],
+  "catatan": "Ulat ini juga memakan daun jahe (_Zingiber officinale_), sehingga pertanaman jahe dan temu-temuan lain di dekat kunyit perlu ikut dipantau. Di Indonesia spesies ini tercatat di antara serangga pada tumbuhan temu-temuan, tetapi tidak termasuk jenis yang dinilai berpotensi menjadi hama serius (Suhardjono dan Adisoemarto). Kerabatnya dari famili yang sama, ulat penggulung daun pisang (_Erionota thrax_), membuat gulungan serupa pada daun pisang.",
+  "sumber": [
+    { "judul": "Life History of the Grass Demon (Udaspes folus)", "penerbit": "Butterflies of Singapore, ButterflyCircle (Tan, H.)", "tahun": 2013, "url": "https://butterflycircle.blogspot.com/2013/06/life-history-of-grass-demon.html" },
+    { "judul": "Effect of various biopesticides and biocides on the leaf pest, Udaspes folus of turmeric plants", "penerbit": "Journal of Biopesticides 5(1): 51–56 (Arutselvi, R., Balasaravanan, T., Ponmurugan, P., dan Joel, A.A.)", "tahun": 2012, "url": "https://doi.org/10.57182/jbiopestic.5.1.51-56" },
+    { "judul": "Potential insect pests on Zingiberaceae", "penerbit": "Treubia 29(3): 185–194, Pusat Penelitian Biologi, kini BRIN (Suhardjono, Y.R. dan Adisoemarto, S.)" }
+  ],
+  "diperbarui": "2026-11-19"
+}

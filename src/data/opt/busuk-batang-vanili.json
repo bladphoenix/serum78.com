@@ -1,0 +1,59 @@
+{
+  "slug": "busuk-batang-vanili",
+  "nama": "Busuk batang vanili",
+  "nama_lain": ["BBV", "busuk batang panili", "vanilla stem rot", "busuk akar dan batang vanili"],
+  "nama_ilmiah": "Fusarium oxysporum f. sp. vanillae",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Nectriaceae",
+  "tanaman_inang": ["vanili"],
+  "bagian_diserang": ["batang", "ruas batang", "akar"],
+  "fase_rentan": "Semua umur, dari setek sampai tanaman berbuah; serangan paling parah pada kebun yang lembap dan berdrainase buruk.",
+  "ringkas": "Penyakit jamur utama vanili: batang bercak cokelat kebasahan lalu mengerut dan busuk, akar membusuk, tanaman layu lalu mati; kerugian di Indonesia ditaksir sekitar 3.000 ton atau 16 juta dolar AS per tahun.",
+  "gejala": [
+    "Bercak cokelat kebasahan pada batang, terutama di sekitar ruas, yang meluas lalu mengerut, mengering, dan busuk.",
+    "Bagian batang di atas bercak layu dan menguning; pada serangan lanjut seluruh tanaman mati.",
+    "Akar membusuk sehingga tanaman mudah layu dan pertumbuhannya terhambat.",
+    "Pada kondisi lembap, pada bagian yang busuk tampak lapisan jamur keputihan sampai merah muda."
+  ],
+  "tanda": "Miselium jamur berwarna putih sampai merah muda keunguan pada permukaan batang yang busuk ketika cuaca lembap.",
+  "bioekologi": "Jamur tular tanah ini bertahan lama di tanah dan pada sisa tanaman sakit, masuk melalui akar dan luka, lalu berkembang di jaringan akar dan batang. Penyakit menyebar melalui setek dari tanaman sakit, alat potong yang tidak dibersihkan, aliran air, dan tanah terinfeksi. Kelembapan tinggi, drainase buruk, dan bahan tanam yang sudah tertular memicu serangan. Di Indonesia beberapa spesies _Fusarium_ ditemukan berasosiasi dengan busuk batang vanili, dengan _F. oxysporum_ sebagai penyebab utama.",
+  "faktor_pemicu": [
+    "Setek dari tanaman atau kebun yang sakit",
+    "Kelembapan tinggi dan drainase buruk",
+    "Luka pada batang dan akar",
+    "Alat potong yang tidak dibersihkan saat berpindah tanaman"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan setek dari tanaman induk yang sehat di kebun yang bebas busuk batang.",
+      "Perbaiki drainase dan beri mulsa organik; jangan biarkan air menggenang di sekitar tanaman.",
+      "Bersihkan atau sterilkan pisau dan gunting setiap berpindah tanaman.",
+      "Pelihara tanaman dengan pemupukan berimbang agar tetap kuat."
+    ],
+    "hayati": [
+      "Aplikasikan agens hayati, misalnya _Trichoderma_ spp., bersama bahan organik di sekitar pangkal tanaman.",
+      "Formula fungisida nabati minyak cengkeh yang dicampur minyak serai wangi menekan pertumbuhan jamur dan intensitas BBV pada pengujian rumah kaca dengan interval aplikasi 3–4 minggu, tanpa menekan mikroba tanah seperti halnya fungisida sintetik."
+    ],
+    "mekanis_fisik": [
+      "Potong bagian batang yang sakit sampai ke jaringan sehat lalu musnahkan; cabut dan musnahkan tanaman yang sakit parah."
+    ],
+    "kimia": {
+      "catatan": "Fungisida sintetik kurang dianjurkan karena jamur tular tanah sulit dikendalikan dan fungisida seperti mankozeb terbukti menekan 90–100% jamur dan bakteri tanah dibandingkan kontrol. Utamakan setek sehat, sanitasi, drainase, dan agens hayati. Bila petugas menganjurkan fungisida, pakai yang terdaftar untuk vanili dan ikuti petunjuk pada label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT utama vanili"],
+  "sebaran": "Sentra vanili di Indonesia; kehilangan hasil akibat BBV ditaksir sekitar 3.000 ton, atau sekitar 16 juta dolar AS, per tahun.",
+  "terkait": ["busuk-rimpang-jahe", "layu-fusarium-pisang"],
+  "halaman_terkait": ["/perkebunan/vanili/", "/budidaya/penyakit-tanaman/", "/budidaya/pestisida-nabati/"],
+  "catatan": "Koyyappurath dkk. (2016) menunjukkan bahwa penyebab busuk akar dan batang vanili adalah _Fusarium oxysporum_ f. sp. _radicis-vanillae_; sebagian pustaka kini memakai nama ini untuk menggantikan f. sp. _vanillae_.",
+  "sumber": [
+    { "judul": "Keefektifan Formula Minyak Cengkeh dan Serai Wangi terhadap Fusarium oxysporum f.sp. vanillae Penyebab Busuk Batang Vanili", "penerbit": "Jurnal Penelitian Tanaman Industri 18(4) (M. Tombe, D. Pangeran, T.S. Haryani)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/454055" },
+    { "judul": "Fusarium species associated with vanilla stem rot in Indonesia", "penerbit": "Australasian Plant Pathology 39: 176–183 (A.G. Pinaria, E.C.Y. Liew, L.W. Burgess)", "tahun": 2010, "url": "https://doi.org/10.1071/AP09079" },
+    { "judul": "Fusarium oxysporum f. sp. radicis-vanillae is the causal agent of root and stem rot of vanilla", "penerbit": "Plant Pathology 65: 612–625 (S. Koyyappurath dkk.)", "tahun": 2016, "url": "https://doi.org/10.1111/ppa.12445" }
+  ],
+  "diperbarui": "2026-11-19"
+}

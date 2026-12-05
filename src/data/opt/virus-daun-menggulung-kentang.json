@@ -1,0 +1,62 @@
+{
+  "slug": "virus-daun-menggulung-kentang",
+  "nama": "Virus daun menggulung kentang",
+  "nama_lain": ["PLRV", "penyakit daun menggulung", "potato leafroll virus"],
+  "nama_ilmiah": "Polerovirus (Potato leafroll virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Polerovirus (Solemoviridae)",
+  "tanaman_inang": ["kentang"],
+  "inang_lain": "Terutama kentang; kadang tomat. Dalam uji penularan virus ini menginfeksi sekitar 20 jenis tumbuhan, sebagian besar Solanaceae.",
+  "bagian_diserang": ["daun", "pembuluh tapis (floem)", "umbi"],
+  "fase_rentan": "Sejak tanam bila umbi bibit sudah bervirus; tanaman yang tertular kutu daun pada awal pertumbuhan juga mewariskan virus ke umbinya.",
+  "ringkas": "Penyakit virus kentang yang terbawa umbi bibit dan ditularkan kutu daun: daun menggulung ke atas, kaku seperti kulit, tanaman kerdil, umbi kecil. Hasil turun dari generasi ke generasi bibit.",
+  "gejala": [
+    "Tanaman dari umbi bibit bervirus: daun bawah menggulung ke atas, menebal, kaku, dan rapuh seperti kulit, berbunyi gemeresik bila diremas.",
+    "Tanaman tumbuh kerdil dan tegak, daun pucat kekuningan, kadang tepi daun kemerahan atau keunguan.",
+    "Tanaman yang baru tertular kutu daun pada musim berjalan: daun pucuk menggulung ke atas dan pucat, sedangkan daun bawah masih normal.",
+    "Umbi sedikit dan kecil; pada beberapa varietas daging umbi menunjukkan garis-garis cokelat seperti jala."
+  ],
+  "tanda": "Tidak tampak tanda virus; kutu daun penular dapat terlihat di permukaan bawah daun. Kepastian infeksi memerlukan uji ELISA atau PCR.",
+  "bioekologi": "Virus hidup terutama di pembuluh tapis (floem) dan ditularkan kutu daun secara persisten tanpa berkembang biak di tubuh kutu; kutu, terutama kutu daun persik (_Myzus persicae_), harus mengisap cukup lama untuk memperoleh virus, lalu tetap mampu menularkannya dalam waktu lama. Infeksi, terutama yang berasal dari umbi bibit, menyebabkan daun menggulung dan tanaman kerdil, dengan keparahan yang bergantung pada kultivar (Taliansky dkk., 2003). Virus tidak menular melalui gesekan atau alat. Sumber utama virus adalah umbi bibit dari tanaman sakit, sehingga penanaman ulang umbi hasil panen sendiri dari generasi ke generasi membuat infeksi menumpuk dan hasil terus turun. Di Sembalun, Lombok Timur, gejala PLRV tercatat 2,3–5,8% bergantung varietas, tertinggi pada Chitra dan terendah pada Ranger Russet (Qoim dkk., 2026).",
+  "faktor_pemicu": [
+    "Umbi bibit asalan atau hasil panen sendiri yang ditanam berulang",
+    "Populasi kutu daun tinggi",
+    "Tanaman bervirus tidak dicabut",
+    "Kebun benih berdekatan dengan pertanaman konsumsi yang sakit"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan umbi bibit bersertifikat dan berlabel dengan kelas benih yang jelas (G0 sampai G4), dan ganti bibit secara berkala.",
+      "Batasi penanaman ulang umbi hasil panen sendiri; setiap generasi menambah risiko virus.",
+      "Produksi benih awal (G0) dilakukan di rumah kasa kedap kutu, dan kebun benih dipisahkan dari pertanaman konsumsi.",
+      "Pupuk berimbang dan hindari nitrogen berlebihan yang menarik kutu daun."
+    ],
+    "hayati": [
+      "Lestarikan predator kutu daun seperti kumbang koksi _Menochilus sexmaculatus_ dan _Micraspis lineata_, larva lalat Syrphidae, serta tawon parasitoid kutu daun."
+    ],
+    "mekanis_fisik": [
+      "Cabut tanaman bergejala beserta umbinya sedini mungkin (roguing), terutama di kebun benih, lalu musnahkan.",
+      "Pasang perangkap kuning berperekat untuk memantau datangnya kutu daun bersayap.",
+      "Di kebun benih, matikan batang tanaman lebih awal sesuai anjuran agar virus tidak sempat mencapai umbi."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan dengan pestisida. Karena penularannya persisten, pengendalian kutu daun di kebun benih lebih berguna untuk virus ini daripada untuk virus nonpersisten seperti virus Y kentang. Gunakan insektisida yang terdaftar untuk kutu daun pada kentang sesuai label dan rotasi kelompok cara kerja (IRAC), karena kutu daun persik cepat kebal.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun secara persisten, terutama kutu daun persik (_Myzus persicae_); virus juga terbawa umbi bibit.",
+  "musuh_alami": ["_Menochilus sexmaculatus_ (kumbang koksi)", "_Micraspis lineata_ (kumbang koksi)", "Larva lalat Syrphidae", "Tawon parasitoid kutu daun (Braconidae: Aphidiinae)"],
+  "status": ["OPT penting kentang"],
+  "sebaran": "Tercatat di Jawa (EPPO) dan dijumpai pula di sentra kentang lain, misalnya Sembalun, Lombok Timur.",
+  "terkait": ["kutu-daun-persik", "kutu-daun-kapas", "nematoda-sista-kentang", "busuk-daun-kentang"],
+  "halaman_terkait": ["/hortikultura/kentang/", "/budidaya/benih-dan-varietas/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama spesies menurut EPPO adalah _Polerovirus PLRV_; genus _Polerovirus_ kini digolongkan ke suku Solemoviridae (dahulu Luteoviridae).",
+  "sumber": [
+    { "judul": "Potato leafroll virus: a classic pathogen shows some new tricks", "penerbit": "M. Taliansky, M.A. Mayo & H. Barker — Molecular Plant Pathology 4(2): 81–89", "tahun": 2003, "url": "https://doi.org/10.1046/j.1364-3703.2003.00153.x" },
+    { "judul": "Polerovirus PLRV (PLRV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PLRV00/distribution" },
+    { "judul": "Populasi dan Intensitas Serangan Hama Kutu Daun (Aphis gossypii) dan Gejala Penyakit Virus yang Ditimbulkan pada Beberapa Varietas Tanaman Kentang", "penerbit": "M.N. Qoim, M. Sarjan, H. Haryanto & R.S.P. Thei — Journal of Microbiology, Biotechnology and Conservation 2(1): 41–54, Universitas Mataram", "tahun": 2026, "url": "https://journal.unram.ac.id/index.php/ljmb/article/view/7403" }
+  ],
+  "diperbarui": "2026-11-19"
+}

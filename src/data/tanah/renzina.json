@@ -1,0 +1,48 @@
+{
+  "slug": "renzina",
+  "nama": "Renzina",
+  "nama_lain": ["Rensina", "Rendzina", "Tanah hitam kapur", "Tanah kapur dangkal"],
+  "klasifikasi": {
+    "usda": "Mollisols (subordo Rendolls)",
+    "fao_wrb": "Rendzic Leptosols; yang lebih dalam dapat termasuk Phaeozems",
+    "nasional": "Renzina (Dudal-Soepraptohardjo; PPT 1983; Klasifikasi Tanah Nasional 2016)"
+  },
+  "ringkas": "Tanah dangkal berwarna hitam, kaya humus dan kalsium, yang terletak langsung di atas batu kapur; subur secara kimia tetapi tipis, berbatu, dan cepat kering.",
+  "bahan_induk": "Batu kapur (gamping), napal, dan bahan berkapur lain",
+  "warna": "Hitam sampai cokelat sangat gelap di lapisan atas; di bawahnya batu kapur putih",
+  "tekstur": "Lempung berliat sampai liat, berstruktur remah sampai granular; sering bercampur kerikil dan batu kapur",
+  "kesuburan": "Sedang sampai tinggi secara kimia; reaksi netral sampai agak alkalis; dibatasi kedalaman dan air",
+  "bahan_organik": "Sedang sampai tinggi di lapisan atas",
+  "ktk": "Sedang sampai tinggi",
+  "kejenuhan_basa": "Tinggi; didominasi Ca",
+  "drainase": "Baik sampai cepat; air hujan cepat hilang ke celah batu kapur",
+  "ciri": [
+    "Lapisan atas hitam kaya humus (epipedon molik) langsung di atas batu kapur atau bahan berkapur dengan CaCO₃ lebih dari 40%",
+    "Solum dangkal dengan banyak batu dan singkapan kapur",
+    "Struktur remah yang baik dan reaksi netral sampai agak alkalis",
+    "Bereaksi (berbuih) dengan asam klorida encer bila mengandung kapur bebas"
+  ],
+  "kendala": [
+    "Solum dangkal dan berbatu membatasi akar dan pengolahan",
+    "Kekeringan: air cepat meresap ke celah batu kapur",
+    "pH tinggi menurunkan ketersediaan P, Fe, Mn, dan Zn",
+    "Peka erosi di lereng; bila lapisan atas hilang tinggal batu kapur"
+  ],
+  "pengelolaan": [
+    "Pertahankan lapisan atas dengan teras batu, tanaman pagar, dan penutup tanah",
+    "Panen air hujan (telaga, embung, penampungan air hujan)",
+    "Jangan dikapur; pilih pupuk bereaksi masam seperti ZA dan uji P dengan metode Olsen",
+    "Pupuk mikro Zn dan Fe lewat daun bila muncul klorosis daun muda"
+  ],
+  "cocok_untuk": ["jagung", "kacang-tanah", "ubi-kayu", "kedelai", "kacang-hijau", "sorgum"],
+  "sebaran": ["Pegunungan Sewu (Gunungkidul, Wonogiri, Pacitan)", "Pegunungan Kapur Utara (Rembang, Tuban)", "Madura", "Bali (Nusa Penida)", "Nusa Tenggara Timur", "Sulawesi Selatan (kawasan karst)"],
+  "halaman": "/tanah/renzina/",
+  "sumber": [
+    { "judul": "Klasifikasi Tanah dan Pedogenesis (S. Hardjowigeno)", "penerbit": "Akademika Pressindo, Jakarta", "tahun": 2003 },
+    { "judul": "Jenis dan Macam Tanah di Indonesia untuk Keperluan Survai dan Pemetaan Tanah Daerah Transmigrasi, Lampiran Terms of Reference Tipe A No. 59a/1983 (definisi Rensina)", "penerbit": "Pusat Penelitian Tanah, Proyek Penelitian Pertanian Menunjang Transmigrasi (P3MT), Bogor", "tahun": 1983, "url": "https://edepot.wur.nl/570637" },
+    { "judul": "Petunjuk Teknis Klasifikasi Tanah Nasional, Edisi 2 (Subardja dkk.)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2016 },
+    { "judul": "Keys to Soil Taxonomy, 13th edition (subordo Rendolls)", "penerbit": "Soil Survey Staff, USDA-NRCS", "tahun": 2022 },
+    { "judul": "World Reference Base for Soil Resources, 4th edition (penciri Rendzic)", "penerbit": "IUSS Working Group WRB", "tahun": 2022, "url": "https://wrb.isric.org/documents.html" },
+    { "judul": "Lecture Notes on the Major Soils of the World (Driessen dkk., ed.): Leptosols — Rendzic Leptosols", "penerbit": "FAO, Roma", "tahun": 2001, "url": "https://www.fao.org/4/y1899e/y1899e07.htm" }
+  ]
+}

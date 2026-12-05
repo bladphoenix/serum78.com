@@ -1,0 +1,66 @@
+{
+  "slug": "burung-pipit",
+  "nama": "Burung pipit",
+  "nama_lain": ["bondol", "emprit (Jawa)", "munia"],
+  "nama_ilmiah": "Lonchura spp.",
+  "kategori": "hama",
+  "golongan": "burung",
+  "taksonomi": "Passeriformes: Estrildidae",
+  "tanaman_inang": ["padi-sawah", "padi-gogo", "sorgum"],
+  "inang_lain": "Memakan biji rumput liar dan biji serealia lain seperti jewawut dan milet.",
+  "bagian_diserang": ["malai", "biji (gabah)"],
+  "fase_rentan": "Masak susu sampai menjelang panen; bondol jawa paling menyukai padi yang sedang masak susu (Bari dkk., 2021).",
+  "ringkas": "Kawanan burung kecil pemakan biji (bondol) yang mengisap dan memakan gabah sejak masak susu sampai panen; petak yang masak lebih awal atau lebih lambat dari sekitarnya paling parah.",
+  "gejala": [
+    "Gabah hampa atau setengah berisi karena isinya diisap saat masak susu; malai tampak tegak dan ringan.",
+    "Kulit gabah kosong berserakan di bawah rumpun dan bulir rontok dari malai.",
+    "Malai patah atau rebah karena dihinggapi kawanan burung.",
+    "Kerusakan terberat di tepi petak dekat pohon, semak, atau rumpun bambu tempat burung bertengger.",
+    "Pada sorgum, biji pada malai yang sudah berisi habis dipatuki."
+  ],
+  "tanda": "Kawanan burung kecil cokelat dengan paruh tebal berbentuk kerucut hinggap di malai, terutama pagi dan sore hari. Jenis yang umum antara lain bondol jawa (_Lonchura leucogastroides_), bondol peking (_L. punctulata_), dan bondol haji (_L. maja_).",
+  "bioekologi": "Burung pipit hidup berkelompok, mencari makan bersama di sawah dan padang rumput, lalu bermalam di pohon, semak, rumpun bambu, atau kebun tebu. Sarangnya berbentuk bola dari rumput di pohon atau semak sekitar sawah. Populasi meningkat mengikuti ketersediaan biji rumput dan padi. Di sawah Jatinangor, bondol jawa menyerang padi sepanjang umur 11–14 minggu setelah tanam dan paling banyak berkunjung pada sore hari pukul 14.00–17.00 (Bari dkk., 2021). Petak yang masak lebih dulu atau lebih lambat dari sekitarnya menjadi sasaran utama karena menjadi satu-satunya sumber makanan di hamparan.",
+  "faktor_pemicu": [
+    "Tanam dan panen tidak serempak dalam satu hamparan",
+    "Banyak pohon, semak, dan rumpun bambu di dekat sawah sebagai tempat bertengger dan bersarang",
+    "Petak sempit atau terpencil yang dikelilingi habitat burung",
+    "Panen terlambat"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam dan panen serempak dalam satu hamparan agar serangan tersebar dan tidak terpusat pada beberapa petak.",
+      "Pilih varietas dengan umur yang sama dengan pertanaman di sekitarnya.",
+      "Bersihkan semak di pematang dan pinggir sawah yang menjadi tempat bertengger.",
+      "Panen tepat waktu begitu gabah masak."
+    ],
+    "mekanis_fisik": [
+      "Jaga sawah pada pagi dan sore hari sejak masak susu sampai panen, terutama pukul 14.00–17.00 saat kunjungan bondol paling banyak.",
+      "Pasang pengusir burung seperti orang-orangan sawah, tali yang digantungi kaleng atau plastik berbunyi yang ditarik dari gubuk, dan pita berkilau yang bergerak tertiup angin; pindahkan dan ganti caranya secara berkala agar burung tidak terbiasa.",
+      "Tutup petak kecil, petak benih, atau petak percobaan dengan jaring."
+    ],
+    "kimia": {
+      "catatan": "Tidak ada pestisida yang dianjurkan untuk burung pipit. Jangan memakai racun, umpan beracun, lem, atau jerat massal karena ikut membunuh burung lain, termasuk jenis yang dilindungi, serta membahayakan ternak dan manusia.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting padi dan sorgum"],
+  "sebaran": "Seluruh Indonesia. Bondol peking dan bondol haji tersebar luas; bondol jawa terutama di Jawa dan Bali, dan kini juga umum serta tercatat berbiak di Sumatra bagian selatan (Iqbal dkk., 2015).",
+  "terkait": ["tikus-sawah", "walang-sangit"],
+  "halaman_terkait": [
+    "/pangan/padi/",
+    "/pangan/padi-gogo/",
+    "/pangan/sorgum/",
+    "/pangan/panen-pascapanen-padi/",
+    "/pangan/persemaian-padi/"
+  ],
+  "catatan": "Gelatik jawa (_Lonchura oryzivora_, sinonim _Padda oryzivora_) yang dahulu dikenal sebagai pemakan padi kini langka dan termasuk satwa dilindungi (Permen LHK P.106/2018); jangan ditangkap atau dibunuh. Burung gereja (_Passer montanus_) juga ikut memakan gabah di sekitar permukiman.",
+  "sumber": [
+    { "judul": "Preferensi dan waktu aktif harian kunjungan burung bondol jawa (Lonchura leucogastroides) terhadap fase pertumbuhan padi (IR-36) di lahan sawah Jatinangor (I.N. Bari dkk.)", "penerbit": "Agrikultura 32(1)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1991031" },
+    { "judul": "Burung-burung di Sumatera, Jawa, Bali dan Kalimantan (J. MacKinnon, K. Phillipps, B. van Balen)", "penerbit": "Puslitbang Biologi LIPI dan BirdLife International Indonesia Programme", "tahun": 1998 },
+    { "judul": "First breeding record of Javan munia (Lonchura leucogastroides) in Sumatra, Indonesia (M. Iqbal, D. Setiawan, A. Setiawan)", "penerbit": "Biovalentia: Biological Research Journal 1(1)", "tahun": 2015, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2573962" },
+    { "judul": "Peraturan Menteri LHK Nomor P.106/MENLHK/SETJEN/KUM.1/12/2018 tentang Jenis Tumbuhan dan Satwa yang Dilindungi", "penerbit": "Kementerian Lingkungan Hidup dan Kehutanan", "tahun": 2018 }
+  ],
+  "diperbarui": "2026-11-19"
+}

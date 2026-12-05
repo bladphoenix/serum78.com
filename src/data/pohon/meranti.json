@@ -1,0 +1,52 @@
+{
+  "slug": "meranti",
+  "nama": "Meranti",
+  "nama_latin": "Shorea spp. (kelompok meranti merah)",
+  "famili": "Dipterocarpaceae",
+  "nama_lain": ["meranti merah", "Shorea leprosula", "Shorea parvifolia", "Shorea johorensis", "red meranti (Inggris)"],
+  "ringkas": "Kelompok jenis dipterokarpa penghasil kayu utama hutan alam Kalimantan dan Sumatra; dibibitkan dari cabutan alam atau stek dan ditanam di jalur pada hutan bekas tebangan.",
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 1000],
+    "tanah_cocok": ["podsolik-merah-kuning", "latosol"],
+    "catatan": "Kebanyakan jenis tumbuh di bawah 1.000 m dpl, di daerah bercurah hujan rata-rata di atas 1.600 mm/tahun dengan musim kering kurang dari 6 bulan. Tumbuh terbaik di tanah dataran rendah yang dalam, berdrainase baik, berwarna kuning atau merah; beberapa jenis hanya tumbuh di tanah berpasir. Semai memerlukan naungan dan jamur mikoriza."
+  },
+  "jarak_tanam": [
+    { "id": "jalur-20x2.5", "nama": "Tanam jalur 20 × 2,5 m (TPTJ teknik SILIN)", "tipe": "persegi", "jarak_m": [20, 2.5], "default": true, "keterangan": "TPTJ teknik silvikultur intensif: jalur tanam 3–4 m diapit jalur antara ±17 m (jarak antarjalur 20 m), bibit setiap 2,5 m dalam jalur; ikuti rencana kerja pemegang izin dan ketentuan yang berlaku" },
+    { "id": "4x4", "nama": "4 × 4 m (hutan tanaman)", "tipe": "persegi", "jarak_m": [4, 4] }
+  ],
+  "riap": {
+    "nilai": [1.9, 2.0],
+    "satuan": "cm/tahun (riap diameter)",
+    "keterangan": "Shorea leprosula di hutan tanaman Jawa Barat: riap tinggi rata-rata 1–1,3 m/tahun dan riap diameter 1,9–2,0 cm/tahun. S. johorensis ±1 m dan ±1 cm per tahun. Pada TPTJ teknik SILIN di Kalimantan dilaporkan riap 1,72 cm diameter dan 1,75 m tinggi per tahun. Dalam 40 tahun diameter dapat mencapai sekitar 48 cm (S. curtisii), kadang 80 cm (S. leprosula), dan secara luar biasa 105 cm (S. parvifolia)."
+  },
+  "kayu": {
+    "berat_jenis": [0.3, 0.86],
+    "kelas_awet": "III–IV",
+    "kelas_kuat": "II–IV",
+    "keterangan": "Kerapatan 300–860 kg/m³ pada kadar air 15%; meranti merah tua umumnya di atas 600 kg/m³, meranti merah muda di bawah 600 kg/m³. Meranti merah muda tidak awet (umur pakai di tanah kurang dari 2 tahun); meranti merah tua 2,0–4,2 tahun.",
+    "kegunaan": ["kayu lapis", "lantai ringan dan panel (meranti merah muda)", "konstruksi, balok, dan perahu (meranti merah tua)", "kusen, pintu, dan mebel"]
+  },
+  "benih": {
+    "keterangan": "Benih rekalsitran: cepat kehilangan daya kecambah dan tidak tahan dikeringkan; benih S. parvifolia paling lama disimpan 2 minggu; suhu simpan optimum 22–28 °C. Kebanyakan dipterokarpa berbunga serempak setiap 2–5 tahun; S. leprosula rata-rata setiap 2 tahun di Semenanjung Malaysia, S. parvifolia setiap 3 tahun di hutan tanaman dan 5 tahun di alam."
+  },
+  "kegunaan": [
+    "Kayu lapis dan kayu pertukangan utama dari hutan alam",
+    "Damar dan buah tengkawang dari jenis tertentu",
+    "Pengayaan hutan bekas tebangan",
+    "Penyimpan karbon dan habitat satwa hutan hujan"
+  ],
+  "perbanyakan": "Cabutan anakan alam yang sudah bermikoriza, benih segar dari musim berbuah raya yang segera disemai, atau stek pucuk di bawah sungkup atau pengabutan; bibit dibesarkan di bawah naungan.",
+  "hama_penyakit": [
+    "Fusarium pembunuh semai (S. leprosula)",
+    "Cylindrocarpon destructans pada benih dan semai",
+    "Kumbang biji Alcidodes dipterocarpi dan Nanophyes shoreae (dapat merusak sampai 85% benih)",
+    "Babi hutan dan tupai pemakan benih",
+    "Semut dan rayap pemakan benih yang jatuh"
+  ],
+  "halaman": "/kehutanan/meranti/",
+  "sumber": [
+    { "judul": "Shorea (red meranti) (PROSEA)", "penerbit": "Plant Resources of South-East Asia (PROSEA), Pl@ntUse", "url": "https://plantuse.plantnet.org/en/Shorea_(red_meranti)_(PROSEA)" },
+    { "judul": "Atlas Kayu Indonesia, Jilid I (Martawijaya dkk.)", "penerbit": "Badan Penelitian dan Pengembangan Kehutanan", "tahun": 1981 },
+    { "judul": "Model Pertumbuhan Polinomial Tanaman Meranti (Shorea spp) pada Sistem Tebang Pilih Tanam Jalur di PT Sari Bumi Kusuma", "penerbit": "Jurnal Hutan Tropika 18(1): 125–134 (Winarni, Wahyudi, Rhama)", "tahun": 2023, "url": "https://e-journal.upr.ac.id/index.php/JHT/article/download/9702/4872" }
+  ]
+}

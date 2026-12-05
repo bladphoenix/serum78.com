@@ -1,0 +1,73 @@
+{
+  "slug": "thrips-cabai",
+  "nama": "Thrips cabai",
+  "nama_lain": ["trips cabai", "pepper thrips"],
+  "nama_ilmiah": "Thrips parvispinus",
+  "penulis_takson": "(Karny, 1922)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Thysanoptera: Thripidae",
+  "tanaman_inang": ["cabai-merah", "cabai-rawit"],
+  "inang_lain": "Sangat polifag. Di Jawa tercatat pada lebih dari 20 jenis tumbuhan, antara lain katuk (_Sauropus androgynus_), ketumbar, oyong (_Luffa acutangula_), putri malu, leunca, mawar, dan anggrek _Dendrobium_.",
+  "bagian_diserang": ["daun muda", "pucuk", "bunga", "buah"],
+  "fase_rentan": "Sejak bibit di persemaian sampai fase pembungaan dan pembuahan; populasi naik cepat pada musim kemarau.",
+  "ringkas": "Thrips yang paling umum di pertanaman cabai Indonesia; mengisap daun muda, bunga, dan buah sehingga daun keriting ke atas dan keperakan, bunga gugur, dan kulit buah berkerak.",
+  "gejala": [
+    "Permukaan bawah daun berbercak keperakan atau mengilap seperti perunggu, lalu berubah cokelat.",
+    "Daun muda keriting dan melengkung ke atas seperti mangkuk; pucuk tumbuh kerdil dan tanaman tampak kusut.",
+    "Bunga rusak dan banyak yang gugur sehingga buah yang terbentuk sedikit.",
+    "Kulit buah bergores atau berkerak cokelat dan bentuk buah cacat sehingga mutu turun.",
+    "Serangan berat pada tanaman muda membuat pertumbuhan terhenti."
+  ],
+  "tanda": "Imago ramping, panjang sekitar 1 mm, warna dan ukurannya bervariasi (individu dari dataran tinggi cenderung lebih besar); nimfa kuning pucat. Banyak ditemukan di dalam bunga dan di permukaan bawah daun pucuk; ketukkan bunga di atas kertas putih untuk melihatnya.",
+  "bioekologi": "Telur diletakkan di dalam jaringan daun muda, bunga, dan buah. Nimfa makan bersama imago di pucuk dan bunga, lalu berkepompong di tanah atau serasah. Ukuran dan warna tubuh bervariasi menurut suhu selama perkembangan. Survei di Jawa menyebut spesies ini sebagai thrips yang paling luas sebarannya dan paling sering dikoleksi di Indonesia, dan berpotensi merusak tanaman seperti cabai dan kentang. Thrips berpindah dari gulma dan tanaman inang lain di sekitar lahan, terbawa angin, atau terbawa bibit yang sudah terinfestasi.",
+  "faktor_pemicu": [
+    "Musim kemarau dan cuaca panas",
+    "Persemaian terbuka tanpa kain kasa",
+    "Gulma dan tanaman inang lain di sekitar lahan",
+    "Penanaman cabai bertumpang tindih (beda umur) dalam satu hamparan",
+    "Insektisida berspektrum luas yang membunuh predator dan memicu resistensi"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Semai bibit di bawah kain kasa agar bibit bebas thrips sebelum pindah tanam.",
+      "Gunakan mulsa plastik hitam perak; pantulan cahaya sisi perak mengurangi kedatangan thrips dan kutu daun.",
+      "Bersihkan gulma di dalam dan sekitar lahan, dan tanam tanaman pembatas di pinggir lahan.",
+      "Tanam serempak dalam satu hamparan dan jangan menanam di samping pertanaman cabai tua yang terserang.",
+      "Amati pucuk dan bunga sedikitnya seminggu sekali sejak tanam."
+    ],
+    "hayati": [
+      "Lestarikan predator seperti kepik _Orius_ spp., tungau predator (Phytoseiidae), kumbang koksi, dan laba-laba.",
+      "Gunakan jamur entomopatogen _Beauveria bassiana_ atau _Lecanicillium lecanii_ sebagai agens hayati.",
+      "Semprotan mimba dapat mengurangi aktivitas makan dan bertelur imago."
+    ],
+    "mekanis_fisik": [
+      "Pasang perangkap lekat biru atau kuning di atas tajuk untuk memantau dan menangkap imago.",
+      "Petik dan musnahkan pucuk dan bunga yang terserang berat; cabut tanaman yang sudah sangat rusak.",
+      "Setelah panen musnahkan sisa tanaman agar thrips tidak pindah ke pertanaman berikutnya."
+    ],
+    "kimia": {
+      "catatan": "Gunakan insektisida hanya bila pengamatan menunjukkan populasi terus naik atau kerusakan pucuk dan bunga meluas. Pilih insektisida yang terdaftar untuk thrips pada cabai, ikuti dosis dan batas waktu sebelum panen di label, arahkan semprotan ke pucuk dan bunga, dan rotasi kelompok cara kerja (IRAC) karena thrips cepat menjadi resisten. Hindari mencampur banyak pestisida sekaligus.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "Kepik _Orius_ spp. (predator)",
+    "Tungau predator (Phytoseiidae)",
+    "Kumbang koksi (Coccinellidae)",
+    "Jamur _Beauveria bassiana_"
+  ],
+  "status": ["OPT utama cabai"],
+  "sebaran": "Tersebar di sentra cabai Indonesia dari dataran rendah sampai dataran tinggi; di Jawa tercatat antara lain di Bogor, Cianjur, dan Bandung (Sartiami dan Mound, 2013).",
+  "terkait": ["tungau-kuning", "thrips-melon", "thrips-bawang", "virus-kuning-keriting"],
+  "halaman_terkait": ["/hortikultura/cabai-merah/", "/hortikultura/cabai-rawit/"],
+  "catatan": "Bedakan tiga gangguan pucuk cabai: thrips membuat daun keriting ke atas dengan bercak keperakan di bawah daun; tungau kuning membuat daun muda menebal, kaku, dan melengkung ke bawah; virus kuning keriting membuat daun menguning cerah dan keriting. Di Jawa thrips ini juga ditemukan pada kentang, terung, tomat, tembakau, pepaya, mentimun, buncis, selada, sawi, kangkung, wortel, jagung, dan rambutan (Sartiami dan Mound, 2013).",
+  "sumber": [
+    { "judul": "Identification of the terebrantian thrips (Insecta, Thysanoptera) associated with cultivated plants in Java, Indonesia", "penerbit": "ZooKeys 306: 1–21 (Sartiami, D. dan Mound, L.A.)", "tahun": 2013, "url": "https://doi.org/10.3897/zookeys.306.5455" },
+    { "judul": "Thrips parvispinus (THRIPV)", "penerbit": "EPPO Global Database, European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/taxon/THRIPV" },
+    { "judul": "Budi Daya Cabai di Dataran Tinggi: Standar Operasional Prosedur (SOP)", "penerbit": "Pertanian Press, Kementerian Pertanian (Rahmawati, N.L. dkk.)", "tahun": 2023, "url": "https://epublikasi.pertanian.go.id/pertanianpress/catalog/book/55" }
+  ],
+  "diperbarui": "2026-11-19"
+}

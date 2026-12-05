@@ -1,0 +1,65 @@
+{
+  "slug": "ulat-penggulung-daun-pisang",
+  "nama": "Ulat penggulung daun pisang",
+  "nama_lain": ["ulat penggulung daun", "banana skipper", "banana leaf roller"],
+  "nama_ilmiah": "Erionota thrax",
+  "penulis_takson": "(Linnaeus, 1767)",
+  "kategori": "hama",
+  "golongan": "serangga",
+  "taksonomi": "Lepidoptera: Hesperiidae",
+  "tanaman_inang": ["pisang"],
+  "inang_lain": "Pisang liar dan kerabat _Musa_ lain seperti abaka (_Musa textilis_); juga tercatat pada bambu dan beberapa jenis palem.",
+  "bagian_diserang": ["daun"],
+  "fase_rentan": "Semua umur tanaman; kerusakan daun yang luas saat pembentukan tandan paling merugikan hasil.",
+  "ringkas": "Ulat kupu-kupu loncat yang menggulung helai daun pisang menjadi tabung lalu memakannya dari dalam; ulat tertutup tepung lilin putih. Serangan berat merobek dan menghabiskan daun.",
+  "gejala": [
+    "Tepi helai daun digulung menjadi tabung sepanjang sampai 15 cm yang direkatkan dengan benang; di dalamnya terdapat ulat.",
+    "Daun di sekitar gulungan habis dimakan sehingga helai daun sobek-sobek dan tinggal ibu tulang daun.",
+    "Pada ledakan populasi kerusakan dapat mencapai 60% luas daun sehingga pertumbuhan dan pengisian tandan terganggu.",
+    "Gulungan berisi serbuk lilin putih dan kotoran ulat."
+  ],
+  "tanda": "Ulat hijau pucat berkepala hitam mengilap, panjang sampai 6 cm, seluruh tubuhnya (kecuali instar pertama) tertutup tepung lilin putih. Telur bulat berdiameter 2 mm diletakkan satu per satu atau berkelompok sampai 25 butir di permukaan bawah daun. Kupu-kupu cokelat dengan tiga bercak kuning pada sayap depan, rentang sayap 70–80 mm.",
+  "bioekologi": "Telur menetas dalam 5–8 hari. Ulat melewati lima instar selama sekitar 30 hari dan selalu tinggal di dalam gulungan daun yang dibuatnya; tepung lilin membantu ulat bertahan dari hujan lebat. Kepompong dibentuk di dalam gulungan daun dan berlangsung sekitar 10 hari. Hujan lebat mematikan ulat muda, dan angin yang mencabik-cabik daun membuat ulat sulit membuat gulungan pelindung sehingga populasi menurun.",
+  "faktor_pemicu": [
+    "Periode kering ketika tidak ada hujan lebat yang mematikan ulat muda",
+    "Gulungan daun yang dibiarkan sehingga ulat sempat menjadi kupu-kupu",
+    "Insektisida berspektrum luas yang membunuh parasitoid"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Periksa daun pisang secara rutin dan petik gulungan daun sejak awal serangan.",
+      "Pelihara kebun dengan memangkas daun tua dan kering serta menjarangkan anakan agar gulungan mudah terlihat.",
+      "Periksa juga rumpun pisang liar dan kerabat _Musa_ di sekitar kebun yang dapat menjadi sumber kupu-kupu."
+    ],
+    "hayati": [
+      "Lestarikan parasitoid telur _Ooencyrtus erionotae_ dan parasitoid larva _Apanteles erionotae_ (juga disebut _Cotesia erionotae_), serta berbagai tawon dan lalat parasitoid lain.",
+      "Kumpulkan telur dan ulat lalu letakkan di dalam kotak berkasa di dekat rumpun pisang, sehingga parasitoid yang keluar dapat terbang kembali ke kebun sementara ulat tidak.",
+      "Insektisida hayati _Bacillus thuringiensis_ var. _kurstaki_ efektif terhadap ulat kecil; semprot merata segera setelah gejala tampak."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan gulungan daun yang berisi ulat atau kepompong.",
+      "Pada pohon tinggi gunakan galah bergunting untuk mengambil gulungan daun."
+    ],
+    "kimia": {
+      "catatan": "Insektisida jarang diperlukan bila gulungan dipetik secara rutin. Bila serangan luas, utamakan pestisida nabati (mimba atau ekstrak cabai dengan sabun agar menjangkau ulat di dalam gulungan) atau insektisida yang terdaftar untuk ulat pemakan daun pada pisang; ikuti dosis label dan batas waktu sebelum panen. Piretroid sintetis memang efektif tetapi ikut membunuh parasitoid.",
+      "bahan_aktif": ["spinosad"]
+    }
+  },
+  "vektor": null,
+  "musuh_alami": [
+    "_Ooencyrtus erionotae_ (parasitoid telur)",
+    "_Apanteles erionotae_ (parasitoid larva)",
+    "Tawon dan lalat parasitoid lain"
+  ],
+  "status": ["OPT penting pisang"],
+  "sebaran": "Asli Asia Tenggara dan tersebar di seluruh sentra pisang Indonesia; telah menyebar ke Papua Nugini, Guam, Hawaii, dan Mauritius.",
+  "terkait": ["ulat-penggulung-daun-kunyit", "penggerek-bonggol-pisang"],
+  "halaman_terkait": ["/hortikultura/pisang/"],
+  "catatan": "Ulat ini mudah dikenali dari tepung lilin putih yang menutupi tubuhnya. Parasitoid _O. erionotae_ dan _A. erionotae_ dari Asia telah diintroduksi ke Guam, Hawaii, dan Mauritius untuk mengendalikan hama ini, menunjukkan pentingnya melestarikan musuh alami yang sudah ada di kebun di Indonesia.",
+  "sumber": [
+    { "judul": "Banana skipper (lembar fakta no. 181)", "penerbit": "Pacific Pests, Pathogens, Weeds & Pesticides, ACIAR–Lucidcentral (Jackson, G.)", "tahun": 2023, "url": "https://apps.lucidcentral.org/pppw_v12/text/web_full/entities/banana_skipper_181.htm" },
+    { "judul": "Pests of Crops in Indonesia (direvisi dan diterjemahkan oleh P.A. van der Laan)", "penerbit": "PT Ichtiar Baru–Van Hoeve, Jakarta (Kalshoven, L.G.E.)", "tahun": 1981 }
+  ],
+  "diperbarui": "2026-11-19"
+}

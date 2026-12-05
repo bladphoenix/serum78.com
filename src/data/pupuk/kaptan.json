@@ -1,0 +1,29 @@
+{
+  "slug": "kaptan",
+  "nama": "Kaptan (kapur pertanian)",
+  "nama_lain": ["Kapur pertanian", "Kalsit", "Batu kapur giling", "Kapur karbonat", "Kaptan Kebomas"],
+  "jenis": "kapur",
+  "rumus": "CaCO₃",
+  "ringkas": "Kapur untuk pertanian berbahan utama kalsium karbonat (setara CaCO₃ min. 80% menurut SNI 482:2018) untuk menaikkan pH tanah masam dan memasok kalsium.",
+  "kandungan": { "CaCO3": 80, "CaO": 44 },
+  "setara_caco3_persen": 80,
+  "bentuk": "Tepung halus",
+  "warna": "Putih kekuningan",
+  "reaksi_tanah": "Basa: menetralkan ion H⁺ dan Al³⁺ pada koloid tanah",
+  "higroskopis": false,
+  "kelarutan": "Sukar larut air; bereaksi perlahan dengan asam tanah, makin halus makin cepat",
+  "standar": "SNI 482:2018 Kapur untuk pertanian — batu kapur/kapur kerang/kapur buatan: setara CaCO₃ min. 80%, CaO min. 44%, Al₂O₃+Fe₂O₃ maks. 1,5%, lolos 8 mesh min. 95% dan 60 mesh min. 55%; kapur tohor setara CaCO₃ min. 140%, kapur padam min. 110%",
+  "subsidi": {
+    "status": false,
+    "catatan": "Tidak termasuk jenis pupuk bersubsidi."
+  },
+  "kegunaan": "Menaikkan pH tanah masam ke arah netral, menurunkan kelarutan Al, Fe, dan Mn yang meracuni tanaman, membuat fosfat lebih tersedia, mendukung aktivitas mikroba (termasuk Rhizobium pada kacang-kacangan), dan memasok Ca. Juga dipakai untuk menaikkan pH tambak.",
+  "cara_aplikasi": "Sebar merata dan campur dengan tanah setelah olah tanah, sebelum tanam. Takaran dihitung dari Al-dd hasil uji tanah dan disesuaikan dengan nilai setara CaCO₃ produk (kaptan 80% perlu 1,25 kali takaran CaCO₃ murni).",
+  "perhatian": "Kaptan tidak memberi magnesium; gunakan dolomit bila tanah juga kahat Mg. Jangan dicampur langsung dengan pupuk amonium/urea. Kapur tohor (CaO) bersifat kaustik: pakai sarung tangan dan masker.",
+  "halaman": "/pupuk/kapur-pertanian/",
+  "sumber": [
+    { "judul": "Mengenal SNI Pupuk dan Pembenah Tanah Mendukung Pertanian Berkelanjutan (Bab kapur untuk pertanian, Tabel 9: SNI 482:2018)", "penerbit": "Pertanian Press, Kementerian Pertanian (Widowati dkk.)", "tahun": 2024, "url": "https://epublikasi.pertanian.go.id/index.php/pertanianpress/catalog/download/110/108/998?inline=1" },
+    { "judul": "Kapur Pertanian Kebomas — spesifikasi produk", "penerbit": "PT Petrokimia Gresik", "url": "https://petrokimia-gresik.com/product/kapur-pertanian?hl=en" },
+    { "judul": "Exchangeable aluminum as a criterion for liming leached mineral soils", "penerbit": "Kamprath, E.J. — Soil Science Society of America Proceedings 34: 252–254", "tahun": 1970 }
+  ]
+}

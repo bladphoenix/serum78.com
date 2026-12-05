@@ -1,0 +1,67 @@
+{
+  "slug": "virus-bercak-cincin-pepaya",
+  "nama": "Virus bercak cincin pepaya",
+  "nama_lain": ["PRSV", "penyakit bercak bercincin pepaya", "papaya ringspot", "mosaik pepaya"],
+  "nama_ilmiah": "Potyvirus (Papaya ringspot virus)",
+  "kategori": "penyakit",
+  "golongan": "virus",
+  "taksonomi": "Potyvirus (Potyviridae)",
+  "tanaman_inang": ["pepaya", "mentimun"],
+  "inang_lain": "Tipe P menyerang pepaya dan juga labu-labuan (Cucurbitaceae). Tipe W, yang hanya menyerang labu-labuan seperti semangka dan melon, belum terdapat di Indonesia dan tercantum sebagai OPTK A1.",
+  "bagian_diserang": ["daun", "batang", "tangkai daun", "buah"],
+  "fase_rentan": "Bibit dan tanaman muda; pepaya yang tertular sebelum berbuah hampir tidak menghasilkan buah layak jual.",
+  "ringkas": "Penyakit virus pepaya yang ditularkan kutu daun: daun belang mosaik, mengecil, dan keriting; kulit buah bercak cincin dan buah cacat. Tidak terbawa biji. Termasuk OPTK A2.",
+  "gejala": [
+    "Daun muda belang (mosaik) kuning-hijau, berkerut, dan menggulung; daun baru makin kecil dan sempit, kadang menyerupai tali.",
+    "Pada batang dan tangkai daun muncul garis atau bercak hijau tua yang tampak kebasahan seperti berminyak.",
+    "Pada kulit buah muncul bercak cincin (lingkaran) hijau tua; buah cacat dan mutunya turun.",
+    "Tanaman yang tertular saat muda kerdil dan buahnya sedikit.",
+    "Pada mentimun, daun belang mosaik kuning."
+  ],
+  "tanda": "Tidak tampak tanda virus; kepastian infeksi memerlukan uji ELISA atau RT-PCR.",
+  "bioekologi": "Virus ditularkan kutu daun secara nonpersisten: kutu cukup mencicipi daun sakit sebentar untuk memperoleh virus dan langsung menularkannya ke tanaman lain. Dalam uji dengan isolat Medan, penularan berhasil dengan sedikitnya 5 ekor _Aphis gossypii_ atau 10 ekor _Myzus persicae_, dan _A. gossypii_ menimbulkan kejadian serta keparahan penyakit lebih tinggi; virus tidak terbawa biji dari buah tanaman sakit (Hidayat dkk., 2022). Penyebaran jarak jauh terjadi melalui bibit dan tanaman sakit yang dipindahkan. Di Indonesia, infeksi virus ini pada pepaya dilaporkan dari Aceh pada 2012 (Hidayat dkk., 2012) dan kini sudah meluas: kejadian penyakit di Bogor, Purworejo, Kebumen, dan Bantul mencapai 51–96% (Farida dkk., 2022). Tipe P juga menginfeksi mentimun di Jawa dan Bali; di Gianyar kejadiannya pada mentimun 6–67% (Selangga dkk., 2021).",
+  "faktor_pemicu": [
+    "Bibit dari daerah atau kebun yang terserang",
+    "Populasi kutu daun tinggi",
+    "Kebun pepaya baru berdekatan dengan kebun tua atau pertanaman labu-labuan yang sakit",
+    "Tanaman sakit tidak segera dicabut"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Gunakan bibit sehat dari persemaian yang dilindungi kasa; jangan membawa bibit pepaya dari daerah terserang.",
+      "Jangan menanam pepaya baru di dekat kebun pepaya atau pertanaman labu-labuan yang sakit.",
+      "Tanam tanaman pembatas (barier), misalnya jagung, di sekeliling kebun dan gunakan mulsa plastik berwarna perak; di Bali tanaman barier menciptakan zona penyangga yang melindungi pepaya di dalamnya (Temaja dkk., 2016).",
+      "Tanam serempak dan, bila memungkinkan, beri jeda tanpa pepaya di suatu hamparan untuk memutus sumber virus."
+    ],
+    "hayati": [
+      "Lestarikan predator kutu daun seperti kumbang koksi dan larva lalat Syrphidae, walaupun musuh alami tidak cukup cepat untuk mencegah penularan nonpersisten."
+    ],
+    "mekanis_fisik": [
+      "Cabut dan musnahkan tanaman bergejala sedini mungkin agar tidak menjadi sumber virus.",
+      "Bersihkan gulma dan tanaman labu-labuan liar di sekitar kebun."
+    ],
+    "kimia": {
+      "catatan": "Virus tidak dapat disembuhkan dengan pestisida. Insektisida terhadap kutu daun umumnya terlambat mencegah penularan nonpersisten karena virus sudah berpindah sebelum kutu mati; utamakan bibit sehat, barier, dan pencabutan tanaman sakit. Bila populasi kutu daun sangat tinggi, pakai insektisida yang terdaftar sesuai label.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": "Kutu daun secara nonpersisten, antara lain _Aphis gossypii_, _Myzus persicae_, _Aphis craccivora_, dan _Toxoptera citricida_; tidak terbawa biji.",
+  "musuh_alami": ["Kumbang koksi pemangsa kutu daun", "Larva lalat Syrphidae"],
+  "status": ["OPT penting pepaya", "OPTK A2"],
+  "sebaran": "Dilaporkan di Aceh, Sumatera Utara, Riau, Sumatera Selatan, Jawa (antara lain Bogor, Purworejo, Kebumen, dan DI Yogyakarta), Bali, dan Nusa Tenggara Barat.",
+  "terkait": ["kutu-daun-kapas", "kutu-daun-persik", "kutu-putih-pepaya", "virus-mosaik-mentimun"],
+  "halaman_terkait": ["/hortikultura/pepaya/", "/hortikultura/mentimun/", "/opt/opt-karantina/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Tipe P tercantum sebagai OPTK A2 dan tipe W sebagai OPTK A1 dalam Permentan No. 25 Tahun 2020; periksa daftar OPTK terbaru dari Badan Karantina Indonesia. Di luar negeri penyakit ini juga dikendalikan dengan proteksi silang memakai strain lemah dan dengan varietas pepaya transgenik (Gonsalves, 1998). Nama spesies virus menurut ICTV yang dipakai EPPO adalah _Potyvirus papayanuli_.",
+  "sumber": [
+    { "judul": "Infeksi Papaya ringspot virus pada Tanaman Pepaya di Provinsi Nanggroe Aceh Darussalam", "penerbit": "S.H. Hidayat, S. Nurulita & S. Wiyono — Jurnal Fitopatologi Indonesia 8(6)", "tahun": 2012, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1314589" },
+    { "judul": "Incidence and Molecular-Based Identification of Papaya ringspot virus Infecting Papaya in Java", "penerbit": "N. Farida, T.A. Damayanti, D. Efendi & S.H. Hidayat — Jurnal Fitopatologi Indonesia 18(1)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2707918" },
+    { "judul": "Insect Vector and Seedborne Transmission of Papaya ringspot virus", "penerbit": "S.H. Hidayat, T. Harmiyati & A.M. Adnan — Jurnal Fitopatologi Indonesia 18(3)", "tahun": 2022, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/3146522" },
+    { "judul": "The Existence of Papaya ringspot virus-Papaya Strain on Cucumber in Gianyar, Bali", "penerbit": "D.G.W. Selangga, I.K. Widnyana & Listihani — Jurnal Perlindungan Tanaman Indonesia 25(1)", "tahun": 2021, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2241514" },
+    { "judul": "Strategi Pengendalian Papaya Ringspot Virus (PRSV) Penyebab Penyakit Bercak Bercincin pada Pepaya", "penerbit": "I.G.R.M. Temaja, I.P. Sudiarta, N.N. Darmiati & N.M. Puspawati — Journal of Agricultural Science and Biotechnology 5(1), Universitas Udayana", "tahun": 2016, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1355436" },
+    { "judul": "Control of Papaya Ringspot Virus in Papaya: A Case Study", "penerbit": "D. Gonsalves — Annual Review of Phytopathology 36: 415–437", "tahun": 1998, "url": "https://doi.org/10.1146/annurev.phyto.36.1.415" },
+    { "judul": "Potyvirus papayanuli (PRSV00)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/PRSV00" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 25 Tahun 2020 tentang Jenis Organisme Pengganggu Tumbuhan Karantina", "penerbit": "Kementerian Pertanian", "tahun": 2020, "url": "https://peraturan.bpk.go.id/Details/201266/permentan-no-25-tahun-2020" }
+  ],
+  "diperbarui": "2026-11-19"
+}

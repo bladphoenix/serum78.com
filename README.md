@@ -1,55 +1,75 @@
-# Serum78 — Website Resmi
+# Serum78 — Ensiklopedia & Aplikasi Pertanian Indonesia
 
-Landing page brand skincare **Serum78** (serum78.com). Website statis, cepat, mobile-first, dan SEO-friendly. Tanpa dependensi build — cukup upload file ke hosting/domain.
+Situs **serum78.com**: ensiklopedia pertanian, perkebunan, dan kehutanan (tanah, unsur hara, pupuk,
+budidaya per m², hama-penyakit, panen), kalkulator, pusat data riset (CSV/Excel/JSON + API), dan
+aplikasi pendataan usaha tani.
 
-## 📁 Struktur File
+Modul besar (spesifikasi di `docs/`):
+- **Hama, penyakit & gulma (OPT)** — `/opt/`: satu berkas per OPT di `src/data/opt/<slug>.json` (224 OPT untuk 76 tanaman),
+  halaman per OPT, per kategori, dan per tanaman; tabel OPT otomatis di halaman budidaya. `build/lib/opt.mjs`, `docs/SPEK-OPT.md`.
+- **Peta potensi lahan & hasil pertanian** — `/peta-potensi/`: Klaster A/B/C per provinsi untuk padi, bawang merah, cabai besar,
+  cabai rawit (produktivitas, kesuburan tanah, skala produksi; Jenks), peta kesuburan tanah, 38 halaman provinsi, uji kepekaan
+  ("dekat batas") dan penanda mutu data ("× nasional"). Bobot & ambang di `src/data/potensi/_konfigurasi.json`.
+  `build/lib/peta.mjs`, `docs/SPEK-PETA-POTENSI.md`.
+- **Pendataan petani** — `/aplikasi/petani`: petani + bidang lahan (kepemilikan & status kepemilikan), klaster A/B/C per bidang
+  (uji tanah PPT 1995 → klaster provinsi komoditas → kesuburan provinsi), peta, ekspor CSV, API agregat `/api/petani/ringkas`
+  (sel < 3 & angka pelengkap disembunyikan). `app/routes/petani.mjs`, `docs/SPEK-PENDATAAN-PETANI.md`.
+- **Kalkulator baru**: status kesuburan tanah (PPT 1995, `src/assets/js/kesuburan.js` dipakai bersama aplikasi) dan intensitas
+  serangan OPT.
+
+> Situs lama (landing page skincare Serum78) diarsipkan di `_arsip/landing-skincare-2026/` dan
+> tetap ada di riwayat git.
+
+## Struktur
 
 ```
-serum78.com/
-├── index.html          # Halaman utama (semua section)
-├── css/style.css       # Design system & styling
-├── js/main.js          # Interaksi (menu, FAQ, scroll reveal, form WA)
-├── assets/favicon.svg  # Ikon brand
-├── robots.txt          # Untuk mesin pencari
-├── sitemap.xml         # Peta situs (SEO)
-├── site.webmanifest    # PWA / ikon mobile
-└── README.md           # File ini
+src/content/<bagian>/<slug>.html   artikel (meta JSON + HTML) → /<bagian>/<slug>/
+src/content/_sections.json         daftar bab & grup
+src/data/                          data terstruktur (komoditas, pupuk, tanah, hara, pohon, statistik, glosarium, kriteria, satuan)
+src/assets/                        CSS, JS (agro.js = rumus bersama, kalkulator/, aplikasi.js), ikon
+build/                             generator situs statis tanpa dependensi (build.mjs, serve.mjs, lib/)
+public/                            HASIL BUILD — jangan disunting (root nginx)
+app/                               aplikasi pendataan Node (node:sqlite), lihat app/README.md
+deploy/                            nginx, systemd, skrip deploy
+docs/                              panduan konten, skema data, rencana halaman, spesifikasi
+storage/                           basis data SQLite (hanya di server/lokal, tidak dideploy)
 ```
 
-## 🎨 Bagian Website
-Hero → Trust bar → Masalah & Solusi → 3 Varian Produk → Bahan Aktif → Cara Pakai & Timeline Hasil → Statistik → Testimoni → Kenapa Serum78 → Paket Bundling → Cerita Brand → FAQ → CTA → Kontak (form WhatsApp) → Footer. Plus tombol WhatsApp mengambang.
+## Kerja harian
 
-## ✅ WAJIB Diganti Sebelum Live
+```powershell
+node build/build.mjs                 # bangun public/ + app/views/shell.html
+node build/build.mjs --check         # validasi saja (galat konten, data, tautan)
+node build/serve.mjs                 # pratinjau http://127.0.0.1:8078/
+node --no-warnings=ExperimentalWarning app/server.mjs     # aplikasi di http://127.0.0.1:3078/aplikasi/
+node build/serve.mjs --app=http://127.0.0.1:3078          # pratinjau situs + aplikasi sekaligus
+node --no-warnings=ExperimentalWarning --test app/test/   # uji aplikasi
+node --test build/test/              # uji modul build (OPT, peta potensi)
+node --test src/assets/js/kalkulator/test/                # uji kalkulator & kesuburan.js
+```
 
-Semua di bawah ini masih memakai **data placeholder** — ganti dengan data asli:
+Butuh Node ≥ 22.13 (server memakai Node 22). Tidak ada `npm install`.
 
-| Item | Lokasi | Nilai sekarang (placeholder) |
-|------|--------|------------------------------|
-| **Nomor WhatsApp** | `js/main.js` (`WA_NUMBER`) **dan** semua link `wa.me/6281234567890` di `index.html` | `6281234567890` |
-| **Nomor WhatsApp tampil** | `index.html` bagian Kontak & Footer | `+62 812-3456-7890` |
-| **Email** | `index.html` | `halo@serum78.com` |
-| **Instagram / TikTok** | `index.html` footer & kontak | `@serum78.id` |
-| **Harga** | `index.html` bagian Produk & Paket | Rp 89.000 – Rp 299.000 |
-| **Nomor BPOM asli** | Tampilkan di produk bila sudah ada | belum dicantumkan |
-| **Foto produk asli** | Ganti botol SVG dengan foto (opsional) | ilustrasi SVG |
-| **Gambar OG** | Buat `assets/og-image.png` (1200×630) untuk preview share | belum ada |
+### Menambah atau mengubah konten
+Baca `docs/PANDUAN-KONTEN.md` (format, komponen, panel data), `docs/SKEMA-DATA.md` (data), dan
+`docs/RENCANA-HALAMAN.md` (slug resmi). Angka budidaya ditulis sekali di `src/data/…`; panel
+"Dalam 1 m² lahan", kalkulator, dan unduhan data otomatis memakainya.
 
-> 💡 Cara cepat ganti nomor WA: buka `index.html`, cari-ganti (Ctrl+H) semua `6281234567890` → nomormu (format internasional tanpa `+`, mis. `628123456789`). Lalu ganti juga `WA_NUMBER` di `js/main.js`.
+## Deploy
 
-## 🏷️ Bar "Website Dijual"
-Di paling atas halaman ada bar hitam bertuliskan **"Website ini DIJUAL"** dengan kontak WhatsApp (`wa.me/62859191749378`) dan Telegram (`t.me/+6287821381136`). **Setelah website terjual / tidak dijual lagi, hapus bar ini:**
-- Di `index.html`: hapus blok `<!-- ===== Website For Sale notice ===== -->` … `</div>` (tepat sebelum `<!-- ===== Announcement ===== -->`).
-- (Opsional) Di `css/style.css`: hapus blok `.for-sale { … }` di bawah komentar `/* Website For Sale bar */`.
+```powershell
+powershell -ExecutionPolicy Bypass -File deploy\deploy.ps1
+```
+Build → uji (aplikasi, kalkulator, modul build) → `tar.gz` → `scp` ke `root@145.79.15.238` → `deploy/remote-deploy.sh`
+(cadangkan versi lama ke `/root/_backup-serum78-<waktu>/` dan basis data ke `storage/cadangan/pra-deploy-<waktu>.db` —
+rilis baru bisa menjalankan migrasi skema saat aplikasi mulai —, tukar `public app src build docs deploy`, pasang
+`serum78-app.service` dan konfigurasi nginx dengan pengecekan `nginx -t`, cek kesehatan).
 
-## ⚠️ Catatan Kepatuhan (Penting)
-Konten sudah memakai bahasa kosmetik yang aman ("membantu menyamarkan", "tampak lebih cerah"). **Jangan** menambah klaim menyembuhkan penyakit. Pastikan klaim BPOM, Halal, dan cruelty-free benar-benar sesuai sertifikat produk aslimu sebelum dipublikasikan.
-
-## 🚀 Cara Menjalankan / Deploy
-- **Preview lokal:** buka `index.html` langsung di browser (double-click), atau jalankan server statis:
-  ```
-  npx serve .
-  ```
-- **Deploy:** upload seluruh folder ke hosting (Niagahoster, cPanel, Netlify, Vercel, GitHub Pages, dll). Tidak perlu proses build.
-
-## 🔤 Font
-Memakai Google Fonts (Playfair Display + Plus Jakarta Sans) via CDN. Butuh koneksi internet saat halaman dibuka. Bila ingin fully offline, unduh font dan host sendiri.
+### Di server
+- Root nginx: `/var/www/serum78.com/public` — konfigurasi `/etc/nginx/sites-available/serum78.com.conf`.
+- Aplikasi: `systemctl status serum78-app`, log `journalctl -u serum78-app -f`, port `127.0.0.1:3078`,
+  berjalan sebagai user `serum78`, hanya boleh menulis `/var/www/serum78.com/storage/`.
+- Basis data: `/var/www/serum78.com/storage/serum78.db`; cadangan harian 02.30 WIB ke
+  `storage/cadangan/` (14 hari, `/etc/cron.d/serum78-cadangan`).
+- Admin aplikasi: `runuser -u serum78 -- node --no-warnings=ExperimentalWarning /var/www/serum78.com/app/cli.mjs buat-admin --email <email> --nama "<nama>"`.
+- HTTPS diakhiri Cloudflare (mode Flexible): origin hanya `listen 80`; jangan tambahkan redirect http→https di origin.

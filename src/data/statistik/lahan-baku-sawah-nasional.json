@@ -1,0 +1,55 @@
+{
+  "slug": "lahan-baku-sawah-nasional",
+  "judul": "Luas lahan baku sawah nasional menurut penetapan Kementerian ATR/BPN",
+  "deskripsi": "Luas lahan baku sawah Indonesia yang ditetapkan dengan keputusan Menteri ATR/Kepala BPN dan dipakai BPS sebagai kerangka penghitungan luas panen padi dan jagung.",
+  "kategori": "lahan",
+  "sumber": {
+    "nama": "Badan Pusat Statistik (mengutip Keputusan Menteri ATR/Kepala BPN)",
+    "judul": "BRS No. 109/11/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia (Hasil KSA Amatan September 2026), 2 November 2026",
+    "url": "https://www.bps.go.id/id/pressrelease/2026/11/02/168572/luas-panen-padi-pada-september-2026-sebesar-0-91-juta-hektare-dengan-produksi-padi-sebanyak-4-88-juta-ton-gabah-kering-giling--gkg-.html",
+    "diakses": "2026-11-19"
+  },
+  "rujukan": [
+    {
+      "judul": "BRS No. 16/02/Th. XXIII: Luas Panen dan Produksi Padi di Indonesia 2019 (Hasil Survei Kerangka Sampel Area), 4 Februari 2020",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2020,
+      "url": "https://www.bps.go.id/id/pressrelease/2020/02/04/1752/luas-panen-dan-produksi-padi-pada-tahun-2019-mengalami-penurunan-dibandingkan-tahun-2018-masing-masing-sebesar-6-15-dan-7-76-persen.html"
+    },
+    {
+      "judul": "BRS No. 16/02/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia 2025 (Angka Tetap), 2 Februari 2026",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2026,
+      "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-padi-pada-tahun-2025-mencapai-sekitar-11-32-juta-hektare-dengan-produksi-padi-sebanyak-60-21-juta-ton-gabah-kering-giling--gkg-.html"
+    },
+    {
+      "judul": "BRS No. 109/11/Th. XXIX: Luas Panen dan Produksi Padi di Indonesia (Hasil KSA Amatan September 2026), 2 November 2026",
+      "penerbit": "Badan Pusat Statistik",
+      "tahun": 2026,
+      "url": "https://www.bps.go.id/id/pressrelease/2026/11/02/168572/luas-panen-padi-pada-september-2026-sebesar-0-91-juta-hektare-dengan-produksi-padi-sebanyak-4-88-juta-ton-gabah-kering-giling--gkg-.html"
+    }
+  ],
+  "tahun": [
+    2018,
+    2025
+  ],
+  "kolom": [
+    {"id": "tahun", "label": "Tahun penetapan", "tipe": "teks"},
+    {"id": "luas", "label": "Luas lahan baku sawah", "satuan": "ha", "tipe": "angka", "desimal": 0},
+    {"id": "dasar", "label": "Dasar penetapan", "tipe": "teks"},
+    {"id": "tanggal", "label": "Tanggal", "tipe": "teks"}
+  ],
+  "baris": [
+    {"tahun": "2018", "luas": 7105145, "dasar": "Keputusan Menteri ATR/Kepala BPN No. 399/KEP-23.3/X/2018", "tanggal": "8 Oktober 2018"},
+    {"tahun": "2019", "luas": 7463948, "dasar": "Keputusan Menteri ATR/Kepala BPN No. 686/SK-PG.03.03/XII/2019", "tanggal": "17 Desember 2019"},
+    {"tahun": "2024", "luas": 7384341, "dasar": "Keputusan Menteri ATR/Kepala BPN No. 446.1/SK-PG.03.03/V/2024", "tanggal": "31 Mei 2024"},
+    {"tahun": "2025", "luas": 7346473, "dasar": "Keputusan Menteri ATR/Kepala BPN No. 6734/SK-PG.03.03/XII/2025 (penetapan parsial Pulau Jawa; luas nasional setelah pemutakhiran)", "tanggal": "19 Desember 2025"}
+  ],
+  "grafik": {
+    "x": "tahun",
+    "y": "luas",
+    "judul": "Luas lahan baku sawah nasional"
+  },
+  "halaman": "/riset/statistik-pertanian-indonesia/",
+  "catatan": "Lahan baku sawah dipetakan dari citra satelit resolusi sangat tinggi (LAPAN), didelineasi BIG dengan metode Cylindrical Equal Area, lalu divalidasi di lapangan oleh Kementerian ATR/BPN dengan masukan hasil KSA BPS. Penetapan 2018 baru mencakup verifikasi dua tahap di 16 provinsi sentra padi (sekitar 87% luas sawah); penetapan 2019 dipakai BPS untuk menghitung ulang luas panen 2018 dan masih dirujuk dalam BRS padi 2021 dan 2023. Penetapan 2024 menjadi dasar angka tetap 2025. Penetapan 2025 hanya memutakhirkan lahan baku sawah Pulau Jawa; menurut BRS No. 109/11/Th. XXIX (2 November 2026), total lahan baku sawah yang dipakai BPS setelah pemutakhiran itu 7.346.473 ha. Angka 2018–2019 dikutip dari BRS No. 16/02/Th. XXIII, angka 2024 dari BRS No. 16/02/Th. XXIX, dan angka 2025 dari BRS No. 109/11/Th. XXIX."
+}

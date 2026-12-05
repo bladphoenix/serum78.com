@@ -1,0 +1,24 @@
+{
+  "slug": "pupuk-kandang",
+  "nama": "Pupuk kandang",
+  "nama_lain": ["Pukan", "Pupuk kotoran ternak", "Pupuk kandang sapi", "Pupuk kandang kambing", "Pupuk kandang ayam"],
+  "jenis": "organik",
+  "ringkas": "Kotoran ternak (sapi, kambing, ayam, dan lainnya) yang sudah dimatangkan; sumber bahan organik utama petani dengan kadar hara rendah sampai sedang.",
+  "kandungan": { "N": [0.4, 2.0], "P2O5": [0.2, 1.3], "K2O": [0.1, 0.9], "CN": [10, 20] },
+  "bentuk": "Padat remah (sapi, ayam) atau butiran keras (kambing, domba)",
+  "warna": "Cokelat tua sampai kehitaman bila sudah matang",
+  "reaksi_tanah": "Menambah daya sangga tanah terhadap perubahan pH",
+  "standar": "Pupuk kandang olahan yang diedarkan mengikuti Kepmentan 261/KPTS/SR.310/M/4/2019 (C-organik ≥15%, C/N ≤25)",
+  "kegunaan": "Memperbaiki struktur, daya simpan air, dan kehidupan tanah; menyumbang N, P, K, dan hara mikro yang dilepas perlahan. Kadar hara terendah pada kotoran sapi segar dan tertinggi pada kotoran ayam.",
+  "cara_aplikasi": "Pakai yang sudah matang (C/N di bawah 20). Sebar lalu benamkan saat pengolahan tanah terakhir, atau masukkan ke lubang tanam/bedengan sebelum tanam. Anjuran umum: padi sawah 2–5 t/ha (0,2–0,5 kg/m²); sayuran sekitar 20 t/ha (±2 kg/m²).",
+  "perhatian": "Kotoran segar bersifat panas, berbau amonia, dan dapat membawa biji gulma serta bakteri patogen (E. coli, Salmonella). Matangkan dulu, gunakan sarung tangan, dan jangan memberikan kotoran segar pada sayuran yang dimakan mentah menjelang panen.",
+  "halaman": "/pupuk/pupuk-kandang/",
+  "sumber": [
+    { "judul": "Pupuk organik dan pupuk hayati (bab Pupuk Kandang, Hartatik dan Widowati)", "penerbit": "Balai Besar Litbang Sumberdaya Lahan Pertanian", "tahun": 2006 },
+    { "judul": "Petunjuk Penggunaan Pupuk (tabel kandungan hara kotoran ternak)", "penerbit": "Penebar Swadaya (Lingga dan Marsono)" },
+    { "judul": "Large-Scale Organic Materials Composting (C:N kotoran sapi 20:1, unggas 5:1–7:1)", "penerbit": "NC State Extension", "url": "https://content.ces.ncsu.edu/large-scale-organic-materials-composting" },
+    { "judul": "Composting and the Carbon Nitrogen Ratio (C:N kotoran sapi 12:1, litter ayam segar 10:1)", "penerbit": "LSU AgCenter", "url": "https://www.lsuagcenter.com/topics/lawn_garden/ornamentals/landscaping/composting-and-the-carbon-nitrogen-ratio" },
+    { "judul": "Composting for a More Sustainable Palm Oil Waste Management: A Systematic Literature Review (Supriatna dkk.), Tabel 4: PTM Kepmentan 261/2019 — C-organik minimal 15%, C/N ≤25, kadar air 8–20%, pH 4–9", "penerbit": "The Scientific World Journal", "tahun": 2022, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671718/table/tab4" },
+    { "judul": "Pengolahan limbah peternakan dengan MOL rumen (per ton limbah)", "penerbit": "BRMP Jawa Tengah, Kementerian Pertanian", "url": "https://jateng.brmp.pertanian.go.id/storage/assets/uploads/file/UyjbS0lrVpHwdKgEFEQagIZdHWQ8u0NMNbn11fTV.pdf" }
+  ]
+}

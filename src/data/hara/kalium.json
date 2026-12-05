@@ -1,0 +1,43 @@
+{
+  "slug": "kalium",
+  "nama": "Kalium",
+  "simbol": "K",
+  "kelompok": "makro-primer",
+  "ringkas": "Hara mineral terbanyak kedua setelah N; mengatur buka-tutup stomata dan air jaringan, mengaktifkan lebih dari 60 enzim, serta mengangkut hasil fotosintesis ke biji, umbi, dan buah.",
+  "bentuk_diserap": ["K⁺"],
+  "mobilitas": "Mobil",
+  "lokasi_gejala": "Tepi dan ujung daun tua",
+  "fungsi": [
+    "Mengaktifkan lebih dari 60 enzim dan mendukung fotosintesis",
+    "Mengangkut gula hasil fotosintesis ke biji, umbi, akar, dan buah",
+    "Mengatur buka-tutup stomata sehingga menentukan hubungan air tanaman",
+    "Memperkuat batang serta ketahanan terhadap hama, penyakit, dan kekeringan"
+  ],
+  "gejala_kekurangan": [
+    "Tepi daun tua menguning lalu mengering cokelat seperti terbakar, mulai dari ujung dan merambat ke dalam",
+    "Tanaman kerdil dengan ruas memendek; batang lemah dan mudah rebah",
+    "Biji keriput, umbi dan buah kecil, mutu hasil rendah",
+    "Lebih mudah terserang hama dan penyakit; tanaman cepat layu karena kehilangan kendali transpirasi"
+  ],
+  "gejala_kelebihan": [
+    "Jarang meracuni langsung, tetapi K yang diserap berlebihan (konsumsi mewah) adalah pemborosan",
+    "Pasokan kation yang tidak seimbang menimbulkan antagonisme: misalnya serapan Mg berlebihan dapat menekan serapan K, dan sebaliknya pupuk K takaran sangat tinggi dapat memperburuk kekurangan Mg; pada kelapa sawit, K berlebihan dapat memicu kekurangan B dan Mg"
+  ],
+  "penyebab_kekurangan": [
+    "Tanah berpasir dan tanah masam berkation basa rendah, terutama di daerah bercurah hujan tinggi (K mudah tercuci)",
+    "Jerami dan sisa panen terus diangkut keluar lahan, padahal sebagian besar K tersimpan di jerami",
+    "Panen tanaman rakus K (ubi kayu, pisang, kelapa sawit) tanpa pengembalian K",
+    "Al tinggi pada tanah masam yang bersaing dengan K di kompleks jerapan"
+  ],
+  "sumber_pupuk": ["kcl", "zk", "kno3", "npk-subsidi", "npk-phonska", "npk-16-16-16"],
+  "kadar_cukup_jaringan": "Kisaran umum 1–5% bahan kering, turun seiring umur karena efek pengenceran (FAO 2006); kadar kritis padi 2,5% (seluruh tajuk, fase 1–2 buku); daun ke-17 kelapa sawit menghasilkan optimum 0,90–1,20%",
+  "halaman": "/hara/kalium/",
+  "sumber": [
+    { "judul": "Plant Nutrition for Food Security (FAO Fertilizer and Plant Nutrition Bulletin 16), Bab 3: Plant nutrients and basics of plant nutrition", "penerbit": "FAO — Roy, R.N., Finck, A., Blair, G.J. & Tandon, H.L.S.", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e00.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 4: Soil fertility and crop production (dinamika kalium di tanah; Tabel 14 kadar kritis hara tanaman untuk 90% hasil)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e02.pdf" },
+    { "judul": "Better Crops International 13(1), edisi kelapa sawit: Interpretation and Management of Oil Palm Leaf Analysis Data (hlm. 48–51) dan Management of Phosphorus, Potassium and Magnesium in Mature Oil Palm (hlm. 10–15)", "penerbit": "PPI/PPIC — Fairhurst, T.H., Mutert, E. & Rankine, I.", "tahun": 1999, "url": "https://www.fertilizer.org/wp-content/uploads/2023/01/Better-Crops-International-1999-1.pdf" },
+    { "judul": "Plant Nutrition for Food Security, Bab 8: Nutrient management guidelines (tebu: serapan Mg berlebihan menekan serapan K; kentang: pupuk K takaran besar memperparah kekurangan Mg)", "penerbit": "FAO", "tahun": 2006, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf" },
+    { "judul": "Fertilizer use by crop in Indonesia, Bab 3: status P dan K tanah sawah (mengutip Setyorini dkk. 2004)", "penerbit": "FAO", "tahun": 2005, "url": "https://www.fao.org/4/y7063e/y7063e07.htm" },
+    { "judul": "Perbaikan Tanah untuk Meningkatkan Efektivitas dan Efisiensi Pemupukan Berimbang dan Produktivitas Lahan Kering Masam", "penerbit": "Kasno, A. — Jurnal Sumberdaya Lahan 13(1): 27–40, Balai Penelitian Tanah", "tahun": 2019, "url": "https://epublikasi.pertanian.go.id/berkala/index.php/jsl/article/download/3346/3380" }
+  ]
+}

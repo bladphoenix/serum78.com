@@ -1,0 +1,59 @@
+{
+  "slug": "karat-buncis",
+  "nama": "Karat buncis",
+  "nama_lain": ["karat daun buncis", "karat kacang merah", "bean rust"],
+  "nama_ilmiah": "Uromyces appendiculatus",
+  "penulis_takson": "(Pers.) Unger, 1836",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Basidiomycota: Pucciniaceae",
+  "tanaman_inang": ["buncis"],
+  "inang_lain": "Kacang merah dan kacang jogo, yang satu spesies dengan buncis (_Phaseolus vulgaris_), serta beberapa spesies _Phaseolus_ lain.",
+  "bagian_diserang": ["daun", "polong", "batang"],
+  "fase_rentan": "Mulai berbunga sampai pembentukan polong.",
+  "ringkas": "Penyakit jamur yang membentuk bintil cokelat kemerahan bertepung, terutama di bawah daun buncis; daun menguning dan gugur sehingga polong berkurang. Berkembang saat embun dan kabut berlangsung lama.",
+  "gejala": [
+    "Bintik kecil keputihan yang agak timbul, terutama di permukaan bawah daun, kemudian menjadi bintil (pustul) cokelat kemerahan yang sering dikelilingi lingkaran kuning.",
+    "Bintil pecah dan mengeluarkan tepung spora cokelat kemerahan yang menempel di jari bila diusap.",
+    "Bintil juga dapat muncul di permukaan atas daun, tangkai, dan polong; polong yang berbintil kurang laku dijual.",
+    "Serangan berat membuat daun menguning, mengering, dan gugur sebelum waktunya sehingga jumlah dan mutu polong turun.",
+    "Menjelang akhir musim, bintil dapat berubah cokelat tua sampai hitam karena terbentuk teliospora."
+  ],
+  "tanda": "Tepung urediniospora cokelat kemerahan dari bintil yang pecah; teliospora gelap pada bintil tua.",
+  "bioekologi": "_Uromyces appendiculatus_ adalah jamur karat parasit obligat yang menyelesaikan seluruh daur hidupnya pada tanaman _Phaseolus_. Urediniospora terbawa angin dan menginfeksi daun bila permukaannya lama basah oleh embun atau kabut pada suhu sedang; bintil baru terbentuk dalam waktu singkat sehingga penyakit dapat berlipat ganda selama satu musim tanam. Patogen bertahan pada sisa tanaman dan pada pertanaman buncis atau kacang merah yang ditanam bergiliran sepanjang tahun. Jamur ini sangat beragam dengan banyak ras, sehingga ketahanan varietas dapat patah. Di tiga desa sentra kacang merah di Sulawesi Utara, intensitas serangan rata-rata mencapai sekitar 62% dengan laju infeksi 0,19–0,24 per unit per hari (Manengkey & Senewe, 2011).",
+  "faktor_pemicu": [
+    "Embun, kabut, atau gerimis yang membuat daun lama basah",
+    "Penanaman buncis dan kacang merah bergiliran tanpa jeda di satu hamparan",
+    "Sisa tanaman sakit di lahan",
+    "Pertanaman rapat",
+    "Varietas rentan"
+  ],
+  "ambang": null,
+  "pengendalian": {
+    "pencegahan": [
+      "Tanam varietas buncis yang tahan atau toleran karat bila tersedia.",
+      "Atur jarak tanam dan pasang ajir agar tajuk tidak terlalu rapat dan daun cepat kering.",
+      "Lakukan rotasi dengan tanaman bukan _Phaseolus_, dan beri jeda tanpa buncis atau kacang merah di hamparan yang sering terserang.",
+      "Benamkan atau musnahkan sisa tanaman setelah panen."
+    ],
+    "mekanis_fisik": [
+      "Petik dan musnahkan daun yang mulai berbintil karat pada awal serangan."
+    ],
+    "kimia": {
+      "catatan": "Bila bintil karat mulai banyak menjelang atau saat berbunga dan cuaca terus lembap, semprot fungisida yang terdaftar untuk karat pada buncis. Ikuti dosis label, gilir kelompok cara kerja (FRAC), dan patuhi masa tunggu karena polong buncis dipanen berulang kali.",
+      "bahan_aktif": []
+    }
+  },
+  "vektor": null,
+  "status": ["OPT penting buncis"],
+  "sebaran": "Tersebar di daerah penanaman buncis dan kacang merah di seluruh dunia; di Indonesia antara lain dilaporkan pada kacang merah di Sulawesi Utara.",
+  "terkait": ["karat-kedelai", "karat-kacang-tanah", "antraknosa-buncis", "virus-mosaik-kacang", "lalat-kacang", "penggerek-polong-kacang"],
+  "halaman_terkait": ["/hortikultura/buncis/", "/budidaya/penyakit-tanaman/"],
+  "catatan": "Nama lama yang masih sering dipakai adalah _Uromyces phaseoli_. Karat pada kacang panjang disebabkan spesies lain, yaitu _Uromyces vignae_.",
+  "sumber": [
+    { "judul": "Intensitas dan Laju Infeksi Penyakit Karat Daun Uromyces phaseoli pada Tanaman Kacang Merah", "penerbit": "G.S.J. Manengkey & E. Senewe — Eugenia 17(3), Universitas Sam Ratulangi", "tahun": 2011, "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/1397257" },
+    { "judul": "Common bean rust: pathology and control", "penerbit": "M.M. Liebenberg & Z.A. Pretorius — Horticultural Reviews 37: 1–99", "tahun": 2010, "url": "https://doi.org/10.1002/9780470543672.ch1" },
+    { "judul": "Uromyces appendiculatus (UROMAP)", "penerbit": "EPPO Global Database", "url": "https://gd.eppo.int/taxon/UROMAP", "catatan": "Sinonim: Uromyces phaseoli, Uromyces phaseolorum, Puccinia phaseoli" }
+  ],
+  "diperbarui": "2026-11-19"
+}

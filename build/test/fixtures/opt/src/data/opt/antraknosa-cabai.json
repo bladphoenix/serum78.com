@@ -1,0 +1,23 @@
+{
+  "slug": "antraknosa-cabai",
+  "nama": "Antraknosa cabai",
+  "nama_lain": ["patek", "busuk buah"],
+  "nama_ilmiah": "Colletotrichum spp.",
+  "kategori": "penyakit",
+  "golongan": "jamur",
+  "taksonomi": "Ascomycota: Glomerellaceae",
+  "tanaman_inang": ["cabai-merah"],
+  "bagian_diserang": ["buah"],
+  "fase_rentan": "Pembentukan sampai pematangan buah.",
+  "ringkas": "Penyakit jamur yang membuat buah cabai busuk cekung kehitaman (patek), terutama pada musim hujan.",
+  "gejala": ["Bercak cekung kebasahan pada buah yang meluas dan menghitam, kadang dengan lingkaran konsentris."],
+  "tanda": "Massa spora berwarna jingga pada bercak saat lembap.",
+  "bioekologi": "Spora menyebar lewat percikan air hujan dan benih terinfeksi.",
+  "pengendalian": {
+    "pencegahan": ["Gunakan benih sehat", "Petik dan musnahkan buah sakit", "Pasang mulsa plastik"],
+    "kimia": { "catatan": "Gunakan fungisida terdaftar untuk sasaran ini sesuai label.", "bahan_aktif": [] }
+  },
+  "status": ["OPT utama cabai"],
+  "sumber": [{ "judul": "Data uji (fixture) modul OPT", "penerbit": "Serum78" }],
+  "diperbarui": "2026-11-19"
+}

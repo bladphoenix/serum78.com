@@ -1,0 +1,80 @@
+{
+  "slug": "durian",
+  "nama": "Durian",
+  "nama_latin": "Durio zibethinus Murr.",
+  "famili": "Malvaceae",
+  "kelompok": "hortikultura",
+  "kategori": "Buah-buahan",
+  "tipe_tanaman": "tahunan",
+  "halaman": "/hortikultura/durian/",
+  "ringkas": "Pohon buah tropis basah bertajuk besar yang diperbanyak dengan sambung pucuk; bunganya mekar malam hari dan diserbuki kelelawar, buahnya matang 3–4,5 bulan setelah bunga mekar.",
+  "umur_panen": { "min": 4, "max": 6, "satuan": "tahun", "keterangan": "setelah tanam bibit sambung untuk mulai berbuah; buah matang ±90–135 hari setelah bunga mekar, tergantung varietas" },
+  "umur_ekonomis_tahun": [30, 50],
+  "syarat_tumbuh": {
+    "ketinggian_mdpl": [0, 800],
+    "suhu_c": [24, 32],
+    "curah_hujan_mm_th": [1500, 3000],
+    "ph": [5.0, 7.0],
+    "penyinaran": "Penuh untuk pohon dewasa; bibit pada tahun pertama lebih baik diberi naungan ringan",
+    "drainase": "Sangat baik; genangan memicu busuk akar dan kanker batang Phytophthora",
+    "tanah_cocok": ["latosol", "podsolik-merah-kuning", "andosol", "aluvial"],
+    "catatan": "Pembungaan dipicu oleh periode kering singkat setelah musim hujan; hujan terus-menerus saat bunga mekar menggagalkan penyerbukan. Lokasi berangin kencang perlu tanaman pelindung karena cabang mudah patah. Angka syarat tumbuh di atas adalah kisaran umum dari pustaka budidaya; kesesuaian lahan setempat sebaiknya dinilai bersama penyuluh."
+  },
+  "pola_tanam": [
+    { "id": "persegi-10x10", "nama": "10 × 10 m", "tipe": "persegi", "jarak_m": [10, 10], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "default": true, "keterangan": "Jarak umum kebun durian; 100 pohon/ha" },
+    { "id": "persegi-8x8", "nama": "8 × 8 m", "tipe": "persegi", "jarak_m": [8, 8], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Kebun dengan pemangkasan tajuk rutin; 156 pohon/ha" },
+    { "id": "segitiga-9m", "nama": "Segitiga 9 m", "tipe": "segitiga", "jarak_m": [9], "isi_per_lubang": [1, 1], "satuan_tanam": "pohon", "keterangan": "Pola mata lima/segitiga sama sisi; ±143 pohon/ha" }
+  ],
+  "benih": {
+    "bahan_tanam": "bibit sambung",
+    "satuan_benih": "bibit",
+    "sulam_persen": 10,
+    "persemaian": "Batang bawah dari biji durian lokal yang sehat; disambung pucuk dengan entres varietas unggul. Bibit siap tanam umumnya 6–12 bulan setelah penyambungan dengan tinggi ±60–100 cm.",
+    "keterangan": "Gunakan bibit berlabel dari penangkar resmi. Periksa akar dan pangkal batang: bibit berakar busuk atau berkulit pangkal cokelat basah jangan ditanam."
+  },
+  "pupuk": {
+    "basis": "pohon",
+    "sumber": "Kisaran anjuran umum untuk pohon yang mulai menghasilkan. Pohon besar memerlukan lebih banyak: dalam teknologi pembuahan durian Balitbu Tropika, pohon umur ±10 tahun diberi NPK 15-15-15/16-16-16 2–4 kg sebelum induksi, NPK 8-8-24 2–4 kg menjelang berbunga, dan NPK 12-12-17/13-13-21 4–5 kg sebulan setelah bunga mekar — sesuaikan dengan uji tanah, besar tajuk, dan beban buah",
+    "anorganik": [
+      { "pupuk": "npk-16-16-16", "dosis": [2, 4], "satuan": "kg/pohon/tahun", "waktu": "Tiga kali: 1/2 setelah panen, 1/4 menjelang berbunga, 1/4 saat buah sebesar kepalan" },
+      { "pupuk": "kcl", "dosis": [0.5, 1], "satuan": "kg/pohon/tahun", "waktu": "Saat pembesaran buah untuk mutu daging buah" }
+    ],
+    "organik": [
+      { "pupuk": "pupuk-kandang", "dosis": [30, 50], "satuan": "kg/pohon/tahun", "waktu": "Setelah panen, dibenamkan dalam alur di bawah tepi tajuk" }
+    ],
+    "kapur": { "pupuk": "dolomit", "dosis": [1, 2], "satuan": "kg/pohon", "syarat": "bila pH tanah < 5,5; ditabur merata di bawah tajuk pada awal musim hujan" },
+    "jadwal": [
+      { "waktu": "2–4 minggu sebelum tanam", "rincian": "Lubang 60 × 60 × 60 cm sampai 1 × 1 × 1 m diisi tanah atas + 20–30 kg pupuk kandang (+ dolomit bila masam)." },
+      { "waktu": "TBM, tiap 3–4 bulan", "rincian": "NPK menurut umur (lihat tabel di artikel) dibagi 3–4 kali pada musim hujan, ditabur di bawah tepi tajuk." },
+      { "waktu": "TM, setelah panen", "rincian": "Pupuk kandang + dolomit (bila perlu) + 1/2 NPK, bersamaan dengan pemangkasan pemeliharaan." },
+      { "waktu": "TM, menjelang berbunga", "rincian": "1/4 NPK; hindari urea tunggal agar pohon tidak bertunas daun saat seharusnya berbunga." },
+      { "waktu": "TM, buah sebesar kepalan", "rincian": "1/4 NPK + KCl; jaga tanah tetap lembap agar buah tidak rontok." }
+    ],
+    "keterangan": "Dosis per pohon per tahun untuk pohon yang mulai menghasilkan (umur ±6–9 tahun); pohon muda memakai dosis menurut umur. Pohon besar umur ±10 tahun ke atas yang berbuah lebat memerlukan takaran jauh lebih tinggi (total ±8–13 kg pupuk majemuk per pohon per tahun pada program pembuahan Balitbu), dan takaran diturunkan pada tahun berbuah sedikit."
+  },
+  "air": {
+    "kebutuhan": "Air cukup dan merata sepanjang tahun kecuali periode kering singkat menjelang berbunga; bibit dan pohon muda disiram rutin pada musim kemarau.",
+    "kritis": "Pembesaran buah 1–2 bulan setelah bunga mekar; kekeringan menyebabkan buah muda rontok."
+  },
+  "hasil": { "potensi": [100, 250], "satuan": "kg/pohon/tahun", "bentuk": "buah utuh (pohon dewasa terawat)", "rata_nasional": { "nilai": 158.03, "satuan": "kg/pohon/tahun", "bentuk": "buah utuh", "tahun": 2023, "sumber": "Angka Tetap Hortikultura 2023, Ditjen Hortikultura–BPS: 1.852.045 ton dari 11,72 juta pohon menghasilkan" } },
+  "opt_utama": {
+    "hama": ["Penggerek buah (Conogethes punctiferalis)", "Penggerek biji (Mudaria spp.)", "Kutu putih (Planococcus spp.)", "Kutu loncat durian", "Penggerek batang"],
+    "penyakit": ["Kanker batang dan busuk akar (Phytophthora palmivora)", "Busuk buah (Phytophthora palmivora)", "Jamur upas pada cabang", "Bercak dan hawar daun"]
+  },
+  "varietas": [
+    { "nama": "Montong (Monthong)", "keterangan": "Asal Thailand; daging tebal, biji kecil; dipetik sebelum jatuh" },
+    { "nama": "Musang King", "keterangan": "Asal Malaysia; daging kuning pekat, rasa manis-pahit; bernilai tinggi" },
+    { "nama": "Bawor", "keterangan": "Durian unggul asal Banyumas; cepat berbuah, daging tebal" },
+    { "nama": "Petruk", "keterangan": "Durian unggul asal Jepara; ukuran sedang, daging tebal manis" },
+    { "nama": "Matahari, Sukun, Sitokong", "keterangan": "Varietas lokal unggul lama dari Jawa" },
+    { "nama": "Pelangi Atururi", "keterangan": "Durian lokal Papua berdaging warna-warni merah–jingga" }
+  ],
+  "sumber": [
+    { "judul": "Plant Resources of South-East Asia No. 2: Edible fruits and nuts (Verheij, E.W.M. & Coronel, R.E., ed.)", "penerbit": "PROSEA / Pudoc, Wageningen", "tahun": 1991 },
+    { "judul": "Teknologi Pembuahan Durian (pemupukan pohon umur ±10 tahun pada pembuahan di luar musim)", "penerbit": "Balai Penelitian Tanaman Buah Tropika (Balitbu Tropika), Balitbangtan" },
+    { "judul": "Peraturan Menteri Pertanian Nomor 22 Tahun 2021 tentang Praktik Hortikultura yang Baik (mencabut Permentan Nomor 48/Permentan/OT.140/10/2009 tentang Pedoman Budidaya Buah dan Sayur yang Baik)", "penerbit": "Kementerian Pertanian, Berita Negara 2021 No. 699", "tahun": 2021, "url": "https://peraturan.bpk.go.id/Details/195906/permentan-no-22-tahun-2021" },
+    { "judul": "Angka Tetap Hortikultura Tahun 2023, Tabel 3.3 dan Tabel 3.27 (produktivitas durian per pohon, nasional dan provinsi, 2019–2023)", "penerbit": "Direktorat Jenderal Hortikultura, Kementerian Pertanian, bekerja sama dengan BPS", "tahun": 2024, "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/buku_atap_23_(1)_compressed.pdf" },
+    { "judul": "Minor fruits: durian — spacing 10 × 10 m and 12 × 12 m (Horticulture: Fruits)", "penerbit": "TNAU Agritech Portal, Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/horticulture/horti_fruits_minorfruits.html" },
+    { "judul": "Tropical Fruits, 2nd edition, Volume 2 (Paull, R.E. & Duarte, O.)", "penerbit": "CAB International", "tahun": 2012 }
+  ]
+}
