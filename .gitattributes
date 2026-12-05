@@ -1,0 +1,8 @@
+# Berkas teks disimpan dan di-checkout dengan LF, apa pun nilai core.autocrlf.
+# Server (Linux) menjalankan deploy/*.sh dengan bash; CRLF membuatnya gagal
+# ("$'\r': command not found"), dan deploy.ps1 mengirim pohon kerja apa adanya.
+* text=auto eol=lf
+
+# CSV unduhan (public/data/unduh/) sengaja ber-CRLF agar ramah Excel:
+# simpan byte-per-byte, jangan dinormalisasi.
+*.csv -text
